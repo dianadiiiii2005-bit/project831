@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Члены классов</title>
+<title>PressureIdentification: Члены классов</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -82,6 +79,20 @@ document.addEventListener('DOMContentLoaded', () => {
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_o.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -105,36 +116,44 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <div class="contents">
-<div class="textblock">Список всех документированных членов классов со ссылками на документацию по классу для каждого члена.</div><br/>
-<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a></div>
+<div class="textblock">Список всех членов классов со ссылками на классы, к которым они принадлежат.</div><br/>
+<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_j.html#index_j">J</a><div class="alphasepar"></div><a class="qindex" href="functions_k.html#index_k">K</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_q.html#index_q">Q</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_x.html#index_x">X</a><div class="alphasepar"></div><a class="qindex" href="functions_y.html#index_y">Y</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a><div class="alphasepar"></div><a class="qindex" href="functions_~.html#index_~">~</a></div>
 
 
 <h3 class="doxsection"><a id="index_o" name="index_o"></a>- o -</h3><ul>
-<li>on_display_mode_changed()&#160;:&#160;<a class="el" href="a00838.html#a758eb957967a3b5e27365e10f281c20c">ColorBarPreferences</a></li>
-<li>on_fix_max_toggled()&#160;:&#160;<a class="el" href="a00866.html#a0492b403c9f88cf81dc6a430107d9cda">ValueRangeControl</a></li>
-<li>on_fix_min_toggled()&#160;:&#160;<a class="el" href="a00866.html#a1ac25c34537742a84017462495a4ee7e">ValueRangeControl</a></li>
-<li>on_gradient_bar_changed()&#160;:&#160;<a class="el" href="a00866.html#ad3075d9e75f23a3156515ef0d262bb2e">ValueRangeControl</a></li>
-<li>on_interactor_end_interaction()&#160;:&#160;<a class="el" href="a00770.html#ae13bdd11e5531a3c6ba85c30b90fd903">RenderDataViewer</a></li>
-<li>on_interactor_left_button_press()&#160;:&#160;<a class="el" href="a00770.html#a1be66050799ace00cd6be6e072dddcfb">RenderDataViewer</a></li>
-<li>on_interactor_left_button_release()&#160;:&#160;<a class="el" href="a00770.html#aadbe8357deb2db434975ace14bdc8306">RenderDataViewer</a></li>
-<li>on_interactor_start_interaction()&#160;:&#160;<a class="el" href="a00770.html#a0254ae86a2df68ee08ab7879910d4bec">RenderDataViewer</a></li>
-<li>on_redner_data_updated()&#160;:&#160;<a class="el" href="a00758.html#ab059aef6c55cee07e86e39b5f63bbd54">ModelingViewWidget</a></li>
-<li>on_reset_clicked()&#160;:&#160;<a class="el" href="a00850.html#ab5188be2da3d14a46a66c18455c8096c">HueCircleWidget</a></li>
-<li>OnLeftButtonDown()&#160;:&#160;<a class="el" href="a00878.html#a894803797bdb1b98ecf00c40246110dd">SceneDragInteractor</a></li>
-<li>OnLeftButtonUp()&#160;:&#160;<a class="el" href="a00878.html#a6fa2d9356381e0d9cf1a04cfeac22059">SceneDragInteractor</a></li>
-<li>OnMouseMove()&#160;:&#160;<a class="el" href="a00878.html#afc2c28188c2b5c192f69fafee3e92abd">SceneDragInteractor</a></li>
-<li>OnMouseWheelBackward()&#160;:&#160;<a class="el" href="a00878.html#a465ee06163046d359a1fbb4c9165d1c9">SceneDragInteractor</a></li>
-<li>OnMouseWheelForward()&#160;:&#160;<a class="el" href="a00878.html#a8c9fa7aaf755ad396480e47c9b6a51bd">SceneDragInteractor</a></li>
-<li>OnRightButtonDown()&#160;:&#160;<a class="el" href="a00878.html#a9c43fc1c586a1e9ea62fa77292e89752">SceneDragInteractor</a></li>
-<li>OnRightButtonUp()&#160;:&#160;<a class="el" href="a00878.html#a8d55dbd0a584bd50facdee305bbdf0e9">SceneDragInteractor</a></li>
-<li>opacity_changed()&#160;:&#160;<a class="el" href="a00858.html#a240cb528cc83c4f60613d1df544c67b7">InstrumentSettingsWidget</a>, <a class="el" href="a00862.html#a9645677e894ca8674eebdaf81aeb4db8">SampleSettingsWidget</a></li>
-<li>operator[]()&#160;:&#160;<a class="el" href="a01046.html#ae2f6d583338f853b6bd3215c0f71fcae">EntityManager</a></li>
+<li>on_display_mode_changed()&#160;:&#160;<a class="el" href="class_color_bar_preferences.html#a758eb957967a3b5e27365e10f281c20c">ColorBarPreferences</a></li>
+<li>on_fix_max_toggled()&#160;:&#160;<a class="el" href="class_value_range_control.html#a0492b403c9f88cf81dc6a430107d9cda">ValueRangeControl</a></li>
+<li>on_fix_min_toggled()&#160;:&#160;<a class="el" href="class_value_range_control.html#a1ac25c34537742a84017462495a4ee7e">ValueRangeControl</a></li>
+<li>on_gradient_bar_changed()&#160;:&#160;<a class="el" href="class_value_range_control.html#ad3075d9e75f23a3156515ef0d262bb2e">ValueRangeControl</a></li>
+<li>on_interactor_end_interaction()&#160;:&#160;<a class="el" href="class_render_data_viewer.html#ae13bdd11e5531a3c6ba85c30b90fd903">RenderDataViewer</a></li>
+<li>on_interactor_left_button_press()&#160;:&#160;<a class="el" href="class_render_data_viewer.html#a1be66050799ace00cd6be6e072dddcfb">RenderDataViewer</a></li>
+<li>on_interactor_left_button_release()&#160;:&#160;<a class="el" href="class_render_data_viewer.html#aadbe8357deb2db434975ace14bdc8306">RenderDataViewer</a></li>
+<li>on_interactor_start_interaction()&#160;:&#160;<a class="el" href="class_render_data_viewer.html#a0254ae86a2df68ee08ab7879910d4bec">RenderDataViewer</a></li>
+<li>on_load()&#160;:&#160;<a class="el" href="class_instrument_editor_dialog.html#a884ee6756b98daf9a906fdd3d3f3f563">InstrumentEditorDialog</a></li>
+<li>on_redner_data_updated()&#160;:&#160;<a class="el" href="class_modeling_view_widget.html#ab059aef6c55cee07e86e39b5f63bbd54">ModelingViewWidget</a></li>
+<li>on_reset_clicked()&#160;:&#160;<a class="el" href="class_hue_circle_widget.html#ab5188be2da3d14a46a66c18455c8096c">HueCircleWidget</a></li>
+<li>on_save()&#160;:&#160;<a class="el" href="class_instrument_editor_dialog.html#aa3511e5acdd09942e652364ee4330750">InstrumentEditorDialog</a></li>
+<li>on_spline_params_changed()&#160;:&#160;<a class="el" href="class_instrument_editor_dialog.html#a2384253978370a4e5aca2cc07e4df061">InstrumentEditorDialog</a></li>
+<li>OnLeftButtonDown()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#a894803797bdb1b98ecf00c40246110dd">SceneDragInteractor</a></li>
+<li>OnLeftButtonUp()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#a6fa2d9356381e0d9cf1a04cfeac22059">SceneDragInteractor</a></li>
+<li>OnMouseMove()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#afc2c28188c2b5c192f69fafee3e92abd">SceneDragInteractor</a></li>
+<li>OnMouseWheelBackward()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#a465ee06163046d359a1fbb4c9165d1c9">SceneDragInteractor</a></li>
+<li>OnMouseWheelForward()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#a8c9fa7aaf755ad396480e47c9b6a51bd">SceneDragInteractor</a></li>
+<li>OnRightButtonDown()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#a9c43fc1c586a1e9ea62fa77292e89752">SceneDragInteractor</a></li>
+<li>OnRightButtonUp()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#a8d55dbd0a584bd50facdee305bbdf0e9">SceneDragInteractor</a></li>
+<li>opacity_changed()&#160;:&#160;<a class="el" href="class_instrument_settings_widget.html#a240cb528cc83c4f60613d1df544c67b7">InstrumentSettingsWidget</a>, <a class="el" href="class_sample_settings_widget.html#a9645677e894ca8674eebdaf81aeb4db8">SampleSettingsWidget</a></li>
+<li>operator()()&#160;:&#160;<a class="el" href="class_entity_manager.html#a2c20adaf419a3a1c4afe5a70f0e93796">EntityManager</a>, <a class="el" href="structfem_1_1_i_job_1_1_queue_item_compare.html#aa6ae83c2cd2a4901d9c8509f16aa537f">fem::IJob::QueueItemCompare</a></li>
+<li>operator=()&#160;:&#160;<a class="el" href="class_aggregator.html#a9e68ce26c3d1d57f963a3ec0a597e10d">Aggregator</a>, <a class="el" href="classfem_1_1_condition.html#a5bee72e92c9d09f92552eddfe4f952c5">fem::Condition</a>, <a class="el" href="classfem_1_1_i_command.html#a8521df8857baa37f146237297ad252e8">fem::ICommand</a>, <a class="el" href="struct_instrument.html#a7657e4307613af18670d5d0146056ba2">Instrument</a></li>
+<li>operator[]()&#160;:&#160;<a class="el" href="class_entity_manager.html#adb6d6b61ab49d3a66586e65428f0657e">EntityManager</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл render-data/include/render-data/ModelingViewWidget.h</title>
+<title>PressureIdentification: Исходный файл render-data/include/render-data/ModelingViewWidget.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_modeling_view_widget_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_4c791095a0ee53d431cd5dcd5a84e62f.html">include</a></li><li class="navelem"><a href="dir_b0d9f5ecffc097cecdea7d6ece65e560.html">render-data</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">ModelingViewWidget.h</div></div>
 </div><!--header-->
@@ -114,53 +128,66 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QWidget&gt;</span></div>
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QPushButton&gt;</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;QString&gt;</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">class </span><a class="code hl_class" href="class_view_preferences.html">ViewPreferences</a>;</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">class </span><a class="code hl_class" href="class_color_bar_preferences.html">ColorBarPreferences</a>;</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
-<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html">   15</a></span><span class="keyword">class </span>RENDERDATA_EXPORT <a class="code hl_function" href="class_modeling_view_widget.html#a52180515eb638ddf9778a1c981cc960c">ModelingViewWidget</a> : <span class="keyword">public</span> QWidget {</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    Q_OBJECT</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_modeling_view_widget.html#a52180515eb638ddf9778a1c981cc960c">ModelingViewWidget</a>(<a class="code hl_struct" href="struct_render_data.html">RenderData</a>&amp; render_data, QWidget* parent = <span class="keyword">nullptr</span>, <span class="keyword">const</span> QColor&amp; background_color = QColor(42, 38, 39));</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#ab059aef6c55cee07e86e39b5f63bbd54">on_redner_data_updated</a>(); </div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#a325132406d8eb3c61faafb7946cd7004">reset_camera_to_scene</a>(); </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#a6a59b1288f3be9c2e9b5278fad737757">reset_tools_location</a>(); </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>signals:</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#ac84b5506300a48cbd584bab92857090a">   23</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_modeling_view_widget.html#ac84b5506300a48cbd584bab92857090a">request_update_render_data</a>();</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    QSize <a class="code hl_function" href="class_modeling_view_widget.html#ab2cfe9405f5c39b040afa26bedfc403c">minimumSizeHint</a>() <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#a44dd76a08f224b5b6755392d89ebc4f7">resizeEvent</a>(QResizeEvent* event) <span class="keyword">override</span>; </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#ac3c9c3fd4a5055d385c2d439762d7577">   28</a></span>    <a class="code hl_struct" href="struct_render_data.html">RenderData</a>&amp; <a class="code hl_variable" href="class_modeling_view_widget.html#ac3c9c3fd4a5055d385c2d439762d7577">m_render_data</a>;</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a840f9a7c0f092c268d2ae2e4ef0cff4e">   29</a></span>    <a class="code hl_class" href="class_render_data_viewer.html">RenderDataViewer</a>* <a class="code hl_variable" href="class_modeling_view_widget.html#a840f9a7c0f092c268d2ae2e4ef0cff4e">m_viewer</a> = <span class="keyword">nullptr</span>; </div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#afe253a8912bdd9c6dfc143e22d410894">   30</a></span>    <a class="code hl_class" href="class_view_preferences.html">ViewPreferences</a>* <a class="code hl_variable" href="class_modeling_view_widget.html#afe253a8912bdd9c6dfc143e22d410894">m_view_preferences</a> = <span class="keyword">nullptr</span>; </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a58a53006e2ee2e97136acf93addccdfc">   31</a></span>    <a class="code hl_class" href="class_color_bar_preferences.html">ColorBarPreferences</a>* <a class="code hl_variable" href="class_modeling_view_widget.html#a58a53006e2ee2e97136acf93addccdfc">m_color_bar_preferences</a> = <span class="keyword">nullptr</span>; </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a9ae17b3df6f6eaba18ad48a5ef5da157">   32</a></span>    QPushButton* <a class="code hl_variable" href="class_modeling_view_widget.html#a9ae17b3df6f6eaba18ad48a5ef5da157">m_preferences_toggle_button</a> = <span class="keyword">nullptr</span>; </div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>};</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;QPoint&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">class </span><a class="code hl_class" href="class_view_preferences.html">ViewPreferences</a>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">class </span><a class="code hl_class" href="class_color_bar_preferences.html">ColorBarPreferences</a>;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html">   20</a></span><span class="keyword">class </span>RENDERDATA_EXPORT <a class="code hl_function" href="class_modeling_view_widget.html#a346a8f96f2808a4a8343973c47e84958">ModelingViewWidget</a> : <span class="keyword">public</span> QWidget {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    Q_OBJECT</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_modeling_view_widget.html#a346a8f96f2808a4a8343973c47e84958">ModelingViewWidget</a>(<a class="code hl_struct" href="struct_render_data.html">RenderData</a>&amp; render_data, QWidget* parent = <span class="keyword">nullptr</span>, <span class="keyword">const</span> QColor&amp; background_color = QColor(42, 38, 39), <span class="keywordtype">bool</span> show_preferences = <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#ab059aef6c55cee07e86e39b5f63bbd54">on_redner_data_updated</a>(); </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#a325132406d8eb3c61faafb7946cd7004">reset_camera_to_scene</a>(); </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#a6a59b1288f3be9c2e9b5278fad737757">reset_tools_location</a>(); </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#ad0121ec166383706a18e4e71adc2120c">set_selection_enabled</a>(<span class="keywordtype">bool</span> enabled) <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#ac8bd30e6548c260c80a1d79ffedf5f86">show_selection_values_popup</a>(<span class="keyword">const</span> QString&amp; sample_id, qint64 entity_id, <span class="keywordtype">bool</span> is_node, <span class="keyword">const</span> QString&amp; values_text, <span class="keyword">const</span> QPoint&amp; global_pos) <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>signals:</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#ac84b5506300a48cbd584bab92857090a">   31</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_modeling_view_widget.html#ac84b5506300a48cbd584bab92857090a">request_update_render_data</a>();</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a7ec2ee9fba33506118f5782676d38e63">   32</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_modeling_view_widget.html#a7ec2ee9fba33506118f5782676d38e63">request_node_values</a>(<span class="keyword">const</span> QString&amp; sample_id, qint64 node_id, <span class="keyword">const</span> QPoint&amp; global_pos); </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a30346c06bd2bdea93ff3308fb3ae3cd1">   33</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_modeling_view_widget.html#a30346c06bd2bdea93ff3308fb3ae3cd1">request_element_values</a>(<span class="keyword">const</span> QString&amp; sample_id, qint64 element_id, <span class="keyword">const</span> QPoint&amp; global_pos); </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    QSize <a class="code hl_function" href="class_modeling_view_widget.html#ab2cfe9405f5c39b040afa26bedfc403c">minimumSizeHint</a>() <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_modeling_view_widget.html#a44dd76a08f224b5b6755392d89ebc4f7">resizeEvent</a>(QResizeEvent* event) <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#ac3c9c3fd4a5055d385c2d439762d7577">   38</a></span>    <a class="code hl_struct" href="struct_render_data.html">RenderData</a>&amp; <a class="code hl_variable" href="class_modeling_view_widget.html#ac3c9c3fd4a5055d385c2d439762d7577">m_render_data</a>; </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a840f9a7c0f092c268d2ae2e4ef0cff4e">   39</a></span>    <a class="code hl_class" href="class_render_data_viewer.html">RenderDataViewer</a>* <a class="code hl_variable" href="class_modeling_view_widget.html#a840f9a7c0f092c268d2ae2e4ef0cff4e">m_viewer</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#afe253a8912bdd9c6dfc143e22d410894">   40</a></span>    <a class="code hl_class" href="class_view_preferences.html">ViewPreferences</a>* <a class="code hl_variable" href="class_modeling_view_widget.html#afe253a8912bdd9c6dfc143e22d410894">m_view_preferences</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a58a53006e2ee2e97136acf93addccdfc">   41</a></span>    <a class="code hl_class" href="class_color_bar_preferences.html">ColorBarPreferences</a>* <a class="code hl_variable" href="class_modeling_view_widget.html#a58a53006e2ee2e97136acf93addccdfc">m_color_bar_preferences</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_modeling_view_widget.html#a9ae17b3df6f6eaba18ad48a5ef5da157">   42</a></span>    QPushButton* <a class="code hl_variable" href="class_modeling_view_widget.html#a9ae17b3df6f6eaba18ad48a5ef5da157">m_preferences_toggle_button</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>};</div>
 </div>
 <div class="ttc" id="a_render_data_viewer_8h_html"><div class="ttname"><a href="_render_data_viewer_8h.html">RenderDataViewer.h</a></div></div>
-<div class="ttc" id="aclass_color_bar_preferences_html"><div class="ttname"><a href="class_color_bar_preferences.html">ColorBarPreferences</a></div><div class="ttdoc">Класс с настройками для колор бара.</div><div class="ttdef"><b>Определения</b> ColorBarPreferences.h:9</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_a325132406d8eb3c61faafb7946cd7004"><div class="ttname"><a href="class_modeling_view_widget.html#a325132406d8eb3c61faafb7946cd7004">ModelingViewWidget::reset_camera_to_scene</a></div><div class="ttdeci">void reset_camera_to_scene()</div><div class="ttdoc">Сбрасывает камеру на стандартный ракурс и показывает всю сцену.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:137</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_a44dd76a08f224b5b6755392d89ebc4f7"><div class="ttname"><a href="class_modeling_view_widget.html#a44dd76a08f224b5b6755392d89ebc4f7">ModelingViewWidget::resizeEvent</a></div><div class="ttdeci">void resizeEvent(QResizeEvent *event) override</div><div class="ttdoc">Метод для нормального отображения при изменении размера окна (с учетом виджетов настроек).</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:66</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_a52180515eb638ddf9778a1c981cc960c"><div class="ttname"><a href="class_modeling_view_widget.html#a52180515eb638ddf9778a1c981cc960c">ModelingViewWidget::ModelingViewWidget</a></div><div class="ttdeci">ModelingViewWidget(RenderData &amp;render_data, QWidget *parent=nullptr, const QColor &amp;background_color=QColor(42, 38, 39))</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:8</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_a58a53006e2ee2e97136acf93addccdfc"><div class="ttname"><a href="class_modeling_view_widget.html#a58a53006e2ee2e97136acf93addccdfc">ModelingViewWidget::m_color_bar_preferences</a></div><div class="ttdeci">ColorBarPreferences * m_color_bar_preferences</div><div class="ttdoc">Виджет с настройками колор бара.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:31</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_a6a59b1288f3be9c2e9b5278fad737757"><div class="ttname"><a href="class_modeling_view_widget.html#a6a59b1288f3be9c2e9b5278fad737757">ModelingViewWidget::reset_tools_location</a></div><div class="ttdeci">void reset_tools_location()</div><div class="ttdoc">Метод, чтобы разместить виджеты настроек отображения в дефолтные места.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:141</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_a840f9a7c0f092c268d2ae2e4ef0cff4e"><div class="ttname"><a href="class_modeling_view_widget.html#a840f9a7c0f092c268d2ae2e4ef0cff4e">ModelingViewWidget::m_viewer</a></div><div class="ttdeci">RenderDataViewer * m_viewer</div><div class="ttdoc">Виджет, отображающий моделирование.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:29</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_a9ae17b3df6f6eaba18ad48a5ef5da157"><div class="ttname"><a href="class_modeling_view_widget.html#a9ae17b3df6f6eaba18ad48a5ef5da157">ModelingViewWidget::m_preferences_toggle_button</a></div><div class="ttdeci">QPushButton * m_preferences_toggle_button</div><div class="ttdoc">Кнопка, скрытия виджета с настройками.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:32</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_ab059aef6c55cee07e86e39b5f63bbd54"><div class="ttname"><a href="class_modeling_view_widget.html#ab059aef6c55cee07e86e39b5f63bbd54">ModelingViewWidget::on_redner_data_updated</a></div><div class="ttdeci">void on_redner_data_updated()</div><div class="ttdoc">Метод для обновления отображения при изменении данных моделирования.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:130</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_ab2cfe9405f5c39b040afa26bedfc403c"><div class="ttname"><a href="class_modeling_view_widget.html#ab2cfe9405f5c39b040afa26bedfc403c">ModelingViewWidget::minimumSizeHint</a></div><div class="ttdeci">QSize minimumSizeHint() const override</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:91</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_ac3c9c3fd4a5055d385c2d439762d7577"><div class="ttname"><a href="class_modeling_view_widget.html#ac3c9c3fd4a5055d385c2d439762d7577">ModelingViewWidget::m_render_data</a></div><div class="ttdeci">RenderData &amp; m_render_data</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:28</div></div>
+<div class="ttc" id="aclass_color_bar_preferences_html"><div class="ttname"><a href="class_color_bar_preferences.html">ColorBarPreferences</a></div><div class="ttdoc">Класс с настройками для колор бара.</div><div class="ttdef"><b>Определения</b> ColorBarPreferences.h:12</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a30346c06bd2bdea93ff3308fb3ae3cd1"><div class="ttname"><a href="class_modeling_view_widget.html#a30346c06bd2bdea93ff3308fb3ae3cd1">ModelingViewWidget::request_element_values</a></div><div class="ttdeci">void request_element_values(const QString &amp;sample_id, qint64 element_id, const QPoint &amp;global_pos)</div><div class="ttdoc">Запрашивает у бэкенда выбранные значения элементов.</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a325132406d8eb3c61faafb7946cd7004"><div class="ttname"><a href="class_modeling_view_widget.html#a325132406d8eb3c61faafb7946cd7004">ModelingViewWidget::reset_camera_to_scene</a></div><div class="ttdeci">void reset_camera_to_scene()</div><div class="ttdoc">Сбрасывает камеру на стандартный ракурс и показывает всю сцену.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:159</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a346a8f96f2808a4a8343973c47e84958"><div class="ttname"><a href="class_modeling_view_widget.html#a346a8f96f2808a4a8343973c47e84958">ModelingViewWidget::ModelingViewWidget</a></div><div class="ttdeci">ModelingViewWidget(RenderData &amp;render_data, QWidget *parent=nullptr, const QColor &amp;background_color=QColor(42, 38, 39), bool show_preferences=true)</div><div class="ttdoc">Конструктор.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:9</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a44dd76a08f224b5b6755392d89ebc4f7"><div class="ttname"><a href="class_modeling_view_widget.html#a44dd76a08f224b5b6755392d89ebc4f7">ModelingViewWidget::resizeEvent</a></div><div class="ttdeci">void resizeEvent(QResizeEvent *event) override</div><div class="ttdoc">Метод для нормального отображения при изменении размера окна (с учетом виджетов настроек).</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:80</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a58a53006e2ee2e97136acf93addccdfc"><div class="ttname"><a href="class_modeling_view_widget.html#a58a53006e2ee2e97136acf93addccdfc">ModelingViewWidget::m_color_bar_preferences</a></div><div class="ttdeci">ColorBarPreferences * m_color_bar_preferences</div><div class="ttdoc">Виджет с настройками колор бара.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:41</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a6a59b1288f3be9c2e9b5278fad737757"><div class="ttname"><a href="class_modeling_view_widget.html#a6a59b1288f3be9c2e9b5278fad737757">ModelingViewWidget::reset_tools_location</a></div><div class="ttdeci">void reset_tools_location()</div><div class="ttdoc">Метод, чтобы разместить виджеты настроек отображения в дефолтные места.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:163</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a7ec2ee9fba33506118f5782676d38e63"><div class="ttname"><a href="class_modeling_view_widget.html#a7ec2ee9fba33506118f5782676d38e63">ModelingViewWidget::request_node_values</a></div><div class="ttdeci">void request_node_values(const QString &amp;sample_id, qint64 node_id, const QPoint &amp;global_pos)</div><div class="ttdoc">Запрашивает у бэкенда выбранные значения узлов.</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a840f9a7c0f092c268d2ae2e4ef0cff4e"><div class="ttname"><a href="class_modeling_view_widget.html#a840f9a7c0f092c268d2ae2e4ef0cff4e">ModelingViewWidget::m_viewer</a></div><div class="ttdeci">RenderDataViewer * m_viewer</div><div class="ttdoc">Виджет, отображающий моделирование.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:39</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_a9ae17b3df6f6eaba18ad48a5ef5da157"><div class="ttname"><a href="class_modeling_view_widget.html#a9ae17b3df6f6eaba18ad48a5ef5da157">ModelingViewWidget::m_preferences_toggle_button</a></div><div class="ttdeci">QPushButton * m_preferences_toggle_button</div><div class="ttdoc">Кнопка, скрытия виджета с настройками.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:42</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_ab059aef6c55cee07e86e39b5f63bbd54"><div class="ttname"><a href="class_modeling_view_widget.html#ab059aef6c55cee07e86e39b5f63bbd54">ModelingViewWidget::on_redner_data_updated</a></div><div class="ttdeci">void on_redner_data_updated()</div><div class="ttdoc">Метод для обновления отображения при изменении данных моделирования.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:144</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_ab2cfe9405f5c39b040afa26bedfc403c"><div class="ttname"><a href="class_modeling_view_widget.html#ab2cfe9405f5c39b040afa26bedfc403c">ModelingViewWidget::minimumSizeHint</a></div><div class="ttdeci">QSize minimumSizeHint() const override</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:105</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_ac3c9c3fd4a5055d385c2d439762d7577"><div class="ttname"><a href="class_modeling_view_widget.html#ac3c9c3fd4a5055d385c2d439762d7577">ModelingViewWidget::m_render_data</a></div><div class="ttdeci">RenderData &amp; m_render_data</div><div class="ttdoc">Ссылка на данные рендеринга.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:38</div></div>
 <div class="ttc" id="aclass_modeling_view_widget_html_ac84b5506300a48cbd584bab92857090a"><div class="ttname"><a href="class_modeling_view_widget.html#ac84b5506300a48cbd584bab92857090a">ModelingViewWidget::request_update_render_data</a></div><div class="ttdeci">void request_update_render_data()</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html_afe253a8912bdd9c6dfc143e22d410894"><div class="ttname"><a href="class_modeling_view_widget.html#afe253a8912bdd9c6dfc143e22d410894">ModelingViewWidget::m_view_preferences</a></div><div class="ttdeci">ViewPreferences * m_view_preferences</div><div class="ttdoc">Виджет с настройками отображения моделирования.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:30</div></div>
-<div class="ttc" id="aclass_render_data_viewer_html"><div class="ttname"><a href="class_render_data_viewer.html">RenderDataViewer</a></div><div class="ttdoc">Класс для отображения моделирования.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:18</div></div>
-<div class="ttc" id="aclass_view_preferences_html"><div class="ttname"><a href="class_view_preferences.html">ViewPreferences</a></div><div class="ttdoc">Виджет с настройками отображения моделирования.</div><div class="ttdef"><b>Определения</b> ViewPreferences.h:16</div></div>
-<div class="ttc" id="astruct_render_data_html"><div class="ttname"><a href="struct_render_data.html">RenderData</a></div><div class="ttdoc">Класс для обработки данных для отображения.</div><div class="ttdef"><b>Определения</b> RenderData.h:18</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_ac8bd30e6548c260c80a1d79ffedf5f86"><div class="ttname"><a href="class_modeling_view_widget.html#ac8bd30e6548c260c80a1d79ffedf5f86">ModelingViewWidget::show_selection_values_popup</a></div><div class="ttdeci">void show_selection_values_popup(const QString &amp;sample_id, qint64 entity_id, bool is_node, const QString &amp;values_text, const QPoint &amp;global_pos) const</div><div class="ttdoc">Просит RenderDataViewer отобразить popup со значениями выбранной сущности.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:183</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_ad0121ec166383706a18e4e71adc2120c"><div class="ttname"><a href="class_modeling_view_widget.html#ad0121ec166383706a18e4e71adc2120c">ModelingViewWidget::set_selection_enabled</a></div><div class="ttdeci">void set_selection_enabled(bool enabled) const</div><div class="ttdoc">Включает/выключает интерактивный выбор сущностей на сцене.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.cpp:179</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html_afe253a8912bdd9c6dfc143e22d410894"><div class="ttname"><a href="class_modeling_view_widget.html#afe253a8912bdd9c6dfc143e22d410894">ModelingViewWidget::m_view_preferences</a></div><div class="ttdeci">ViewPreferences * m_view_preferences</div><div class="ttdoc">Виджет с настройками отображения моделирования.</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:40</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html"><div class="ttname"><a href="class_render_data_viewer.html">RenderDataViewer</a></div><div class="ttdoc">Класс для отображения моделирования.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:61</div></div>
+<div class="ttc" id="aclass_view_preferences_html"><div class="ttname"><a href="class_view_preferences.html">ViewPreferences</a></div><div class="ttdoc">Виджет с настройками отображения моделирования.</div><div class="ttdef"><b>Определения</b> ViewPreferences.h:26</div></div>
+<div class="ttc" id="astruct_render_data_html"><div class="ttname"><a href="struct_render_data.html">RenderData</a></div><div class="ttdoc">Класс для обработки данных для отображения.</div><div class="ttdef"><b>Определения</b> RenderData.h:23</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_4c791095a0ee53d431cd5dcd5a84e62f.html">include</a></li><li class="navelem"><a href="dir_b0d9f5ecffc097cecdea7d6ece65e560.html">render-data</a></li><li class="navelem"><a href="_modeling_view_widget_8h.html">ModelingViewWidget.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

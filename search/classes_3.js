@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['entitymanager_0',['EntityManager',['../a01046.html',1,'']]],
-  ['error_1',['Error',['../a00970.html',1,'']]]
+  ['echologger_0',['EchoLogger',['../classfem_1_1_echo_logger.html',1,'fem']]],
+  ['entitymanager_1',['EntityManager',['../class_entity_manager.html',1,'']]]
 ];

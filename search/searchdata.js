@@ -1,36 +1,45 @@
 var indexSectionsWithContent =
 {
-  0: "abcdefghijlmnopqrstuvwzбвдзиклмопрстуфэ№",
-  1: "abcefghilmnpqrstvw",
-  2: "abefhilmpqstu",
-  3: "acdefghijlmnoprstuvwz",
-  4: "abcdefimnprstz",
-  5: "hps",
-  6: "ceilpw",
-  7: "cilmorsvwбвдзиклмопрстуфэ№"
+  0: "abcdefghijklmnopqrstuvwxyz~зикмопрстуф№",
+  1: "abcefghimpqrstv",
+  2: "f",
+  3: "abcefghimprstuv",
+  4: "abcdefghijklmnopqrstuvwz~",
+  5: "abcdefgimnprstxyz",
+  6: "cjp",
+  7: "efhmpqstv",
+  8: "abcdeimnprswxyz",
+  9: "i",
+  10: "зикмопрстуф№"
 };
 
 var indexSectionNames =
 {
   0: "all",
   1: "classes",
-  2: "files",
-  3: "functions",
-  4: "variables",
-  5: "enums",
-  6: "enumvalues",
-  7: "pages"
+  2: "namespaces",
+  3: "files",
+  4: "functions",
+  5: "variables",
+  6: "typedefs",
+  7: "enums",
+  8: "enumvalues",
+  9: "related",
+  10: "pages"
 };
 
 var indexSectionLabels =
 {
   0: "Указатель",
   1: "Классы",
-  2: "Файлы",
-  3: "Функции",
-  4: "Переменные",
-  5: "Перечисления",
-  6: "Элементы перечислений",
-  7: "Страницы"
+  2: "Пространства имен",
+  3: "Файлы",
+  4: "Функции",
+  5: "Переменные",
+  6: "Определения типов",
+  7: "Перечисления",
+  8: "Элементы перечислений",
+  9: "Друзья",
+  10: "Страницы"
 };
 

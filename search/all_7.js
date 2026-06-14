@@ -1,12 +1,13 @@
 var searchData=
 [
-  ['halfedge_0',['HalfEdge',['../a00894.html',1,'']]],
-  ['handle_1',['Handle',['../a00846.html#a8efda65d9bbc036d27afbc35832fb5d1',1,'GradientBarWidget::Handle'],['../a00850.html#a833ce75d8eaf879b1b216b0fd4912953',1,'HueCircleWidget::Handle']]],
-  ['have_5finside_2',['have_inside',['../a00926.html#a528958f0f74aa34be9cec0cdf1aefb75',1,'mesh2d::Foundation']]],
-  ['heat_5fconductivity_3',['heat_conductivity',['../a00986.html#aa9253f8d92c789d40aad1b18ae8bca10',1,'HeatConductorConstMaterial::heat_conductivity()'],['../a00990.html#a862c14a2de62b85ee6afbee1b5bcf60f',1,'IHeatConductivityMaterial::heat_conductivity()']]],
-  ['heatconductorconstmaterial_4',['HeatConductorConstMaterial',['../a00986.html',1,'']]],
-  ['heatconductorconstmaterial_2eh_5',['HeatConductorConstMaterial.h',['../a00398.html',1,'']]],
-  ['hue_5frange_5fchanged_6',['hue_range_changed',['../a00854.html#a6c08f2c2933801578ce60527f3f35e0e',1,'HueRangeControl']]],
-  ['huecirclewidget_7',['HueCircleWidget',['../a00850.html',1,'']]],
-  ['huerangecontrol_8',['HueRangeControl',['../a00854.html',1,'']]]
+  ['halfedge_0',['HalfEdge',['../struct_instrument_1_1_half_edge.html',1,'Instrument']]],
+  ['handle_1',['Handle',['../class_gradient_bar_widget.html#a8efda65d9bbc036d27afbc35832fb5d1',1,'GradientBarWidget::Handle'],['../class_hue_circle_widget.html#a833ce75d8eaf879b1b216b0fd4912953',1,'HueCircleWidget::Handle']]],
+  ['has_5fobservers_2',['has_observers',['../classfem_1_1_i_fem_observable.html#a7c900202b354931d802ea42b69d19f07',1,'fem::IFemObservable']]],
+  ['hue_5frange_5fchanged_3',['hue_range_changed',['../class_hue_range_control.html#a6c08f2c2933801578ce60527f3f35e0e',1,'HueRangeControl']]],
+  ['huecirclewidget_4',['HueCircleWidget',['../class_hue_circle_widget.html',1,'HueCircleWidget'],['../class_hue_circle_widget.html#a75b7a766987851062444b901721d3120',1,'HueCircleWidget::HueCircleWidget()']]],
+  ['huecirclewidget_2ecpp_5',['HueCircleWidget.cpp',['../_hue_circle_widget_8cpp.html',1,'']]],
+  ['huecirclewidget_2eh_6',['HueCircleWidget.h',['../_hue_circle_widget_8h.html',1,'']]],
+  ['huerangecontrol_7',['HueRangeControl',['../class_hue_range_control.html',1,'HueRangeControl'],['../class_hue_range_control.html#a2c1289ed49893ab03282f12a1a29bd20',1,'HueRangeControl::HueRangeControl()']]],
+  ['huerangecontrol_2ecpp_8',['HueRangeControl.cpp',['../_hue_range_control_8cpp.html',1,'']]],
+  ['huerangecontrol_2eh_9',['HueRangeControl.h',['../_hue_range_control_8h.html',1,'']]]
 ];

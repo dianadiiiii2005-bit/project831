@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Члены классов</title>
+<title>PressureIdentification: Члены классов</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -82,6 +79,20 @@ document.addEventListener('DOMContentLoaded', () => {
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_t.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -105,24 +116,33 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <div class="contents">
-<div class="textblock">Список всех документированных членов классов со ссылками на документацию по классу для каждого члена.</div><br/>
-<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a></div>
+<div class="textblock">Список всех членов классов со ссылками на классы, к которым они принадлежат.</div><br/>
+<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_j.html#index_j">J</a><div class="alphasepar"></div><a class="qindex" href="functions_k.html#index_k">K</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_q.html#index_q">Q</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_x.html#index_x">X</a><div class="alphasepar"></div><a class="qindex" href="functions_y.html#index_y">Y</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a><div class="alphasepar"></div><a class="qindex" href="functions_~.html#index_~">~</a></div>
 
 
 <h3 class="doxsection"><a id="index_t" name="index_t"></a>- t -</h3><ul>
-<li>task_data&#160;:&#160;<a class="el" href="a00974.html#a96ae07741ea63ef13b4de687457cab76">Instrument</a></li>
-<li>total_time&#160;:&#160;<a class="el" href="a00702.html#ab3fbea9723053433cb487b5d574b8d42">Application</a>, <a class="el" href="a01314.html#a22ba304776a3f5739aff3567bf7a0bd2">fem::RecordingsSnapshotHeader</a></li>
-<li>try_pick_contour_line()&#160;:&#160;<a class="el" href="a00770.html#a5301df3fff6fe4373e8a05e11bcb79c7">RenderDataViewer</a></li>
-<li>try_pick_sample_entity()&#160;:&#160;<a class="el" href="a00770.html#a2c0793cd34f547059f0f7600cdd181f6">RenderDataViewer</a></li>
-<li>try_set_boundary_conditions_to_fem()&#160;:&#160;<a class="el" href="a01226.html#a1f1702e178d78dfaad036cebc4b592b2">fem::project::ProcessManager</a></li>
-<li>try_set_solver_task_to_fem()&#160;:&#160;<a class="el" href="a01226.html#a6e0af81d493b82b061950bae6a822870">fem::project::ProcessManager</a></li>
-<li>try_update_last_snapshot()&#160;:&#160;<a class="el" href="a01326.html#a9eed28a2a4a70ef7af1a005cb67e2be4">fem::RecordingsLoader</a></li>
+<li>task_data&#160;:&#160;<a class="el" href="struct_instrument.html#a96ae07741ea63ef13b4de687457cab76">Instrument</a></li>
+<li>to_model_coords()&#160;:&#160;<a class="el" href="class_instrument_painter_widget.html#a6ccd152566b4746a921a3ac001e7a13c">InstrumentPainterWidget</a></li>
+<li>total_time&#160;:&#160;<a class="el" href="class_application.html#ab3fbea9723053433cb487b5d574b8d42">Application</a></li>
+<li>try_close()&#160;:&#160;<a class="el" href="class_identification_state.html#aa5c3c29546ef6c18f6e8ff696826fbdf">IdentificationState</a>, <a class="el" href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">IStateWidget</a>, <a class="el" href="class_project_state.html#a159dd05d38179405a5edfe9cf87310cf">ProjectState</a></li>
+<li>try_pick_contour_line()&#160;:&#160;<a class="el" href="class_render_data_viewer.html#a5301df3fff6fe4373e8a05e11bcb79c7">RenderDataViewer</a></li>
+<li>try_pick_sample_entity()&#160;:&#160;<a class="el" href="class_render_data_viewer.html#a2c0793cd34f547059f0f7600cdd181f6">RenderDataViewer</a></li>
+<li>try_reload_instrument()&#160;:&#160;<a class="el" href="classfem_1_1_project_job.html#a0df055c374bb8324eeb07705bddece23">fem::ProjectJob</a></li>
+<li>try_reload_sample()&#160;:&#160;<a class="el" href="classfem_1_1_project_job.html#acd37f5d40f1ac1d005b45af4885ac05f">fem::ProjectJob</a></li>
+<li>try_set_material()&#160;:&#160;<a class="el" href="classfem_1_1_project_job.html#a9425b0e23c69f39b52c315222bb1f8dc">fem::ProjectJob</a></li>
+<li>try_start_session_with_recorder()&#160;:&#160;<a class="el" href="classfem_1_1_project_job.html#a1845997b11a6a94ebfd5ade2ec26da0e">fem::ProjectJob</a></li>
+<li>twin&#160;:&#160;<a class="el" href="struct_instrument_1_1_half_edge.html#aed56b43d5be4991cbdc13aee1a4e8508">Instrument::HalfEdge</a></li>
+<li>Type&#160;:&#160;<a class="el" href="struct_instrument_painter_widget_1_1_spline.html#a0deebb98cc8efc976e74bfa05a2143c3">InstrumentPainterWidget::Spline</a></li>
+<li>type&#160;:&#160;<a class="el" href="struct_instrument_painter_widget_1_1_spline.html#ad37797913cb80b5f126485768a2ca2b4">InstrumentPainterWidget::Spline</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

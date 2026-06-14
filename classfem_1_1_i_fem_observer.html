@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс fem::IFemObserver</title>
+<title>PressureIdentification: Класс fem::IFemObserver</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classfem_1_1_i_fem_observer.html','','classfem_1_1_i_fem_observer-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,17 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_i_fem_observer.html">IFemObserver</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pro-attribs">Защищенные данные</a> &#124;
-<a href="classfem_1_1_i_fem_observer-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс fem::IFemObserver<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
 </div><!--header-->
 <div class="contents">
@@ -124,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
  <div class="center">
   <img src="classfem_1_1_i_fem_observer.png" usemap="#fem_3A_3AIFemObserver_map" alt=""/>
   <map id="fem_3A_3AIFemObserver_map" name="fem_3A_3AIFemObserver_map">
-<area href="class_identification_state.html" alt="IdentificationState" shape="rect" coords="0,56,119,80"/>
+<area href="class_identification_state.html" title="Просмотр процесса моделирования." alt="IdentificationState" shape="rect" coords="0,56,119,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -132,7 +135,6 @@ document.addEventListener('DOMContentLoaded', () => {
 Открытые члены</h2></td></tr>
 <tr class="memitem:ae58a3f5538f7e3d09ecf3c461fc608f0" id="r_ae58a3f5538f7e3d09ecf3c461fc608f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae58a3f5538f7e3d09ecf3c461fc608f0">connect</a> (<a class="el" href="classfem_1_1_i_fem_observable.html">IFemObservable</a> *observable)</td></tr>
 <tr class="memitem:aedd04ea5bb7e8202ab6d6938a9ad8e96" id="r_aedd04ea5bb7e8202ab6d6938a9ad8e96"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aedd04ea5bb7e8202ab6d6938a9ad8e96">disconnect</a> ()</td></tr>
-<tr class="memdesc:aedd04ea5bb7e8202ab6d6938a9ad8e96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разрыв ассоциации на случай, если хранимый в ресурсах <a class="el" href="classfem_1_1_i_fem_observable.html">IFemObservable</a> умрёт раньше, чем текущий <a class="el" href="classfem_1_1_i_fem_observer.html">IFemObserver</a>.  <br /></td></tr>
 <tr class="memitem:a23f9c57870d8144ecc0ecd034e3c842f" id="r_a23f9c57870d8144ecc0ecd034e3c842f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a23f9c57870d8144ecc0ecd034e3c842f">update_fem_data</a> ()=0</td></tr>
 <tr class="memitem:a344440315fe6a9cd1ee651ae20cd1ac4" id="r_a344440315fe6a9cd1ee651ae20cd1ac4"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a344440315fe6a9cd1ee651ae20cd1ac4">update_job_data</a> ()=0</td></tr>
 <tr class="memitem:a843ba8d9127507f97c256e5a995f9116" id="r_a843ba8d9127507f97c256e5a995f9116"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a843ba8d9127507f97c256e5a995f9116">update_job_state</a> ()=0</td></tr>
@@ -200,8 +202,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Разрыв ассоциации на случай, если хранимый в ресурсах <a class="el" href="classfem_1_1_i_fem_observable.html">IFemObservable</a> умрёт раньше, чем текущий <a class="el" href="classfem_1_1_i_fem_observer.html">IFemObserver</a>. </p>
 
 </div>
 </div>
@@ -309,15 +309,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
 <li>core-wrapper/include/core_wrapper/Primitives/<a class="el" href="_i_fem_observer_8h_source.html">IFemObserver.h</a></li>
-<li>core-wrapper/source/Primitives/<a class="el" href="_i_fem_observer_8cpp.html">IFemObserver.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_i_fem_observer.html">IFemObserver</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

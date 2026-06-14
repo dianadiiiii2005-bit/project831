@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл core-wrapper/source/Files/Project/Controllers/Remesh/Fixed.h</title>
+<title>PressureIdentification: Исходный файл core-wrapper/source/Files/Project/Controllers/Remesh/Fixed.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_remesh_2_fixed_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,57 +115,53 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_fbaa70bf894fe7862532d7670bd28e5d.html">source</a></li><li class="navelem"><a href="dir_ab5004e83f7485c7939c542a7c595177.html">Files</a></li><li class="navelem"><a href="dir_ecd760408a6fda417005382bc4bef807.html">Project</a></li><li class="navelem"><a href="dir_aa6a327f30fbc5e18c6efb80225e0c13.html">Controllers</a></li><li class="navelem"><a href="dir_ee042d675923e86ec80dd2755b7af62d.html">Remesh</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Fixed.h</div></div>
 </div><!--header-->
 <div class="contents">
 <a href="_remesh_2_fixed_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="_i_remeshing_controller_8h.html">core_wrapper/Project/Controllers/IRemeshingController.h</a>&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;core_wrapper/Project/Controllers/IRemeshingController.h&gt;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefem_1_1project.html">fem::project</a> {</div>
 <div class="foldopen" id="foldopen00007" data-start="{" data-end="};">
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html">    7</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classfem_1_1project_1_1_remeshing_controller_fixed.html">RemeshingControllerFixed</a> : <span class="keyword">public</span> <a class="code hl_struct" href="structfem_1_1project_1_1_i_remeshing_controller.html">IRemeshingController</a> {</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html">    7</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classfem_1_1project_1_1_remeshing_controller_fixed.html">RemeshingControllerFixed</a> : <span class="keyword">public</span> IRemeshingController {</div>
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>        <span class="keyword">using </span>IRemeshingController::IRemeshingController;</div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#ac634a843bbaa5d498cb0a082b7c78e8d">load</a>(<a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&amp;&amp; data) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a9d671c2166fdf4d17c308a567220407a">get_json</a>() <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a18b881dfca7ae10db5c4db741d3c2e6b">is_remesh_time</a>() <span class="keyword">const override</span>; </div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <span class="keywordtype">double</span> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a5fb993653986aaa2ef3d802cd831e0ea">get_mesh_edge_length</a>() <span class="keyword">const override</span>; </div>
-<div class="foldopen" id="foldopen00014" data-start="{" data-end="}">
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#af48d74837f2f17f1b81e1436e2c9e4da">   14</a></span>        std::unique_ptr&lt;IRemeshingController&gt; <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#af48d74837f2f17f1b81e1436e2c9e4da">clone</a>()<span class="keyword"> const override </span>{</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>            <span class="keywordflow">return</span> std::make_unique&lt;RemeshingControllerFixed&gt;(*<span class="keyword">this</span>);</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        }</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#ac634a843bbaa5d498cb0a082b7c78e8d">load</a>(<a class="code hl_typedef" href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&amp;&amp; data) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <a class="code hl_typedef" href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a9d671c2166fdf4d17c308a567220407a">get_json</a>() <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a18b881dfca7ae10db5c4db741d3c2e6b">is_remesh_time</a>() <span class="keyword">const override</span>; </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keywordtype">double</span> <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a5fb993653986aaa2ef3d802cd831e0ea">get_mesh_edge_length</a>() <span class="keyword">const override</span>; </div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="}">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#af48d74837f2f17f1b81e1436e2c9e4da">   17</a></span>        std::unique_ptr&lt;IRemeshingController&gt; <a class="code hl_function" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#af48d74837f2f17f1b81e1436e2c9e4da">clone</a>()<span class="keyword"> const override </span>{</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>            <span class="keywordflow">return</span> std::make_unique&lt;RemeshingControllerFixed&gt;(*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        }</div>
 </div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a0de107e55533aac0d5aa9d118e68be75">   18</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a0de107e55533aac0d5aa9d118e68be75">m_edge_length</a> = 0.0; </div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a413ec5038292a0415fcbba36a113e909">   19</a></span>        uint32_t <a class="code hl_variable" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a413ec5038292a0415fcbba36a113e909">m_interval_steps</a> = 0; </div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    };</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a0de107e55533aac0d5aa9d118e68be75">   21</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a0de107e55533aac0d5aa9d118e68be75">m_edge_length</a> = 0.0; </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a413ec5038292a0415fcbba36a113e909">   22</a></span>        uint32_t <a class="code hl_variable" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a413ec5038292a0415fcbba36a113e909">m_interval_steps</a> = 0; </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    };</div>
 </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
-<div class="ttc" id="a_i_remeshing_controller_8h_html"><div class="ttname"><a href="_i_remeshing_controller_8h.html">IRemeshingController.h</a></div></div>
-<div class="ttc" id="a_identification_state_8h_html_a8c10f98f38a89244f09101c73f133b8c"><div class="ttname"><a href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a></div><div class="ttdeci">nlohmann::json json_t</div><div class="ttdef"><b>Определения</b> IdentificationState.h:28</div></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
+<div class="ttc" id="a_fem_to_vtk_getters_8h_html_a8c10f98f38a89244f09101c73f133b8c"><div class="ttname"><a href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a></div><div class="ttdeci">nlohmann::json json_t</div><div class="ttdef"><b>Определения</b> FemToVtkGetters.h:19</div></div>
 <div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html">fem::project::RemeshingControllerFixed</a></div><div class="ttdoc">Контроллер перестроения сетки, хранит константную среднюю длину ребра сетки</div><div class="ttdef"><b>Определения</b> Fixed.h:7</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a0de107e55533aac0d5aa9d118e68be75"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a0de107e55533aac0d5aa9d118e68be75">fem::project::RemeshingControllerFixed::m_edge_length</a></div><div class="ttdeci">double m_edge_length</div><div class="ttdef"><b>Определения</b> Fixed.h:18</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a0de107e55533aac0d5aa9d118e68be75"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a0de107e55533aac0d5aa9d118e68be75">fem::project::RemeshingControllerFixed::m_edge_length</a></div><div class="ttdeci">double m_edge_length</div><div class="ttdef"><b>Определения</b> Fixed.h:21</div></div>
 <div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a18b881dfca7ae10db5c4db741d3c2e6b"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a18b881dfca7ae10db5c4db741d3c2e6b">fem::project::RemeshingControllerFixed::is_remesh_time</a></div><div class="ttdeci">bool is_remesh_time() const override</div><div class="ttdoc">Вернёт true раз в фиксированное количество шагов.</div><div class="ttdef"><b>Определения</b> Fixed.cpp:29</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a413ec5038292a0415fcbba36a113e909"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a413ec5038292a0415fcbba36a113e909">fem::project::RemeshingControllerFixed::m_interval_steps</a></div><div class="ttdeci">uint32_t m_interval_steps</div><div class="ttdoc">Средняя длина ребра сетки.</div><div class="ttdef"><b>Определения</b> Fixed.h:19</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a5fb993653986aaa2ef3d802cd831e0ea"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a5fb993653986aaa2ef3d802cd831e0ea">fem::project::RemeshingControllerFixed::get_mesh_edge_length</a></div><div class="ttdeci">double get_mesh_edge_length() const override</div><div class="ttdoc">Неизменная длина ребра.</div><div class="ttdef"><b>Определения</b> Fixed.cpp:25</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a9d671c2166fdf4d17c308a567220407a"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a9d671c2166fdf4d17c308a567220407a">fem::project::RemeshingControllerFixed::get_json</a></div><div class="ttdeci">json_t get_json() const override</div><div class="ttdoc">Возвращает представление контроллера в json формате.</div><div class="ttdef"><b>Определения</b> Fixed.cpp:17</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_ac634a843bbaa5d498cb0a082b7c78e8d"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#ac634a843bbaa5d498cb0a082b7c78e8d">fem::project::RemeshingControllerFixed::load</a></div><div class="ttdeci">void load(json_t &amp;&amp;data) override</div><div class="ttdoc">Загружает состояние контроллера из json представления.</div><div class="ttdef"><b>Определения</b> Fixed.cpp:6</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_af48d74837f2f17f1b81e1436e2c9e4da"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#af48d74837f2f17f1b81e1436e2c9e4da">fem::project::RemeshingControllerFixed::clone</a></div><div class="ttdeci">std::unique_ptr&lt; IRemeshingController &gt; clone() const override</div><div class="ttdef"><b>Определения</b> Fixed.h:14</div></div>
-<div class="ttc" id="anamespacefem_1_1project_html"><div class="ttname"><a href="namespacefem_1_1project.html">fem::project</a></div><div class="ttdef"><b>Определения</b> IBoundaryConditionsController.h:12</div></div>
-<div class="ttc" id="astructfem_1_1project_1_1_i_remeshing_controller_html"><div class="ttname"><a href="structfem_1_1project_1_1_i_remeshing_controller.html">fem::project::IRemeshingController</a></div><div class="ttdoc">Базовый класс контроллера перестроения сетки.</div><div class="ttdef"><b>Определения</b> IRemeshingController.h:14</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a413ec5038292a0415fcbba36a113e909"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a413ec5038292a0415fcbba36a113e909">fem::project::RemeshingControllerFixed::m_interval_steps</a></div><div class="ttdeci">uint32_t m_interval_steps</div><div class="ttdoc">Средняя длина ребра сетки.</div><div class="ttdef"><b>Определения</b> Fixed.h:22</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a5fb993653986aaa2ef3d802cd831e0ea"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a5fb993653986aaa2ef3d802cd831e0ea">fem::project::RemeshingControllerFixed::get_mesh_edge_length</a></div><div class="ttdeci">double get_mesh_edge_length() const override</div><div class="ttdef"><b>Определения</b> Fixed.cpp:25</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_a9d671c2166fdf4d17c308a567220407a"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a9d671c2166fdf4d17c308a567220407a">fem::project::RemeshingControllerFixed::get_json</a></div><div class="ttdeci">json_t get_json() const override</div><div class="ttdoc">Получение JSON-представления контроллера.</div><div class="ttdef"><b>Определения</b> Fixed.cpp:17</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_ac634a843bbaa5d498cb0a082b7c78e8d"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#ac634a843bbaa5d498cb0a082b7c78e8d">fem::project::RemeshingControllerFixed::load</a></div><div class="ttdeci">void load(json_t &amp;&amp;data) override</div><div class="ttdoc">Загрузка данных контроллера из JSON.</div><div class="ttdef"><b>Определения</b> Fixed.cpp:6</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_remeshing_controller_fixed_html_af48d74837f2f17f1b81e1436e2c9e4da"><div class="ttname"><a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#af48d74837f2f17f1b81e1436e2c9e4da">fem::project::RemeshingControllerFixed::clone</a></div><div class="ttdeci">std::unique_ptr&lt; IRemeshingController &gt; clone() const override</div><div class="ttdoc">Клонирование контроллера.</div><div class="ttdef"><b>Определения</b> Fixed.h:17</div></div>
+<div class="ttc" id="anamespacefem_1_1project_html"><div class="ttname"><a href="namespacefem_1_1project.html">fem::project</a></div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:5</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_fbaa70bf894fe7862532d7670bd28e5d.html">source</a></li><li class="navelem"><a href="dir_ab5004e83f7485c7939c542a7c595177.html">Files</a></li><li class="navelem"><a href="dir_ecd760408a6fda417005382bc4bef807.html">Project</a></li><li class="navelem"><a href="dir_aa6a327f30fbc5e18c6efb80225e0c13.html">Controllers</a></li><li class="navelem"><a href="dir_ee042d675923e86ec80dd2755b7af62d.html">Remesh</a></li><li class="navelem"><a href="_remesh_2_fixed_8h.html">Fixed.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

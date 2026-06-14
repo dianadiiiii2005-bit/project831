@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Структура Instrument::HalfEdge</title>
+<title>PressureIdentification: Структура Instrument::HalfEdge</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_instrument_1_1_half_edge.html','','struct_instrument_1_1_half_edge-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,17 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="struct_instrument.html">Instrument</a></li><li class="navelem"><a href="struct_instrument_1_1_half_edge.html">HalfEdge</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pub-attribs">Открытые атрибуты</a> &#124;
-<a href="struct_instrument_1_1_half_edge-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Структура Instrument::HalfEdge</div></div>
 </div><!--header-->
 <div class="contents">
@@ -123,8 +126,8 @@ document.addEventListener('DOMContentLoaded', () => {
 Открытые члены</h2></td></tr>
 <tr class="memitem:ae3c78c15d57bf7c8ea663b687110b35a" id="r_ae3c78c15d57bf7c8ea663b687110b35a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae3c78c15d57bf7c8ea663b687110b35a">is_border</a> () const noexcept</td></tr>
 <tr class="memdesc:ae3c78c15d57bf7c8ea663b687110b35a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка на границу инструмента.  <br /></td></tr>
-<tr class="memitem:a1c01634965852e2034b64766995dbfce" id="r_a1c01634965852e2034b64766995dbfce"><td class="memItemLeft"><a class="el" href="struct_face.html">Face</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1c01634965852e2034b64766995dbfce">neightbour</a> () const noexcept</td></tr>
-<tr class="memdesc:a1c01634965852e2034b64766995dbfce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттер на соседний треугольник, смежный текущему через конкретное ребро.  <br /></td></tr>
+<tr class="memitem:afc6b994d0fe16b742c221ee68eee1789" id="r_afc6b994d0fe16b742c221ee68eee1789"><td class="memItemLeft"><a class="el" href="struct_instrument_1_1_face.html">Face</a> *&#160;</td><td class="memItemRight"><a class="el" href="#afc6b994d0fe16b742c221ee68eee1789">neightbour</a> () const noexcept</td></tr>
+<tr class="memdesc:afc6b994d0fe16b742c221ee68eee1789"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттер на соседний треугольник, смежный текущему через конкретное ребро.  <br /></td></tr>
 <tr class="memitem:ad3d65c39c8f688e1d8e609518d289f19" id="r_ad3d65c39c8f688e1d8e609518d289f19"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad3d65c39c8f688e1d8e609518d289f19">next_node_id</a> () const noexcept</td></tr>
 <tr class="memdesc:ad3d65c39c8f688e1d8e609518d289f19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттер на индекс вершины, в которую входит ребро.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -132,9 +135,9 @@ document.addEventListener('DOMContentLoaded', () => {
 Открытые атрибуты</h2></td></tr>
 <tr class="memitem:ad9332dbd401e0cba7b4551634c36de79" id="r_ad9332dbd401e0cba7b4551634c36de79"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad9332dbd401e0cba7b4551634c36de79">node_id</a> = std::numeric_limits&lt;uint32_t&gt;::max()</td></tr>
 <tr class="memdesc:ad9332dbd401e0cba7b4551634c36de79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Индекс опорной вершины из которой выходит ребро из массива nodes класса <a class="el" href="struct_instrument.html" title="Структура, представляющая инструмент.">Instrument</a>.  <br /></td></tr>
-<tr class="memitem:aed56b43d5be4991cbdc13aee1a4e8508" id="r_aed56b43d5be4991cbdc13aee1a4e8508"><td class="memItemLeft"><a class="el" href="struct_half_edge.html">HalfEdge</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aed56b43d5be4991cbdc13aee1a4e8508">twin</a> = nullptr</td></tr>
+<tr class="memitem:aed56b43d5be4991cbdc13aee1a4e8508" id="r_aed56b43d5be4991cbdc13aee1a4e8508"><td class="memItemLeft"><a class="el" href="struct_instrument_1_1_half_edge.html">HalfEdge</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aed56b43d5be4991cbdc13aee1a4e8508">twin</a> = nullptr</td></tr>
 <tr class="memdesc:aed56b43d5be4991cbdc13aee1a4e8508"><td class="mdescLeft">&#160;</td><td class="mdescRight">Противонаправленное ребро, которое смежно текущему (при наличии, иначе это граница).  <br /></td></tr>
-<tr class="memitem:a1a274ca9b9ca2d32ea33fe802da4b668" id="r_a1a274ca9b9ca2d32ea33fe802da4b668"><td class="memItemLeft"><a class="el" href="struct_face.html">Face</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1a274ca9b9ca2d32ea33fe802da4b668">parent</a> = nullptr</td></tr>
+<tr class="memitem:a1a274ca9b9ca2d32ea33fe802da4b668" id="r_a1a274ca9b9ca2d32ea33fe802da4b668"><td class="memItemLeft"><a class="el" href="struct_instrument_1_1_face.html">Face</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1a274ca9b9ca2d32ea33fe802da4b668">parent</a> = nullptr</td></tr>
 <tr class="memdesc:a1a274ca9b9ca2d32ea33fe802da4b668"><td class="mdescLeft">&#160;</td><td class="mdescRight">Треугольник, которому пренадлежит данное полуребро.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
@@ -165,8 +168,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a1c01634965852e2034b64766995dbfce" name="a1c01634965852e2034b64766995dbfce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c01634965852e2034b64766995dbfce">&#9670;&#160;</a></span>neightbour()</h2>
+<a id="afc6b994d0fe16b742c221ee68eee1789" name="afc6b994d0fe16b742c221ee68eee1789"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc6b994d0fe16b742c221ee68eee1789">&#9670;&#160;</a></span>neightbour()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -175,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_instrument_1_1_face.html">Instrument::Face</a> * Instrument::HalfEdge::neightbour </td>
+          <td class="memname"><a class="el" href="struct_instrument_1_1_face.html">Face</a> * Instrument::HalfEdge::neightbour </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -243,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_face.html">Face</a>* Instrument::HalfEdge::parent = nullptr</td>
+          <td class="memname"><a class="el" href="struct_instrument_1_1_face.html">Face</a>* Instrument::HalfEdge::parent = nullptr</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -259,7 +262,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_half_edge.html">HalfEdge</a>* Instrument::HalfEdge::twin = nullptr</td>
+          <td class="memname"><a class="el" href="struct_instrument_1_1_half_edge.html">HalfEdge</a>* Instrument::HalfEdge::twin = nullptr</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -268,15 +271,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<hr/>Объявления и описания членов структур находятся в файлах:<ul>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
 <li>core-wrapper/fem/source/<a class="el" href="_instrument_8h_source.html">Instrument.h</a></li>
-<li>core-wrapper/fem/source/<a class="el" href="source_2_instrument_8cpp.html">Instrument.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="struct_instrument.html">Instrument</a></li><li class="navelem"><a href="struct_instrument_1_1_half_edge.html">HalfEdge</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

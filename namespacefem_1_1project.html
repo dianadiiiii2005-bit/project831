@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Пространство имен fem::project</title>
+<title>PressureIdentification: Пространство имен fem::project</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacefem_1_1project.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,15 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="namespacefem_1_1project.html">project</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Классы</a>  </div>
   <div class="headertitle"><div class="title">Пространство имен fem::project</div></div>
 </div><!--header-->
 <div class="contents">
@@ -121,56 +126,46 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выставляет краевые условия первого и второго рода для единственного образца.  <a href="classfem_1_1project_1_1_boundary_conditions_controller_fixed.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe" id="r_BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html">BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Задаёт равномерно-распределённое давление на внутренний контур всех имеющихся образцов.  <a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:BoundaryConditionsControllerPressureAxisymmetric2DFixedSphere" id="r_BoundaryConditionsControllerPressureAxisymmetric2DFixedSphere"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_sphere.html">BoundaryConditionsControllerPressureAxisymmetric2DFixedSphere</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Задаёт равномерно-распределённое давление на внутренний контур всех имеющихся образцов.  <a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_sphere.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:BoundaryConditionsControllerPressureAxisymmetric2DTable" id="r_BoundaryConditionsControllerPressureAxisymmetric2DTable"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_table.html">BoundaryConditionsControllerPressureAxisymmetric2DTable</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контроллер граничных условий для осесимметричной 2D задачи с табличным заданием давления.  <a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_table.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memitem:BoundaryConditionsControllerPressureInnerBound2DFixed" id="r_BoundaryConditionsControllerPressureInnerBound2DFixed"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_inner_bound2_d_fixed.html">BoundaryConditionsControllerPressureInnerBound2DFixed</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Задаёт равномерно-распределённое давление на внутренний контур всех имеющихся образцов.  <a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_inner_bound2_d_fixed.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:BoundaryConditionsControllerPressureShellProductFixed" id="r_BoundaryConditionsControllerPressureShellProductFixed"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_shell_product_fixed.html">BoundaryConditionsControllerPressureShellProductFixed</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Задаёт равномерно-распределённое давление на внутренний контур всех имеющихся образцов.  <a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_shell_product_fixed.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:BoundaryConditionsControllerPressureSimple2DFixedPipe" id="r_BoundaryConditionsControllerPressureSimple2DFixedPipe"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_simple2_d_fixed_pipe.html">BoundaryConditionsControllerPressureSimple2DFixedPipe</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Задаёт равномерно-распределённое давление на внутренний контур всех имеющихся образцов.  <a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_simple2_d_fixed_pipe.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:BoundaryConditionsControllerRailHeatConduction" id="r_BoundaryConditionsControllerRailHeatConduction"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_rail_heat_conduction.html">BoundaryConditionsControllerRailHeatConduction</a></td></tr>
-<tr class="memitem:FemError" id="r_FemError"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_fem_error.html">FemError</a></td></tr>
-<tr class="memitem:IBoundaryConditionsController" id="r_IBoundaryConditionsController"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_boundary_conditions_controller.html">IBoundaryConditionsController</a></td></tr>
-<tr class="memitem:IController" id="r_IController"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_controller.html">IController</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Общий интерфейсный класс для всех контроллеров.  <a href="structfem_1_1project_1_1_i_controller.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:IControllerCheckerServices" id="r_IControllerCheckerServices"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_controller_checker_services.html">IControllerCheckerServices</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включает в себя все контроллеры и чекеры.  <a href="structfem_1_1project_1_1_i_controller_checker_services.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:IInstrumentsTaskController" id="r_IInstrumentsTaskController"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_instruments_task_controller.html">IInstrumentsTaskController</a></td></tr>
 <tr class="memitem:InstrumentsTaskControllerCopyPaste" id="r_InstrumentsTaskControllerCopyPaste"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_instruments_task_controller_copy_paste.html">InstrumentsTaskControllerCopyPaste</a></td></tr>
-<tr class="memitem:IRemeshingController" id="r_IRemeshingController"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_remeshing_controller.html">IRemeshingController</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Базовый класс контроллера перестроения сетки.  <a href="structfem_1_1project_1_1_i_remeshing_controller.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:ISavingController" id="r_ISavingController"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_saving_controller.html">ISavingController</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Базовый класс контроллера перестроения сетки.  <a href="structfem_1_1project_1_1_i_saving_controller.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:ISolverTaskController" id="r_ISolverTaskController"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_solver_task_controller.html">ISolverTaskController</a></td></tr>
-<tr class="memitem:IStepController" id="r_IStepController"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_step_controller.html">IStepController</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Определяет длину шага моделирования, номер шага и полное время моделирования.  <a href="structfem_1_1project_1_1_i_step_controller.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:IStopCondition" id="r_IStopCondition"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfem_1_1project_1_1_i_stop_condition.html">IStopCondition</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Определяет конец моделирования.  <a href="structfem_1_1project_1_1_i_stop_condition.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:ProcessManager" id="r_ProcessManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_process_manager.html">ProcessManager</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Класс, хранящий и управляющий всеми сущностями, необходимые для установки и проведения моделирования.  <a href="classfem_1_1project_1_1_process_manager.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контроллер задач инструментов  <a href="classfem_1_1project_1_1_instruments_task_controller_copy_paste.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:RemeshingControllerChangeable" id="r_RemeshingControllerChangeable"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_remeshing_controller_changeable.html">RemeshingControllerChangeable</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контроллер перестроения сетки.  <a href="classfem_1_1project_1_1_remeshing_controller_changeable.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:RemeshingControllerFixed" id="r_RemeshingControllerFixed"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_remeshing_controller_fixed.html">RemeshingControllerFixed</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контроллер перестроения сетки, хранит константную среднюю длину ребра сетки  <a href="classfem_1_1project_1_1_remeshing_controller_fixed.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:SavingControllerInterval" id="r_SavingControllerInterval"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_saving_controller_interval.html">SavingControllerInterval</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контроллер, предоставляющий информацию о файле для сохранения результатов моделирования и о необходимости сохранения раз в interval_steps шагов.  <a href="classfem_1_1project_1_1_saving_controller_interval.html#details">Подробнее...</a><br /></td></tr>
-<tr class="memitem:ServicesHandler" id="r_ServicesHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_services_handler.html">ServicesHandler</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Держатель сервисов.  <a href="classfem_1_1project_1_1_services_handler.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:SolverTaskControllerCopyPaste" id="r_SolverTaskControllerCopyPaste"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_solver_task_controller_copy_paste.html">SolverTaskControllerCopyPaste</a></td></tr>
 <tr class="memitem:StepControllerFixed" id="r_StepControllerFixed"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_step_controller_fixed.html">StepControllerFixed</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контроллер с "постоянной" длительностью шага моделирования.  <a href="classfem_1_1project_1_1_step_controller_fixed.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:StepControllerMultiplicative" id="r_StepControllerMultiplicative"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_step_controller_multiplicative.html">StepControllerMultiplicative</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контроллер с "постоянной" длительностью шага инструмента.  <a href="classfem_1_1project_1_1_step_controller_multiplicative.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:StopConditionStep" id="r_StopConditionStep"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_stop_condition_step.html">StopConditionStep</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Уведомляет контроллер о конце моделирования, если strain больше stop_strain.  <a href="classfem_1_1project_1_1_stop_condition_step.html#details">Подробнее...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Уведомляет контроллер о конце моделирования, если номер шага достиг stop_step.  <a href="classfem_1_1project_1_1_stop_condition_step.html#details">Подробнее...</a><br /></td></tr>
 <tr class="memitem:StopConditionTime" id="r_StopConditionTime"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1project_1_1_stop_condition_time.html">StopConditionTime</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Уведомляет контроллер о конце моделирования, если время моделирования больше stop_time.  <a href="classfem_1_1project_1_1_stop_condition_time.html#details">Подробнее...</a><br /></td></tr>
 </table>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="namespacefem_1_1project.html">project</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

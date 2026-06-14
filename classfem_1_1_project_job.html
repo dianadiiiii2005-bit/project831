@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс fem::ProjectJob</title>
+<title>PressureIdentification: Класс fem::ProjectJob</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classfem_1_1_project_job.html','','classfem_1_1_project_job-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,20 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_project_job.html">ProjectJob</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-types">Открытые типы</a> &#124;
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pro-methods">Защищенные члены</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="classfem_1_1_project_job-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс fem::ProjectJob</div></div>
 </div><!--header-->
 <div class="contents">
@@ -151,8 +151,11 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a458164cade950f1e513cafb5a7287302" id="r_a458164cade950f1e513cafb5a7287302"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a458164cade950f1e513cafb5a7287302">get_step_duration</a> () const noexcept override</td></tr>
 <tr class="memdesc:a458164cade950f1e513cafb5a7287302"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить длительность текущего шага моделирования исходя из настроек m_ptr_process_manager.  <br /></td></tr>
 <tr class="memitem:a3c9e3d21741ee4011c158897d537e0c6" id="r_a3c9e3d21741ee4011c158897d537e0c6"><td class="memItemLeft"><a class="el" href="#a4bfb38f24f43b0c18ebc3245cd4138eb">STATE</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3c9e3d21741ee4011c158897d537e0c6">get_current_state</a> () const noexcept</td></tr>
-<tr class="memitem:a0abbd45c9c536ecbbaf9d08cf3221219" id="r_a0abbd45c9c536ecbbaf9d08cf3221219"><td class="memItemLeft"><a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a0abbd45c9c536ecbbaf9d08cf3221219">get_process_manager</a> () noexcept</td></tr>
-<tr class="memitem:ad5960893a1e5f941ee4420b7c6d29e94" id="r_ad5960893a1e5f941ee4420b7c6d29e94"><td class="memItemLeft">const <a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ad5960893a1e5f941ee4420b7c6d29e94">get_process_manager</a> () const noexcept</td></tr>
+<tr class="memdesc:a3c9e3d21741ee4011c158897d537e0c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить текущее состояние моделирования  <br /></td></tr>
+<tr class="memitem:a0abbd45c9c536ecbbaf9d08cf3221219" id="r_a0abbd45c9c536ecbbaf9d08cf3221219"><td class="memItemLeft">project::ProcessManager &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a0abbd45c9c536ecbbaf9d08cf3221219">get_process_manager</a> () noexcept</td></tr>
+<tr class="memdesc:a0abbd45c9c536ecbbaf9d08cf3221219"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить ProcessManager.  <br /></td></tr>
+<tr class="memitem:ad5960893a1e5f941ee4420b7c6d29e94" id="r_ad5960893a1e5f941ee4420b7c6d29e94"><td class="memItemLeft">const project::ProcessManager &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ad5960893a1e5f941ee4420b7c6d29e94">get_process_manager</a> () const noexcept</td></tr>
+<tr class="memdesc:ad5960893a1e5f941ee4420b7c6d29e94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить константный ProcessManager.  <br /></td></tr>
 <tr class="memitem:a0c51aa89b6e6cf7ddd75dfd3acc0738c" id="r_a0c51aa89b6e6cf7ddd75dfd3acc0738c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0c51aa89b6e6cf7ddd75dfd3acc0738c">procedure_import_sample</a> (const std::string &amp;name, const std::filesystem::path &amp;file_path)</td></tr>
 <tr class="memdesc:a0c51aa89b6e6cf7ddd75dfd3acc0738c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подкоманда задания образца из файла.  <br /></td></tr>
 <tr class="memitem:a74e741190ddea1ac464fcd4abd6f37d3" id="r_a74e741190ddea1ac464fcd4abd6f37d3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a74e741190ddea1ac464fcd4abd6f37d3">procedure_import_instrument</a> (const std::string &amp;name, const std::filesystem::path &amp;file_path)</td></tr>
@@ -203,6 +206,10 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a51acefb0e518e62a350d0750a1507354"><td class="mdescLeft">&#160;</td><td class="mdescRight">Процедура обозрения результатов моделирования текущего проекта.  <br /></td></tr>
 <tr class="memitem:a61ae081636c106c0d1545c8627734a43" id="r_a61ae081636c106c0d1545c8627734a43"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a61ae081636c106c0d1545c8627734a43">procedure_model</a> (const std::filesystem::path &amp;recording_file, size_t step)</td></tr>
 <tr class="memdesc:a61ae081636c106c0d1545c8627734a43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подготавливает новый проект для моделирования, начиная с заданного шага, причем образец, инструмент и поля в состоянии на заданный шаг берутся из заданного файла.  <br /></td></tr>
+<tr class="memitem:acd37f5d40f1ac1d005b45af4885ac05f" id="r_acd37f5d40f1ac1d005b45af4885ac05f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acd37f5d40f1ac1d005b45af4885ac05f">try_reload_sample</a> (const char *name, const char *ch_arr) noexcept</td></tr>
+<tr class="memdesc:acd37f5d40f1ac1d005b45af4885ac05f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подкоманда задания образца из JSON.  <br /></td></tr>
+<tr class="memitem:a0df055c374bb8324eeb07705bddece23" id="r_a0df055c374bb8324eeb07705bddece23"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0df055c374bb8324eeb07705bddece23">try_reload_instrument</a> (const char *name, const char *ch_arr) noexcept</td></tr>
+<tr class="memdesc:a0df055c374bb8324eeb07705bddece23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подкоманда задания инструмента из JSON.  <br /></td></tr>
 <tr class="inherit_header pub_methods_classfem_1_1_i_fem_job"><td colspan="2">Открытые члены унаследованные от <a class="el" href="classfem_1_1_i_fem_job.html">fem::IFemJob</a></td></tr>
 <tr class="memitem:a655dd132130612553a15f6a64d55543b pub_methods_classfem_1_1_i_fem_job" id="r_a655dd132130612553a15f6a64d55543b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_job.html#a655dd132130612553a15f6a64d55543b">procedure_status</a> () const noexcept</td></tr>
 <tr class="memdesc:a655dd132130612553a15f6a64d55543b pub_methods_classfem_1_1_i_fem_job"><td class="mdescLeft">&#160;</td><td class="mdescRight">При наличии логгера передаёт туда информацию о текущем состоянии FEM и состоянии наследника <a class="el" href="classfem_1_1_i_fem_job.html">IFemJob</a> (при наличии).  <br /></td></tr>
@@ -210,7 +217,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a42ac60b257d877d19b999c935e1d8fa9 pub_methods_classfem_1_1_i_fem_job"><td class="mdescLeft">&#160;</td><td class="mdescRight">Печатает сообщение.  <br /></td></tr>
 <tr class="inherit_header pub_methods_classfem_1_1_i_job"><td colspan="2">Открытые члены унаследованные от <a class="el" href="classfem_1_1_i_job.html">fem::IJob</a></td></tr>
 <tr class="memitem:a313148b27ceba4eaf3b78294e2eb1bbf pub_methods_classfem_1_1_i_job" id="r_a313148b27ceba4eaf3b78294e2eb1bbf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#a313148b27ceba4eaf3b78294e2eb1bbf">IJob</a> ()</td></tr>
-<tr class="memitem:a754daf15bdb1a1fb9f2e7213487a6b5f pub_methods_classfem_1_1_i_job" id="r_a754daf15bdb1a1fb9f2e7213487a6b5f"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#a754daf15bdb1a1fb9f2e7213487a6b5f">~IJob</a> ()</td></tr>
+<tr class="memitem:adb503006ef399bfcf18ceb670b6ec0ae pub_methods_classfem_1_1_i_job" id="r_adb503006ef399bfcf18ceb670b6ec0ae"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#adb503006ef399bfcf18ceb670b6ec0ae">~IJob</a> ()</td></tr>
 <tr class="memitem:aeca6ca7b5ac0742ee04af4a2edc8133e pub_methods_classfem_1_1_i_job" id="r_aeca6ca7b5ac0742ee04af4a2edc8133e"><td class="memTemplParams" colspan="2">template&lt;typename Callback, typename... ArgsT&gt; </td></tr>
 <tr class="memitem:aeca6ca7b5ac0742ee04af4a2edc8133e pub_methods_classfem_1_1_i_job template"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#aeca6ca7b5ac0742ee04af4a2edc8133e">add_command</a> (<a class="el" href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752">ICommand::QueuePriority</a> priority, Callback callback, ArgsT &amp;&amp;... args)</td></tr>
 <tr class="memitem:aa9ca405726850ae208ccd39b2028426f pub_methods_classfem_1_1_i_job" id="r_aa9ca405726850ae208ccd39b2028426f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#aa9ca405726850ae208ccd39b2028426f">interrupt_and_wait</a> ()</td></tr>
@@ -267,9 +274,9 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a75cb6dd918b6e91526c44f85167be244 pub_methods_classfem_1_1_i_fem_observable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе полурёбер в инструменте.  <br /></td></tr>
 <tr class="memitem:aa653c0d040260650d4657fd363cf55fd pub_methods_classfem_1_1_i_fem_observable" id="r_aa653c0d040260650d4657fd363cf55fd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observable.html#aa653c0d040260650d4657fd363cf55fd">get_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, double *data) const noexcept override</td></tr>
 <tr class="memdesc:aa653c0d040260650d4657fd363cf55fd pub_methods_classfem_1_1_i_fem_observable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к данным инструмента, хранящихся в его узлах.  <br /></td></tr>
-<tr class="memitem:a8bd94c70c1a3ab7dc71a304f4aa77d95 pub_methods_classfem_1_1_i_fem_observable" id="r_a8bd94c70c1a3ab7dc71a304f4aa77d95"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observable.html#a8bd94c70c1a3ab7dc71a304f4aa77d95">get_instrument_faces</a> (const char *instrument_id, <a class="el" href="struct_face.html">Face</a> *faces_data) const noexcept override</td></tr>
+<tr class="memitem:a8bd94c70c1a3ab7dc71a304f4aa77d95 pub_methods_classfem_1_1_i_fem_observable" id="r_a8bd94c70c1a3ab7dc71a304f4aa77d95"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observable.html#a8bd94c70c1a3ab7dc71a304f4aa77d95">get_instrument_faces</a> (const char *instrument_id, Face *faces_data) const noexcept override</td></tr>
 <tr class="memdesc:a8bd94c70c1a3ab7dc71a304f4aa77d95 pub_methods_classfem_1_1_i_fem_observable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к граням инструмента.  <br /></td></tr>
-<tr class="memitem:a789ac0cc0911bfc886c26451b6d26573 pub_methods_classfem_1_1_i_fem_observable" id="r_a789ac0cc0911bfc886c26451b6d26573"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observable.html#a789ac0cc0911bfc886c26451b6d26573">get_instrument_edges</a> (const char *instrument_id, <a class="el" href="struct_half_edge.html">HalfEdge</a> *edges_data) const noexcept override</td></tr>
+<tr class="memitem:a789ac0cc0911bfc886c26451b6d26573 pub_methods_classfem_1_1_i_fem_observable" id="r_a789ac0cc0911bfc886c26451b6d26573"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observable.html#a789ac0cc0911bfc886c26451b6d26573">get_instrument_edges</a> (const char *instrument_id, HalfEdge *edges_data) const noexcept override</td></tr>
 <tr class="memdesc:a789ac0cc0911bfc886c26451b6d26573 pub_methods_classfem_1_1_i_fem_observable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полурёбрам инструмента.  <br /></td></tr>
 <tr class="memitem:a4664533b4110d36937d55ee151425de6 pub_methods_classfem_1_1_i_fem_observable" id="r_a4664533b4110d36937d55ee151425de6"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observable.html#a4664533b4110d36937d55ee151425de6">get_instrument_force</a> (const char *instrument_id) const noexcept override</td></tr>
 <tr class="memdesc:a4664533b4110d36937d55ee151425de6 pub_methods_classfem_1_1_i_fem_observable"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает силу с которой образец воздействует на инструмент.  <br /></td></tr>
@@ -281,8 +288,9 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:abca4faf4e5733deadd1d6496f244b63b" id="r_abca4faf4e5733deadd1d6496f244b63b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abca4faf4e5733deadd1d6496f244b63b">log_state</a> () const noexcept override</td></tr>
 <tr class="memdesc:abca4faf4e5733deadd1d6496f244b63b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сообщает о статусе <a class="el" href="classfem_1_1_project_job.html">ProjectJob</a>.  <br /></td></tr>
 <tr class="inherit_header pro_methods_classfem_1_1_i_job"><td colspan="2">Защищенные члены унаследованные от <a class="el" href="classfem_1_1_i_job.html">fem::IJob</a></td></tr>
-<tr class="memitem:ace615bf61863cd9c0f2c4702379c7d22 pro_methods_classfem_1_1_i_job" id="r_ace615bf61863cd9c0f2c4702379c7d22"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#ace615bf61863cd9c0f2c4702379c7d22">execute_deque</a> (bool ignore_asynch, bool sleep)</td></tr>
-<tr class="memitem:aec7c444e4c75499e3faef40d118bbbbb pro_methods_classfem_1_1_i_job" id="r_aec7c444e4c75499e3faef40d118bbbbb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#aec7c444e4c75499e3faef40d118bbbbb">run_async</a> ()</td></tr>
+<tr class="memitem:a1e35b3951c2190126d8438196de377f3 pro_methods_classfem_1_1_i_job" id="r_a1e35b3951c2190126d8438196de377f3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#a1e35b3951c2190126d8438196de377f3">execute_accumulated_commands</a> (bool ignore_sequential, bool sleep)</td></tr>
+<tr class="memitem:ac02cb4266a706c8fb4e50fd9353c8f5b pro_methods_classfem_1_1_i_job" id="r_ac02cb4266a706c8fb4e50fd9353c8f5b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_job.html#ac02cb4266a706c8fb4e50fd9353c8f5b">run_sequential_command</a> ()</td></tr>
+<tr class="memdesc:ac02cb4266a706c8fb4e50fd9353c8f5b pro_methods_classfem_1_1_i_job"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполнить одну асинхронную команду, если она есть.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Закрытые члены</h2></td></tr>
@@ -293,15 +301,13 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a1845997b11a6a94ebfd5ade2ec26da0e" id="r_a1845997b11a6a94ebfd5ade2ec26da0e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1845997b11a6a94ebfd5ade2ec26da0e">try_start_session_with_recorder</a> ()</td></tr>
 <tr class="memdesc:a1845997b11a6a94ebfd5ade2ec26da0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Если есть ISavingController, то пользуется им, чтобы начать сессию.  <br /></td></tr>
 <tr class="memitem:a39948163f9cd156cfaea26727f7bb20a" id="r_a39948163f9cd156cfaea26727f7bb20a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a39948163f9cd156cfaea26727f7bb20a">end_session_with_recorder</a> ()</td></tr>
-<tr class="memitem:ae20c51f16e7c97a209754404574b75aa" id="r_ae20c51f16e7c97a209754404574b75aa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae20c51f16e7c97a209754404574b75aa">log_process_manager_status</a> (const <a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a> &amp;process_manager) const noexcept</td></tr>
-<tr class="memitem:acd37f5d40f1ac1d005b45af4885ac05f" id="r_acd37f5d40f1ac1d005b45af4885ac05f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acd37f5d40f1ac1d005b45af4885ac05f">try_reload_sample</a> (const char *name, const char *ch_arr) noexcept</td></tr>
-<tr class="memitem:a0df055c374bb8324eeb07705bddece23" id="r_a0df055c374bb8324eeb07705bddece23"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0df055c374bb8324eeb07705bddece23">try_reload_instrument</a> (const char *name, const char *ch_arr) noexcept</td></tr>
+<tr class="memitem:ae20c51f16e7c97a209754404574b75aa" id="r_ae20c51f16e7c97a209754404574b75aa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae20c51f16e7c97a209754404574b75aa">log_process_manager_status</a> (const project::ProcessManager &amp;process_manager) const noexcept</td></tr>
 <tr class="memitem:a9425b0e23c69f39b52c315222bb1f8dc" id="r_a9425b0e23c69f39b52c315222bb1f8dc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9425b0e23c69f39b52c315222bb1f8dc">try_set_material</a> (const char *name, const char *ch_arr) noexcept</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
 <tr class="memitem:aa51c6228e5f3971984d1d5b6ad111381" id="r_aa51c6228e5f3971984d1d5b6ad111381"><td class="memItemLeft"><a class="el" href="#a4bfb38f24f43b0c18ebc3245cd4138eb">STATE</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa51c6228e5f3971984d1d5b6ad111381">m_state</a> = <a class="el" href="#a4bfb38f24f43b0c18ebc3245cd4138eba615a46af313786fc4e349f34118be111">STATE::STOP</a></td></tr>
-<tr class="memitem:acc1d97516f7e462cfd5b74b4c20aec5a" id="r_acc1d97516f7e462cfd5b74b4c20aec5a"><td class="memItemLeft"><a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a>&#160;</td><td class="memItemRight"><a class="el" href="#acc1d97516f7e462cfd5b74b4c20aec5a">m_process_manager</a></td></tr>
+<tr class="memitem:acc1d97516f7e462cfd5b74b4c20aec5a" id="r_acc1d97516f7e462cfd5b74b4c20aec5a"><td class="memItemLeft">project::ProcessManager&#160;</td><td class="memItemRight"><a class="el" href="#acc1d97516f7e462cfd5b74b4c20aec5a">m_process_manager</a></td></tr>
 <tr class="memdesc:acc1d97516f7e462cfd5b74b4c20aec5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">ProcessManager, который управляет моделированием.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
@@ -442,6 +448,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Позволяет получить текущее состояние моделирования </p>
+
 </div>
 </div>
 <a id="ad5960893a1e5f941ee4420b7c6d29e94" name="ad5960893a1e5f941ee4420b7c6d29e94"></a>
@@ -454,7 +462,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a> &amp; fem::ProjectJob::get_process_manager </td>
+          <td class="memname">const project::ProcessManager &amp; fem::ProjectJob::get_process_manager </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -466,6 +474,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Позволяет получить константный ProcessManager. </p>
 
 </div>
 </div>
@@ -479,7 +489,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a> &amp; fem::ProjectJob::get_process_manager </td>
+          <td class="memname">project::ProcessManager &amp; fem::ProjectJob::get_process_manager </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -491,6 +501,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Позволяет получить ProcessManager. </p>
 
 </div>
 </div>
@@ -593,7 +605,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="memname">void fem::ProjectJob::log_process_manager_status </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>process_manager</em></span></td><td>)</td>
+          <td class="paramtype">const project::ProcessManager &amp;</td>          <td class="paramname"><span class="paramname"><em>process_manager</em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
@@ -888,8 +900,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Подготавливает новый проект для моделирования, начиная с заданного шага, причем образец, инструмент и поля в состоянии на заданный шаг берутся из заданного файла. </p>
-<p>У команды 2 аргумента: бинарный файл откуда читать данные, и число шагов, после которых необходимо начать моделирование. </p>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000039">Необходимо сделать</a></b></dt><dd>может брать с опционального аргумента? </dd></dl>
 
 </div>
 </div>
@@ -1214,10 +1224,12 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Подкоманда задания инструмента из JSON. </p>
 
 </div>
 </div>
@@ -1243,10 +1255,12 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Подкоманда задания образца из JSON. </p>
 
 </div>
 </div>
@@ -1317,7 +1331,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classfem_1_1project_1_1_process_manager.html">project::ProcessManager</a> fem::ProjectJob::m_process_manager</td>
+          <td class="memname">project::ProcessManager fem::ProjectJob::m_process_manager</td>
         </tr>
       </table>
   </td>
@@ -1353,15 +1367,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
 <li>core-wrapper/include/core_wrapper/Jobs/<a class="el" href="_project_job_8h_source.html">ProjectJob.h</a></li>
-<li>core-wrapper/source/Jobs/<a class="el" href="_project_job_8cpp.html">ProjectJob.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_project_job.html">ProjectJob</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

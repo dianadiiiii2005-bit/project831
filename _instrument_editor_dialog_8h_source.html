@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл source/States/Project/InstrumentDialog/InstrumentEditorDialog.h</title>
+<title>PressureIdentification: Исходный файл source/States/Project/InstrumentDialog/InstrumentEditorDialog.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_instrument_editor_dialog_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_8143414a7e3ff4698a2d74bbd8fe3a8a.html">States</a></li><li class="navelem"><a href="dir_b66d2433d983510c887ebff0cf5ef132.html">Project</a></li><li class="navelem"><a href="dir_bf8e5dc14dcc0315dcdd84a50aee3400.html">InstrumentDialog</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">InstrumentEditorDialog.h</div></div>
 </div><!--header-->
@@ -108,35 +122,103 @@ document.addEventListener('DOMContentLoaded', () => {
 <a href="_instrument_editor_dialog_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QDialog&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QMap&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QString&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QComboBox&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QDoubleSpinBox&gt;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QStackedWidget&gt;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html">   10</a></span><span class="keyword">class </span><a class="code hl_function" href="class_instrument_editor_dialog.html#a472bb8a645ffb4e42d4db017fccbd5c7">InstrumentEditorDialog</a> : <span class="keyword">public</span> QDialog {</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    Q_OBJECT</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_instrument_editor_dialog.html#a472bb8a645ffb4e42d4db017fccbd5c7">InstrumentEditorDialog</a>(<span class="keyword">const</span> QString&amp; current_path = <span class="stringliteral">&quot;&quot;</span>, QWidget* parent = <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a4add28c764fb375c5074e025523390f3">   14</a></span>    QString <a class="code hl_function" href="class_instrument_editor_dialog.html#a4add28c764fb375c5074e025523390f3">get_instrument_path</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#aee0036421ac771885ee9ee8d9fedb3de">m_instrument_path</a>; }</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">private</span> slots:</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_instrument_editor_dialog.html#a354f4414250aa3a9d9f7c3db5ee4db7c">save_instrument</a>();</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_instrument_editor_dialog.html#a9d99a0fc8b1ff95e3df53661d5b2d4ae">load_instrument</a>();</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#aee0036421ac771885ee9ee8d9fedb3de">   19</a></span>    QString <a class="code hl_variable" href="class_instrument_editor_dialog.html#aee0036421ac771885ee9ee8d9fedb3de">m_instrument_path</a> = <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>};</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QJsonObject&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="_instrument_painter_widget_8h.html">InstrumentPainterWidget.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;qt-widgets/InputBoxWidget.h&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html">   15</a></span><span class="keyword">class </span><a class="code hl_function" href="class_instrument_editor_dialog.html#aa4702fc52bbe78d8c33a1d666190bc6b">InstrumentEditorDialog</a> : <span class="keyword">public</span> QDialog {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    Q_OBJECT</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_instrument_editor_dialog.html#aa4702fc52bbe78d8c33a1d666190bc6b">InstrumentEditorDialog</a>(<span class="keyword">const</span> QJsonObject&amp; current_instrument_json = QJsonObject(), QWidget* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a1e3fab3051c0958296310a045f3309d2">   29</a></span>    QJsonObject <a class="code hl_function" href="class_instrument_editor_dialog.html#a1e3fab3051c0958296310a045f3309d2">get_instrument_json</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#a7f6479a7ce274769128b610f2aad849b">m_instrument_json</a>; }</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a74abbfb92d852d9a7486b1954e9006fb">   36</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_instrument_editor_dialog.html#a74abbfb92d852d9a7486b1954e9006fb">set_sample_geometry</a>(<span class="keyword">const</span> <span class="keywordtype">double</span> height) { <a class="code hl_variable" href="class_instrument_editor_dialog.html#a5a28c9da78b2ff464284a05de7ac90e6">m_splin_y2</a> = height; <a class="code hl_variable" href="class_instrument_editor_dialog.html#a0bec31d288e91acc2e02d371d3000494">m_editor</a>-&gt;set_sample_height(height); <a class="code hl_variable" href="class_instrument_editor_dialog.html#a0bec31d288e91acc2e02d371d3000494">m_editor</a>-&gt;init_triangle(<a class="code hl_variable" href="class_instrument_editor_dialog.html#aaf315a270abfc6aed5f53c17c5f292c0">m_width</a>, <a class="code hl_variable" href="class_instrument_editor_dialog.html#aa39b66d926becef321656726c05d2b54">m_height</a>); }</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>signals:</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a1537e53ae575d1965e9ad9b8f0338ff9">   40</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_instrument_editor_dialog.html#a1537e53ae575d1965e9ad9b8f0338ff9">instrument_ready</a>(<span class="keyword">const</span> QJsonObject&amp; data);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_instrument_editor_dialog.html#aa3511e5acdd09942e652364ee4330750">on_save</a>();</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_instrument_editor_dialog.html#a884ee6756b98daf9a906fdd3d3f3f563">on_load</a>();</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_instrument_editor_dialog.html#a2384253978370a4e5aca2cc07e4df061">on_spline_params_changed</a>();</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    QJsonObject <a class="code hl_function" href="class_instrument_editor_dialog.html#ac3d3f231444463f07cc0803fd80179eb">generate_json</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_instrument_editor_dialog.html#afdbc344a87d484ef03a0bfa93bb8f724">load_from_json</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_instrument_editor_dialog.html#a7a0333975cf1763c95bd29c150527dea">sync_spline_group</a>();</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_instrument_editor_dialog.html#a74d256f29b7fe30fa4a0643b38caf839">keyPressEvent</a>(QKeyEvent* ev) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a0bec31d288e91acc2e02d371d3000494">   66</a></span>    <a class="code hl_class" href="class_instrument_painter_widget.html">InstrumentPainterWidget</a>* <a class="code hl_variable" href="class_instrument_editor_dialog.html#a0bec31d288e91acc2e02d371d3000494">m_editor</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#aaf315a270abfc6aed5f53c17c5f292c0">   67</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#aaf315a270abfc6aed5f53c17c5f292c0">m_width</a> = 50.0;                       </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#aa39b66d926becef321656726c05d2b54">   68</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#aa39b66d926becef321656726c05d2b54">m_height</a> = 50.0;                      </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a824822feb460c49aa7629ff261a33984">   69</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#a824822feb460c49aa7629ff261a33984">m_splin_x1</a> = 0.0;                     </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#aed263949fb9995244dbcf6cbd0ba943b">   70</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#aed263949fb9995244dbcf6cbd0ba943b">m_splin_x2</a> = 50.0;                    </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a5cf485100c256b2f545e042d03d8e0f9">   71</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#a5cf485100c256b2f545e042d03d8e0f9">m_splin_y1</a> = 50.0;                    </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a5a28c9da78b2ff464284a05de7ac90e6">   72</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#a5a28c9da78b2ff464284a05de7ac90e6">m_splin_y2</a> = 0.0;                     </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a428ca8c529ae4fd148749065fce5adcd">   73</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#a428ca8c529ae4fd148749065fce5adcd">m_radius</a> = 0.0;                       </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#aded69f26b368d0833ac5378ae2c97cff">   74</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#aded69f26b368d0833ac5378ae2c97cff">m_number</a> = 0;                            </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#ae08007132a32dadad33cd98b5cff2165">   76</a></span>    InputBoxDoubleSpinWidget* <a class="code hl_variable" href="class_instrument_editor_dialog.html#ae08007132a32dadad33cd98b5cff2165">m_spline_x1</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a1b04194c9b735339db1ff7266e087861">   77</a></span>    InputBoxDoubleSpinWidget* <a class="code hl_variable" href="class_instrument_editor_dialog.html#a1b04194c9b735339db1ff7266e087861">m_spline_x2</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#abdb65daa01a20175a9ca5a015f88c064">   78</a></span>    InputBoxDoubleSpinWidget* <a class="code hl_variable" href="class_instrument_editor_dialog.html#abdb65daa01a20175a9ca5a015f88c064">m_spline_y1</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a2725e4a8d890ff1b6cd314dfc3da2acb">   79</a></span>    InputBoxDoubleSpinWidget* <a class="code hl_variable" href="class_instrument_editor_dialog.html#a2725e4a8d890ff1b6cd314dfc3da2acb">m_spline_y2</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#ab7cf5e02a281a96dc5c952131087b8da">   80</a></span>    InputBoxDoubleSpinWidget* <a class="code hl_variable" href="class_instrument_editor_dialog.html#ab7cf5e02a281a96dc5c952131087b8da">m_spline_r</a> = <span class="keyword">nullptr</span>;  </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a0e19aa8e04dd60804ca004291076aac6">   81</a></span>    InputBoxIntWidget* <a class="code hl_variable" href="class_instrument_editor_dialog.html#a0e19aa8e04dd60804ca004291076aac6">m_spline_n</a> = <span class="keyword">nullptr</span>;         </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#aefbd1f9104970afba772ac378281bf24">   82</a></span>    QSpinBox* <a class="code hl_variable" href="class_instrument_editor_dialog.html#aefbd1f9104970afba772ac378281bf24">m_nSpin</a> = <span class="keyword">nullptr</span>;                     </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#a7f6479a7ce274769128b610f2aad849b">   84</a></span>    QJsonObject <a class="code hl_variable" href="class_instrument_editor_dialog.html#a7f6479a7ce274769128b610f2aad849b">m_instrument_json</a>; </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="class_instrument_editor_dialog.html#ace967abc3f5f53805a7ba5f623cce7c4">   85</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="class_instrument_editor_dialog.html#ace967abc3f5f53805a7ba5f623cce7c4">m_typing</a> = <span class="keyword">false</span>;         </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>};</div>
 </div>
-<div class="ttc" id="aclass_instrument_editor_dialog_html_a354f4414250aa3a9d9f7c3db5ee4db7c"><div class="ttname"><a href="class_instrument_editor_dialog.html#a354f4414250aa3a9d9f7c3db5ee4db7c">InstrumentEditorDialog::save_instrument</a></div><div class="ttdeci">void save_instrument()</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:114</div></div>
-<div class="ttc" id="aclass_instrument_editor_dialog_html_a472bb8a645ffb4e42d4db017fccbd5c7"><div class="ttname"><a href="class_instrument_editor_dialog.html#a472bb8a645ffb4e42d4db017fccbd5c7">InstrumentEditorDialog::InstrumentEditorDialog</a></div><div class="ttdeci">InstrumentEditorDialog(const QString &amp;current_path=&quot;&quot;, QWidget *parent=nullptr)</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:15</div></div>
-<div class="ttc" id="aclass_instrument_editor_dialog_html_a4add28c764fb375c5074e025523390f3"><div class="ttname"><a href="class_instrument_editor_dialog.html#a4add28c764fb375c5074e025523390f3">InstrumentEditorDialog::get_instrument_path</a></div><div class="ttdeci">QString get_instrument_path() const</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:14</div></div>
-<div class="ttc" id="aclass_instrument_editor_dialog_html_a9d99a0fc8b1ff95e3df53661d5b2d4ae"><div class="ttname"><a href="class_instrument_editor_dialog.html#a9d99a0fc8b1ff95e3df53661d5b2d4ae">InstrumentEditorDialog::load_instrument</a></div><div class="ttdeci">void load_instrument()</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:110</div></div>
-<div class="ttc" id="aclass_instrument_editor_dialog_html_aee0036421ac771885ee9ee8d9fedb3de"><div class="ttname"><a href="class_instrument_editor_dialog.html#aee0036421ac771885ee9ee8d9fedb3de">InstrumentEditorDialog::m_instrument_path</a></div><div class="ttdeci">QString m_instrument_path</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:19</div></div>
+<div class="ttc" id="a_instrument_painter_widget_8h_html"><div class="ttname"><a href="_instrument_painter_widget_8h.html">InstrumentPainterWidget.h</a></div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a0bec31d288e91acc2e02d371d3000494"><div class="ttname"><a href="class_instrument_editor_dialog.html#a0bec31d288e91acc2e02d371d3000494">InstrumentEditorDialog::m_editor</a></div><div class="ttdeci">InstrumentPainterWidget * m_editor</div><div class="ttdoc">Виджет с редактором инструмента.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:66</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a0e19aa8e04dd60804ca004291076aac6"><div class="ttname"><a href="class_instrument_editor_dialog.html#a0e19aa8e04dd60804ca004291076aac6">InstrumentEditorDialog::m_spline_n</a></div><div class="ttdeci">InputBoxIntWidget * m_spline_n</div><div class="ttdoc">Виджет ввода количества сегментов.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:81</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a1537e53ae575d1965e9ad9b8f0338ff9"><div class="ttname"><a href="class_instrument_editor_dialog.html#a1537e53ae575d1965e9ad9b8f0338ff9">InstrumentEditorDialog::instrument_ready</a></div><div class="ttdeci">void instrument_ready(const QJsonObject &amp;data)</div><div class="ttdoc">Сигнал о готовности инструмента.</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a1b04194c9b735339db1ff7266e087861"><div class="ttname"><a href="class_instrument_editor_dialog.html#a1b04194c9b735339db1ff7266e087861">InstrumentEditorDialog::m_spline_x2</a></div><div class="ttdeci">InputBoxDoubleSpinWidget * m_spline_x2</div><div class="ttdoc">Виджет ввода X2 сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:77</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a1e3fab3051c0958296310a045f3309d2"><div class="ttname"><a href="class_instrument_editor_dialog.html#a1e3fab3051c0958296310a045f3309d2">InstrumentEditorDialog::get_instrument_json</a></div><div class="ttdeci">QJsonObject get_instrument_json() const</div><div class="ttdoc">Получение JSON с данными инструмента.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:29</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a2384253978370a4e5aca2cc07e4df061"><div class="ttname"><a href="class_instrument_editor_dialog.html#a2384253978370a4e5aca2cc07e4df061">InstrumentEditorDialog::on_spline_params_changed</a></div><div class="ttdeci">void on_spline_params_changed()</div><div class="ttdoc">Обработка изменения параметров сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:267</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a2725e4a8d890ff1b6cd314dfc3da2acb"><div class="ttname"><a href="class_instrument_editor_dialog.html#a2725e4a8d890ff1b6cd314dfc3da2acb">InstrumentEditorDialog::m_spline_y2</a></div><div class="ttdeci">InputBoxDoubleSpinWidget * m_spline_y2</div><div class="ttdoc">Виджет ввода Y2 сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:79</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a428ca8c529ae4fd148749065fce5adcd"><div class="ttname"><a href="class_instrument_editor_dialog.html#a428ca8c529ae4fd148749065fce5adcd">InstrumentEditorDialog::m_radius</a></div><div class="ttdeci">double m_radius</div><div class="ttdoc">Радиус скругления.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:73</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a5a28c9da78b2ff464284a05de7ac90e6"><div class="ttname"><a href="class_instrument_editor_dialog.html#a5a28c9da78b2ff464284a05de7ac90e6">InstrumentEditorDialog::m_splin_y2</a></div><div class="ttdeci">double m_splin_y2</div><div class="ttdoc">Y-координата второй точки сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:72</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a5cf485100c256b2f545e042d03d8e0f9"><div class="ttname"><a href="class_instrument_editor_dialog.html#a5cf485100c256b2f545e042d03d8e0f9">InstrumentEditorDialog::m_splin_y1</a></div><div class="ttdeci">double m_splin_y1</div><div class="ttdoc">Y-координата первой точки сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:71</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a74abbfb92d852d9a7486b1954e9006fb"><div class="ttname"><a href="class_instrument_editor_dialog.html#a74abbfb92d852d9a7486b1954e9006fb">InstrumentEditorDialog::set_sample_geometry</a></div><div class="ttdeci">void set_sample_geometry(const double height)</div><div class="ttdoc">Установка геометрии образца.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:36</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a74d256f29b7fe30fa4a0643b38caf839"><div class="ttname"><a href="class_instrument_editor_dialog.html#a74d256f29b7fe30fa4a0643b38caf839">InstrumentEditorDialog::keyPressEvent</a></div><div class="ttdeci">void keyPressEvent(QKeyEvent *ev) override</div><div class="ttdoc">Обработка нажатий клавиш.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:247</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a7a0333975cf1763c95bd29c150527dea"><div class="ttname"><a href="class_instrument_editor_dialog.html#a7a0333975cf1763c95bd29c150527dea">InstrumentEditorDialog::sync_spline_group</a></div><div class="ttdeci">void sync_spline_group()</div><div class="ttdoc">Синхронизация группы параметров сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:224</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a7f6479a7ce274769128b610f2aad849b"><div class="ttname"><a href="class_instrument_editor_dialog.html#a7f6479a7ce274769128b610f2aad849b">InstrumentEditorDialog::m_instrument_json</a></div><div class="ttdeci">QJsonObject m_instrument_json</div><div class="ttdoc">JSON с данными инструмента.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:84</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a824822feb460c49aa7629ff261a33984"><div class="ttname"><a href="class_instrument_editor_dialog.html#a824822feb460c49aa7629ff261a33984">InstrumentEditorDialog::m_splin_x1</a></div><div class="ttdeci">double m_splin_x1</div><div class="ttdoc">X-координата первой точки сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:69</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_a884ee6756b98daf9a906fdd3d3f3f563"><div class="ttname"><a href="class_instrument_editor_dialog.html#a884ee6756b98daf9a906fdd3d3f3f563">InstrumentEditorDialog::on_load</a></div><div class="ttdeci">void on_load()</div><div class="ttdoc">Загрузка инструмента из файла.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:318</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_aa3511e5acdd09942e652364ee4330750"><div class="ttname"><a href="class_instrument_editor_dialog.html#aa3511e5acdd09942e652364ee4330750">InstrumentEditorDialog::on_save</a></div><div class="ttdeci">void on_save()</div><div class="ttdoc">Сохранение инструмента.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:285</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_aa39b66d926becef321656726c05d2b54"><div class="ttname"><a href="class_instrument_editor_dialog.html#aa39b66d926becef321656726c05d2b54">InstrumentEditorDialog::m_height</a></div><div class="ttdeci">double m_height</div><div class="ttdoc">Высота матрицы.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:68</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_aa4702fc52bbe78d8c33a1d666190bc6b"><div class="ttname"><a href="class_instrument_editor_dialog.html#aa4702fc52bbe78d8c33a1d666190bc6b">InstrumentEditorDialog::InstrumentEditorDialog</a></div><div class="ttdeci">InstrumentEditorDialog(const QJsonObject &amp;current_instrument_json=QJsonObject(), QWidget *parent=nullptr)</div><div class="ttdoc">Конструктор.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:30</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_aaf315a270abfc6aed5f53c17c5f292c0"><div class="ttname"><a href="class_instrument_editor_dialog.html#aaf315a270abfc6aed5f53c17c5f292c0">InstrumentEditorDialog::m_width</a></div><div class="ttdeci">double m_width</div><div class="ttdoc">Ширина матрицы.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:67</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_ab7cf5e02a281a96dc5c952131087b8da"><div class="ttname"><a href="class_instrument_editor_dialog.html#ab7cf5e02a281a96dc5c952131087b8da">InstrumentEditorDialog::m_spline_r</a></div><div class="ttdeci">InputBoxDoubleSpinWidget * m_spline_r</div><div class="ttdoc">Виджет ввода радиуса.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:80</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_abdb65daa01a20175a9ca5a015f88c064"><div class="ttname"><a href="class_instrument_editor_dialog.html#abdb65daa01a20175a9ca5a015f88c064">InstrumentEditorDialog::m_spline_y1</a></div><div class="ttdeci">InputBoxDoubleSpinWidget * m_spline_y1</div><div class="ttdoc">Виджет ввода Y1 сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:78</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_ac3d3f231444463f07cc0803fd80179eb"><div class="ttname"><a href="class_instrument_editor_dialog.html#ac3d3f231444463f07cc0803fd80179eb">InstrumentEditorDialog::generate_json</a></div><div class="ttdeci">QJsonObject generate_json() const</div><div class="ttdoc">Генерация JSON из текущих параметров.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:329</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_ace967abc3f5f53805a7ba5f623cce7c4"><div class="ttname"><a href="class_instrument_editor_dialog.html#ace967abc3f5f53805a7ba5f623cce7c4">InstrumentEditorDialog::m_typing</a></div><div class="ttdeci">bool m_typing</div><div class="ttdoc">Флаг активного ввода с клавиатуры.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:85</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_aded69f26b368d0833ac5378ae2c97cff"><div class="ttname"><a href="class_instrument_editor_dialog.html#aded69f26b368d0833ac5378ae2c97cff">InstrumentEditorDialog::m_number</a></div><div class="ttdeci">int m_number</div><div class="ttdoc">Количество сегментов.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:74</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_ae08007132a32dadad33cd98b5cff2165"><div class="ttname"><a href="class_instrument_editor_dialog.html#ae08007132a32dadad33cd98b5cff2165">InstrumentEditorDialog::m_spline_x1</a></div><div class="ttdeci">InputBoxDoubleSpinWidget * m_spline_x1</div><div class="ttdoc">Виджет ввода X1 сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:76</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_aed263949fb9995244dbcf6cbd0ba943b"><div class="ttname"><a href="class_instrument_editor_dialog.html#aed263949fb9995244dbcf6cbd0ba943b">InstrumentEditorDialog::m_splin_x2</a></div><div class="ttdeci">double m_splin_x2</div><div class="ttdoc">X-координата второй точки сплайна.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:70</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_aefbd1f9104970afba772ac378281bf24"><div class="ttname"><a href="class_instrument_editor_dialog.html#aefbd1f9104970afba772ac378281bf24">InstrumentEditorDialog::m_nSpin</a></div><div class="ttdeci">QSpinBox * m_nSpin</div><div class="ttdoc">Спинбокс для количества.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.h:82</div></div>
+<div class="ttc" id="aclass_instrument_editor_dialog_html_afdbc344a87d484ef03a0bfa93bb8f724"><div class="ttname"><a href="class_instrument_editor_dialog.html#afdbc344a87d484ef03a0bfa93bb8f724">InstrumentEditorDialog::load_from_json</a></div><div class="ttdeci">void load_from_json(const QJsonObject &amp;obj)</div><div class="ttdoc">Загрузка параметров из JSON.</div><div class="ttdef"><b>Определения</b> InstrumentEditorDialog.cpp:342</div></div>
+<div class="ttc" id="aclass_instrument_painter_widget_html"><div class="ttname"><a href="class_instrument_painter_widget.html">InstrumentPainterWidget</a></div><div class="ttdoc">Интерактивный редактор профиля инструмента для FEM-моделирования.</div><div class="ttdef"><b>Определения</b> InstrumentPainterWidget.h:32</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_8143414a7e3ff4698a2d74bbd8fe3a8a.html">States</a></li><li class="navelem"><a href="dir_b66d2433d983510c887ebff0cf5ef132.html">Project</a></li><li class="navelem"><a href="dir_bf8e5dc14dcc0315dcdd84a50aee3400.html">InstrumentDialog</a></li><li class="navelem"><a href="_instrument_editor_dialog_8h.html">InstrumentEditorDialog.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

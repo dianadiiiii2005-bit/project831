@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Структура Sample</title>
+<title>PressureIdentification: Структура Sample</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_sample.html','','struct_sample-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,12 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-attribs">Открытые атрибуты</a> &#124;
-<a href="struct_sample-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Структура Sample</div></div>
 </div><!--header-->
 <div class="contents">
@@ -122,20 +130,27 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a795b1355cf91445a3aec16ee18cdd823" id="r_a795b1355cf91445a3aec16ee18cdd823"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a795b1355cf91445a3aec16ee18cdd823">mesh_ready</a> = false</td></tr>
 <tr class="memdesc:a795b1355cf91445a3aec16ee18cdd823"><td class="mdescLeft">&#160;</td><td class="mdescRight">Готова ли геометрическая составляющая инструмента (материал игнорируется).  <br /></td></tr>
 <tr class="memitem:a811d9470ce44a6b32f83de9c2295fdc6" id="r_a811d9470ce44a6b32f83de9c2295fdc6"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a811d9470ce44a6b32f83de9c2295fdc6">nodes_number</a> = 0</td></tr>
+<tr class="memdesc:a811d9470ce44a6b32f83de9c2295fdc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество узлов образца.  <br /></td></tr>
 <tr class="memitem:a1cc612999272f8d0de8f44c30e0ee43d" id="r_a1cc612999272f8d0de8f44c30e0ee43d"><td class="memItemLeft">std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1cc612999272f8d0de8f44c30e0ee43d">nodes_data</a></td></tr>
+<tr class="memdesc:a1cc612999272f8d0de8f44c30e0ee43d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Именованные массивы с данными, хранимые в узлах образца.  <br /></td></tr>
 <tr class="memitem:a3a7692f7f8ad191a365590b89e115005" id="r_a3a7692f7f8ad191a365590b89e115005"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a3a7692f7f8ad191a365590b89e115005">elements_number</a> = 0</td></tr>
+<tr class="memdesc:a3a7692f7f8ad191a365590b89e115005"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество элементов образца.  <br /></td></tr>
 <tr class="memitem:af3b7f203274b08f3704b7442e3604be2" id="r_af3b7f203274b08f3704b7442e3604be2"><td class="memItemLeft"><a class="el" href="class_entity_manager.html">EntityManager</a>&#160;</td><td class="memItemRight"><a class="el" href="#af3b7f203274b08f3704b7442e3604be2">element_manager</a></td></tr>
 <tr class="memdesc:af3b7f203274b08f3704b7442e3604be2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Элементы могут иметь разный набор узлов: треугольник, тетраэдр...  <br /></td></tr>
 <tr class="memitem:a0ceb8572de5b46724ab165171e6641fe" id="r_a0ceb8572de5b46724ab165171e6641fe"><td class="memItemLeft">std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0ceb8572de5b46724ab165171e6641fe">elements_data</a></td></tr>
-<tr class="memitem:a3005a7c6e06fc996f761121a06011430" id="r_a3005a7c6e06fc996f761121a06011430"><td class="memItemLeft">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3005a7c6e06fc996f761121a06011430">nodes_bound_ids</a></td></tr>
-<tr class="memdesc:a3005a7c6e06fc996f761121a06011430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Номера граничных узлов из массива nodes_data.  <br /></td></tr>
-<tr class="memitem:a6b25823e862083187594bb20c06683d8" id="r_a6b25823e862083187594bb20c06683d8"><td class="memItemLeft">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6b25823e862083187594bb20c06683d8">elements_bound_ids</a></td></tr>
-<tr class="memdesc:a6b25823e862083187594bb20c06683d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Номера граничных элементов из массива elements_data.  <br /></td></tr>
+<tr class="memdesc:a0ceb8572de5b46724ab165171e6641fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Именованные массивы с данными, хранимые в элементах образца.  <br /></td></tr>
 <tr class="memitem:a331723124642be96a275402483e72c7f" id="r_a331723124642be96a275402483e72c7f"><td class="memItemLeft"><a class="el" href="class_entity_manager.html">EntityManager</a>&#160;</td><td class="memItemRight"><a class="el" href="#a331723124642be96a275402483e72c7f">bound_manager</a></td></tr>
 <tr class="memdesc:a331723124642be96a275402483e72c7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Граничная сущность может иметь разный набор узлов: отрезок (пара узлов), грань (3+ узлов)...  <br /></td></tr>
+<tr class="memitem:ae20362d0a601653167b0f057717a2eeb" id="r_ae20362d0a601653167b0f057717a2eeb"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae20362d0a601653167b0f057717a2eeb">bounds_number</a> = 0</td></tr>
+<tr class="memdesc:ae20362d0a601653167b0f057717a2eeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество сегментов границы.  <br /></td></tr>
 <tr class="memitem:a5112f27686c353af78b158724aed90a6" id="r_a5112f27686c353af78b158724aed90a6"><td class="memItemLeft">std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5112f27686c353af78b158724aed90a6">bounds_data</a></td></tr>
-<tr class="memdesc:a5112f27686c353af78b158724aed90a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z.  <br /></td></tr>
-<tr class="memitem:a5784e52c4ce88b05470cd73b08ab537a" id="r_a5784e52c4ce88b05470cd73b08ab537a"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="struct_i_material.html">IMaterial</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5784e52c4ce88b05470cd73b08ab537a">ptr_material</a> = nullptr</td></tr>
+<tr class="memdesc:a5112f27686c353af78b158724aed90a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z (направлены наружу и по модулю равны размеру сегмента, т.е. длина ребра или площадь грани).  <br /></td></tr>
+<tr class="memitem:a6b25823e862083187594bb20c06683d8" id="r_a6b25823e862083187594bb20c06683d8"><td class="memItemLeft">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6b25823e862083187594bb20c06683d8">elements_bound_ids</a></td></tr>
+<tr class="memdesc:a6b25823e862083187594bb20c06683d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Номера граничных элементов из массива elements_data, соответствующих bound_manager (могут быть повторяющимися, если элемент принадлежит сразу нескольким сегментам границы).  <br /></td></tr>
+<tr class="memitem:a774f5e80528ec8afc39230f869e3cc12" id="r_a774f5e80528ec8afc39230f869e3cc12"><td class="memItemLeft">std::set&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a774f5e80528ec8afc39230f869e3cc12">nodes_bound_ids</a></td></tr>
+<tr class="memdesc:a774f5e80528ec8afc39230f869e3cc12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Уникальные номера граничных узлов из массива nodes_data.  <br /></td></tr>
+<tr class="memitem:a5784e52c4ce88b05470cd73b08ab537a" id="r_a5784e52c4ce88b05470cd73b08ab537a"><td class="memItemLeft">std::unique_ptr&lt; IMaterial &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5784e52c4ce88b05470cd73b08ab537a">ptr_material</a> = nullptr</td></tr>
+<tr class="memdesc:a5784e52c4ce88b05470cd73b08ab537a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Материал образца.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Структура, объединяющая внутренние данные образца. </p>
@@ -168,7 +183,23 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z. </p>
+<p>Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z (направлены наружу и по модулю равны размеру сегмента, т.е. длина ребра или площадь грани). </p>
+
+</div>
+</div>
+<a id="ae20362d0a601653167b0f057717a2eeb" name="ae20362d0a601653167b0f057717a2eeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae20362d0a601653167b0f057717a2eeb">&#9670;&#160;</a></span>bounds_number</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Sample::bounds_number = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Количество сегментов границы. </p>
 
 </div>
 </div>
@@ -200,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>Номера граничных элементов из массива elements_data. </p>
+<p>Номера граничных элементов из массива elements_data, соответствующих bound_manager (могут быть повторяющимися, если элемент принадлежит сразу нескольким сегментам границы). </p>
 
 </div>
 </div>
@@ -216,6 +247,8 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
+<p>Именованные массивы с данными, хранимые в элементах образца. </p>
+
 </div>
 </div>
 <a id="a3a7692f7f8ad191a365590b89e115005" name="a3a7692f7f8ad191a365590b89e115005"></a>
@@ -229,6 +262,8 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Количество элементов образца. </p>
 
 </div>
 </div>
@@ -248,19 +283,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a3005a7c6e06fc996f761121a06011430" name="a3005a7c6e06fc996f761121a06011430"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3005a7c6e06fc996f761121a06011430">&#9670;&#160;</a></span>nodes_bound_ids</h2>
+<a id="a774f5e80528ec8afc39230f869e3cc12" name="a774f5e80528ec8afc39230f869e3cc12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a774f5e80528ec8afc39230f869e3cc12">&#9670;&#160;</a></span>nodes_bound_ids</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;uint32_t&gt; Sample::nodes_bound_ids</td>
+          <td class="memname">std::set&lt;uint32_t&gt; Sample::nodes_bound_ids</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Номера граничных узлов из массива nodes_data. </p>
+<p>Уникальные номера граничных узлов из массива nodes_data. </p>
 
 </div>
 </div>
@@ -276,6 +311,8 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
+<p>Именованные массивы с данными, хранимые в узлах образца. </p>
+
 </div>
 </div>
 <a id="a811d9470ce44a6b32f83de9c2295fdc6" name="a811d9470ce44a6b32f83de9c2295fdc6"></a>
@@ -290,6 +327,8 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
+<p>Количество узлов образца. </p>
+
 </div>
 </div>
 <a id="a5784e52c4ce88b05470cd73b08ab537a" name="a5784e52c4ce88b05470cd73b08ab537a"></a>
@@ -299,10 +338,12 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::unique_ptr&lt;<a class="el" href="struct_i_material.html">IMaterial</a>&gt; Sample::ptr_material = nullptr</td>
+          <td class="memname">std::unique_ptr&lt;IMaterial&gt; Sample::ptr_material = nullptr</td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Материал образца. </p>
 
 </div>
 </div>
@@ -310,10 +351,21 @@ document.addEventListener('DOMContentLoaded', () => {
 <li>core-wrapper/fem/source/<a class="el" href="_sample_8h_source.html">Sample.h</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="struct_sample.html">Sample</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

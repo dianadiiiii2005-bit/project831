@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Список членов класса</title>
+<title>PressureIdentification: Список членов класса</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_instrument_editor_dialog.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,8 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">InstrumentEditorDialog Список членов класса</div></div>
 </div><!--header-->
@@ -111,16 +122,43 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Полный список членов класса <a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a>, включая наследуемые из базового класса</p>
 <table class="directory">
-  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a4add28c764fb375c5074e025523390f3">get_instrument_path</a>() const</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a472bb8a645ffb4e42d4db017fccbd5c7">InstrumentEditorDialog</a>(const QString &amp;current_path=&quot;&quot;, QWidget *parent=nullptr)</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">explicit</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a9d99a0fc8b1ff95e3df53661d5b2d4ae">load_instrument</a>()</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span><span class="mlabel">slot</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aee0036421ac771885ee9ee8d9fedb3de">m_instrument_path</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a354f4414250aa3a9d9f7c3db5ee4db7c">save_instrument</a>()</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span><span class="mlabel">slot</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#ac3d3f231444463f07cc0803fd80179eb">generate_json</a>() const</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a1e3fab3051c0958296310a045f3309d2">get_instrument_json</a>() const</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a1537e53ae575d1965e9ad9b8f0338ff9">instrument_ready</a>(const QJsonObject &amp;data)</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">signal</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aa4702fc52bbe78d8c33a1d666190bc6b">InstrumentEditorDialog</a>(const QJsonObject &amp;current_instrument_json=QJsonObject(), QWidget *parent=nullptr)</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">explicit</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a74d256f29b7fe30fa4a0643b38caf839">keyPressEvent</a>(QKeyEvent *ev) override</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#afdbc344a87d484ef03a0bfa93bb8f724">load_from_json</a>(const QJsonObject &amp;obj)</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a0bec31d288e91acc2e02d371d3000494">m_editor</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aa39b66d926becef321656726c05d2b54">m_height</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a7f6479a7ce274769128b610f2aad849b">m_instrument_json</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aefbd1f9104970afba772ac378281bf24">m_nSpin</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aded69f26b368d0833ac5378ae2c97cff">m_number</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a428ca8c529ae4fd148749065fce5adcd">m_radius</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a824822feb460c49aa7629ff261a33984">m_splin_x1</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aed263949fb9995244dbcf6cbd0ba943b">m_splin_x2</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a5cf485100c256b2f545e042d03d8e0f9">m_splin_y1</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a5a28c9da78b2ff464284a05de7ac90e6">m_splin_y2</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a0e19aa8e04dd60804ca004291076aac6">m_spline_n</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#ab7cf5e02a281a96dc5c952131087b8da">m_spline_r</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#ae08007132a32dadad33cd98b5cff2165">m_spline_x1</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a1b04194c9b735339db1ff7266e087861">m_spline_x2</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#abdb65daa01a20175a9ca5a015f88c064">m_spline_y1</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a2725e4a8d890ff1b6cd314dfc3da2acb">m_spline_y2</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#ace967abc3f5f53805a7ba5f623cce7c4">m_typing</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aaf315a270abfc6aed5f53c17c5f292c0">m_width</a></td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a884ee6756b98daf9a906fdd3d3f3f563">on_load</a>()</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span><span class="mlabel">slot</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#aa3511e5acdd09942e652364ee4330750">on_save</a>()</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span><span class="mlabel">slot</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a2384253978370a4e5aca2cc07e4df061">on_spline_params_changed</a>()</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span><span class="mlabel">slot</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a74abbfb92d852d9a7486b1954e9006fb">set_sample_geometry</a>(const double height)</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="class_instrument_editor_dialog.html#a7a0333975cf1763c95bd29c150527dea">sync_spline_group</a>()</td><td class="entry"><a class="el" href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></td><td class="entry"><span class="mlabel">private</span></td></tr>
 </table></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

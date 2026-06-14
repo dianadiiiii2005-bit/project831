@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс Aggregator</title>
+<title>PressureIdentification: Класс Aggregator</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_aggregator.html','','class_aggregator-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,15 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pub-static-methods">Открытые статические члены</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="class_aggregator-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс Aggregator</div></div>
 </div><!--header-->
 <div class="contents">
@@ -140,8 +145,8 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a7eab6a9ddecf30a426ed882f29e5c7c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число граничных узлов образца.  <br /></td></tr>
 <tr class="memitem:ad6b21ec94d04031a52309cb0f1f4e371" id="r_ad6b21ec94d04031a52309cb0f1f4e371"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad6b21ec94d04031a52309cb0f1f4e371">get_sample_elements_number</a> (const char *sample_id)</td></tr>
 <tr class="memdesc:ad6b21ec94d04031a52309cb0f1f4e371"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число элементов образца.  <br /></td></tr>
-<tr class="memitem:a4e7c890b8889e6f14f106fb4af0efb2f" id="r_a4e7c890b8889e6f14f106fb4af0efb2f"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a4e7c890b8889e6f14f106fb4af0efb2f">get_sample_elements_bound_number</a> (const char *sample_id)</td></tr>
-<tr class="memdesc:a4e7c890b8889e6f14f106fb4af0efb2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число граничных элементов образца.  <br /></td></tr>
+<tr class="memitem:abb7caace2ee2c4dde2130fc752ee47a7" id="r_abb7caace2ee2c4dde2130fc752ee47a7"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#abb7caace2ee2c4dde2130fc752ee47a7">get_sample_bounds_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:abb7caace2ee2c4dde2130fc752ee47a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число граничных элементов образца.  <br /></td></tr>
 <tr class="memitem:a82d887ea58434ec228abd9645ced9067" id="r_a82d887ea58434ec228abd9645ced9067"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a82d887ea58434ec228abd9645ced9067">get_sample_nodes_in_element_number</a> (const char *sample_id)</td></tr>
 <tr class="memdesc:a82d887ea58434ec228abd9645ced9067"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число узлов в элементе образца.  <br /></td></tr>
 <tr class="memitem:a74fd9f1efe3a17b41e54c2e21f301eff" id="r_a74fd9f1efe3a17b41e54c2e21f301eff"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a74fd9f1efe3a17b41e54c2e21f301eff">get_sample_nodes_in_bound_number</a> (const char *sample_id)</td></tr>
@@ -171,8 +176,8 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a4998f5e8b42ff23b4079f48416e4a4f0" id="r_a4998f5e8b42ff23b4079f48416e4a4f0"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a4998f5e8b42ff23b4079f48416e4a4f0">get_instrument_faces_number</a> (const char *instrument_id)</td></tr>
 <tr class="memitem:a5c55981ef20a9a5d81a10874fd0c9559" id="r_a5c55981ef20a9a5d81a10874fd0c9559"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5c55981ef20a9a5d81a10874fd0c9559">get_instrument_edges_number</a> (const char *instrument_id)</td></tr>
 <tr class="memitem:a20e1607d61fe69f5ee226985059a1641" id="r_a20e1607d61fe69f5ee226985059a1641"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a20e1607d61fe69f5ee226985059a1641">get_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, double *data)</td></tr>
-<tr class="memitem:acbc191ae85f3d7a8016fa8eb366a12fa" id="r_acbc191ae85f3d7a8016fa8eb366a12fa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acbc191ae85f3d7a8016fa8eb366a12fa">get_instrument_faces</a> (const char *instrument_id, <a class="el" href="struct_face.html">Face</a> *faces_data)</td></tr>
-<tr class="memitem:acf5b6124d0b6b0ae0b9d35a2daa61055" id="r_acf5b6124d0b6b0ae0b9d35a2daa61055"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acf5b6124d0b6b0ae0b9d35a2daa61055">get_instrument_edges</a> (const char *instrument_id, <a class="el" href="struct_half_edge.html">HalfEdge</a> *edges_data)</td></tr>
+<tr class="memitem:acbc191ae85f3d7a8016fa8eb366a12fa" id="r_acbc191ae85f3d7a8016fa8eb366a12fa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acbc191ae85f3d7a8016fa8eb366a12fa">get_instrument_faces</a> (const char *instrument_id, Face *faces_data)</td></tr>
+<tr class="memitem:acf5b6124d0b6b0ae0b9d35a2daa61055" id="r_acf5b6124d0b6b0ae0b9d35a2daa61055"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acf5b6124d0b6b0ae0b9d35a2daa61055">get_instrument_edges</a> (const char *instrument_id, HalfEdge *edges_data)</td></tr>
 <tr class="memitem:a4465f1dfe5a4cff6948f49a45ba93566" id="r_a4465f1dfe5a4cff6948f49a45ba93566"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a4465f1dfe5a4cff6948f49a45ba93566">get_instrument_force</a> (const char *instrument_id)</td></tr>
 <tr class="memitem:a2c8043ceb6203facbaab2dc27945a434" id="r_a2c8043ceb6203facbaab2dc27945a434"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a2c8043ceb6203facbaab2dc27945a434">get_instrument_force_by_XZ</a> (const char *sample_id)</td></tr>
 <tr class="memitem:aecdea9446b40667ff2cef98271ec4bc7" id="r_aecdea9446b40667ff2cef98271ec4bc7"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aecdea9446b40667ff2cef98271ec4bc7">get_instrument_force_by_power</a> (const char *sample_id, const char *instrument_id)</td></tr>
@@ -181,17 +186,19 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a1622e0314adc092681ba1204049c62fb" id="r_a1622e0314adc092681ba1204049c62fb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1622e0314adc092681ba1204049c62fb">set_instrument_faces_and_edges_number</a> (const char *instrument_id, uint32_t faces_number, uint32_t edges_number)</td></tr>
 <tr class="memdesc:a1622e0314adc092681ba1204049c62fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число узлов в образец.  <br /></td></tr>
 <tr class="memitem:a894ebacf60623a46b6aaee22edf0e1cd" id="r_a894ebacf60623a46b6aaee22edf0e1cd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a894ebacf60623a46b6aaee22edf0e1cd">set_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, const double *const data)</td></tr>
-<tr class="memitem:a32472eb8eb0825adb46f9988bb3bd192" id="r_a32472eb8eb0825adb46f9988bb3bd192"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a32472eb8eb0825adb46f9988bb3bd192">set_instrument_faces</a> (const char *instrument_id, const <a class="el" href="struct_face.html">Face</a> *const faces_data)</td></tr>
-<tr class="memitem:aec15cf7d8967c047eb4622b2d13449ec" id="r_aec15cf7d8967c047eb4622b2d13449ec"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aec15cf7d8967c047eb4622b2d13449ec">set_instrument_edges</a> (const char *instrument_id, const <a class="el" href="struct_half_edge.html">HalfEdge</a> *const edges_data)</td></tr>
+<tr class="memitem:a32472eb8eb0825adb46f9988bb3bd192" id="r_a32472eb8eb0825adb46f9988bb3bd192"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a32472eb8eb0825adb46f9988bb3bd192">set_instrument_faces</a> (const char *instrument_id, const Face *const faces_data)</td></tr>
+<tr class="memitem:aec15cf7d8967c047eb4622b2d13449ec" id="r_aec15cf7d8967c047eb4622b2d13449ec"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aec15cf7d8967c047eb4622b2d13449ec">set_instrument_edges</a> (const char *instrument_id, const HalfEdge *const edges_data)</td></tr>
 <tr class="memitem:a8068c71263c9d763bb7aa77ec2bfcfef" id="r_a8068c71263c9d763bb7aa77ec2bfcfef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8068c71263c9d763bb7aa77ec2bfcfef">set_instrument_task</a> (const char *instrument_id, const char *task_json)</td></tr>
 <tr class="memitem:ac3dc82ffaf882516aad82d4357645985" id="r_ac3dc82ffaf882516aad82d4357645985"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac3dc82ffaf882516aad82d4357645985">remove_instrument</a> (const char *instrument_id)</td></tr>
 <tr class="memitem:ae0e1d8bee45b31aaf90f0827ee0ce5a6" id="r_ae0e1d8bee45b31aaf90f0827ee0ce5a6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae0e1d8bee45b31aaf90f0827ee0ce5a6">remove_all_instruments</a> ()</td></tr>
 <tr class="memitem:a325c50caf43eb3e9a988a0d7c5881474" id="r_a325c50caf43eb3e9a988a0d7c5881474"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a325c50caf43eb3e9a988a0d7c5881474">set_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
-<tr class="memitem:ae30eb2e672973060b7cf8f8f682d5e36" id="r_ae30eb2e672973060b7cf8f8f682d5e36"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae30eb2e672973060b7cf8f8f682d5e36">remove_boundary_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
-<tr class="memitem:a6e2f46fcfca4748ff1e44a7ea3ce0771" id="r_a6e2f46fcfca4748ff1e44a7ea3ce0771"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6e2f46fcfca4748ff1e44a7ea3ce0771">clear_boundary_fem_solution</a> ()</td></tr>
-<tr class="memitem:a346644feea1fb6e4efa8c4f779051d59" id="r_a346644feea1fb6e4efa8c4f779051d59"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a346644feea1fb6e4efa8c4f779051d59">set_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
-<tr class="memitem:aa4d962a0dd6ce83e80553f7343cf5ccb" id="r_aa4d962a0dd6ce83e80553f7343cf5ccb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa4d962a0dd6ce83e80553f7343cf5ccb">remove_boundary_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
-<tr class="memitem:a5df82daf5f525e7161babe20a9137dec" id="r_a5df82daf5f525e7161babe20a9137dec"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5df82daf5f525e7161babe20a9137dec">clear_boundary_fem_rhs</a> ()</td></tr>
+<tr class="memitem:a23b5ff2895cdb11bda9915619dc5bcd1" id="r_a23b5ff2895cdb11bda9915619dc5bcd1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a23b5ff2895cdb11bda9915619dc5bcd1">remove_fixed_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
+<tr class="memitem:aed44ff1b1268da49ed801c95a57080a6" id="r_aed44ff1b1268da49ed801c95a57080a6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aed44ff1b1268da49ed801c95a57080a6">clear_fixed_fem_solution</a> ()</td></tr>
+<tr class="memitem:a4410465c86980e2cdddee151738864b6" id="r_a4410465c86980e2cdddee151738864b6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4410465c86980e2cdddee151738864b6">set_fem_rhs_nodes</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
+<tr class="memitem:a80d3427865a9fdddfe33f49c20b51334" id="r_a80d3427865a9fdddfe33f49c20b51334"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a80d3427865a9fdddfe33f49c20b51334">remove_fixed_fem_rhs_nodes</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
+<tr class="memitem:a2129d5572e760ef949a8a9e7b2dcd7bf" id="r_a2129d5572e760ef949a8a9e7b2dcd7bf"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2129d5572e760ef949a8a9e7b2dcd7bf">set_fem_rhs_bounds</a> (const char *sample_id, uint32_t bound_id, const char *rhs_distributed_id, double value)</td></tr>
+<tr class="memitem:abe4868af4cd9d31588ee9bce549023a9" id="r_abe4868af4cd9d31588ee9bce549023a9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abe4868af4cd9d31588ee9bce549023a9">remove_fixed_fem_rhs_bounds</a> (const char *sample_id, uint32_t bound_id, const char *rhs_distributed_id)</td></tr>
+<tr class="memitem:a856bb8ef2b680171b4d8df92be2c7d32" id="r_a856bb8ef2b680171b4d8df92be2c7d32"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a856bb8ef2b680171b4d8df92be2c7d32">clear_fixed_fem_rhs</a> ()</td></tr>
 <tr class="memitem:a8166c183209069fcea95e7224638b4fd" id="r_a8166c183209069fcea95e7224638b4fd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8166c183209069fcea95e7224638b4fd">set_mesher</a> (const char *mesher_id)</td></tr>
 <tr class="memitem:a9fdaf0a9b55f6b1ade4d7c5a414eea0f" id="r_a9fdaf0a9b55f6b1ade4d7c5a414eea0f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9fdaf0a9b55f6b1ade4d7c5a414eea0f">set_solver</a> (const char *solver_id)</td></tr>
 <tr class="memitem:af26101811462628bf2108a359f2473bc" id="r_af26101811462628bf2108a359f2473bc"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#af26101811462628bf2108a359f2473bc">get_mesher_id</a> (char *mesher_id)</td></tr>
@@ -212,9 +219,9 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:aa76b7de3128d44e7af9873aeb72652fe" id="r_aa76b7de3128d44e7af9873aeb72652fe"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#aa76b7de3128d44e7af9873aeb72652fe">get_error_description</a> ()</td></tr>
 <tr class="memdesc:aa76b7de3128d44e7af9873aeb72652fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает строковое описание возведенной ошибки.  <br /></td></tr>
 <tr class="memitem:a3ab95d53115a4cdb6412574f196ab89e" id="r_a3ab95d53115a4cdb6412574f196ab89e"><td class="memItemLeft"><a class="el" href="class_i_solver.html">ISolver</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3ab95d53115a4cdb6412574f196ab89e">get_solver</a> ()</td></tr>
-<tr class="memitem:afb95bac1d357184d24d85eedafb96a93" id="r_afb95bac1d357184d24d85eedafb96a93"><td class="memItemLeft"><a class="el" href="struct_i_mesher.html">IMesher</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afb95bac1d357184d24d85eedafb96a93">get_mesher</a> ()</td></tr>
-<tr class="memitem:a88d3b5c97bff2d0732b982f80312a377" id="r_a88d3b5c97bff2d0732b982f80312a377"><td class="memItemLeft"><a class="el" href="struct_translator.html">Translator</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a88d3b5c97bff2d0732b982f80312a377">get_translator</a> () noexcept</td></tr>
-<tr class="memitem:a885b49e607f48712101bee3b57595cc5" id="r_a885b49e607f48712101bee3b57595cc5"><td class="memItemLeft"><a class="el" href="struct_parser.html">Parser</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a885b49e607f48712101bee3b57595cc5">get_parser</a> () noexcept</td></tr>
+<tr class="memitem:afb95bac1d357184d24d85eedafb96a93" id="r_afb95bac1d357184d24d85eedafb96a93"><td class="memItemLeft">IMesher &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afb95bac1d357184d24d85eedafb96a93">get_mesher</a> ()</td></tr>
+<tr class="memitem:a88d3b5c97bff2d0732b982f80312a377" id="r_a88d3b5c97bff2d0732b982f80312a377"><td class="memItemLeft">Translator &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a88d3b5c97bff2d0732b982f80312a377">get_translator</a> () noexcept</td></tr>
+<tr class="memitem:a885b49e607f48712101bee3b57595cc5" id="r_a885b49e607f48712101bee3b57595cc5"><td class="memItemLeft">Parser &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a885b49e607f48712101bee3b57595cc5">get_parser</a> () noexcept</td></tr>
 <tr class="memitem:a3fd58e984dc4ae53a1d44e2d511968d5" id="r_a3fd58e984dc4ae53a1d44e2d511968d5"><td class="memItemLeft"><a class="el" href="struct_model.html">Model</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3fd58e984dc4ae53a1d44e2d511968d5">get_model</a> () noexcept</td></tr>
 <tr class="memitem:aab96c4a12947539bbfe52724f623c0a0" id="r_aab96c4a12947539bbfe52724f623c0a0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aab96c4a12947539bbfe52724f623c0a0">check_model_ready</a> ()</td></tr>
 </table><table class="memberdecls">
@@ -230,9 +237,9 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
 <tr class="memitem:a66ad9f81d1d3588df21cff9b127288fc" id="r_a66ad9f81d1d3588df21cff9b127288fc"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="class_i_solver.html">ISolver</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a66ad9f81d1d3588df21cff9b127288fc">m_ptr_solver</a> = nullptr</td></tr>
-<tr class="memitem:a8f9992ff47fe3edcb5ed6e5fa218b401" id="r_a8f9992ff47fe3edcb5ed6e5fa218b401"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="struct_i_mesher.html">IMesher</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8f9992ff47fe3edcb5ed6e5fa218b401">m_ptr_mesher</a> = nullptr</td></tr>
-<tr class="memitem:aefead81589b22469e207a23dda2312f8" id="r_aefead81589b22469e207a23dda2312f8"><td class="memItemLeft"><a class="el" href="struct_translator.html">Translator</a>&#160;</td><td class="memItemRight"><a class="el" href="#aefead81589b22469e207a23dda2312f8">m_translator</a></td></tr>
-<tr class="memitem:a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff" id="r_a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff"><td class="memItemLeft"><a class="el" href="struct_parser.html">Parser</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff">m_parser</a></td></tr>
+<tr class="memitem:a8f9992ff47fe3edcb5ed6e5fa218b401" id="r_a8f9992ff47fe3edcb5ed6e5fa218b401"><td class="memItemLeft">std::unique_ptr&lt; IMesher &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8f9992ff47fe3edcb5ed6e5fa218b401">m_ptr_mesher</a> = nullptr</td></tr>
+<tr class="memitem:aefead81589b22469e207a23dda2312f8" id="r_aefead81589b22469e207a23dda2312f8"><td class="memItemLeft">Translator&#160;</td><td class="memItemRight"><a class="el" href="#aefead81589b22469e207a23dda2312f8">m_translator</a></td></tr>
+<tr class="memitem:a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff" id="r_a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff"><td class="memItemLeft">Parser&#160;</td><td class="memItemRight"><a class="el" href="#a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff">m_parser</a></td></tr>
 <tr class="memitem:a3e28b6b547fd9f15a9ae3627ea22f172" id="r_a3e28b6b547fd9f15a9ae3627ea22f172"><td class="memItemLeft"><a class="el" href="struct_model.html">Model</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e28b6b547fd9f15a9ae3627ea22f172">m_model</a></td></tr>
 <tr class="memitem:aed2548e2cb8daddbb5d56d4a177e4a98" id="r_aed2548e2cb8daddbb5d56d4a177e4a98"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aed2548e2cb8daddbb5d56d4a177e4a98">m_error_buf</a> = &quot;Everything is OK.&quot;</td></tr>
 </table>
@@ -349,7 +356,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000005">Необходимо сделать</a></b></dt><dd>в случае вращения инструмента нужно будет m_ptr_mesher-&gt;compute_normals(instrument); </dd></dl>
 
 </div>
 </div>
@@ -370,14 +376,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a5df82daf5f525e7161babe20a9137dec" name="a5df82daf5f525e7161babe20a9137dec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5df82daf5f525e7161babe20a9137dec">&#9670;&#160;</a></span>clear_boundary_fem_rhs()</h2>
+<a id="a856bb8ef2b680171b4d8df92be2c7d32" name="a856bb8ef2b680171b4d8df92be2c7d32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a856bb8ef2b680171b4d8df92be2c7d32">&#9670;&#160;</a></span>clear_fixed_fem_rhs()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Aggregator::clear_boundary_fem_rhs </td>
+          <td class="memname">bool Aggregator::clear_fixed_fem_rhs </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -387,14 +393,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a6e2f46fcfca4748ff1e44a7ea3ce0771" name="a6e2f46fcfca4748ff1e44a7ea3ce0771"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6e2f46fcfca4748ff1e44a7ea3ce0771">&#9670;&#160;</a></span>clear_boundary_fem_solution()</h2>
+<a id="aed44ff1b1268da49ed801c95a57080a6" name="aed44ff1b1268da49ed801c95a57080a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed44ff1b1268da49ed801c95a57080a6">&#9670;&#160;</a></span>clear_fixed_fem_solution()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Aggregator::clear_boundary_fem_solution </td>
+          <td class="memname">bool Aggregator::clear_fixed_fem_solution </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -454,7 +460,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_half_edge.html">HalfEdge</a> *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
+          <td class="paramtype">HalfEdge *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -492,7 +498,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_face.html">Face</a> *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
+          <td class="paramtype">Face *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -530,7 +536,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000008">Необходимо сделать</a></b></dt><dd>Написать реализацию </dd></dl>
 
 </div>
 </div>
@@ -780,7 +785,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_i_mesher.html">IMesher</a> &amp; Aggregator::get_mesher </td>
+          <td class="memname">IMesher &amp; Aggregator::get_mesher </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -864,7 +869,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_parser.html">Parser</a> &amp; Aggregator::get_parser </td>
+          <td class="memname">Parser &amp; Aggregator::get_parser </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -926,6 +931,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
+<a id="abb7caace2ee2c4dde2130fc752ee47a7" name="abb7caace2ee2c4dde2130fc752ee47a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb7caace2ee2c4dde2130fc752ee47a7">&#9670;&#160;</a></span>get_sample_bounds_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_bounds_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает число граничных элементов образца. </p>
+
+</div>
+</div>
 <a id="a8cd37917c64514f46547355cd9d1bdc7" name="a8cd37917c64514f46547355cd9d1bdc7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8cd37917c64514f46547355cd9d1bdc7">&#9670;&#160;</a></span>get_sample_elements_bound_ids()</h2>
 
@@ -944,25 +968,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
-
-</div>
-</div>
-<a id="a4e7c890b8889e6f14f106fb4af0efb2f" name="a4e7c890b8889e6f14f106fb4af0efb2f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4e7c890b8889e6f14f106fb4af0efb2f">&#9670;&#160;</a></span>get_sample_elements_bound_number()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">uint32_t Aggregator::get_sample_elements_bound_number </td>
-          <td>(</td>
-          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Возвращает число граничных элементов образца. </p>
 
 </div>
 </div>
@@ -1278,7 +1283,7 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000009">Необходимо сделать</a></b></dt><dd>нужно ли внедрить концепцию сервисов (по аналогии с ProjectManager)? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000012">Необходимо сделать</a></b></dt><dd>нужно ли внедрить концепцию сервисов (по аналогии с ProjectManager)? </dd></dl>
 
 </div>
 </div>
@@ -1353,7 +1358,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_translator.html">Translator</a> &amp; Aggregator::get_translator </td>
+          <td class="memname">Translator &amp; Aggregator::get_translator </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1490,14 +1495,40 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="aa4d962a0dd6ce83e80553f7343cf5ccb" name="aa4d962a0dd6ce83e80553f7343cf5ccb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa4d962a0dd6ce83e80553f7343cf5ccb">&#9670;&#160;</a></span>remove_boundary_fem_rhs()</h2>
+<a id="abe4868af4cd9d31588ee9bce549023a9" name="abe4868af4cd9d31588ee9bce549023a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe4868af4cd9d31588ee9bce549023a9">&#9670;&#160;</a></span>remove_fixed_fem_rhs_bounds()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Aggregator::remove_boundary_fem_rhs </td>
+          <td class="memname">bool Aggregator::remove_fixed_fem_rhs_bounds </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>bound_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>rhs_distributed_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a80d3427865a9fdddfe33f49c20b51334" name="a80d3427865a9fdddfe33f49c20b51334"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80d3427865a9fdddfe33f49c20b51334">&#9670;&#160;</a></span>remove_fixed_fem_rhs_nodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remove_fixed_fem_rhs_nodes </td>
           <td>(</td>
           <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
         </tr>
@@ -1516,14 +1547,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="ae30eb2e672973060b7cf8f8f682d5e36" name="ae30eb2e672973060b7cf8f8f682d5e36"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae30eb2e672973060b7cf8f8f682d5e36">&#9670;&#160;</a></span>remove_boundary_fem_solution()</h2>
+<a id="a23b5ff2895cdb11bda9915619dc5bcd1" name="a23b5ff2895cdb11bda9915619dc5bcd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23b5ff2895cdb11bda9915619dc5bcd1">&#9670;&#160;</a></span>remove_fixed_fem_solution()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Aggregator::remove_boundary_fem_solution </td>
+          <td class="memname">bool Aggregator::remove_fixed_fem_solution </td>
           <td>(</td>
           <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
         </tr>
@@ -1576,14 +1607,45 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a346644feea1fb6e4efa8c4f779051d59" name="a346644feea1fb6e4efa8c4f779051d59"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a346644feea1fb6e4efa8c4f779051d59">&#9670;&#160;</a></span>set_fem_rhs()</h2>
+<a id="a2129d5572e760ef949a8a9e7b2dcd7bf" name="a2129d5572e760ef949a8a9e7b2dcd7bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2129d5572e760ef949a8a9e7b2dcd7bf">&#9670;&#160;</a></span>set_fem_rhs_bounds()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Aggregator::set_fem_rhs </td>
+          <td class="memname">bool Aggregator::set_fem_rhs_bounds </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>bound_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>rhs_distributed_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4410465c86980e2cdddee151738864b6" name="a4410465c86980e2cdddee151738864b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4410465c86980e2cdddee151738864b6">&#9670;&#160;</a></span>set_fem_rhs_nodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_fem_rhs_nodes </td>
           <td>(</td>
           <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
         </tr>
@@ -1652,11 +1714,10 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="struct_half_edge.html">HalfEdge</a> *const</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
+          <td class="paramtype">const HalfEdge *const</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000007">Необходимо сделать</a></b></dt><dd>сделать безопасную проверку индексов, чтобы не было выхода за границы массивов. </dd></dl>
 
 </div>
 </div>
@@ -1674,11 +1735,10 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="struct_face.html">Face</a> *const</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
+          <td class="paramtype">const Face *const</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000006">Необходимо сделать</a></b></dt><dd>сделать безопасную проверку индексов, чтобы не было выхода за границы массивов. </dd></dl>
 
 </div>
 </div>
@@ -2023,7 +2083,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000004">Необходимо сделать</a></b></dt><dd>Потом нужно разобраться, что из себя представляет задание. </dd></dl>
 
 </div>
 </div>
@@ -2099,7 +2158,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_parser.html">Parser</a> Aggregator::m_parser</td>
+          <td class="memname">Parser Aggregator::m_parser</td>
         </tr>
       </table>
   </td>
@@ -2121,7 +2180,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::unique_ptr&lt;<a class="el" href="struct_i_mesher.html">IMesher</a>&gt; Aggregator::m_ptr_mesher = nullptr</td>
+          <td class="memname">std::unique_ptr&lt;IMesher&gt; Aggregator::m_ptr_mesher = nullptr</td>
         </tr>
       </table>
   </td>
@@ -2165,7 +2224,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_translator.html">Translator</a> Aggregator::m_translator</td>
+          <td class="memname">Translator Aggregator::m_translator</td>
         </tr>
       </table>
   </td>
@@ -2177,15 +2236,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
 <li>core-wrapper/fem/source/<a class="el" href="_aggregator_8h_source.html">Aggregator.h</a></li>
-<li>core-wrapper/fem/source/<a class="el" href="_aggregator_8cpp.html">Aggregator.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_aggregator.html">Aggregator</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

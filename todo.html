@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Список задач</title>
+<title>PressureIdentification: Список задач</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('todo.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,97 +115,33 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div><div class="header">
   <div class="headertitle"><div class="title">Список задач </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><dl class="reflist">
-<dt>Член <a class="el" href="class_aggregator.html#aa67deafa99451b22210e2c69fd4482e1">Aggregator::apply_solution</a>  ()</dt>
-<dd><a class="anchor" id="_todo000005"></a>в случае вращения инструмента нужно будет m_ptr_mesher-&gt;compute_normals(instrument);  </dd>
-<dt>Член <a class="el" href="class_aggregator.html#a4465f1dfe5a4cff6948f49a45ba93566">Aggregator::get_instrument_force</a>  (const char *instrument_id)</dt>
-<dd><a class="anchor" id="_todo000008"></a>Написать реализацию  </dd>
 <dt>Член <a class="el" href="class_aggregator.html#a3ab95d53115a4cdb6412574f196ab89e">Aggregator::get_solver</a>  ()</dt>
-<dd><a class="anchor" id="_todo000009"></a>нужно ли внедрить концепцию сервисов (по аналогии с ProjectManager)?  </dd>
-<dt>Член <a class="el" href="class_aggregator.html#aec15cf7d8967c047eb4622b2d13449ec">Aggregator::set_instrument_edges</a>  (const char *instrument_id, const <a class="el" href="struct_half_edge.html" title="Вспомогательная структура, являющаяся альтернативным представлением структуры HalfEdge,...">HalfEdge</a> *const edges_data)</dt>
-<dd><a class="anchor" id="_todo000007"></a>сделать безопасную проверку индексов, чтобы не было выхода за границы массивов.  </dd>
-<dt>Член <a class="el" href="class_aggregator.html#a32472eb8eb0825adb46f9988bb3bd192">Aggregator::set_instrument_faces</a>  (const char *instrument_id, const <a class="el" href="struct_face.html" title="Вспомогательная структура, являющаяся альтернативным представлением структуры Face,...">Face</a> *const faces_data)</dt>
-<dd><a class="anchor" id="_todo000006"></a>сделать безопасную проверку индексов, чтобы не было выхода за границы массивов.  </dd>
-<dt>Член <a class="el" href="class_aggregator.html#a15b7ecbee6fc0251573797d4a1fb8bba">Aggregator::set_solver_task</a>  (const char *task_json)</dt>
-<dd><a class="anchor" id="_todo000004"></a>Потом нужно разобраться, что из себя представляет задание.  </dd>
-<dt>Член <a class="el" href="class_arrhenius_type_material.html#aa04dfc3695dcc130bf47eee1585c5e5f">ArrheniusTypeMaterial::stress</a>  (double strain, double strain_rate, double T) const override</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000012"></a>ошибка или return 0? </p>
-<p class="interdd"><a class="anchor" id="_todo000013"></a>ошибка или return 0? </p>
-<p class="enddd"><a class="anchor" id="_todo000014"></a>ошибка или return 0?  </p>
-</dd>
-<dt>Член <a class="el" href="class_backofen_polynomial_material.html#ac0f70f511057513c0fdee1c207b283e7">BackofenPolynomialMaterial::stress</a>  (double strain, double strain_rate, double T) const override</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000015"></a>ошибка или return 0? </p>
-<p class="enddd"><a class="anchor" id="_todo000016"></a>ошибка или return 0?  </p>
-</dd>
-<dt>Член <a class="el" href="_instrument_8h.html#a396a2c36cbf62e4defda64a335d4062e">compute_normals</a>  (const <a class="el" href="struct_instrument.html" title="Структура, представляющая инструмент.">Instrument</a> &amp;instrument) noexcept</dt>
-<dd><a class="anchor" id="_todo000011"></a>Мешер будет пересчитывать нормали =&gt; получится избежать копирования массива или проверки на его отсутствие.  </dd>
-<dt>Член <a class="el" href="classfem_1_1_project_job.html#a61ae081636c106c0d1545c8627734a43">fem::ProjectJob::procedure_model</a>  (const std::filesystem::path &amp;recording_file, size_t step)</dt>
-<dd><a class="anchor" id="_todo000039"></a>может брать с опционального аргумента?  </dd>
-<dt>Член <a class="el" href="classfem_1_1_recordings_saver.html#af3cd34d2984bf1711483c0569d629d6a">fem::RecordingsSaver::start_session</a>  (const std::filesystem::path &amp;file_path, <a class="el" href="structfem_1_1_i_fem_getters.html">IFemGetters</a> *ptr_data_source, const <a class="el" href="classfem_1_1project_1_1_process_manager.html" title="Класс, хранящий и управляющий всеми сущностями, необходимые для установки и проведения моделирования.">project::ProcessManager</a> &amp;process_manager)</dt>
-<dd><a class="anchor" id="_todo000038"></a>_SH_DENYWR запрещает одновременное использование файла в разных потоках вывода.  </dd>
-<dt>Член <a class="el" href="class_heat_conduction3_d_solver.html#a9d21a2f1057a338d46c0cc21241fa81f">HeatConduction3DSolver::compute_boundary_fem_rhs_value</a>  (uint32_t node_id, double boundary_fem_rhs_value) override</dt>
-<dd><a class="anchor" id="_todo000027"></a>Здесь необходимо вычислить поверхностный интеграл от потока тепла, умноженного на базисную функцию, чтобы получить слагаемое, которое записывается в правую часть.  </dd>
-<dt>Член <a class="el" href="class_heat_conduction3_d_solver.html#ab850168d9858cfc26d23b5b12c8e2d35">HeatConduction3DSolver::compute_fem_matrix_and_fem_rhs</a>  () override</dt>
-<dd><a class="anchor" id="_todo000026"></a>Считается пока незаконченным и непроверенным  </dd>
-<dt>Член <a class="el" href="class_i_heat_conduction_solver.html#ae2e0954859b9e07851647aaa0d0dc182">IHeatConductionSolver::prepare_to_compute_solver_category</a>  () override</dt>
-<dd><a class="anchor" id="_todo000028"></a>Добавить понятие инструмента. Может быть, инструмент - это нагревательный элемент.  </dd>
-<dt>Член <a class="el" href="class_i_solver.html#a56596b646380df21f9d0ce5b35cb5014">ISolver::solve_by_gauss</a>  ()</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000029"></a>Возможно стоит использовать другой способ решения системы уравнений. </p>
-<p class="enddd"><a class="anchor" id="_todo000030"></a>Непонятно почему делаем такую замену.  </p>
-</dd>
-<dt>Член <a class="el" href="class_i_viscoplasticity_solver.html#ac2418f47741f5f17d9770a7228107127">IViscoplasticitySolver::save_additional_values</a>  () override</dt>
-<dd><a class="anchor" id="_todo000031"></a>в целях оптимизации вычислений нужно предусмотреть возможность отключения логирования вспомогательных полей для отладки:  </dd>
-<dt>Член <a class="el" href="classmesh2d_1_1_foundation.html#afedd487c553733a7efe4c620eb53a397">mesh2d::Foundation::m_bRib</a>  </dt>
-<dd><a class="anchor" id="_todo000002"></a>сделать булевским  </dd>
-<dt>Член <a class="el" href="classmesh2d_1_1_mesh.html#a152e574488521a9aad5a0a9b87223e73">mesh2d::Mesh::IfVertArea</a>  (<a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;pFinEl, bool &amp;b_pDPk)</dt>
-<dd><a class="anchor" id="_todo000003"></a>  </dd>
+<dd><a class="anchor" id="_todo000012"></a>нужно ли внедрить концепцию сервисов (по аналогии с ProjectManager)?  </dd>
+<dt>Член <a class="el" href="class_i_solver.html#a7b16ddacb80913e83f05335e936a0ad4">ISolver::set_iteration_error</a>  (double iteration_error)</dt>
+<dd><a class="anchor" id="_todo000004"></a>но итеративные настройки нужны только для итеративных решателей =&gt; нужен другой способ (мб json формат состояния солвера)  </dd>
 <dt>Член <a class="el" href="_a_p_i___f_e_m_8cpp.html#a1a9f00f828893a91e369e80fa2686b4b">remesh</a>  (const char *sample_id, double mesh_edge_length_param)</dt>
-<dd><p class="startdd"><a class="anchor" id="_todo000001"></a>Убедиться в корректности названия параметра mesh_edge_length_param. </p>
-<p class="enddd"><a class="anchor" id="_todo000010"></a>В планах передавать не только длину ребра, но и (как вариант) условия на точки концентрации.  </p>
-</dd>
-<dt>Член <a class="el" href="class_shell_product_mesher.html#a678489a340b54d4159c0cd28b27d5e14">ShellProductMesher::remesh</a>  (<a class="el" href="struct_sample.html" title="Структура, объединяющая внутренние данные образца.">Sample</a> &amp;sample, double mesh_edge_length_param) override</dt>
-<dd><a class="anchor" id="_todo000020"></a>Реализовать перестроение для произвольной сетки.  </dd>
-<dt>Член <a class="el" href="solver__viscoplasticity__axisymmetric2_d_8cpp.html#a5155f2990b86b467eec2fcd784ac0ca6">TEST</a>  (SOLVER_VISCOPLASTICITY, AXISYMMETRIC_2D_ANALYTICAL_SOLUTION_SPHERE)</dt>
-<dd><a class="anchor" id="_todo000032"></a>для увеличения внутреннего радиуса в два раза нужно время 131+, но с ним не работает.  </dd>
-<dt>Член <a class="el" href="solver__viscoplasticity__axisymmetric2_d_8cpp.html#a9fb18cedbb3614bcdfa6b2dd28d1714c">TEST</a>  (SOLVER_VISCOPLASTICITY, AXISYMMETRIC_2D_ANALYTICAL_SOLUTION_PIPE)</dt>
-<dd><a class="anchor" id="_todo000033"></a>для увеличения внутреннего радиуса в два раза нужно время 500, но с ним не работает.  </dd>
-<dt>Член <a class="el" href="solver__viscoplasticity__shellproduct_8cpp.html#a5abe3457455de82ad1e2dc08739077b2">TEST</a>  (SOLVER_VISCOPLASTICITY_SHELLPRODUCT, IDEAL_STRETCHING_Z)</dt>
-<dd><a class="anchor" id="_todo000034"></a>Некорректно рассчитываются деформации (из-за наличия поворота?)  </dd>
-<dt>Член <a class="el" href="solver__viscoplasticity__shellproduct_8cpp.html#a11938dd3984fc2486d6ba7cbb8782b3c">TEST</a>  (SOLVER_VISCOPLASTICITY_SHELLPRODUCT, NINETY_DEGREE_TURN)</dt>
-<dd><a class="anchor" id="_todo000035"></a>Некорректно рассчитываются деформации (из-за наличия поворота?) / Проанализируем равномерность распределения и корректность значения интенсивности деформации:  </dd>
-<dt>Член <a class="el" href="solver__viscoplasticity__shellproduct_8cpp.html#a19004dad7ef735f932e23ac4b5b16c70">TEST</a>  (SOLVER_VISCOPLASTICITY_SHELLPRODUCT, SPHERE_FORMING)</dt>
-<dd><a class="anchor" id="_todo000036"></a>для увеличения внутреннего радиуса в два раза нужно время 12.451, но с ним не работает.  </dd>
-<dt>Член <a class="el" href="solver__viscoplasticity__simple2_d_8cpp.html#a154dccde366c847d40d351ca2dc6e2fd">TEST</a>  (SOLVER_VISCOPLASTICITY_SIMPLE2D, ANALYTICAL_SOLUTION_PIPE)</dt>
-<dd><a class="anchor" id="_todo000037"></a>для увеличения внутреннего радиуса в два раза нужно время 500, но с ним не работает.  </dd>
-<dt>Член <a class="el" href="class_tetrahedral_mesher.html#ab02a4877b03d1e94fce47db222ba2fae">TetrahedralMesher::compute_bounds</a>  (<a class="el" href="struct_sample.html" title="Структура, объединяющая внутренние данные образца.">Sample</a> &amp;sample) override</dt>
-<dd><a class="anchor" id="_todo000023"></a>  </dd>
-<dt>Член <a class="el" href="class_tetrahedral_mesher.html#af0b470b39b2769418a3ddc79a0d7d39d">TetrahedralMesher::compute_normals</a>  (<a class="el" href="struct_sample.html" title="Структура, объединяющая внутренние данные образца.">Sample</a> &amp;sample) override</dt>
-<dd><a class="anchor" id="_todo000024"></a>  </dd>
-<dt>Член <a class="el" href="class_tetrahedral_mesher.html#a11d856967606f17cac2eb9fd4be9caea">TetrahedralMesher::create_instrument_by_bound</a>  (<a class="el" href="struct_i_mesher.html#a539f755e0723eb8ad25bcc645e350205">json_t</a> &amp;&amp;json) override</dt>
-<dd><a class="anchor" id="_todo000022"></a>  </dd>
-<dt>Член <a class="el" href="class_tetrahedral_mesher.html#a90c7baa8d42f28a2920537d93cce0c74">TetrahedralMesher::create_sample_by_bound</a>  (<a class="el" href="struct_i_mesher.html#a539f755e0723eb8ad25bcc645e350205">json_t</a> &amp;&amp;json) override</dt>
-<dd><a class="anchor" id="_todo000021"></a>  </dd>
-<dt>Член <a class="el" href="class_tetrahedral_mesher.html#afb29460e3adc50ae660e264b458e3c3c">TetrahedralMesher::remesh</a>  (<a class="el" href="struct_sample.html" title="Структура, объединяющая внутренние данные образца.">Sample</a> &amp;sample, double mesh_edge_length_param) override</dt>
-<dd><a class="anchor" id="_todo000025"></a>  </dd>
-<dt>Член <a class="el" href="class_triangular_mesher.html#a479966816ea9c4c447957130054ee5c2">TriangularMesher::compute_normals</a>  (<a class="el" href="struct_sample.html" title="Структура, объединяющая внутренние данные образца.">Sample</a> &amp;sample) override</dt>
-<dd><a class="anchor" id="_todo000017"></a>  </dd>
+<dd><a class="anchor" id="_todo000013"></a>В планах передавать не только длину ребра, но и (как вариант) условия на точки концентрации.  </dd>
 <dt>Член <a class="el" href="class_triangular_mesher.html#a0fcab99cb1e81b0665d6405330dc2a0e">TriangularMesher::create_instrument_2D_framed</a>  (const std::vector&lt; double &gt; &amp;base_nodes_x, const std::vector&lt; double &gt; &amp;base_nodes_y, double mesh_edge_length)</dt>
-<dd><a class="anchor" id="_todo000019"></a>fix frame computing for Forming_R51_H1_bowl.json  </dd>
+<dd><a class="anchor" id="_todo000003"></a>fix frame computing for Forming_R51_H1_bowl.json  </dd>
+<dt>Член <a class="el" href="class_triangular_mesher.html#aac3862c8f4ce72c928d83ccd03e167c2">TriangularMesher::create_sample_2D_framed</a>  (const std::vector&lt; double &gt; &amp;base_nodes_x, const std::vector&lt; double &gt; &amp;base_nodes_y, double mesh_edge_length)</dt>
+<dd><a class="anchor" id="_todo000002"></a>fix frame computing for Forming_R51_H1_bowl.json  </dd>
 <dt>Член <a class="el" href="class_triangular_mesher.html#aac997440d2fe7ba43ae3a52fef0e64fc">TriangularMesher::remesh</a>  (<a class="el" href="struct_sample.html" title="Структура, объединяющая внутренние данные образца.">Sample</a> &amp;sample, double mesh_edge_length_param) override</dt>
-<dd><a class="anchor" id="_todo000018"></a>Нужно ли взвешивать по объёму в Quasi3D? </dd>
+<dd><a class="anchor" id="_todo000001"></a>Нужно ли взвешивать по объёму в Quasi3D? </dd>
 </dl>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Файл core-wrapper/source/Files/Project/Controllers/BoundaryConditions/Fixed.h</title>
+<title>PressureIdentification: Файл core-wrapper/source/Files/Project/Controllers/BoundaryConditions/Fixed.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_boundary_conditions_2_fixed_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,20 +115,11 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_fbaa70bf894fe7862532d7670bd28e5d.html">source</a></li><li class="navelem"><a href="dir_ab5004e83f7485c7939c542a7c595177.html">Files</a></li><li class="navelem"><a href="dir_ecd760408a6fda417005382bc4bef807.html">Project</a></li><li class="navelem"><a href="dir_aa6a327f30fbc5e18c6efb80225e0c13.html">Controllers</a></li><li class="navelem"><a href="dir_f173aea4e9ee3bec5fb58ed554ee2f74.html">BoundaryConditions</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Классы</a> &#124;
-<a href="#namespaces">Пространства имен</a>  </div>
   <div class="headertitle"><div class="title">Файл Fixed.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;<a class="el" href="_i_boundary_conditions_controller_8h_source.html">core_wrapper/Project/Controllers/IBoundaryConditionsController.h</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;core_wrapper/Project/Controllers/IBoundaryConditionsController.h&gt;</code><br />
 </div>
 <p><a href="_boundary_conditions_2_fixed_8h_source.html">См. исходные тексты.</a></p>
 <table class="memberdecls">
@@ -127,14 +131,24 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Пространства имен</h2></td></tr>
 <tr class="memitem:fem" id="r_fem"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefem.html">fem</a></td></tr>
-<tr class="memdesc:namespacefem"><td class="mdescLeft">&#160;</td><td class="mdescRight">TODO docs. <br /></td></tr>
 <tr class="memitem:fem_3A_3Aproject" id="r_fem_3A_3Aproject"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefem_1_1project.html">fem::project</a></td></tr>
 </table>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_fbaa70bf894fe7862532d7670bd28e5d.html">source</a></li><li class="navelem"><a href="dir_ab5004e83f7485c7939c542a7c595177.html">Files</a></li><li class="navelem"><a href="dir_ecd760408a6fda417005382bc4bef807.html">Project</a></li><li class="navelem"><a href="dir_aa6a327f30fbc5e18c6efb80225e0c13.html">Controllers</a></li><li class="navelem"><a href="dir_f173aea4e9ee3bec5fb58ed554ee2f74.html">BoundaryConditions</a></li><li class="navelem"><a href="_boundary_conditions_2_fixed_8h.html">Fixed.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

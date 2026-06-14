@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл core-wrapper/source/Files/Project/Controllers/BoundaryConditions/Pressure/Axisymmetric2DFixedPipe.h</title>
+<title>PressureIdentification: Исходный файл core-wrapper/source/Files/Project/Controllers/BoundaryConditions/Pressure/Axisymmetric2DFixedPipe.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_axisymmetric2_d_fixed_pipe_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,53 +115,51 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_fbaa70bf894fe7862532d7670bd28e5d.html">source</a></li><li class="navelem"><a href="dir_ab5004e83f7485c7939c542a7c595177.html">Files</a></li><li class="navelem"><a href="dir_ecd760408a6fda417005382bc4bef807.html">Project</a></li><li class="navelem"><a href="dir_aa6a327f30fbc5e18c6efb80225e0c13.html">Controllers</a></li><li class="navelem"><a href="dir_f173aea4e9ee3bec5fb58ed554ee2f74.html">BoundaryConditions</a></li><li class="navelem"><a href="dir_23ad4d411a6c0a73dc5fae177bb93ef5.html">Pressure</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Axisymmetric2DFixedPipe.h</div></div>
 </div><!--header-->
 <div class="contents">
 <a href="_axisymmetric2_d_fixed_pipe_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="_i_boundary_conditions_controller_8h.html">core_wrapper/Project/Controllers/IBoundaryConditionsController.h</a>&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;core_wrapper/Project/Controllers/IBoundaryConditionsController.h&gt;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefem_1_1project.html">fem::project</a> {</div>
-<div class="foldopen" id="foldopen00007" data-start="{" data-end="};">
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html">    7</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html">BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe</a> : <span class="keyword">public</span> <a class="code hl_struct" href="structfem_1_1project_1_1_i_boundary_conditions_controller.html">IBoundaryConditionsController</a> {</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>        <span class="keyword">using </span>IBoundaryConditionsController::IBoundaryConditionsController;</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a9a2d6274f0b8eaada8f4d0d144d23efe">load</a>(<a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&amp;&amp; data) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a138744a4be5ac87c250d26777192d9f9">get_json</a>() <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#aebe1ad1db5807882acc34ae58002fd70">set_boundary_conditions_to_fem</a>() <span class="keyword">const override</span>;</div>
-<div class="foldopen" id="foldopen00013" data-start="{" data-end="}">
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a6048a2958e4838773d834601570caafc">   13</a></span>        std::unique_ptr&lt;IBoundaryConditionsController&gt; <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a6048a2958e4838773d834601570caafc">clone</a>()<span class="keyword"> const override </span>{</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>            <span class="keywordflow">return</span> std::make_unique&lt;BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe&gt;(*<span class="keyword">this</span>);</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        }</div>
+<div class="foldopen" id="foldopen00005" data-start="{" data-end="}">
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="namespacefem_1_1project.html">    5</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefem_1_1project.html">fem::project</a> {</div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html">   11</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html">BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe</a> : <span class="keyword">public</span> IBoundaryConditionsController {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <span class="keyword">using </span>IBoundaryConditionsController::IBoundaryConditionsController;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a9a2d6274f0b8eaada8f4d0d144d23efe">load</a>(<a class="code hl_typedef" href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&amp;&amp; data) <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <a class="code hl_typedef" href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a138744a4be5ac87c250d26777192d9f9">get_json</a>() <span class="keyword">const override</span>; </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#aebe1ad1db5807882acc34ae58002fd70">set_boundary_conditions_to_fem</a>() <span class="keyword">const override</span>; </div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="}">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a6048a2958e4838773d834601570caafc">   17</a></span>        std::unique_ptr&lt;IBoundaryConditionsController&gt; <a class="code hl_function" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a6048a2958e4838773d834601570caafc">clone</a>()<span class="keyword"> const override </span>{</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>            <span class="keywordflow">return</span> std::make_unique&lt;BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe&gt;(*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        }</div>
 </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a45070c85f1c449a6b8e0fb91a6c307a3">   17</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a45070c85f1c449a6b8e0fb91a6c307a3">m_uniform_distributed_pressure</a> = 0.0;</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    };</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a45070c85f1c449a6b8e0fb91a6c307a3">   21</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a45070c85f1c449a6b8e0fb91a6c307a3">m_uniform_distributed_pressure</a> = 0.0; <span class="comment">//&lt; Равномерно распределённое давление (постоянное значение).</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    };</div>
 </div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>}</div>
-<div class="ttc" id="a_i_boundary_conditions_controller_8h_html"><div class="ttname"><a href="_i_boundary_conditions_controller_8h.html">IBoundaryConditionsController.h</a></div></div>
-<div class="ttc" id="a_identification_state_8h_html_a8c10f98f38a89244f09101c73f133b8c"><div class="ttname"><a href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a></div><div class="ttdeci">nlohmann::json json_t</div><div class="ttdef"><b>Определения</b> IdentificationState.h:28</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe</a></div><div class="ttdoc">Задаёт равномерно-распределённое давление на внутренний контур всех имеющихся образцов.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:7</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a138744a4be5ac87c250d26777192d9f9"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a138744a4be5ac87c250d26777192d9f9">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::get_json</a></div><div class="ttdeci">json_t get_json() const override</div><div class="ttdoc">Возвращает представление контроллера в json формате.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.cpp:10</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a45070c85f1c449a6b8e0fb91a6c307a3"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a45070c85f1c449a6b8e0fb91a6c307a3">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::m_uniform_distributed_pressure</a></div><div class="ttdeci">double m_uniform_distributed_pressure</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:17</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a6048a2958e4838773d834601570caafc"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a6048a2958e4838773d834601570caafc">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::clone</a></div><div class="ttdeci">std::unique_ptr&lt; IBoundaryConditionsController &gt; clone() const override</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:13</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a9a2d6274f0b8eaada8f4d0d144d23efe"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a9a2d6274f0b8eaada8f4d0d144d23efe">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::load</a></div><div class="ttdeci">void load(json_t &amp;&amp;data) override</div><div class="ttdoc">Загружает состояние контроллера из json представления.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.cpp:6</div></div>
-<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_aebe1ad1db5807882acc34ae58002fd70"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#aebe1ad1db5807882acc34ae58002fd70">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::set_boundary_conditions_to_fem</a></div><div class="ttdeci">bool set_boundary_conditions_to_fem() const override</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.cpp:17</div></div>
-<div class="ttc" id="anamespacefem_1_1project_html"><div class="ttname"><a href="namespacefem_1_1project.html">fem::project</a></div><div class="ttdef"><b>Определения</b> IBoundaryConditionsController.h:12</div></div>
-<div class="ttc" id="astructfem_1_1project_1_1_i_boundary_conditions_controller_html"><div class="ttname"><a href="structfem_1_1project_1_1_i_boundary_conditions_controller.html">fem::project::IBoundaryConditionsController</a></div><div class="ttdef"><b>Определения</b> IBoundaryConditionsController.h:13</div></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
+</div>
+<div class="ttc" id="a_fem_to_vtk_getters_8h_html_a8c10f98f38a89244f09101c73f133b8c"><div class="ttname"><a href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a></div><div class="ttdeci">nlohmann::json json_t</div><div class="ttdef"><b>Определения</b> FemToVtkGetters.h:19</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe</a></div><div class="ttdoc">Задаёт равномерно-распределённое давление на внутренний контур всех имеющихся образцов.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:11</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a138744a4be5ac87c250d26777192d9f9"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a138744a4be5ac87c250d26777192d9f9">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::get_json</a></div><div class="ttdeci">json_t get_json() const override</div><div class="ttdoc">Получение JSON-представления контроллера.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.cpp:9</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a45070c85f1c449a6b8e0fb91a6c307a3"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a45070c85f1c449a6b8e0fb91a6c307a3">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::m_uniform_distributed_pressure</a></div><div class="ttdeci">double m_uniform_distributed_pressure</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:21</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a6048a2958e4838773d834601570caafc"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a6048a2958e4838773d834601570caafc">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::clone</a></div><div class="ttdeci">std::unique_ptr&lt; IBoundaryConditionsController &gt; clone() const override</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:17</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_a9a2d6274f0b8eaada8f4d0d144d23efe"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a9a2d6274f0b8eaada8f4d0d144d23efe">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::load</a></div><div class="ttdeci">void load(json_t &amp;&amp;data) override</div><div class="ttdoc">Загрузка данных контроллера из JSON.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.cpp:5</div></div>
+<div class="ttc" id="aclassfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe_html_aebe1ad1db5807882acc34ae58002fd70"><div class="ttname"><a href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#aebe1ad1db5807882acc34ae58002fd70">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe::set_boundary_conditions_to_fem</a></div><div class="ttdeci">bool set_boundary_conditions_to_fem() const override</div><div class="ttdoc">Установка граничных условий в FEM.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.cpp:16</div></div>
+<div class="ttc" id="anamespacefem_1_1project_html"><div class="ttname"><a href="namespacefem_1_1project.html">fem::project</a></div><div class="ttdef"><b>Определения</b> Axisymmetric2DFixedPipe.h:5</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_fbaa70bf894fe7862532d7670bd28e5d.html">source</a></li><li class="navelem"><a href="dir_ab5004e83f7485c7939c542a7c595177.html">Files</a></li><li class="navelem"><a href="dir_ecd760408a6fda417005382bc4bef807.html">Project</a></li><li class="navelem"><a href="dir_aa6a327f30fbc5e18c6efb80225e0c13.html">Controllers</a></li><li class="navelem"><a href="dir_f173aea4e9ee3bec5fb58ed554ee2f74.html">BoundaryConditions</a></li><li class="navelem"><a href="dir_23ad4d411a6c0a73dc5fae177bb93ef5.html">Pressure</a></li><li class="navelem"><a href="_axisymmetric2_d_fixed_pipe_8h.html">Axisymmetric2DFixedPipe.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

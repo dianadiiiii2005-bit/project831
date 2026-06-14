@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: №831: Разработка системы конечноэлементного моделирования процессов пластического формоизменения мате...</title>
+<title>PressureIdentification: №831: Разработка системы конечноэлементного моделирования процессов пластического формоизменения мате...</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -82,6 +79,20 @@ document.addEventListener('DOMContentLoaded', () => {
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -195,7 +206,7 @@ Windows + CLion: </summary>
 <li>working directory: добавить путь к папке workdir проекта</li>
 <li>Apply -&gt; Ok</li>
 <li>Build -&gt; Build Project, дождаться билда проекта</li>
-<li>Run <a class="el" href="a00702.html" title="Основной класс приложения">Application</a></li>
+<li>Run <a class="el" href="class_application.html" title="Основной класс приложения.">Application</a></li>
 </ol>
 <details >
 <summary >
@@ -264,7 +275,7 @@ Ubuntu Linux: </summary>
 <li>На верхней панели нажать на "Application | Debug" -&gt; Edit Configuration</li>
 <li>working directory: добавить путь к папке workdir проекта</li>
 <li>Build -&gt; Build Project</li>
-<li>Run -&gt; Run <a class="el" href="a00702.html" title="Основной класс приложения">Application</a> </li>
+<li>Run -&gt; Run <a class="el" href="class_application.html" title="Основной класс приложения.">Application</a> </li>
 </ol>
 </details>
 <details >
@@ -279,7 +290,7 @@ Mac: </summary>
 <li>На верхней панели нажать на "Application | Debug" -&gt; Edit Configuration</li>
 <li>working directory: добавить путь к папке workdir проекта</li>
 <li>Build -&gt; Build Project</li>
-<li>Run -&gt; Run <a class="el" href="a00702.html" title="Основной класс приложения">Application</a> </li>
+<li>Run -&gt; Run <a class="el" href="class_application.html" title="Основной класс приложения.">Application</a> </li>
 </ol>
 </details>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
@@ -299,7 +310,7 @@ Mac: </summary>
 <ul>
 <li><a href="https://cabinet.miem.hse.ru/profile/5628/resume">Антонова Анна Андреевна</a> - Front-End</li>
 <li><a href="https://cabinet.miem.hse.ru/profile/5775/resume">Глеб Чекмарев</a> - C++ Solvers Developer</li>
-<li><a href="https://cabinet.miem.hse.ru/profile/4616/resume">Клименко Иван Максимович</a> - C++ Adhesion <a class="el" href="a01038.html" title="Структура, в которой хранится информация о добавленных образцах и инструментах">Model</a> Developer</li>
+<li><a href="https://cabinet.miem.hse.ru/profile/4616/resume">Клименко Иван Максимович</a> - C++ Adhesion <a class="el" href="struct_model.html" title="Структура, в которой хранится информация о добавленных образцах и инструментах">Model</a> Developer</li>
 <li><a href="https://cabinet.miem.hse.ru/profile/5532/resume">Руссов Михаил Георгиевич</a> - Validation Engineer</li>
 <li><a href="https://cabinet.miem.hse.ru/profile/5523/resume">Селезнева Екатерина Александровна</a> - Software Integration Engineer</li>
 <li><a href="https://cabinet.miem.hse.ru/profile/4618/resume">Печенин Данила Михайлович</a> - C++ Full-Stack Developer</li>
@@ -309,10 +320,13 @@ Mac: </summary>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

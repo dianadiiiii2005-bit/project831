@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс IdentificationState</title>
+<title>PressureIdentification: Класс IdentificationState</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_identification_state.html','','class_identification_state-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,18 +115,13 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#signals">Сигналы</a> &#124;
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="class_identification_state-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс IdentificationState</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Просмотр процесса моделирования.  
+ <a href="#details">Подробнее...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_identification_state_8h_source.html">IdentificationState.h</a>&gt;</code></p>
 <div class="dynheader">
@@ -122,7 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
  <div class="center">
   <img src="class_identification_state.png" usemap="#IdentificationState_map" alt=""/>
   <map id="IdentificationState_map" name="IdentificationState_map">
-<area href="struct_i_state_widget.html" alt="IStateWidget" shape="rect" coords="0,56,119,80"/>
+<area href="struct_i_state_widget.html" title="Интерфейс виджета состояния." alt="IStateWidget" shape="rect" coords="0,56,119,80"/>
 <area href="classfem_1_1_i_fem_observer.html" alt="fem::IFemObserver" shape="rect" coords="129,56,248,80"/>
   </map>
 </div></div>
@@ -130,48 +138,72 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
 Сигналы</h2></td></tr>
 <tr class="memitem:a2fa3af4e631d7ac2794a996467c4d939" id="r_a2fa3af4e631d7ac2794a996467c4d939"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2fa3af4e631d7ac2794a996467c4d939">request_exit</a> ()</td></tr>
+<tr class="memdesc:a2fa3af4e631d7ac2794a996467c4d939"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал запроса на выход из состояния.  <br /></td></tr>
 <tr class="memitem:a02efee1bda8332d7ec69af097976858d" id="r_a02efee1bda8332d7ec69af097976858d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a02efee1bda8332d7ec69af097976858d">fem_data_updated</a> ()</td></tr>
+<tr class="memdesc:a02efee1bda8332d7ec69af097976858d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об обновлении FEM-данных (вызывается при обновлении визуализации).  <br /></td></tr>
 <tr class="memitem:ac83bff3f6971b314ce175db25b298e3b" id="r_ac83bff3f6971b314ce175db25b298e3b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac83bff3f6971b314ce175db25b298e3b">job_data_updated</a> ()</td></tr>
+<tr class="memdesc:ac83bff3f6971b314ce175db25b298e3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об обновлении данных задачи.  <br /></td></tr>
 <tr class="memitem:ace3a8df5caea3ad8b91ac077434f9b32" id="r_ace3a8df5caea3ad8b91ac077434f9b32"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ace3a8df5caea3ad8b91ac077434f9b32">job_state_updated</a> ()</td></tr>
+<tr class="memdesc:ace3a8df5caea3ad8b91ac077434f9b32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об обновлении состояния задачи.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
 <tr class="memitem:aa29eb3b522556b307f23b210d9cc1f07" id="r_aa29eb3b522556b307f23b210d9cc1f07"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState</a> (<a class="el" href="class_application.html">Application</a> &amp;app, const QString &amp;recordingFilePath)</td></tr>
+<tr class="memdesc:aa29eb3b522556b307f23b210d9cc1f07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор.  <br /></td></tr>
 <tr class="memitem:a06ad58b285984d2a25ba7495a119ed2e" id="r_a06ad58b285984d2a25ba7495a119ed2e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a06ad58b285984d2a25ba7495a119ed2e">~IdentificationState</a> () override=default</td></tr>
+<tr class="memdesc:a06ad58b285984d2a25ba7495a119ed2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Деструктор по умолчанию.  <br /></td></tr>
 <tr class="memitem:a44569fdefe00e4ca23b6433c8589767e" id="r_a44569fdefe00e4ca23b6433c8589767e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a44569fdefe00e4ca23b6433c8589767e">load_pressure_data</a> ()</td></tr>
+<tr class="memdesc:a44569fdefe00e4ca23b6433c8589767e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загрузка данных о давлении из файла.  <br /></td></tr>
 <tr class="memitem:aa5c3c29546ef6c18f6e8ff696826fbdf" id="r_aa5c3c29546ef6c18f6e8ff696826fbdf"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa5c3c29546ef6c18f6e8ff696826fbdf">try_close</a> () override</td></tr>
-<tr class="memdesc:aa5c3c29546ef6c18f6e8ff696826fbdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вызывается при запросе на закрытие окна (если вернёт true, то закроется).  <br /></td></tr>
+<tr class="memdesc:aa5c3c29546ef6c18f6e8ff696826fbdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка возможности закрытия состояния.  <br /></td></tr>
 <tr class="inherit_header pub_methods_classfem_1_1_i_fem_observer"><td colspan="2">Открытые члены унаследованные от <a class="el" href="classfem_1_1_i_fem_observer.html">fem::IFemObserver</a></td></tr>
 <tr class="memitem:ae58a3f5538f7e3d09ecf3c461fc608f0 pub_methods_classfem_1_1_i_fem_observer" id="r_ae58a3f5538f7e3d09ecf3c461fc608f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observer.html#ae58a3f5538f7e3d09ecf3c461fc608f0">connect</a> (<a class="el" href="classfem_1_1_i_fem_observable.html">IFemObservable</a> *observable)</td></tr>
 <tr class="memitem:aedd04ea5bb7e8202ab6d6938a9ad8e96 pub_methods_classfem_1_1_i_fem_observer" id="r_aedd04ea5bb7e8202ab6d6938a9ad8e96"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observer.html#aedd04ea5bb7e8202ab6d6938a9ad8e96">disconnect</a> ()</td></tr>
-<tr class="memdesc:aedd04ea5bb7e8202ab6d6938a9ad8e96 pub_methods_classfem_1_1_i_fem_observer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разрыв ассоциации на случай, если хранимый в ресурсах <a class="el" href="classfem_1_1_i_fem_observable.html">IFemObservable</a> умрёт раньше, чем текущий <a class="el" href="classfem_1_1_i_fem_observer.html">IFemObserver</a>.  <br /></td></tr>
 <tr class="memitem:aeb338a4bb8e5ba27fcd014df573b0466 pub_methods_classfem_1_1_i_fem_observer" id="r_aeb338a4bb8e5ba27fcd014df573b0466"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observer.html#aeb338a4bb8e5ba27fcd014df573b0466">~IFemObserver</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Закрытые члены</h2></td></tr>
 <tr class="memitem:a7fc076cf5e319e5366f9379425e90c0f" id="r_a7fc076cf5e319e5366f9379425e90c0f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7fc076cf5e319e5366f9379425e90c0f">update_fem_data</a> () override</td></tr>
+<tr class="memdesc:a7fc076cf5e319e5366f9379425e90c0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновление FEM-данных (реализация IFemObserver).  <br /></td></tr>
 <tr class="memitem:ab7c72020b4731ea17ca6f955440c9ccc" id="r_ab7c72020b4731ea17ca6f955440c9ccc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab7c72020b4731ea17ca6f955440c9ccc">update_job_data</a> () override</td></tr>
+<tr class="memdesc:ab7c72020b4731ea17ca6f955440c9ccc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновление данных задачи (реализация IFemObserver).  <br /></td></tr>
 <tr class="memitem:ad22902f9f7b2d031f6a5e4712587e45d" id="r_ad22902f9f7b2d031f6a5e4712587e45d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad22902f9f7b2d031f6a5e4712587e45d">update_job_state</a> () override</td></tr>
+<tr class="memdesc:ad22902f9f7b2d031f6a5e4712587e45d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновление состояния задачи (реализация IFemObserver).  <br /></td></tr>
 <tr class="memitem:ab3086ba38dd0a5c9e0b6d32b8a59f13a" id="r_ab3086ba38dd0a5c9e0b6d32b8a59f13a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab3086ba38dd0a5c9e0b6d32b8a59f13a">connect_to_job_and_reset_camera</a> ()</td></tr>
+<tr class="memdesc:ab3086ba38dd0a5c9e0b6d32b8a59f13a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подключение к задаче и сброс камеры.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
 <tr class="memitem:a2b7132fed64c9594681ce917b09780b4" id="r_a2b7132fed64c9594681ce917b09780b4"><td class="memItemLeft"><a class="el" href="class_application.html">Application</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a2b7132fed64c9594681ce917b09780b4">m_app</a></td></tr>
+<tr class="memdesc:a2b7132fed64c9594681ce917b09780b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ссылка на главное приложение.  <br /></td></tr>
 <tr class="memitem:afa5d9345e585aee1d9b653dce28ff608" id="r_afa5d9345e585aee1d9b653dce28ff608"><td class="memItemLeft"><a class="el" href="classfem_1_1_recording_job.html">fem::RecordingJob</a>&#160;</td><td class="memItemRight"><a class="el" href="#afa5d9345e585aee1d9b653dce28ff608">m_recording_job</a></td></tr>
+<tr class="memdesc:afa5d9345e585aee1d9b653dce28ff608"><td class="mdescLeft">&#160;</td><td class="mdescRight">Задача для воспроизведения записи.  <br /></td></tr>
 <tr class="memitem:af841996cd21dc98e652ec616c6b9e341" id="r_af841996cd21dc98e652ec616c6b9e341"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#af841996cd21dc98e652ec616c6b9e341">m_recording_file_path</a></td></tr>
+<tr class="memdesc:af841996cd21dc98e652ec616c6b9e341"><td class="mdescLeft">&#160;</td><td class="mdescRight">Путь к файлу записи.  <br /></td></tr>
 <tr class="memitem:a80712627f00ddfde0ee6ea174fd1ae6e" id="r_a80712627f00ddfde0ee6ea174fd1ae6e"><td class="memItemLeft"><a class="el" href="class_modeling_view_widget.html">ModelingViewWidget</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a80712627f00ddfde0ee6ea174fd1ae6e">m_modeling_view</a> = nullptr</td></tr>
-<tr class="memitem:ae67a57d8a48e3122283a1278f62527d0" id="r_ae67a57d8a48e3122283a1278f62527d0"><td class="memItemLeft"><a class="el" href="class_progress_bar.html">ProgressBar</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ae67a57d8a48e3122283a1278f62527d0">m_progress_bar</a> = nullptr</td></tr>
+<tr class="memdesc:a80712627f00ddfde0ee6ea174fd1ae6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет 3D-визуализации FEM-модели.  <br /></td></tr>
+<tr class="memitem:ae67a57d8a48e3122283a1278f62527d0" id="r_ae67a57d8a48e3122283a1278f62527d0"><td class="memItemLeft">ProgressBar *&#160;</td><td class="memItemRight"><a class="el" href="#ae67a57d8a48e3122283a1278f62527d0">m_progress_bar</a> = nullptr</td></tr>
+<tr class="memdesc:ae67a57d8a48e3122283a1278f62527d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прогресс-бар для отображения прогресса воспроизведения.  <br /></td></tr>
+<tr class="memitem:a1f8a78b99d701100100f514ca0c95f27" id="r_a1f8a78b99d701100100f514ca0c95f27"><td class="memItemLeft">QPushButton *&#160;</td><td class="memItemRight"><a class="el" href="#a1f8a78b99d701100100f514ca0c95f27">m_button_play</a> = nullptr</td></tr>
+<tr class="memdesc:a1f8a78b99d701100100f514ca0c95f27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняем указатель на кнопку play.  <br /></td></tr>
 <tr class="memitem:a16dc405009dfd6c42a43dda610dd4016" id="r_a16dc405009dfd6c42a43dda610dd4016"><td class="memItemLeft">QMutex&#160;</td><td class="memItemRight"><a class="el" href="#a16dc405009dfd6c42a43dda610dd4016">m_mutex_fem_data</a></td></tr>
+<tr class="memdesc:a16dc405009dfd6c42a43dda610dd4016"><td class="mdescLeft">&#160;</td><td class="mdescRight">Мьютекс для потокобезопасного доступа к FEM-данным.  <br /></td></tr>
 <tr class="memitem:a215fea6348372ece314274b676f99ed7" id="r_a215fea6348372ece314274b676f99ed7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a215fea6348372ece314274b676f99ed7">m_is_running</a> = false</td></tr>
+<tr class="memdesc:a215fea6348372ece314274b676f99ed7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Флаг выполнения процесса идентификации.  <br /></td></tr>
 <tr class="memitem:af39e16b8371ec7e80adfecf96daf7e74" id="r_af39e16b8371ec7e80adfecf96daf7e74"><td class="memItemLeft">QChartView *&#160;</td><td class="memItemRight"><a class="el" href="#af39e16b8371ec7e80adfecf96daf7e74">m_chart_view</a> = nullptr</td></tr>
+<tr class="memdesc:af39e16b8371ec7e80adfecf96daf7e74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет для отображения графика зависимости давления от времени.  <br /></td></tr>
 <tr class="memitem:a4acf0ff40ba8e7cd270c2b93c36a88bd" id="r_a4acf0ff40ba8e7cd270c2b93c36a88bd"><td class="memItemLeft">QLineSeries *&#160;</td><td class="memItemRight"><a class="el" href="#a4acf0ff40ba8e7cd270c2b93c36a88bd">m_series</a> = nullptr</td></tr>
+<tr class="memdesc:a4acf0ff40ba8e7cd270c2b93c36a88bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Серия данных для графика давления (время-давление).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Дополнительные унаследованные члены</h2></td></tr>
 <tr class="inherit_header pro_attribs_classfem_1_1_i_fem_observer"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="classfem_1_1_i_fem_observer.html">fem::IFemObserver</a></td></tr>
 <tr class="memitem:aa43492fa41838f462cfcc44ac2030f0d pro_attribs_classfem_1_1_i_fem_observer" id="r_aa43492fa41838f462cfcc44ac2030f0d"><td class="memItemLeft"><a class="el" href="classfem_1_1_i_fem_observable.html">IFemObservable</a> *&#160;</td><td class="memItemRight"><a class="el" href="classfem_1_1_i_fem_observer.html#aa43492fa41838f462cfcc44ac2030f0d">m_observable</a> = nullptr</td></tr>
 </table>
-<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Просмотр процесса моделирования. </p>
+<p>Отвечает за загрузку и воспроизведение записанных результатов моделирования, визуализацию процесса и отображение графика давления. Реализует интерфейс наблюдателя FEM для получения обновлений данных. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
 <a id="aa29eb3b522556b307f23b210d9cc1f07" name="aa29eb3b522556b307f23b210d9cc1f07"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa29eb3b522556b307f23b210d9cc1f07">&#9670;&#160;</a></span>IdentificationState()</h2>
 
@@ -199,6 +231,15 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Конструктор. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">app</td><td>Ссылка на главный объект приложения. </td></tr>
+    <tr><td class="paramname">recordingFilePath</td><td>Путь к файлу с записанными результатами моделирования. </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a06ad58b285984d2a25ba7495a119ed2e" name="a06ad58b285984d2a25ba7495a119ed2e"></a>
@@ -223,6 +264,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Деструктор по умолчанию. </p>
 
 </div>
 </div>
@@ -250,6 +293,9 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Подключение к задаче и сброс камеры. </p>
+<p>Настраивает связь между RecordingJob и виджетом визуализации, а также сбрасывает камеру для отображения всей сцены. </p>
+
 </div>
 </div>
 <a id="a02efee1bda8332d7ec69af097976858d" name="a02efee1bda8332d7ec69af097976858d"></a>
@@ -274,6 +320,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Сигнал об обновлении FEM-данных (вызывается при обновлении визуализации). </p>
 
 </div>
 </div>
@@ -300,6 +348,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Сигнал об обновлении данных задачи. </p>
+
 </div>
 </div>
 <a id="ace3a8df5caea3ad8b91ac077434f9b32" name="ace3a8df5caea3ad8b91ac077434f9b32"></a>
@@ -325,6 +375,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Сигнал об обновлении состояния задачи. </p>
+
 </div>
 </div>
 <a id="a44569fdefe00e4ca23b6433c8589767e" name="a44569fdefe00e4ca23b6433c8589767e"></a>
@@ -341,6 +393,9 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Загрузка данных о давлении из файла. </p>
+<p>Загружает таблицу время-давление для отображения на графике. </p>
 
 </div>
 </div>
@@ -367,6 +422,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Сигнал запроса на выход из состояния. </p>
+
 </div>
 </div>
 <a id="aa5c3c29546ef6c18f6e8ff696826fbdf" name="aa5c3c29546ef6c18f6e8ff696826fbdf"></a>
@@ -392,7 +449,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
-<p>Вызывается при запросе на закрытие окна (если вернёт true, то закроется). </p>
+<p>Проверка возможности закрытия состояния. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true (всегда разрешает закрытие). </dd></dl>
 
 <p>Замещает <a class="el" href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">IStateWidget</a>.</p>
 
@@ -421,6 +479,9 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Обновление FEM-данных (реализация IFemObserver). </p>
+<p>Вызывается при изменении данных моделирования. Обновляет виджет визуализации. </p>
+
 <p>Замещает <a class="el" href="classfem_1_1_i_fem_observer.html#a23f9c57870d8144ecc0ecd034e3c842f">fem::IFemObserver</a>.</p>
 
 </div>
@@ -447,6 +508,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Обновление данных задачи (реализация IFemObserver). </p>
 
 <p>Замещает <a class="el" href="classfem_1_1_i_fem_observer.html#a344440315fe6a9cd1ee651ae20cd1ac4">fem::IFemObserver</a>.</p>
 
@@ -475,6 +538,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Обновление состояния задачи (реализация IFemObserver). </p>
+
 <p>Замещает <a class="el" href="classfem_1_1_i_fem_observer.html#a843ba8d9127507f97c256e5a995f9116">fem::IFemObserver</a>.</p>
 
 </div>
@@ -500,6 +565,32 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Ссылка на главное приложение. </p>
+
+</div>
+</div>
+<a id="a1f8a78b99d701100100f514ca0c95f27" name="a1f8a78b99d701100100f514ca0c95f27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f8a78b99d701100100f514ca0c95f27">&#9670;&#160;</a></span>m_button_play</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPushButton* IdentificationState::m_button_play = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сохраняем указатель на кнопку play. </p>
+
 </div>
 </div>
 <a id="af39e16b8371ec7e80adfecf96daf7e74" name="af39e16b8371ec7e80adfecf96daf7e74"></a>
@@ -521,6 +612,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Виджет для отображения графика зависимости давления от времени. </p>
 
 </div>
 </div>
@@ -544,6 +637,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Флаг выполнения процесса идентификации. </p>
+
 </div>
 </div>
 <a id="a80712627f00ddfde0ee6ea174fd1ae6e" name="a80712627f00ddfde0ee6ea174fd1ae6e"></a>
@@ -565,6 +660,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Виджет 3D-визуализации FEM-модели. </p>
 
 </div>
 </div>
@@ -588,6 +685,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Мьютекс для потокобезопасного доступа к FEM-данным. </p>
+
 </div>
 </div>
 <a id="ae67a57d8a48e3122283a1278f62527d0" name="ae67a57d8a48e3122283a1278f62527d0"></a>
@@ -600,7 +699,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_progress_bar.html">ProgressBar</a>* IdentificationState::m_progress_bar = nullptr</td>
+          <td class="memname">ProgressBar* IdentificationState::m_progress_bar = nullptr</td>
         </tr>
       </table>
   </td>
@@ -609,6 +708,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Прогресс-бар для отображения прогресса воспроизведения. </p>
 
 </div>
 </div>
@@ -632,6 +733,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Путь к файлу записи. </p>
+
 </div>
 </div>
 <a id="afa5d9345e585aee1d9b653dce28ff608" name="afa5d9345e585aee1d9b653dce28ff608"></a>
@@ -653,6 +756,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Задача для воспроизведения записи. </p>
 
 </div>
 </div>
@@ -676,6 +781,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Серия данных для графика давления (время-давление). </p>
+
 </div>
 </div>
 <hr/>Объявления и описания членов классов находятся в файлах:<ul>
@@ -683,10 +790,21 @@ document.addEventListener('DOMContentLoaded', () => {
 <li>source/States/Identification/<a class="el" href="_identification_state_8cpp.html">IdentificationState.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_identification_state.html">IdentificationState</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

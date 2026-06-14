@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл render-data/source/ColorBar/HueRangeControl.h</title>
+<title>PressureIdentification: Исходный файл render-data/source/ColorBar/HueRangeControl.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_hue_range_control_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,19 +115,13 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_d6bf4cb53f7a405f9359f53f7db67c20.html">source</a></li><li class="navelem"><a href="dir_60297353bb64dfcee7d48e1de4741d5f.html">ColorBar</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">HueRangeControl.h</div></div>
 </div><!--header-->
 <div class="contents">
 <a href="_hue_range_control_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="_toggle_icon_button_8h.html">qt-widgets/ToggleIconButton.h</a>&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;qt-widgets/ToggleIconButton.h&gt;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QWidget&gt;</span></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
@@ -128,11 +142,10 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">private</span>:</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_hue_range_control.html#ae5c23b707c8196b3c484c8da0500e193">   22</a></span>    QDoubleSpinBox* <a class="code hl_variable" href="class_hue_range_control.html#ae5c23b707c8196b3c484c8da0500e193">m_min_spin</a> = <span class="keyword">nullptr</span>; </div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_hue_range_control.html#ad9db6e7243d5690b40c482fce593ee47">   23</a></span>    QDoubleSpinBox* <a class="code hl_variable" href="class_hue_range_control.html#ad9db6e7243d5690b40c482fce593ee47">m_max_spin</a> = <span class="keyword">nullptr</span>; </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_hue_range_control.html#a6a1b895feb994502d354c6f172311214">   24</a></span>    <a class="code hl_struct" href="struct_toggle_icon_button.html">ToggleIconButton</a>* <a class="code hl_variable" href="class_hue_range_control.html#a6a1b895feb994502d354c6f172311214">m_clockwise_button</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_hue_range_control.html#a6a1b895feb994502d354c6f172311214">   24</a></span>    ToggleIconButton* <a class="code hl_variable" href="class_hue_range_control.html#a6a1b895feb994502d354c6f172311214">m_clockwise_button</a> = <span class="keyword">nullptr</span>; </div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_hue_range_control.html#a4582b1408f31879312f910d3c0eed092">   25</a></span>    <a class="code hl_class" href="class_hue_circle_widget.html">HueCircleWidget</a>* <a class="code hl_variable" href="class_hue_range_control.html#a4582b1408f31879312f910d3c0eed092">m_circle</a> = <span class="keyword">nullptr</span>; </div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>};</div>
 </div>
-<div class="ttc" id="a_toggle_icon_button_8h_html"><div class="ttname"><a href="_toggle_icon_button_8h.html">ToggleIconButton.h</a></div></div>
 <div class="ttc" id="aclass_hue_circle_widget_html"><div class="ttname"><a href="class_hue_circle_widget.html">HueCircleWidget</a></div><div class="ttdoc">Widget для выбора диапазона оттенков на цветовом кольце (только само кольцо с кнопкой reset внутри).</div><div class="ttdef"><b>Определения</b> HueCircleWidget.h:7</div></div>
 <div class="ttc" id="aclass_hue_range_control_html_a2c1289ed49893ab03282f12a1a29bd20"><div class="ttname"><a href="class_hue_range_control.html#a2c1289ed49893ab03282f12a1a29bd20">HueRangeControl::HueRangeControl</a></div><div class="ttdeci">HueRangeControl(QWidget *parent=nullptr)</div><div class="ttdef"><b>Определения</b> HueRangeControl.cpp:11</div></div>
 <div class="ttc" id="aclass_hue_range_control_html_a4582b1408f31879312f910d3c0eed092"><div class="ttname"><a href="class_hue_range_control.html#a4582b1408f31879312f910d3c0eed092">HueRangeControl::m_circle</a></div><div class="ttdeci">HueCircleWidget * m_circle</div><div class="ttdoc">Круг для выбора диапазона оттенков.</div><div class="ttdef"><b>Определения</b> HueRangeControl.h:25</div></div>
@@ -142,12 +155,15 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="ttc" id="aclass_hue_range_control_html_a859d6fbab88b8a2be6a8274cf9928575"><div class="ttname"><a href="class_hue_range_control.html#a859d6fbab88b8a2be6a8274cf9928575">HueRangeControl::reset</a></div><div class="ttdeci">void reset()</div><div class="ttdoc">Метод вызываемые при формировании интерфейса, после установки всех коммуникаций.</div><div class="ttdef"><b>Определения</b> HueRangeControl.cpp:73</div></div>
 <div class="ttc" id="aclass_hue_range_control_html_ad9db6e7243d5690b40c482fce593ee47"><div class="ttname"><a href="class_hue_range_control.html#ad9db6e7243d5690b40c482fce593ee47">HueRangeControl::m_max_spin</a></div><div class="ttdeci">QDoubleSpinBox * m_max_spin</div><div class="ttdoc">Спинбокс для максимального оттенка.</div><div class="ttdef"><b>Определения</b> HueRangeControl.h:23</div></div>
 <div class="ttc" id="aclass_hue_range_control_html_ae5c23b707c8196b3c484c8da0500e193"><div class="ttname"><a href="class_hue_range_control.html#ae5c23b707c8196b3c484c8da0500e193">HueRangeControl::m_min_spin</a></div><div class="ttdeci">QDoubleSpinBox * m_min_spin</div><div class="ttdoc">Спинбокс для минимального оттенка.</div><div class="ttdef"><b>Определения</b> HueRangeControl.h:22</div></div>
-<div class="ttc" id="astruct_toggle_icon_button_html"><div class="ttname"><a href="struct_toggle_icon_button.html">ToggleIconButton</a></div><div class="ttdoc">Кнопка с двумя состояниями включено/выключено на которые назначается разные иконки.</div><div class="ttdef"><b>Определения</b> ToggleIconButton.h:8</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_d6bf4cb53f7a405f9359f53f7db67c20.html">source</a></li><li class="navelem"><a href="dir_60297353bb64dfcee7d48e1de4741d5f.html">ColorBar</a></li><li class="navelem"><a href="_hue_range_control_8h.html">HueRangeControl.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

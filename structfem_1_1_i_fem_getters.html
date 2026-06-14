@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Структура fem::IFemGetters</title>
+<title>PressureIdentification: Структура fem::IFemGetters</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structfem_1_1_i_fem_getters.html','','structfem_1_1_i_fem_getters-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,16 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="structfem_1_1_i_fem_getters.html">IFemGetters</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="structfem_1_1_i_fem_getters-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Структура fem::IFemGetters<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
 </div><!--header-->
 <div class="contents">
@@ -123,12 +127,10 @@ document.addEventListener('DOMContentLoaded', () => {
  <div class="center">
   <img src="structfem_1_1_i_fem_getters.png" usemap="#fem_3A_3AIFemGetters_map" alt=""/>
   <map id="fem_3A_3AIFemGetters_map" name="fem_3A_3AIFemGetters_map">
-<area href="classfem_1_1_i_fem_observable.html" alt="fem::IFemObservable" shape="rect" coords="152,56,294,80"/>
-<area href="classfem_1_1_recordings_loader.html" title="Загрузчик бинарных файлов результатов." alt="fem::RecordingsLoader" shape="rect" coords="304,56,446,80"/>
-<area href="classfem_1_1_i_fem_job.html" alt="fem::IFemJob" shape="rect" coords="152,112,294,136"/>
-<area href="classfem_1_1_editor_job.html" alt="fem::EditorJob" shape="rect" coords="0,168,142,192"/>
-<area href="classfem_1_1_project_job.html" alt="fem::ProjectJob" shape="rect" coords="152,168,294,192"/>
-<area href="classfem_1_1_recording_job.html" title="Job для отображения результатов моделирования." alt="fem::RecordingJob" shape="rect" coords="304,168,446,192"/>
+<area href="classfem_1_1_i_fem_observable.html" alt="fem::IFemObservable" shape="rect" coords="70,56,201,80"/>
+<area href="classfem_1_1_i_fem_job.html" alt="fem::IFemJob" shape="rect" coords="70,112,201,136"/>
+<area href="classfem_1_1_project_job.html" alt="fem::ProjectJob" shape="rect" coords="0,168,131,192"/>
+<area href="classfem_1_1_recording_job.html" title="Job для отображения результатов моделирования." alt="fem::RecordingJob" shape="rect" coords="141,168,272,192"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -177,9 +179,9 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a9c3fe4ce014c19df33b5e478a6152906"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе полурёбер в инструменте.  <br /></td></tr>
 <tr class="memitem:afa682f8e4ef70454decc242cbb06d150" id="r_afa682f8e4ef70454decc242cbb06d150"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#afa682f8e4ef70454decc242cbb06d150">get_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, double *data) const noexcept=0</td></tr>
 <tr class="memdesc:afa682f8e4ef70454decc242cbb06d150"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к данным инструмента, хранящихся в его узлах.  <br /></td></tr>
-<tr class="memitem:a99d856b5b4bfb163e6dd37f8c9221ceb" id="r_a99d856b5b4bfb163e6dd37f8c9221ceb"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a99d856b5b4bfb163e6dd37f8c9221ceb">get_instrument_faces</a> (const char *instrument_id, <a class="el" href="struct_face.html">Face</a> *faces_data) const noexcept=0</td></tr>
+<tr class="memitem:a99d856b5b4bfb163e6dd37f8c9221ceb" id="r_a99d856b5b4bfb163e6dd37f8c9221ceb"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a99d856b5b4bfb163e6dd37f8c9221ceb">get_instrument_faces</a> (const char *instrument_id, Face *faces_data) const noexcept=0</td></tr>
 <tr class="memdesc:a99d856b5b4bfb163e6dd37f8c9221ceb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к граням инструмента.  <br /></td></tr>
-<tr class="memitem:ac4985b43739cf4afa698a6bd63e4984b" id="r_ac4985b43739cf4afa698a6bd63e4984b"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#ac4985b43739cf4afa698a6bd63e4984b">get_instrument_edges</a> (const char *instrument_id, <a class="el" href="struct_half_edge.html">HalfEdge</a> *edges_data) const noexcept=0</td></tr>
+<tr class="memitem:ac4985b43739cf4afa698a6bd63e4984b" id="r_ac4985b43739cf4afa698a6bd63e4984b"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#ac4985b43739cf4afa698a6bd63e4984b">get_instrument_edges</a> (const char *instrument_id, HalfEdge *edges_data) const noexcept=0</td></tr>
 <tr class="memdesc:ac4985b43739cf4afa698a6bd63e4984b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полурёбрам инструмента.  <br /></td></tr>
 <tr class="memitem:ab13245ca570b0adbae3e0e0456ba8a3e" id="r_ab13245ca570b0adbae3e0e0456ba8a3e"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#ab13245ca570b0adbae3e0e0456ba8a3e">get_instrument_force</a> (const char *instrument_id) const noexcept=0</td></tr>
 <tr class="memdesc:ab13245ca570b0adbae3e0e0456ba8a3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает силу с которой образец воздействует на инструмент.  <br /></td></tr>
@@ -228,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_half_edge.html">HalfEdge</a> *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;) const</td>
+          <td class="paramtype">HalfEdge *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -240,7 +242,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет доступ к полурёбрам инструмента. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a789ac0cc0911bfc886c26451b6d26573">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a27fa83b68f3be413f4b1d7c80657feab">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#ac616f07c3528e780b2f6eacfb90182f0">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a789ac0cc0911bfc886c26451b6d26573">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a27fa83b68f3be413f4b1d7c80657feab">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -269,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет информацию о числе полурёбер в инструменте. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a75cb6dd918b6e91526c44f85167be244">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a78d8a2f67d3c8a44036e14b54f2b947b">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a6471210aa055058e68e479d9c6580453">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a75cb6dd918b6e91526c44f85167be244">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a78d8a2f67d3c8a44036e14b54f2b947b">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -290,7 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_face.html">Face</a> *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;) const</td>
+          <td class="paramtype">Face *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -302,7 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет доступ к граням инструмента. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a8bd94c70c1a3ab7dc71a304f4aa77d95">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a11a065ece642c2695f2eaeef8a4295e7">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a391e2c6cbcbe3713c87ffc5223cc4f4c">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a8bd94c70c1a3ab7dc71a304f4aa77d95">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a11a065ece642c2695f2eaeef8a4295e7">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -331,7 +333,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет информацию о числе граней в инструменте. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a54e7b0e8cc344eaa3eee8ec5ce4acf77">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#af74d217d2b6c5a594507f4076b3b146b">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a8727ebb4ad3eee70f075b86bb7fa48a9">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a54e7b0e8cc344eaa3eee8ec5ce4acf77">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#af74d217d2b6c5a594507f4076b3b146b">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -360,7 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Возвращает силу с которой образец воздействует на инструмент. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a4664533b4110d36937d55ee151425de6">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#af464886869410f98d1374bd880ca9558">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a495fc2d98ac02815e541c55999dd1d77">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a4664533b4110d36937d55ee151425de6">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#af464886869410f98d1374bd880ca9558">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -387,7 +389,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#acfc75f927d37ad530feb3951bf8ef9ea">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a087826d54dafb3d9cf0db4feb8dd85c1">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a7e0f05720a9863080b15354bdb826764">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#acfc75f927d37ad530feb3951bf8ef9ea">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a087826d54dafb3d9cf0db4feb8dd85c1">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -425,7 +427,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет доступ к данным инструмента, хранящихся в его узлах. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#aa653c0d040260650d4657fd363cf55fd">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a5fa7da8c40da49be2b9a1d6b04888ec1">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a88fe036949ff633198fec6fcd0a35dfb">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#aa653c0d040260650d4657fd363cf55fd">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a5fa7da8c40da49be2b9a1d6b04888ec1">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -458,7 +460,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет имена всех полей образца, что хранятся в интерпретации узлов. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#acaf166ac7b7219bd36d3ca685dccea5e">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#ac96f598cc4fbf9dd42bade2ad66da876">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a5df5c435b20630008f59103eef2368c7">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#acaf166ac7b7219bd36d3ca685dccea5e">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#ac96f598cc4fbf9dd42bade2ad66da876">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -487,7 +489,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет информацию о числе узлов в инструменте. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a4091469e81478e9047f54e2a3047699f">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a293e7e47bdf018b80f256c5cde078ec9">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a8baa9fa9a24d9f7d239050a7000f077b">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a4091469e81478e9047f54e2a3047699f">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a293e7e47bdf018b80f256c5cde078ec9">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -516,7 +518,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить ID текущего перестройщика сетки. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a19eb0feaf742600a6bc7482c8247c5b4">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a36800a1378065ab382126cebacd8cc97">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a19eb0feaf742600a6bc7482c8247c5b4">fem::IFemObservable</a>.</p>
 
 </div>
 </div>
@@ -545,7 +547,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить json список IDs всех возможных перестройщиков сетки. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a14284a424c1074adacacb74c214493a3">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a1bfb55ab92f5bcb37386955180bcf230">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a14284a424c1074adacacb74c214493a3">fem::IFemObservable</a>.</p>
 
 </div>
 </div>
@@ -583,7 +585,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет доступ к полю образца в интерпретации элементов. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a01073ed718e8ffbd8e8b06aa427972b1">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#aed3d3f643a78b1c97753b1f022ba6c9c">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#ae7cee176dd3d83988a99eb529aec7e49">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a01073ed718e8ffbd8e8b06aa427972b1">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#aed3d3f643a78b1c97753b1f022ba6c9c">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -616,7 +618,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет имена всех полей образца, что хранятся в интерпретации элементов. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a73a91f3fa110ace272a6a9d33ae95dac">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#abb4768e173cbf9d08f415531b253b104">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a6197a269297852d2567d375017206f80">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a73a91f3fa110ace272a6a9d33ae95dac">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#abb4768e173cbf9d08f415531b253b104">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -645,7 +647,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить количество элементов в образце. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a0340c04fff2a6a28addd47d0e84b235f">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a1f30eb76c933694dcd1213cef0607748">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#af1fe4b3cd6166521651cd76f8e847605">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a0340c04fff2a6a28addd47d0e84b235f">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a1f30eb76c933694dcd1213cef0607748">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -672,7 +674,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a2ad17d7ee1c2fb164a0f1625bcf23700">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a38d4c2d09ca1d8acc3f51260adca5127">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a95b61393248d9bdeb3cb9bee3964fefa">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a2ad17d7ee1c2fb164a0f1625bcf23700">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a38d4c2d09ca1d8acc3f51260adca5127">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -710,7 +712,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет доступ к полю образца в интерпретации узлов. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a37a6a465a0871acbcf8df749104745fd">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#acdc6d295bf58c422da73c8549747b789">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#ab64e82d8166fdca7ff841398c1aaeca7">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a37a6a465a0871acbcf8df749104745fd">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#acdc6d295bf58c422da73c8549747b789">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -743,7 +745,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет имена всех полей образца, что хранятся в интерпретации узлов. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a900f5ea023670bc5b38d238d3c4d8fa5">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a7a92764dc3bdb32f44d06beaa3dec798">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a82e0ffa4216ad4d5e80d402743f5b690">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a900f5ea023670bc5b38d238d3c4d8fa5">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a7a92764dc3bdb32f44d06beaa3dec798">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -776,7 +778,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Предоставляет доступ к наборам индексов узлов в элементах образца. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#ae9e17dc0bee5a63184c80dfd9c506e9b">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#aa758aa23aca94320686399a5a106002c">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a63b5553042fe664387446404a621b0cb">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#ae9e17dc0bee5a63184c80dfd9c506e9b">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#aa758aa23aca94320686399a5a106002c">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -805,7 +807,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить количество узлов в элементе образца. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#af3f2f0fff3885f9f13ab9064356ff1e6">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#af439ab4ec8f83b689311efb875e3140a">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#aa6c1c0ebe3720315048233c05b75bfdc">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#af3f2f0fff3885f9f13ab9064356ff1e6">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#af439ab4ec8f83b689311efb875e3140a">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -834,7 +836,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить количество узлов в образце. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a5f3a6b56cab3e78f65eaeefc5414ebee">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a46a6dba6dfdf913f3b9ce6c92b9c55c7">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a567f9da4f26ae97474897a18f4bf4183">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a5f3a6b56cab3e78f65eaeefc5414ebee">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recording_job.html#a46a6dba6dfdf913f3b9ce6c92b9c55c7">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -863,7 +865,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить ID текущего решателя. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a55f7f3f2afc4dcd82cde2ef12a75e469">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a9902dd4b86bd9960e9a1e96bf0cacf1c">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a55f7f3f2afc4dcd82cde2ef12a75e469">fem::IFemObservable</a>.</p>
 
 </div>
 </div>
@@ -892,7 +894,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить json список IDs всех возможных решателей. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#ad350cd38d047c7a38a8329822575dc85">fem::IFemObservable</a> и <a class="el" href="classfem_1_1_recordings_loader.html#af7612f6bfe4d471b9f6b5f70c416d382">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#ad350cd38d047c7a38a8329822575dc85">fem::IFemObservable</a>.</p>
 
 </div>
 </div>
@@ -921,7 +923,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить номер текущего шага моделирования. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_editor_job.html#a4767f4f961e775814dcb68d7d457a7a0">fem::EditorJob</a>, <a class="el" href="classfem_1_1_project_job.html#ab7f9a2b6b6ce22a9e2d1ed1bb420a6bc">fem::ProjectJob</a>, <a class="el" href="classfem_1_1_recording_job.html#ac6ecac32f7796a97a29e767adeeb1f72">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a4af2151dbed9325739c3135c7c7dc26e">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_project_job.html#ab7f9a2b6b6ce22a9e2d1ed1bb420a6bc">fem::ProjectJob</a> и <a class="el" href="classfem_1_1_recording_job.html#ac6ecac32f7796a97a29e767adeeb1f72">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -950,7 +952,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить длительность текущего шага моделирования. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a4c3690edcbe68ae1be85c2c7720b18b0">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_project_job.html#a458164cade950f1e513cafb5a7287302">fem::ProjectJob</a>, <a class="el" href="classfem_1_1_recording_job.html#a0536369310ec662ba58d68dccae5fefb">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a9185cb2bbdde3fcd72f07fe5235b7429">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_i_fem_observable.html#a4c3690edcbe68ae1be85c2c7720b18b0">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_project_job.html#a458164cade950f1e513cafb5a7287302">fem::ProjectJob</a> и <a class="el" href="classfem_1_1_recording_job.html#a0536369310ec662ba58d68dccae5fefb">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -979,7 +981,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 <p>Позволяет получить прошедшее время. </p>
 
-<p>Замещается в <a class="el" href="classfem_1_1_editor_job.html#ad624822bd6c7efb2ccdb13e46fdf54e0">fem::EditorJob</a>, <a class="el" href="classfem_1_1_project_job.html#a20ae322c31d099d903a356dae190475b">fem::ProjectJob</a>, <a class="el" href="classfem_1_1_recording_job.html#a1481cda5a5fd11dc1506347fd8e79738">fem::RecordingJob</a> и <a class="el" href="classfem_1_1_recordings_loader.html#a5207279cf31b6bd22ff92609090efc40">fem::RecordingsLoader</a>.</p>
+<p>Замещается в <a class="el" href="classfem_1_1_project_job.html#a20ae322c31d099d903a356dae190475b">fem::ProjectJob</a> и <a class="el" href="classfem_1_1_recording_job.html#a1481cda5a5fd11dc1506347fd8e79738">fem::RecordingJob</a>.</p>
 
 </div>
 </div>
@@ -987,10 +989,21 @@ document.addEventListener('DOMContentLoaded', () => {
 <li>core-wrapper/include/core_wrapper/Primitives/<a class="el" href="_i_fem_getters_8h_source.html">IFemGetters.h</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="structfem_1_1_i_fem_getters.html">IFemGetters</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

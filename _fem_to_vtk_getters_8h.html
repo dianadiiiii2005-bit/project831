@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Файл fem-data-converter/include/fem-data-converter/FemToVtkGetters.h</title>
+<title>PressureIdentification: Файл fem-data-converter/include/fem-data-converter/FemToVtkGetters.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_fem_to_vtk_getters_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,15 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_02fd7a263d5a4f53850d5c2b3fcad0e7.html">fem-data-converter</a></li><li class="navelem"><a href="dir_dbcfc7c600ce09f7c28b34093c1e6739.html">include</a></li><li class="navelem"><a href="dir_eea375ee3612ffecc5e68d53b51e92b5.html">fem-data-converter</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#func-members">Функции</a>  </div>
   <div class="headertitle"><div class="title">Файл FemToVtkGetters.h</div></div>
 </div><!--header-->
 <div class="contents">
@@ -125,18 +130,47 @@ document.addEventListener('DOMContentLoaded', () => {
 <code>#include &lt;nlohmann/json.hpp&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
 <code>#include &lt;set&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="_fem_to_vtk_getters_8h_source.html">См. исходные тексты.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Определения типов</h2></td></tr>
+<tr class="memitem:a8c10f98f38a89244f09101c73f133b8c" id="r_a8c10f98f38a89244f09101c73f133b8c"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a8c10f98f38a89244f09101c73f133b8c">json_t</a> = nlohmann::json</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Функции</h2></td></tr>
+<tr class="memitem:ac81147e1d2188281387bc97d11d0fb45" id="r_ac81147e1d2188281387bc97d11d0fb45"><td class="memTemplParams" colspan="2">template&lt;typename FemT&gt; </td></tr>
+<tr class="memitem:ac81147e1d2188281387bc97d11d0fb45 template"><td class="memItemLeft">std::set&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac81147e1d2188281387bc97d11d0fb45">get_sample_node_field_ids</a> (const FemT &amp;fem_interface, const std::string &amp;sample_id)</td></tr>
+<tr class="memdesc:ac81147e1d2188281387bc97d11d0fb45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение списка идентификаторов полей в узлах образца.  <br /></td></tr>
+<tr class="memitem:a9c66db5784cb87c8c6cdfb9a118743a8" id="r_a9c66db5784cb87c8c6cdfb9a118743a8"><td class="memTemplParams" colspan="2">template&lt;typename FemT&gt; </td></tr>
+<tr class="memitem:a9c66db5784cb87c8c6cdfb9a118743a8 template"><td class="memItemLeft">std::set&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9c66db5784cb87c8c6cdfb9a118743a8">get_sample_element_field_ids</a> (const FemT &amp;fem_interface, const std::string &amp;sample_id)</td></tr>
+<tr class="memdesc:a9c66db5784cb87c8c6cdfb9a118743a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение списка идентификаторов полей в элементах образца.  <br /></td></tr>
 <tr class="memitem:a4e9401e50f33f817734b79d8dd9dd726" id="r_a4e9401e50f33f817734b79d8dd9dd726"><td class="memTemplParams" colspan="2">template&lt;typename FemT&gt; </td></tr>
 <tr class="memitem:a4e9401e50f33f817734b79d8dd9dd726 template"><td class="memItemLeft">std::set&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4e9401e50f33f817734b79d8dd9dd726">get_available_fields</a> (const FemT &amp;fem_interface)</td></tr>
+<tr class="memdesc:a4e9401e50f33f817734b79d8dd9dd726"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение всех доступных полей из FEM-интерфейса.  <br /></td></tr>
 <tr class="memitem:a09598035c9a0b0e18f515511933a1865" id="r_a09598035c9a0b0e18f515511933a1865"><td class="memTemplParams" colspan="2">template&lt;typename FemT&gt; </td></tr>
 <tr class="memitem:a09598035c9a0b0e18f515511933a1865 template"><td class="memItemLeft">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkUnstructuredGrid &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a09598035c9a0b0e18f515511933a1865">get_samples</a> (const FemT &amp;fem_interface, bool field_requested_id, bool use_nodes_data, const QString &amp;current_field_id, const QString &amp;x_field, const QString &amp;y_field, const QString &amp;z_field)</td></tr>
+<tr class="memdesc:a09598035c9a0b0e18f515511933a1865"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение данных образцов в формате VTK UnstructuredGrid.  <br /></td></tr>
 <tr class="memitem:ac388e26d3a9b8db4b23af77c94d34a04" id="r_ac388e26d3a9b8db4b23af77c94d34a04"><td class="memTemplParams" colspan="2">template&lt;typename FemT&gt; </td></tr>
 <tr class="memitem:ac388e26d3a9b8db4b23af77c94d34a04 template"><td class="memItemLeft">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkPolyData &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac388e26d3a9b8db4b23af77c94d34a04">get_instruments</a> (const FemT &amp;fem_interface, const QString &amp;x_field, const QString &amp;y_field, const QString &amp;z_field)</td></tr>
+<tr class="memdesc:ac388e26d3a9b8db4b23af77c94d34a04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение данных инструментов в формате VTK PolyData.  <br /></td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Типы</h2>
+<a id="a8c10f98f38a89244f09101c73f133b8c" name="a8c10f98f38a89244f09101c73f133b8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c10f98f38a89244f09101c73f133b8c">&#9670;&#160;</a></span>json_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a8c10f98f38a89244f09101c73f133b8c">json_t</a> = nlohmann::json</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
 <a id="a4e9401e50f33f817734b79d8dd9dd726" name="a4e9401e50f33f817734b79d8dd9dd726"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4e9401e50f33f817734b79d8dd9dd726">&#9670;&#160;</a></span>get_available_fields()</h2>
@@ -154,6 +188,21 @@ template&lt;typename FemT&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Получение всех доступных полей из FEM-интерфейса. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Набор всех доступных полей (из узлов и элементов всех образцов). </dd></dl>
 
 </div>
 </div>
@@ -187,6 +236,102 @@ template&lt;typename FemT&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Получение данных инструментов в формате VTK PolyData. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных. </td></tr>
+    <tr><td class="paramname">x_field</td><td>Идентификатор поля для координаты X. </td></tr>
+    <tr><td class="paramname">y_field</td><td>Идентификатор поля для координаты Y. </td></tr>
+    <tr><td class="paramname">z_field</td><td>Идентификатор поля для координаты Z. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Словарь соответствия "имя инструмента -&gt; VTK полигональные данные". </dd></dl>
+
+</div>
+</div>
+<a id="a9c66db5784cb87c8c6cdfb9a118743a8" name="a9c66db5784cb87c8c6cdfb9a118743a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c66db5784cb87c8c6cdfb9a118743a8">&#9670;&#160;</a></span>get_sample_element_field_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename FemT&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::set&lt; QString &gt; get_sample_element_field_ids </td>
+          <td>(</td>
+          <td class="paramtype">const FemT &amp;</td>          <td class="paramname"><span class="paramname"><em>fem_interface</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получение списка идентификаторов полей в элементах образца. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных. </td></tr>
+    <tr><td class="paramname">sample_id</td><td>Идентификатор образца. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Набор идентификаторов полей, доступных в элементах указанного образца. </dd></dl>
+
+</div>
+</div>
+<a id="ac81147e1d2188281387bc97d11d0fb45" name="ac81147e1d2188281387bc97d11d0fb45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac81147e1d2188281387bc97d11d0fb45">&#9670;&#160;</a></span>get_sample_node_field_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename FemT&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::set&lt; QString &gt; get_sample_node_field_ids </td>
+          <td>(</td>
+          <td class="paramtype">const FemT &amp;</td>          <td class="paramname"><span class="paramname"><em>fem_interface</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получение списка идентификаторов полей в узлах образца. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных. </td></tr>
+    <tr><td class="paramname">sample_id</td><td>Идентификатор образца. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Набор идентификаторов полей, доступных в узлах указанного образца. </dd></dl>
 
 </div>
 </div>
@@ -235,15 +380,47 @@ template&lt;typename FemT&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Получение данных образцов в формате VTK UnstructuredGrid. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных. </td></tr>
+    <tr><td class="paramname">field_requested_id</td><td>Флаг, указывающий на необходимость загрузки поля. </td></tr>
+    <tr><td class="paramname">use_nodes_data</td><td>Флаг, указывающий на использование узловых данных (true) или данных элементов (false). </td></tr>
+    <tr><td class="paramname">current_field_id</td><td>Идентификатор текущего поля для визуализации. </td></tr>
+    <tr><td class="paramname">x_field</td><td>Идентификатор поля для координаты X. </td></tr>
+    <tr><td class="paramname">y_field</td><td>Идентификатор поля для координаты Y. </td></tr>
+    <tr><td class="paramname">z_field</td><td>Идентификатор поля для координаты Z. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Словарь соответствия "имя образца -&gt; VTK сетка". </dd></dl>
 <p>&lt; [a1, a2, a3,...] - значения поля, ассоциированные с узлами или элементами образца.</p>
 
 </div>
 </div>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_02fd7a263d5a4f53850d5c2b3fcad0e7.html">fem-data-converter</a></li><li class="navelem"><a href="dir_dbcfc7c600ce09f7c28b34093c1e6739.html">include</a></li><li class="navelem"><a href="dir_eea375ee3612ffecc5e68d53b51e92b5.html">fem-data-converter</a></li><li class="navelem"><a href="_fem_to_vtk_getters_8h.html">FemToVtkGetters.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

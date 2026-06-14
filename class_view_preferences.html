@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс ViewPreferences</title>
+<title>PressureIdentification: Класс ViewPreferences</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_view_preferences.html','','class_view_preferences-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,15 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#signals">Сигналы</a> &#124;
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="class_view_preferences-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс ViewPreferences</div></div>
 </div><!--header-->
 <div class="contents">
@@ -123,11 +128,8 @@ document.addEventListener('DOMContentLoaded', () => {
 Граф наследования:ViewPreferences:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="class_view_preferences.png" usemap="#ViewPreferences_map" alt=""/>
-  <map id="ViewPreferences_map" name="ViewPreferences_map">
-<area href="class_preferences_widget.html" title="Класс для создания виджетов настроек." alt="PreferencesWidget" shape="rect" coords="0,56,120,80"/>
-  </map>
-</div></div>
+  <img src="class_view_preferences.png" alt=""/>
+ </div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
 Сигналы</h2></td></tr>
@@ -135,16 +137,13 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a03497bd6fe01685a7670e4fe7a6da934" id="r_a03497bd6fe01685a7670e4fe7a6da934"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a03497bd6fe01685a7670e4fe7a6da934">axis_y_changed</a> (QString field)</td></tr>
 <tr class="memitem:a514b245fc72b7db4d1572c970660f64b" id="r_a514b245fc72b7db4d1572c970660f64b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a514b245fc72b7db4d1572c970660f64b">axis_z_changed</a> (QString field)</td></tr>
 <tr class="memitem:a711d1e752f4f9c1debda95c9a275d380" id="r_a711d1e752f4f9c1debda95c9a275d380"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a711d1e752f4f9c1debda95c9a275d380">current_field_changed</a> (QString field)</td></tr>
-<tr class="inherit_header signals_class_preferences_widget"><td colspan="2">Сигналы унаследованные от <a class="el" href="class_preferences_widget.html">PreferencesWidget</a></td></tr>
-<tr class="memitem:a0adfd00ba270324f8c12aa6141fdf092 signals_class_preferences_widget" id="r_a0adfd00ba270324f8c12aa6141fdf092"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a0adfd00ba270324f8c12aa6141fdf092">hidden</a> ()</td></tr>
-<tr class="memitem:ae8732ea675118bd56c9d8cdc152e735e signals_class_preferences_widget" id="r_ae8732ea675118bd56c9d8cdc152e735e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#ae8732ea675118bd56c9d8cdc152e735e">shown</a> ()</td></tr>
+<tr class="memitem:a4b075d361d2d401ae5199771581a8b4c" id="r_a4b075d361d2d401ae5199771581a8b4c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4b075d361d2d401ae5199771581a8b4c">sample_display_mode_changed</a> (<a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a> mode)</td></tr>
+<tr class="memdesc:a4b075d361d2d401ae5199771581a8b4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об изменении режима отображения образца (Nodes/Elements/Contour).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
 <tr class="memitem:aed158a67d119bea4861ddd2c79f73869" id="r_aed158a67d119bea4861ddd2c79f73869"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aed158a67d119bea4861ddd2c79f73869">ViewPreferences</a> (<a class="el" href="class_render_data_viewer.html">RenderDataViewer</a> *viewer, <a class="el" href="class_color_bar_preferences.html">ColorBarPreferences</a> *color_bar_preferences, <a class="el" href="class_modeling_view_widget.html">ModelingViewWidget</a> *parent=nullptr)</td></tr>
-<tr class="memitem:ae08f6863090bae8c876af547848afdac" id="r_ae08f6863090bae8c876af547848afdac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae08f6863090bae8c876af547848afdac">update_render_mode</a> (const <a class="el" href="struct_render_data.html">RenderData</a> &amp;render_data)</td></tr>
-<tr class="inherit_header pub_methods_class_preferences_widget"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_preferences_widget.html">PreferencesWidget</a></td></tr>
-<tr class="memitem:a2a745165367bd6a6b5e1e5e3a4567d37 pub_methods_class_preferences_widget" id="r_a2a745165367bd6a6b5e1e5e3a4567d37"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a2a745165367bd6a6b5e1e5e3a4567d37">PreferencesWidget</a> (QWidget *parent=nullptr, const QString &amp;name=&quot;Preferences&quot;)</td></tr>
+<tr class="memitem:aa996f69c2408f5850fd0ea6871e9f7d8" id="r_aa996f69c2408f5850fd0ea6871e9f7d8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa996f69c2408f5850fd0ea6871e9f7d8">update_render_mode</a> (const <a class="el" href="struct_render_mode.html">RenderMode</a> &amp;state)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Закрытые члены</h2></td></tr>
@@ -167,41 +166,8 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a67b783ccba5c58e480626c19703f7e67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка отображения/скрытия колор бара.  <br /></td></tr>
 <tr class="memitem:a6d88b83cb552e84159c97a671a646533" id="r_a6d88b83cb552e84159c97a671a646533"><td class="memItemLeft">QPushButton *&#160;</td><td class="memItemRight"><a class="el" href="#a6d88b83cb552e84159c97a671a646533">m_color_bar_preferences_button</a> = nullptr</td></tr>
 <tr class="memdesc:a6d88b83cb552e84159c97a671a646533"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка отображения/скрытия настроек колор бара.  <br /></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
-Дополнительные унаследованные члены</h2></td></tr>
-<tr class="inherit_header pub_static_methods_class_preferences_widget"><td colspan="2">Открытые статические члены унаследованные от <a class="el" href="class_preferences_widget.html">PreferencesWidget</a></td></tr>
-<tr class="memitem:a496b879d8b59994f63c12c236a736924 pub_static_methods_class_preferences_widget" id="r_a496b879d8b59994f63c12c236a736924"><td class="memItemLeft">static QPushButton *&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a496b879d8b59994f63c12c236a736924">create_icon_button</a> (QWidget *parent, const QString &amp;icon_path, int border_px, int border_radius, int size)</td></tr>
-<tr class="memdesc:a496b879d8b59994f63c12c236a736924 pub_static_methods_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод для создания обычных кнопок с иконкой.  <br /></td></tr>
-<tr class="inherit_header pro_methods_class_preferences_widget"><td colspan="2">Защищенные члены унаследованные от <a class="el" href="class_preferences_widget.html">PreferencesWidget</a></td></tr>
-<tr class="memitem:ac32a4fd3dfff30389036f852272204c8 pro_methods_class_preferences_widget" id="r_ac32a4fd3dfff30389036f852272204c8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#ac32a4fd3dfff30389036f852272204c8">mousePressEvent</a> (QMouseEvent *event) override</td></tr>
-<tr class="memdesc:ac32a4fd3dfff30389036f852272204c8 pro_methods_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переопределенный метод mousePressEvent позволяет перетаскивать окно так, как нам нужно.  <br /></td></tr>
-<tr class="memitem:a0f3d3e7a19d1cfa8f12bb66ab1547687 pro_methods_class_preferences_widget" id="r_a0f3d3e7a19d1cfa8f12bb66ab1547687"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a0f3d3e7a19d1cfa8f12bb66ab1547687">mouseMoveEvent</a> (QMouseEvent *event) override</td></tr>
-<tr class="memdesc:a0f3d3e7a19d1cfa8f12bb66ab1547687 pro_methods_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переопределенный метод mouseMoveEvent позволяет перетаскивать окно так, как нам нужно.  <br /></td></tr>
-<tr class="memitem:a916ab0f147ca030bd4418aec00581b46 pro_methods_class_preferences_widget" id="r_a916ab0f147ca030bd4418aec00581b46"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a916ab0f147ca030bd4418aec00581b46">mouseReleaseEvent</a> (QMouseEvent *event) override</td></tr>
-<tr class="memdesc:a916ab0f147ca030bd4418aec00581b46 pro_methods_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сбрасывает режим перетаскивания после отпускания кнопки мыши.  <br /></td></tr>
-<tr class="memitem:abb493ef586cf0f0859b3dcd536aad9f8 pro_methods_class_preferences_widget" id="r_abb493ef586cf0f0859b3dcd536aad9f8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#abb493ef586cf0f0859b3dcd536aad9f8">add_separator</a> ()</td></tr>
-<tr class="memdesc:abb493ef586cf0f0859b3dcd536aad9f8 pro_methods_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод для создания полоски-разделителя в m_content_layout.  <br /></td></tr>
-<tr class="memitem:a10d132f0af061569e5151d2203bdf393 pro_methods_class_preferences_widget" id="r_a10d132f0af061569e5151d2203bdf393"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a10d132f0af061569e5151d2203bdf393">hideEvent</a> (QHideEvent *event) override</td></tr>
-<tr class="memitem:a43236a224dc8d69544637195d7ec5f24 pro_methods_class_preferences_widget" id="r_a43236a224dc8d69544637195d7ec5f24"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a43236a224dc8d69544637195d7ec5f24">showEvent</a> (QShowEvent *event) override</td></tr>
-<tr class="inherit_header pro_static_methods_class_preferences_widget"><td colspan="2">Защищенные статические члены унаследованные от <a class="el" href="class_preferences_widget.html">PreferencesWidget</a></td></tr>
-<tr class="memitem:a9d82e9f2359304b92cfb8908cf329e80 pro_static_methods_class_preferences_widget" id="r_a9d82e9f2359304b92cfb8908cf329e80"><td class="memItemLeft">static QLabel *&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a9d82e9f2359304b92cfb8908cf329e80">make_icon</a> (const QString &amp;path, int size, QWidget *parent)</td></tr>
-<tr class="memdesc:a9d82e9f2359304b92cfb8908cf329e80 pro_static_methods_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод для создания просто иконок (не кнопок).  <br /></td></tr>
-<tr class="memitem:a207a32c3ae589bbee2b76106fad9363d pro_static_methods_class_preferences_widget" id="r_a207a32c3ae589bbee2b76106fad9363d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a207a32c3ae589bbee2b76106fad9363d">add_separator</a> (QVBoxLayout *layout)</td></tr>
-<tr class="memdesc:a207a32c3ae589bbee2b76106fad9363d pro_static_methods_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод для создания полоски-разделителя в указанный layout.  <br /></td></tr>
-<tr class="inherit_header pro_attribs_class_preferences_widget"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_preferences_widget.html">PreferencesWidget</a></td></tr>
-<tr class="memitem:a07c1c3c19e30d5a1674edf5f0b116c46 pro_attribs_class_preferences_widget" id="r_a07c1c3c19e30d5a1674edf5f0b116c46"><td class="memItemLeft">QWidget *&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a07c1c3c19e30d5a1674edf5f0b116c46">m_header</a> = nullptr</td></tr>
-<tr class="memdesc:a07c1c3c19e30d5a1674edf5f0b116c46 pro_attribs_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">"Шапка" окна с настройками.  <br /></td></tr>
-<tr class="memitem:a6d03696fdad96f994e184278a29b7c51 pro_attribs_class_preferences_widget" id="r_a6d03696fdad96f994e184278a29b7c51"><td class="memItemLeft">QWidget *&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a6d03696fdad96f994e184278a29b7c51">m_content</a> = nullptr</td></tr>
-<tr class="memdesc:a6d03696fdad96f994e184278a29b7c51 pro_attribs_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Само содержание виджета с настройками.  <br /></td></tr>
-<tr class="memitem:a30547de384785c263d2315a81195721a pro_attribs_class_preferences_widget" id="r_a30547de384785c263d2315a81195721a"><td class="memItemLeft">QVBoxLayout *&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a30547de384785c263d2315a81195721a">m_main_layout</a> = nullptr</td></tr>
-<tr class="memdesc:a30547de384785c263d2315a81195721a pro_attribs_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Layout всего виджета: и header, и content.  <br /></td></tr>
-<tr class="memitem:a8c21b0a834867566c7fda14dc1019a19 pro_attribs_class_preferences_widget" id="r_a8c21b0a834867566c7fda14dc1019a19"><td class="memItemLeft">QVBoxLayout *&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a8c21b0a834867566c7fda14dc1019a19">m_content_layout</a> = nullptr</td></tr>
-<tr class="memdesc:a8c21b0a834867566c7fda14dc1019a19 pro_attribs_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Layout самих настроек.  <br /></td></tr>
-<tr class="memitem:a8f659c4baee0dd6291fc944d97434f31 pro_attribs_class_preferences_widget" id="r_a8f659c4baee0dd6291fc944d97434f31"><td class="memItemLeft">QPoint&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a8f659c4baee0dd6291fc944d97434f31">m_drag_offset</a></td></tr>
-<tr class="memdesc:a8f659c4baee0dd6291fc944d97434f31 pro_attribs_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">Смещение мыши, нужное для переопределенных методов mousePressEvent, mouseMoveEvent.  <br /></td></tr>
-<tr class="memitem:a31232cd3e2c553724b73358aa97ff411 pro_attribs_class_preferences_widget" id="r_a31232cd3e2c553724b73358aa97ff411"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_preferences_widget.html#a31232cd3e2c553724b73358aa97ff411">m_is_dragging_from_header</a> = false</td></tr>
-<tr class="memdesc:a31232cd3e2c553724b73358aa97ff411 pro_attribs_class_preferences_widget"><td class="mdescLeft">&#160;</td><td class="mdescRight">true только если ЛКМ была нажата внутри header.  <br /></td></tr>
+<tr class="memitem:a310ca0fbba601ce978f2e28c371d1dc3" id="r_a310ca0fbba601ce978f2e28c371d1dc3"><td class="memItemLeft"><a class="el" href="class_sample_settings_widget.html">SampleSettingsWidget</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a310ca0fbba601ce978f2e28c371d1dc3">m_sample_settings</a> = nullptr</td></tr>
+<tr class="memdesc:a310ca0fbba601ce978f2e28c371d1dc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Настройки образца (display mode, mesh/fill/contour visibility, opacity).  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Виджет с настройками отображения моделирования. </p>
@@ -368,6 +334,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
+<a id="a4b075d361d2d401ae5199771581a8b4c" name="a4b075d361d2d401ae5199771581a8b4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b075d361d2d401ae5199771581a8b4c">&#9670;&#160;</a></span>sample_display_mode_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ViewPreferences::sample_display_mode_changed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сигнал об изменении режима отображения образца (Nodes/Elements/Contour). </p>
+
+</div>
+</div>
 <a id="a83d9caff639d48c5d20f00939ed1a36a" name="a83d9caff639d48c5d20f00939ed1a36a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a83d9caff639d48c5d20f00939ed1a36a">&#9670;&#160;</a></span>update_available_fields()</h2>
 
@@ -395,8 +388,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="ae08f6863090bae8c876af547848afdac" name="ae08f6863090bae8c876af547848afdac"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae08f6863090bae8c876af547848afdac">&#9670;&#160;</a></span>update_render_mode()</h2>
+<a id="aa996f69c2408f5850fd0ea6871e9f7d8" name="aa996f69c2408f5850fd0ea6871e9f7d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa996f69c2408f5850fd0ea6871e9f7d8">&#9670;&#160;</a></span>update_render_mode()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -404,7 +397,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="memname">void ViewPreferences::update_render_mode </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_render_data.html">RenderData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>render_data</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="struct_render_mode.html">RenderMode</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>state</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -557,15 +550,50 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
+<a id="a310ca0fbba601ce978f2e28c371d1dc3" name="a310ca0fbba601ce978f2e28c371d1dc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a310ca0fbba601ce978f2e28c371d1dc3">&#9670;&#160;</a></span>m_sample_settings</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_sample_settings_widget.html">SampleSettingsWidget</a>* ViewPreferences::m_sample_settings = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Настройки образца (display mode, mesh/fill/contour visibility, opacity). </p>
+
+</div>
+</div>
 <hr/>Объявления и описания членов классов находятся в файлах:<ul>
 <li>render-data/source/ColorBar/<a class="el" href="_view_preferences_8h_source.html">ViewPreferences.h</a></li>
 <li>render-data/source/ColorBar/<a class="el" href="_view_preferences_8cpp.html">ViewPreferences.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_view_preferences.html">ViewPreferences</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

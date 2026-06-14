@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл source/States/Project/PressureCriteriaDialog.h</title>
+<title>PressureIdentification: Исходный файл source/States/Project/PressureCriteriaDialog.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_pressure_criteria_dialog_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_8143414a7e3ff4698a2d74bbd8fe3a8a.html">States</a></li><li class="navelem"><a href="dir_b66d2433d983510c887ebff0cf5ef132.html">Project</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">PressureCriteriaDialog.h</div></div>
 </div><!--header-->
@@ -110,31 +124,39 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QTableWidget&gt;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QDialog&gt;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span></div>
-<div class="foldopen" id="foldopen00008" data-start="{" data-end="};">
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html">    8</a></span><span class="keyword">class </span><a class="code hl_function" href="class_pressure_criteria_editor.html#a8dda11ea4d225c1c1a840094db0c3254">PressureCriteriaEditor</a> : <span class="keyword">public</span> QDialog {</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    Q_OBJECT</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_pressure_criteria_editor.html#a8dda11ea4d225c1c1a840094db0c3254">PressureCriteriaEditor</a>(QWidget* parent = <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html#ae482f094374a554ca7ba927e5ce54a75">   12</a></span>    <a class="code hl_function" href="class_pressure_criteria_editor.html#ae482f094374a554ca7ba927e5ce54a75">~PressureCriteriaEditor</a>() = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">private</span> slots:</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_pressure_criteria_editor.html#afad79880a6bbc23081e974ac3126aa76">add_row</a>(<span class="keyword">const</span> QString&amp; x_min, <span class="keyword">const</span> QString&amp; x_max, <span class="keyword">const</span> QString&amp; max_sr);</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_pressure_criteria_editor.html#a6b17af59f6618740d851c56532ffe9bc">save_and_close</a>();</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html#a48b3c9d68a8cfd9225eeacb700abacbd">   17</a></span>    QTableWidget* <a class="code hl_variable" href="class_pressure_criteria_editor.html#a48b3c9d68a8cfd9225eeacb700abacbd">m_table</a>;</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html#a1e6270252a128ed58cce012cb585878d">   18</a></span>    std::vector&lt;std::tuple&lt;double, double, double&gt;&gt; <a class="code hl_variable" href="class_pressure_criteria_editor.html#a1e6270252a128ed58cce012cb585878d">m_params</a>; <span class="comment">//x_min, x_max, max_SR</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>};</div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="};">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html">   25</a></span><span class="keyword">class </span><a class="code hl_function" href="class_pressure_criteria_editor.html#a8dda11ea4d225c1c1a840094db0c3254">PressureCriteriaEditor</a> : <span class="keyword">public</span> QDialog {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    Q_OBJECT</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_pressure_criteria_editor.html#a8dda11ea4d225c1c1a840094db0c3254">PressureCriteriaEditor</a>(QWidget* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html#ae482f094374a554ca7ba927e5ce54a75">   40</a></span>    <a class="code hl_function" href="class_pressure_criteria_editor.html#ae482f094374a554ca7ba927e5ce54a75">~PressureCriteriaEditor</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_pressure_criteria_editor.html#afad79880a6bbc23081e974ac3126aa76">add_row</a>(<span class="keyword">const</span> QString&amp; x_min, <span class="keyword">const</span> QString&amp; x_max, <span class="keyword">const</span> QString&amp; max_sr);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_pressure_criteria_editor.html#a6b17af59f6618740d851c56532ffe9bc">save_and_close</a>();</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html#a48b3c9d68a8cfd9225eeacb700abacbd">   62</a></span>    QTableWidget* <a class="code hl_variable" href="class_pressure_criteria_editor.html#a48b3c9d68a8cfd9225eeacb700abacbd">m_table</a>;                                    </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="class_pressure_criteria_editor.html#a1e6270252a128ed58cce012cb585878d">   63</a></span>    std::vector&lt;std::tuple&lt;double, double, double&gt;&gt; <a class="code hl_variable" href="class_pressure_criteria_editor.html#a1e6270252a128ed58cce012cb585878d">m_params</a>; </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>};</div>
 </div>
-<div class="ttc" id="aclass_pressure_criteria_editor_html_a1e6270252a128ed58cce012cb585878d"><div class="ttname"><a href="class_pressure_criteria_editor.html#a1e6270252a128ed58cce012cb585878d">PressureCriteriaEditor::m_params</a></div><div class="ttdeci">std::vector&lt; std::tuple&lt; double, double, double &gt; &gt; m_params</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.h:18</div></div>
-<div class="ttc" id="aclass_pressure_criteria_editor_html_a48b3c9d68a8cfd9225eeacb700abacbd"><div class="ttname"><a href="class_pressure_criteria_editor.html#a48b3c9d68a8cfd9225eeacb700abacbd">PressureCriteriaEditor::m_table</a></div><div class="ttdeci">QTableWidget * m_table</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.h:17</div></div>
-<div class="ttc" id="aclass_pressure_criteria_editor_html_a6b17af59f6618740d851c56532ffe9bc"><div class="ttname"><a href="class_pressure_criteria_editor.html#a6b17af59f6618740d851c56532ffe9bc">PressureCriteriaEditor::save_and_close</a></div><div class="ttdeci">void save_and_close()</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.cpp:83</div></div>
-<div class="ttc" id="aclass_pressure_criteria_editor_html_a8dda11ea4d225c1c1a840094db0c3254"><div class="ttname"><a href="class_pressure_criteria_editor.html#a8dda11ea4d225c1c1a840094db0c3254">PressureCriteriaEditor::PressureCriteriaEditor</a></div><div class="ttdeci">PressureCriteriaEditor(QWidget *parent=nullptr)</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.cpp:22</div></div>
-<div class="ttc" id="aclass_pressure_criteria_editor_html_ae482f094374a554ca7ba927e5ce54a75"><div class="ttname"><a href="class_pressure_criteria_editor.html#ae482f094374a554ca7ba927e5ce54a75">PressureCriteriaEditor::~PressureCriteriaEditor</a></div><div class="ttdeci">~PressureCriteriaEditor()=default</div></div>
-<div class="ttc" id="aclass_pressure_criteria_editor_html_afad79880a6bbc23081e974ac3126aa76"><div class="ttname"><a href="class_pressure_criteria_editor.html#afad79880a6bbc23081e974ac3126aa76">PressureCriteriaEditor::add_row</a></div><div class="ttdeci">void add_row(const QString &amp;x_min, const QString &amp;x_max, const QString &amp;max_sr)</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.cpp:61</div></div>
+<div class="ttc" id="aclass_pressure_criteria_editor_html_a1e6270252a128ed58cce012cb585878d"><div class="ttname"><a href="class_pressure_criteria_editor.html#a1e6270252a128ed58cce012cb585878d">PressureCriteriaEditor::m_params</a></div><div class="ttdeci">std::vector&lt; std::tuple&lt; double, double, double &gt; &gt; m_params</div><div class="ttdoc">Хранилище параметров (x_min, x_max, max_strain_rate).</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.h:63</div></div>
+<div class="ttc" id="aclass_pressure_criteria_editor_html_a48b3c9d68a8cfd9225eeacb700abacbd"><div class="ttname"><a href="class_pressure_criteria_editor.html#a48b3c9d68a8cfd9225eeacb700abacbd">PressureCriteriaEditor::m_table</a></div><div class="ttdeci">QTableWidget * m_table</div><div class="ttdoc">Таблица с критериями (колонки: x_min, x_max, max_SR).</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.h:62</div></div>
+<div class="ttc" id="aclass_pressure_criteria_editor_html_a6b17af59f6618740d851c56532ffe9bc"><div class="ttname"><a href="class_pressure_criteria_editor.html#a6b17af59f6618740d851c56532ffe9bc">PressureCriteriaEditor::save_and_close</a></div><div class="ttdeci">void save_and_close()</div><div class="ttdoc">Сохраняет все критерии и закрывает диалог.</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.cpp:83</div></div>
+<div class="ttc" id="aclass_pressure_criteria_editor_html_a8dda11ea4d225c1c1a840094db0c3254"><div class="ttname"><a href="class_pressure_criteria_editor.html#a8dda11ea4d225c1c1a840094db0c3254">PressureCriteriaEditor::PressureCriteriaEditor</a></div><div class="ttdeci">PressureCriteriaEditor(QWidget *parent=nullptr)</div><div class="ttdoc">Конструктор диалога редактирования критериев.</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.cpp:22</div></div>
+<div class="ttc" id="aclass_pressure_criteria_editor_html_ae482f094374a554ca7ba927e5ce54a75"><div class="ttname"><a href="class_pressure_criteria_editor.html#ae482f094374a554ca7ba927e5ce54a75">PressureCriteriaEditor::~PressureCriteriaEditor</a></div><div class="ttdeci">~PressureCriteriaEditor()=default</div><div class="ttdoc">Деструктор по умолчанию.</div></div>
+<div class="ttc" id="aclass_pressure_criteria_editor_html_afad79880a6bbc23081e974ac3126aa76"><div class="ttname"><a href="class_pressure_criteria_editor.html#afad79880a6bbc23081e974ac3126aa76">PressureCriteriaEditor::add_row</a></div><div class="ttdeci">void add_row(const QString &amp;x_min, const QString &amp;x_max, const QString &amp;max_sr)</div><div class="ttdoc">Добавляет новую строку в таблицу критериев.</div><div class="ttdef"><b>Определения</b> PressureCriteriaDialog.cpp:61</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_8143414a7e3ff4698a2d74bbd8fe3a8a.html">States</a></li><li class="navelem"><a href="dir_b66d2433d983510c887ebff0cf5ef132.html">Project</a></li><li class="navelem"><a href="_pressure_criteria_dialog_8h.html">PressureCriteriaDialog.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

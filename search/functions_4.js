@@ -1,12 +1,12 @@
 var searchData=
 [
-  ['fem_5fitems_5fto_5fjson_0',['fem_items_to_json',['../a00668.html#a364b4aa30f28360865ca7755021d5bec',1,'fem']]],
-  ['file_5fto_5fitem_1',['file_to_item',['../a00668.html#a869fc40693e4f68df80d8b27d852daa6',1,'fem']]],
-  ['file_5fto_5fjson_2',['file_to_json',['../a00668.html#a0c74f48e35539074e413ec17ad34e2ff',1,'fem']]],
-  ['file_5fto_5fstring_3',['file_to_string',['../a00668.html#ab8c51480c148c190232fb48f455ead19',1,'fem']]],
-  ['fill_5fvisibility_5fchanged_4',['fill_visibility_changed',['../a00862.html#a41dd63a1bcab28947bbb782219982076',1,'SampleSettingsWidget']]],
-  ['find_5',['Find',['../a00882.html#a2bf7c7de1b5b321e1072fe0d49f4e151',1,'BaseFactory']]],
-  ['findnearestelementid_6',['FindNearestElementID',['../a01018.html#a2d080ffa8327a49d7f8c6fd968ee571d',1,'TriangularMesher']]],
-  ['first_5fsnapshot_7',['first_snapshot',['../a01326.html#aa82394b69b1dd18df932ace99c2973d6',1,'fem::RecordingsLoader']]],
-  ['fix_5ffem_5fsolution_8',['fix_fem_solution',['../a01082.html#a33a7d071a7e55d27e2beffb98ab19e6e',1,'ISolver']]]
+  ['echologger_0',['EchoLogger',['../classfem_1_1_echo_logger.html#aa92495f91facddcd117bc9d865d2d409',1,'fem::EchoLogger::EchoLogger()'],['../classfem_1_1_i_fem_job.html#aa92495f91facddcd117bc9d865d2d409',1,'fem::IFemJob::EchoLogger()']]],
+  ['element_5fvalues_5frequested_1',['element_values_requested',['../class_render_data_viewer.html#a38e305b656f5430188fcb67920012b11',1,'RenderDataViewer']]],
+  ['end_2',['end',['../class_entity_manager.html#a1503476e0c083687f66142157c76141e',1,'EntityManager']]],
+  ['end_5fsession_5fwith_5frecorder_3',['end_session_with_recorder',['../classfem_1_1_project_job.html#a39948163f9cd156cfaea26727f7bb20a',1,'fem::ProjectJob']]],
+  ['eventfilter_4',['eventFilter',['../class_render_data_viewer.html#a85198955481148a4a3879c8e2d801f6a',1,'RenderDataViewer::eventFilter()'],['../class_instrument_painter_widget.html#aff0112abde6f883e292d73de7c1041e6',1,'InstrumentPainterWidget::eventFilter()']]],
+  ['execute_5',['execute',['../classfem_1_1_i_command.html#aee0c15560bea10edf24baba2c39709d4',1,'fem::ICommand::execute()'],['../classfem_1_1_command.html#ab0526343770e91302e1d2efe7fdd8a2e',1,'fem::Command::execute()']]],
+  ['execute_5faccumulated_5fcommands_6',['execute_accumulated_commands',['../classfem_1_1_i_job.html#a1e35b3951c2190126d8438196de377f3',1,'fem::IJob']]],
+  ['execute_5fsolution_5fstrategy_7',['execute_solution_strategy',['../class_i_solver.html#aa81c9fe2e2113fb414de9b5ab357ffcb',1,'ISolver']]],
+  ['experiment_5fdata_5fupdated_8',['experiment_data_updated',['../class_project_state.html#aceffa725a4d5574c506732bf4bf43342',1,'ProjectState']]]
 ];

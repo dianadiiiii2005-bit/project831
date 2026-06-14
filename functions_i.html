@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Члены классов</title>
+<title>PressureIdentification: Члены классов</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -82,6 +79,20 @@ document.addEventListener('DOMContentLoaded', () => {
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_i.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -105,32 +116,51 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <div class="contents">
-<div class="textblock">Список всех документированных членов классов со ссылками на документацию по классу для каждого члена.</div><br/>
-<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a></div>
+<div class="textblock">Список всех членов классов со ссылками на классы, к которым они принадлежат.</div><br/>
+<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_j.html#index_j">J</a><div class="alphasepar"></div><a class="qindex" href="functions_k.html#index_k">K</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_q.html#index_q">Q</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_x.html#index_x">X</a><div class="alphasepar"></div><a class="qindex" href="functions_y.html#index_y">Y</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a><div class="alphasepar"></div><a class="qindex" href="functions_~.html#index_~">~</a></div>
 
 
 <h3 class="doxsection"><a id="index_i" name="index_i"></a>- i -</h3><ul>
-<li>Instance()&#160;:&#160;<a class="el" href="a01246.html#ab72bf7e89486563061c6bb14f0f374ec">Logger</a></li>
-<li>instruments&#160;:&#160;<a class="el" href="a00762.html#a90a0bbb7962bf50579bf65be1d21dc5b">RenderData</a></li>
-<li>interrupt_and_wait()&#160;:&#160;<a class="el" href="a01122.html#aad8d10e450c2d24a26bcfbcc2c98e24d">fem::IController</a></li>
-<li>interrupt_main_loop()&#160;:&#160;<a class="el" href="a01122.html#a931aa9830360df4d05b0de0f624e3786">fem::IController</a></li>
-<li>is_border()&#160;:&#160;<a class="el" href="a00982.html#a309cc2db80aeccf64e0d06113bb547a2">Instrument::Face</a></li>
-<li>is_control_key_enabled()&#160;:&#160;<a class="el" href="a00878.html#ade6f498828795e8c4ebc05a79aec2565">SceneDragInteractor</a></li>
-<li>is_in_session()&#160;:&#160;<a class="el" href="a01326.html#a7f7e26b5f7f3619d0761cfbdd168c4dc">fem::RecordingsLoader</a></li>
-<li>is_interruption_requested()&#160;:&#160;<a class="el" href="a01122.html#a155fe5dc11ed18c9362dd9fbe4ea8652">fem::IController</a></li>
-<li>is_node_in_contact()&#160;:&#160;<a class="el" href="a01086.html#a7c0139639cbd89e006cc316c3d8bb9c1">IViscoplasticitySolver</a></li>
-<li>is_playing&#160;:&#160;<a class="el" href="a01150.html#a06b431147083283f908d1c46e1223bdf">fem::RecordingJob</a></li>
-<li>is_pointer_interaction_active()&#160;:&#160;<a class="el" href="a00878.html#ae2824376283ce11d070ac1a29eb4b74b">SceneDragInteractor</a></li>
-<li>is_remesh_time()&#160;:&#160;<a class="el" href="a01190.html#aa4659fc9a10e4e4c14b66e459bc5edf6">fem::project::IRemeshingController</a>, <a class="el" href="a01226.html#a4c992d5009411ea52c6743628fdf783b">fem::project::ProcessManager</a>, <a class="el" href="a01282.html#a12a33f07dd010f6c82b38723a227d79e">fem::project::RemeshingControllerChangeable</a>, <a class="el" href="a01286.html#a18b881dfca7ae10db5c4db741d3c2e6b">fem::project::RemeshingControllerFixed</a></li>
-<li>is_save_time()&#160;:&#160;<a class="el" href="a01194.html#a6546cc1dad40d217a99d1d91d58a709e">fem::project::ISavingController</a>, <a class="el" href="a01226.html#af91d8f3937ec68dd812feffb317a22db">fem::project::ProcessManager</a>, <a class="el" href="a01290.html#a5883113a71ec909f981555fbb1ae0fa4">fem::project::SavingControllerInterval</a></li>
-<li>is_stop_time()&#160;:&#160;<a class="el" href="a01206.html#a5e11663fbe534316650931c34d02ca05">fem::project::IStopCondition</a>, <a class="el" href="a01226.html#a2166d679fed86c44c99b1009d070a921">fem::project::ProcessManager</a>, <a class="el" href="a01306.html#a37fcd28611dcac3281c37f2dd705b597">fem::project::StopConditionStep</a>, <a class="el" href="a01310.html#a10095a617cacf84c7bbee681f11622ca">fem::project::StopConditionTime</a></li>
-<li>iso_filter&#160;:&#160;<a class="el" href="a00766.html#a4a9b8442038c957450312ef769338a54">ContourPipeline</a></li>
+<li>ICommand()&#160;:&#160;<a class="el" href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">fem::ICommand</a></li>
+<li>IdentificationState()&#160;:&#160;<a class="el" href="class_identification_state.html#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState</a></li>
+<li>IFemObserver&#160;:&#160;<a class="el" href="classfem_1_1_i_fem_observable.html#a0928ae2af8ac6fab616f75f846a0b463">fem::IFemObservable</a></li>
+<li>IJob()&#160;:&#160;<a class="el" href="classfem_1_1_i_job.html#a313148b27ceba4eaf3b78294e2eb1bbf">fem::IJob</a></li>
+<li>init_overlay()&#160;:&#160;<a class="el" href="class_instrument_painter_widget.html#a06d520582282aefd5cb6fbae521c23ea">InstrumentPainterWidget</a></li>
+<li>init_triangle()&#160;:&#160;<a class="el" href="class_instrument_painter_widget.html#a5018bfbef0fb1a6cd15bdbe9d41a7ab2">InstrumentPainterWidget</a></li>
+<li>Instance()&#160;:&#160;<a class="el" href="class_aggregator.html#a02eff76d67d0549e8dce03a4ad1c7749">Aggregator</a></li>
+<li>Instrument()&#160;:&#160;<a class="el" href="struct_instrument.html#aa1a9947f808b6d8a7fe481ecf52013be">Instrument</a></li>
+<li>instrument_ready()&#160;:&#160;<a class="el" href="class_instrument_editor_dialog.html#a1537e53ae575d1965e9ad9b8f0338ff9">InstrumentEditorDialog</a></li>
+<li>InstrumentEditorDialog()&#160;:&#160;<a class="el" href="class_instrument_editor_dialog.html#aa4702fc52bbe78d8c33a1d666190bc6b">InstrumentEditorDialog</a></li>
+<li>InstrumentPainterWidget()&#160;:&#160;<a class="el" href="class_instrument_painter_widget.html#a98061390bf28a2440974c64e9164a676">InstrumentPainterWidget</a></li>
+<li>instruments&#160;:&#160;<a class="el" href="struct_model.html#a26bcad0929016b65b6a1c040e0eb3de1">Model</a>, <a class="el" href="struct_render_data.html#a90a0bbb7962bf50579bf65be1d21dc5b">RenderData</a></li>
+<li>InstrumentSettingsWidget()&#160;:&#160;<a class="el" href="class_instrument_settings_widget.html#ab3e7f0d45fa4613da0b9034d0b5a0d40">InstrumentSettingsWidget</a></li>
+<li>interrupt_and_wait()&#160;:&#160;<a class="el" href="classfem_1_1_i_job.html#aa9ca405726850ae208ccd39b2028426f">fem::IJob</a></li>
+<li>is_border()&#160;:&#160;<a class="el" href="struct_instrument_1_1_face.html#a309cc2db80aeccf64e0d06113bb547a2">Instrument::Face</a>, <a class="el" href="struct_instrument_1_1_half_edge.html#ae3c78c15d57bf7c8ea663b687110b35a">Instrument::HalfEdge</a></li>
+<li>is_complete()&#160;:&#160;<a class="el" href="classfem_1_1_condition.html#a347ad68640e9eb4d7cd1368f3be3f68e">fem::Condition</a></li>
+<li>is_control_key_enabled()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#ade6f498828795e8c4ebc05a79aec2565">SceneDragInteractor</a></li>
+<li>is_deprecated()&#160;:&#160;<a class="el" href="classfem_1_1_condition.html#a5c84be44c45c27fd5cfe74a278a2752a">fem::Condition</a></li>
+<li>is_execution()&#160;:&#160;<a class="el" href="classfem_1_1_condition.html#ab137c071e2d8c65000534dee7d5a4e96">fem::Condition</a></li>
+<li>is_interruption_requested()&#160;:&#160;<a class="el" href="classfem_1_1_i_job.html#afad4c89e40df974a9811831e16161820">fem::IJob</a></li>
+<li>is_playing&#160;:&#160;<a class="el" href="classfem_1_1_recording_job.html#a06b431147083283f908d1c46e1223bdf">fem::RecordingJob</a></li>
+<li>is_pointer_interaction_active()&#160;:&#160;<a class="el" href="class_scene_drag_interactor.html#ae2824376283ce11d070ac1a29eb4b74b">SceneDragInteractor</a></li>
+<li>is_ready()&#160;:&#160;<a class="el" href="class_i_solver.html#af0f7a8d69dba4e40e76ae4fdac307492">ISolver</a></li>
+<li>is_remesh_time()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_remeshing_controller_changeable.html#a12a33f07dd010f6c82b38723a227d79e">fem::project::RemeshingControllerChangeable</a>, <a class="el" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a18b881dfca7ae10db5c4db741d3c2e6b">fem::project::RemeshingControllerFixed</a></li>
+<li>is_save_time()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_saving_controller_interval.html#a5883113a71ec909f981555fbb1ae0fa4">fem::project::SavingControllerInterval</a></li>
+<li>is_stop_time()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_stop_condition_step.html#a37fcd28611dcac3281c37f2dd705b597">fem::project::StopConditionStep</a>, <a class="el" href="classfem_1_1project_1_1_stop_condition_time.html#a10095a617cacf84c7bbee681f11622ca">fem::project::StopConditionTime</a></li>
+<li>is_wait_in_queue()&#160;:&#160;<a class="el" href="classfem_1_1_condition.html#afd5d19e9f569ecac47b981915b9b3a38">fem::Condition</a></li>
+<li>IsNodeInsideElement()&#160;:&#160;<a class="el" href="class_triangular_mesher.html#a40a5b388dd5ef700df10f9ae50af9a72">TriangularMesher</a></li>
+<li>iso_filter&#160;:&#160;<a class="el" href="struct_contour_pipeline.html#a4a9b8442038c957450312ef769338a54">ContourPipeline</a></li>
+<li>ISolver()&#160;:&#160;<a class="el" href="class_i_solver.html#ad8f40538e917942249bb8fff274009d1">ISolver</a></li>
+<li>IsPointInsideClipEdge()&#160;:&#160;<a class="el" href="class_triangular_mesher.html#aa5d18495d9dcef16ffb8001dfc742808">TriangularMesher</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл source/Application/StateWindow.h</title>
+<title>PressureIdentification: Исходный файл source/Application/StateWindow.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_state_window_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,48 +115,50 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_7f9bf8e90d51c93da6fcdf3d89e1a72c.html">Application</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">StateWindow.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="_state_window_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QtWidgets&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
-<div class="foldopen" id="foldopen00005" data-start="{" data-end="};">
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="struct_i_state_widget.html">    5</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a> : QWidget {</div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>    <span class="keyword">using </span>QWidget::QWidget;</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">    7</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">try_close</a>() = 0; </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>};</div>
+<a href="_state_window_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;QtWidgets&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span></div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="};">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="struct_i_state_widget.html">   21</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a> : QWidget {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">using </span>QWidget::QWidget;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">   31</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">try_close</a>() = 0;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>};</div>
 </div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_state_window.html">   10</a></span><span class="keyword">class </span><a class="code hl_class" href="class_state_window.html">StateWindow</a> : <span class="keyword">public</span> QMainWindow {</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">using </span>QMainWindow::QMainWindow;</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_state_window.html#a6cff9c3d71bde7b0037179de76215e8d">closeEvent</a>(QCloseEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_state_window.html#a099d49a29c3ba2e9e2cb31c80c252b09">set_next_state</a>(<span class="keyword">const</span> QString&amp; title, <a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a>* widget) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="class_state_window.html#ae9d0ce3468f31f3fc586a196d1750590">   16</a></span>    <a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a>* <a class="code hl_variable" href="class_state_window.html#ae9d0ce3468f31f3fc586a196d1750590">m_current_state_widget</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>};</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="};">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_state_window.html">   42</a></span><span class="keyword">class </span><a class="code hl_class" href="class_state_window.html">StateWindow</a> : <span class="keyword">public</span> QMainWindow {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">using </span>QMainWindow::QMainWindow;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_state_window.html#a6cff9c3d71bde7b0037179de76215e8d">closeEvent</a>(QCloseEvent* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_state_window.html#a099d49a29c3ba2e9e2cb31c80c252b09">set_next_state</a>(<span class="keyword">const</span> QString&amp; title, <a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a>* widget) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="class_state_window.html#ae9d0ce3468f31f3fc586a196d1750590">   66</a></span>    <a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a>* <a class="code hl_variable" href="class_state_window.html#ae9d0ce3468f31f3fc586a196d1750590">m_current_state_widget</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>};</div>
 </div>
-<div class="ttc" id="aclass_state_window_html"><div class="ttname"><a href="class_state_window.html">StateWindow</a></div><div class="ttdef"><b>Определения</b> StateWindow.h:10</div></div>
-<div class="ttc" id="aclass_state_window_html_a099d49a29c3ba2e9e2cb31c80c252b09"><div class="ttname"><a href="class_state_window.html#a099d49a29c3ba2e9e2cb31c80c252b09">StateWindow::set_next_state</a></div><div class="ttdeci">void set_next_state(const QString &amp;title, IStateWidget *widget) noexcept</div><div class="ttdef"><b>Определения</b> StateWindow.cpp:10</div></div>
-<div class="ttc" id="aclass_state_window_html_a6cff9c3d71bde7b0037179de76215e8d"><div class="ttname"><a href="class_state_window.html#a6cff9c3d71bde7b0037179de76215e8d">StateWindow::closeEvent</a></div><div class="ttdeci">void closeEvent(QCloseEvent *event) override</div><div class="ttdef"><b>Определения</b> StateWindow.cpp:3</div></div>
-<div class="ttc" id="aclass_state_window_html_ae9d0ce3468f31f3fc586a196d1750590"><div class="ttname"><a href="class_state_window.html#ae9d0ce3468f31f3fc586a196d1750590">StateWindow::m_current_state_widget</a></div><div class="ttdeci">IStateWidget * m_current_state_widget</div><div class="ttdef"><b>Определения</b> StateWindow.h:16</div></div>
-<div class="ttc" id="astruct_i_state_widget_html"><div class="ttname"><a href="struct_i_state_widget.html">IStateWidget</a></div><div class="ttdef"><b>Определения</b> StateWindow.h:5</div></div>
-<div class="ttc" id="astruct_i_state_widget_html_aba633fdd3e9cd0d83b2a408bec81a6fe"><div class="ttname"><a href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">IStateWidget::try_close</a></div><div class="ttdeci">virtual bool try_close()=0</div><div class="ttdoc">Вызывается при запросе на закрытие окна (если вернёт true, то закроется).</div></div>
+<div class="ttc" id="aclass_state_window_html"><div class="ttname"><a href="class_state_window.html">StateWindow</a></div><div class="ttdoc">Главное окно приложения с поддержкой переключения состояний.</div><div class="ttdef"><b>Определения</b> StateWindow.h:42</div></div>
+<div class="ttc" id="aclass_state_window_html_a099d49a29c3ba2e9e2cb31c80c252b09"><div class="ttname"><a href="class_state_window.html#a099d49a29c3ba2e9e2cb31c80c252b09">StateWindow::set_next_state</a></div><div class="ttdeci">void set_next_state(const QString &amp;title, IStateWidget *widget) noexcept</div><div class="ttdoc">Установка следующего состояния.</div><div class="ttdef"><b>Определения</b> StateWindow.cpp:10</div></div>
+<div class="ttc" id="aclass_state_window_html_a6cff9c3d71bde7b0037179de76215e8d"><div class="ttname"><a href="class_state_window.html#a6cff9c3d71bde7b0037179de76215e8d">StateWindow::closeEvent</a></div><div class="ttdeci">void closeEvent(QCloseEvent *event) override</div><div class="ttdoc">Обработчик события закрытия окна.</div><div class="ttdef"><b>Определения</b> StateWindow.cpp:3</div></div>
+<div class="ttc" id="aclass_state_window_html_ae9d0ce3468f31f3fc586a196d1750590"><div class="ttname"><a href="class_state_window.html#ae9d0ce3468f31f3fc586a196d1750590">StateWindow::m_current_state_widget</a></div><div class="ttdeci">IStateWidget * m_current_state_widget</div><div class="ttdoc">Текущий виджет состояния (владеется окном).</div><div class="ttdef"><b>Определения</b> StateWindow.h:66</div></div>
+<div class="ttc" id="astruct_i_state_widget_html"><div class="ttname"><a href="struct_i_state_widget.html">IStateWidget</a></div><div class="ttdoc">Интерфейс виджета состояния.</div><div class="ttdef"><b>Определения</b> StateWindow.h:21</div></div>
+<div class="ttc" id="astruct_i_state_widget_html_aba633fdd3e9cd0d83b2a408bec81a6fe"><div class="ttname"><a href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">IStateWidget::try_close</a></div><div class="ttdeci">virtual bool try_close()=0</div><div class="ttdoc">Вызывается при запросе на закрытие окна.</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_7f9bf8e90d51c93da6fcdf3d89e1a72c.html">Application</a></li><li class="navelem"><a href="_state_window_8h.html">StateWindow.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

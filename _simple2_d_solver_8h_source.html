@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Solver/Viscoplasticity/Simple2DSolver.h</title>
+<title>PressureIdentification: Исходный файл core-wrapper/fem/source/Solver/Viscoplasticity/Simple2DSolver.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_simple2_d_solver_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_9586589549862380d19eb583cfbc2237.html">Solver</a></li><li class="navelem"><a href="dir_e25508d401e763de0ac6ab43565adcf2.html">Viscoplasticity</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Simple2DSolver.h</div></div>
 </div><!--header-->
@@ -113,43 +127,47 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="_i_viscoplasticity_solver_8h.html">Solver/IViscoplasticitySolver.h</a>&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;Solver/IViscoplasticitySolver.h&gt;</span></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
 <div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html">   13</a></span><span class="keyword">class </span><a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver</a>: <span class="keyword">public</span>  <a class="code hl_class" href="class_i_viscoplasticity_solver.html">IViscoplasticitySolver</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html">   13</a></span><span class="keyword">class </span><a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver</a>: <span class="keyword">public</span>  IViscoplasticitySolver {</div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">   15</a></span>    <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keywordtype">id</span>): <a class="code hl_class" href="class_i_viscoplasticity_solver.html">IViscoplasticitySolver</a>(id, 2) { }</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">   15</a></span>    <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keywordtype">id</span>): IViscoplasticitySolver(id, 2) { }</div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#aa16cdace20973f842fc48658d1e69dc2">set_solver_task_additional</a>(<span class="keyword">const</span> nlohmann::json&amp; task_json) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    std::optional&lt;uint32_t&gt; <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a79bd465f3f6932856b6ee426790abd25">get_fem_solution_id_shift</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* component_id) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    std::optional&lt;uint32_t&gt; <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a46b7bd2017379fcb2a6d545433ed8059">get_fem_rhs_id_shift</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* component_id) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a54386b5816ed7ebabfccd1005baec87b">compute_interactions</a>() <span class="keyword">override</span>; </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a220375a1aba2f609792f3e92bb6df299">update_interactions</a>() <span class="keyword">override</span>; </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#ad2c2b5da53c62197307fcc85f599b991">compute_fem_matrix_and_fem_rhs</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a25f7ba266e674105961cebd88684b3cd">save_solution</a>() <span class="keyword">override</span>; </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    std::array&lt;double, 6&gt; <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a425e6135c7694bbc3ae59f96dba1f010">compute_SR</a>(<span class="keywordtype">size_t</span> element_id, <span class="keywordtype">bool</span> global) <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">   27</a></span>    std::map&lt;const Instrument*, std::vector&lt;Vector&lt;3&gt;&gt;&gt; <a class="code hl_variable" href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">m_faces_normals_in_instrument</a>; </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>};</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#adbdfa1a10e635ea7bc886fc0d5888c37">   17</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#adbdfa1a10e635ea7bc886fc0d5888c37">fem_rhs_value_bound_to_nodes</a>(uint32_t bound_id, <span class="keywordtype">double</span> distributed_pressure) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#aa16cdace20973f842fc48658d1e69dc2">   18</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#aa16cdace20973f842fc48658d1e69dc2">set_solver_task_additional</a>(<span class="keyword">const</span> nlohmann::json&amp; task_json) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a580a062703fa73ff717b1d8516525e61">   19</a></span>    std::optional&lt;uint32_t&gt; <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a580a062703fa73ff717b1d8516525e61">get_fem_solution_id_shift</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* component_id) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a7a28ff5db109d06550e573e97c41a931">   20</a></span>    std::optional&lt;uint32_t&gt; <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a7a28ff5db109d06550e573e97c41a931">get_fem_rhs_id_shift</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* component_id) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a54386b5816ed7ebabfccd1005baec87b">   21</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a54386b5816ed7ebabfccd1005baec87b">compute_interactions</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#aeff19986511bd709f4931c83b30ec5ca">   22</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#aeff19986511bd709f4931c83b30ec5ca">post_solve_contact_update</a>() <span class="keyword">override</span>; <span class="comment">// Отлипание точек, или поиск новых контактных точек с учётом найденных скоростей.</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#ad2c2b5da53c62197307fcc85f599b991">   23</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#ad2c2b5da53c62197307fcc85f599b991">compute_fem_matrix_and_fem_rhs</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a25f7ba266e674105961cebd88684b3cd">   24</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a25f7ba266e674105961cebd88684b3cd">save_solution</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a425e6135c7694bbc3ae59f96dba1f010">   26</a></span>    std::array&lt;double, 6&gt; <a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a425e6135c7694bbc3ae59f96dba1f010">compute_SR</a>(<span class="keywordtype">size_t</span> element_id, <span class="keywordtype">bool</span> global) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">   28</a></span>    std::map&lt;const Instrument*, std::vector&lt;Vector&lt;3&gt;&gt;&gt; <a class="code hl_variable" href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">m_faces_normals_in_instrument</a>; </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>};</div>
 </div>
-<div class="ttc" id="a_i_viscoplasticity_solver_8h_html"><div class="ttname"><a href="_i_viscoplasticity_solver_8h.html">IViscoplasticitySolver.h</a></div></div>
-<div class="ttc" id="aclass_i_viscoplasticity_solver_html"><div class="ttname"><a href="class_i_viscoplasticity_solver.html">IViscoplasticitySolver</a></div><div class="ttdoc">Абстрактный класс для солверов для расчета уравнения равновесия (деформация тела).</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:23</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a0665abba9d366cd85e7bf5390c4a1740"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">ViscoplasticitySimple2DSolver::m_faces_normals_in_instrument</a></div><div class="ttdeci">std::map&lt; const Instrument *, std::vector&lt; Vector&lt; 3 &gt; &gt; &gt; m_faces_normals_in_instrument</div><div class="ttdoc">Вектора нормалей у граней соответствующего инструмента.</div><div class="ttdef"><b>Определения</b> Simple2DSolver.h:27</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a220375a1aba2f609792f3e92bb6df299"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a220375a1aba2f609792f3e92bb6df299">ViscoplasticitySimple2DSolver::update_interactions</a></div><div class="ttdeci">void update_interactions() override</div><div class="ttdoc">Добавляет новые точки касания, уменьшая время (не удаляя старые т.к. они прилипли навсегда).</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:54</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a25f7ba266e674105961cebd88684b3cd"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a25f7ba266e674105961cebd88684b3cd">ViscoplasticitySimple2DSolver::save_solution</a></div><div class="ttdeci">void save_solution() override</div><div class="ttdoc">Сохраняет из m_fem_solution скорости V_X, V_Y, V_Z в узлы образца.</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:197</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a0665abba9d366cd85e7bf5390c4a1740"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">ViscoplasticitySimple2DSolver::m_faces_normals_in_instrument</a></div><div class="ttdeci">std::map&lt; const Instrument *, std::vector&lt; Vector&lt; 3 &gt; &gt; &gt; m_faces_normals_in_instrument</div><div class="ttdoc">Вектора нормалей у граней соответствующего инструмента.</div><div class="ttdef"><b>Определения</b> Simple2DSolver.h:28</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a25f7ba266e674105961cebd88684b3cd"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a25f7ba266e674105961cebd88684b3cd">ViscoplasticitySimple2DSolver::save_solution</a></div><div class="ttdeci">void save_solution() override</div><div class="ttdoc">Сохраняет из m_fem_solution скорости V_X, V_Y, V_Z в узлы образца.</div></div>
 <div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a36b5b9089355228cf63b2794971e10b2"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver::ViscoplasticitySimple2DSolver</a></div><div class="ttdeci">ViscoplasticitySimple2DSolver(const char *id)</div><div class="ttdef"><b>Определения</b> Simple2DSolver.h:15</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a425e6135c7694bbc3ae59f96dba1f010"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a425e6135c7694bbc3ae59f96dba1f010">ViscoplasticitySimple2DSolver::compute_SR</a></div><div class="ttdeci">std::array&lt; double, 6 &gt; compute_SR(size_t element_id, bool global) const override</div><div class="ttdoc">Вычисляет компоненты тензора скорости деформации элемента. @detail Результат вычисления компонент тен...</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:218</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a46b7bd2017379fcb2a6d545433ed8059"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a46b7bd2017379fcb2a6d545433ed8059">ViscoplasticitySimple2DSolver::get_fem_rhs_id_shift</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; get_fem_rhs_id_shift(const char *component_id) override</div><div class="ttdoc">Возвращает размер смещения индекса в векторе правой части m_fem_rhs, под которым находятся данные о к...</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:188</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a54386b5816ed7ebabfccd1005baec87b"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a54386b5816ed7ebabfccd1005baec87b">ViscoplasticitySimple2DSolver::compute_interactions</a></div><div class="ttdeci">void compute_interactions() override</div><div class="ttdoc">Полный перерасчёт точек контакта образца с инструментами.</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:20</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a79bd465f3f6932856b6ee426790abd25"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a79bd465f3f6932856b6ee426790abd25">ViscoplasticitySimple2DSolver::get_fem_solution_id_shift</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; get_fem_solution_id_shift(const char *component_id) override</div><div class="ttdoc">Возвращает размер смещения индекса в решении m_fem_solution, под которым находятся данные о компонент...</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:179</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_aa16cdace20973f842fc48658d1e69dc2"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#aa16cdace20973f842fc48658d1e69dc2">ViscoplasticitySimple2DSolver::set_solver_task_additional</a></div><div class="ttdeci">void set_solver_task_additional(const nlohmann::json &amp;task_json) override</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:15</div></div>
-<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_ad2c2b5da53c62197307fcc85f599b991"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#ad2c2b5da53c62197307fcc85f599b991">ViscoplasticitySimple2DSolver::compute_fem_matrix_and_fem_rhs</a></div><div class="ttdeci">void compute_fem_matrix_and_fem_rhs() override</div><div class="ttdoc">Вычисление матрицы жесткости</div><div class="ttdef"><b>Определения</b> Simple2DSolver.cpp:255</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a425e6135c7694bbc3ae59f96dba1f010"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a425e6135c7694bbc3ae59f96dba1f010">ViscoplasticitySimple2DSolver::compute_SR</a></div><div class="ttdeci">std::array&lt; double, 6 &gt; compute_SR(size_t element_id, bool global) const override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a54386b5816ed7ebabfccd1005baec87b"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a54386b5816ed7ebabfccd1005baec87b">ViscoplasticitySimple2DSolver::compute_interactions</a></div><div class="ttdeci">void compute_interactions() override</div><div class="ttdoc">Полный перерасчёт точек контакта образца с инструментами.</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a580a062703fa73ff717b1d8516525e61"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a580a062703fa73ff717b1d8516525e61">ViscoplasticitySimple2DSolver::get_fem_solution_id_shift</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; get_fem_solution_id_shift(const char *component_id) const override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a7a28ff5db109d06550e573e97c41a931"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a7a28ff5db109d06550e573e97c41a931">ViscoplasticitySimple2DSolver::get_fem_rhs_id_shift</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; get_fem_rhs_id_shift(const char *component_id) const override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_aa16cdace20973f842fc48658d1e69dc2"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#aa16cdace20973f842fc48658d1e69dc2">ViscoplasticitySimple2DSolver::set_solver_task_additional</a></div><div class="ttdeci">void set_solver_task_additional(const nlohmann::json &amp;task_json) override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_ad2c2b5da53c62197307fcc85f599b991"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#ad2c2b5da53c62197307fcc85f599b991">ViscoplasticitySimple2DSolver::compute_fem_matrix_and_fem_rhs</a></div><div class="ttdeci">void compute_fem_matrix_and_fem_rhs() override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_adbdfa1a10e635ea7bc886fc0d5888c37"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#adbdfa1a10e635ea7bc886fc0d5888c37">ViscoplasticitySimple2DSolver::fem_rhs_value_bound_to_nodes</a></div><div class="ttdeci">void fem_rhs_value_bound_to_nodes(uint32_t bound_id, double distributed_pressure) override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_aeff19986511bd709f4931c83b30ec5ca"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#aeff19986511bd709f4931c83b30ec5ca">ViscoplasticitySimple2DSolver::post_solve_contact_update</a></div><div class="ttdeci">bool post_solve_contact_update() override</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_9586589549862380d19eb583cfbc2237.html">Solver</a></li><li class="navelem"><a href="dir_e25508d401e763de0ac6ab43565adcf2.html">Viscoplasticity</a></li><li class="navelem"><a href="_simple2_d_solver_8h.html">Simple2DSolver.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

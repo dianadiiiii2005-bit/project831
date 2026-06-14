@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['handle_0',['Handle',['../a00834.html#a8efda65d9bbc036d27afbc35832fb5d1',1,'GradientBarWidget::Handle'],['../a00838.html#a833ce75d8eaf879b1b216b0fd4912953',1,'HueCircleWidget::Handle']]]
+  ['meshdisplaymode_0',['MeshDisplayMode',['../_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d',1,'BasicTypes.h']]],
+  ['mode_1',['Mode',['../class_instrument_painter_widget.html#aeaee5a38c722d188efa20b81ecc5eb74',1,'InstrumentPainterWidget']]]
 ];

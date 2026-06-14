@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл render-data/include/render-data/BasicTypes.h</title>
+<title>PressureIdentification: Исходный файл render-data/include/render-data/BasicTypes.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_basic_types_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_4c791095a0ee53d431cd5dcd5a84e62f.html">include</a></li><li class="navelem"><a href="dir_b0d9f5ecffc097cecdea7d6ece65e560.html">render-data</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">BasicTypes.h</div></div>
 </div><!--header-->
@@ -109,13 +123,35 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60">    3</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60">ViewPreset</a> {<a class="code hl_enumvalue" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60a74c53bcd3dcb2bb79993b2fec37d362a">XY</a>, <a class="code hl_enumvalue" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60a923db922542fbe09e7ff87bb31b2f310">YX</a>, <a class="code hl_enumvalue" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60a7d40f0d6c4baa81950b1759d3712a225">ZX</a>, <a class="code hl_enumvalue" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60a27db3b98d01e664c17a6620b222c6469">XZ</a>, <a class="code hl_enumvalue" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60ada9d9a8877decfb3dce19cf7856e721c">ZY</a>, <a class="code hl_enumvalue" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60affa4ba973372c3650fd0881abeca6512">YZ</a>, <a class="code hl_enumvalue" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60ae65075d550f9b5bf9992fa1d71a131be">XYZ</a>}; </div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span></div>
-<div class="foldopen" id="foldopen00006" data-start="{" data-end="};">
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">    6</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> {</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d">    7</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d">EdgesOnly</a>, </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412">    8</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412">SurfaceOnly</a>, </div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">    9</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">Both</a> </div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>};</div>
+<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">    9</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d">   10</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d">EdgesOnly</a>, </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412">   11</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412">SurfaceOnly</a>, </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">   12</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">Both</a> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>};</div>
 </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">   19</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238a187c6ad3a74cc93ac6c2229d398e383e">   20</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238a187c6ad3a74cc93ac6c2229d398e383e">Nodes</a>,    </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238aaa56a2e65d8106aef3c61e4f6bf94fdb">   21</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238aaa56a2e65d8106aef3c61e4f6bf94fdb">Elements</a>, </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238a0b3303e86f36d6d2b1266da88cf76e66">   22</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238a0b3303e86f36d6d2b1266da88cf76e66">Contour</a>   </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">   29</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a> {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6adf97f83acf6453d4a6a4b1070f3754">   30</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6adf97f83acf6453d4a6a4b1070f3754">None</a>,        </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa1a66ab62bfc858b7bcf9e01aa9cd1841">   31</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa1a66ab62bfc858b7bcf9e01aa9cd1841">Cell</a>,        </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6c3a6944a808a7c0bbb6788dbec54a9f">   32</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6c3a6944a808a7c0bbb6788dbec54a9f">Node</a>,        </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa0e676a3e6280b7109db3b4a1058edd7f">   33</a></span>    <a class="code hl_enumvalue" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa0e676a3e6280b7109db3b4a1058edd7f">ContourLine</a>  </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>};</div>
+</div>
+<div class="ttc" id="a_basic_types_8h_html_a4f44bbb539091368597114a3ec9ef02f"><div class="ttname"><a href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a></div><div class="ttdeci">PickMode</div><div class="ttdoc">Режим пикинга (выбора объектов в сцене).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:29</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a4f44bbb539091368597114a3ec9ef02fa0e676a3e6280b7109db3b4a1058edd7f"><div class="ttname"><a href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa0e676a3e6280b7109db3b4a1058edd7f">PickMode::ContourLine</a></div><div class="ttdeci">@ ContourLine</div><div class="ttdoc">Выбор изолинии контурного режима.</div><div class="ttdef"><b>Определения</b> BasicTypes.h:33</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a4f44bbb539091368597114a3ec9ef02fa1a66ab62bfc858b7bcf9e01aa9cd1841"><div class="ttname"><a href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa1a66ab62bfc858b7bcf9e01aa9cd1841">PickMode::Cell</a></div><div class="ttdeci">@ Cell</div><div class="ttdoc">Выбор элемента.</div><div class="ttdef"><b>Определения</b> BasicTypes.h:31</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a4f44bbb539091368597114a3ec9ef02fa6adf97f83acf6453d4a6a4b1070f3754"><div class="ttname"><a href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6adf97f83acf6453d4a6a4b1070f3754">PickMode::None</a></div><div class="ttdeci">@ None</div><div class="ttdoc">Выбор недоступен.</div><div class="ttdef"><b>Определения</b> BasicTypes.h:30</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a4f44bbb539091368597114a3ec9ef02fa6c3a6944a808a7c0bbb6788dbec54a9f"><div class="ttname"><a href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6c3a6944a808a7c0bbb6788dbec54a9f">PickMode::Node</a></div><div class="ttdeci">@ Node</div><div class="ttdoc">Выбор узла.</div><div class="ttdef"><b>Определения</b> BasicTypes.h:32</div></div>
 <div class="ttc" id="a_basic_types_8h_html_a79b856e62d8d3979c95af67c20f73c60"><div class="ttname"><a href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60">ViewPreset</a></div><div class="ttdeci">ViewPreset</div><div class="ttdef"><b>Определения</b> BasicTypes.h:3</div></div>
 <div class="ttc" id="a_basic_types_8h_html_a79b856e62d8d3979c95af67c20f73c60a27db3b98d01e664c17a6620b222c6469"><div class="ttname"><a href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60a27db3b98d01e664c17a6620b222c6469">ViewPreset::XZ</a></div><div class="ttdeci">@ XZ</div><div class="ttdef"><b>Определения</b> BasicTypes.h:3</div></div>
 <div class="ttc" id="a_basic_types_8h_html_a79b856e62d8d3979c95af67c20f73c60a74c53bcd3dcb2bb79993b2fec37d362a"><div class="ttname"><a href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60a74c53bcd3dcb2bb79993b2fec37d362a">ViewPreset::XY</a></div><div class="ttdeci">@ XY</div><div class="ttdef"><b>Определения</b> BasicTypes.h:3</div></div>
@@ -124,15 +160,23 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="ttc" id="a_basic_types_8h_html_a79b856e62d8d3979c95af67c20f73c60ada9d9a8877decfb3dce19cf7856e721c"><div class="ttname"><a href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60ada9d9a8877decfb3dce19cf7856e721c">ViewPreset::ZY</a></div><div class="ttdeci">@ ZY</div><div class="ttdef"><b>Определения</b> BasicTypes.h:3</div></div>
 <div class="ttc" id="a_basic_types_8h_html_a79b856e62d8d3979c95af67c20f73c60ae65075d550f9b5bf9992fa1d71a131be"><div class="ttname"><a href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60ae65075d550f9b5bf9992fa1d71a131be">ViewPreset::XYZ</a></div><div class="ttdeci">@ XYZ</div><div class="ttdef"><b>Определения</b> BasicTypes.h:3</div></div>
 <div class="ttc" id="a_basic_types_8h_html_a79b856e62d8d3979c95af67c20f73c60affa4ba973372c3650fd0881abeca6512"><div class="ttname"><a href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60affa4ba973372c3650fd0881abeca6512">ViewPreset::YZ</a></div><div class="ttdeci">@ YZ</div><div class="ttdef"><b>Определения</b> BasicTypes.h:3</div></div>
-<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2d"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a></div><div class="ttdeci">MeshDisplayMode</div><div class="ttdoc">Режим отображения меша.</div><div class="ttdef"><b>Определения</b> BasicTypes.h:6</div></div>
-<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412">MeshDisplayMode::SurfaceOnly</a></div><div class="ttdeci">@ SurfaceOnly</div><div class="ttdoc">Отображаются только грани (surface).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:8</div></div>
-<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></div><div class="ttdeci">@ Both</div><div class="ttdoc">Отображаются и рёбра, и грани (surface + edge visibility).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:9</div></div>
-<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d">MeshDisplayMode::EdgesOnly</a></div><div class="ttdeci">@ EdgesOnly</div><div class="ttdoc">Отображаются только рёбра (wireframe).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:7</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a97c86a9e54fb66f54ef9c687efbbe238"><div class="ttname"><a href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a></div><div class="ttdeci">SampleDisplayMode</div><div class="ttdoc">Режим отображения скалярного поля образца.</div><div class="ttdef"><b>Определения</b> BasicTypes.h:19</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a97c86a9e54fb66f54ef9c687efbbe238a0b3303e86f36d6d2b1266da88cf76e66"><div class="ttname"><a href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238a0b3303e86f36d6d2b1266da88cf76e66">SampleDisplayMode::Contour</a></div><div class="ttdeci">@ Contour</div><div class="ttdoc">Nodes + banded contour (значения в узлах, контурный режим включён).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:22</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a97c86a9e54fb66f54ef9c687efbbe238a187c6ad3a74cc93ac6c2229d398e383e"><div class="ttname"><a href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238a187c6ad3a74cc93ac6c2229d398e383e">SampleDisplayMode::Nodes</a></div><div class="ttdeci">@ Nodes</div><div class="ttdoc">Значения берутся из узлов (PointData).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:20</div></div>
+<div class="ttc" id="a_basic_types_8h_html_a97c86a9e54fb66f54ef9c687efbbe238aaa56a2e65d8106aef3c61e4f6bf94fdb"><div class="ttname"><a href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238aaa56a2e65d8106aef3c61e4f6bf94fdb">SampleDisplayMode::Elements</a></div><div class="ttdeci">@ Elements</div><div class="ttdoc">Значения берутся из элементов (CellData).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:21</div></div>
+<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2d"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a></div><div class="ttdeci">MeshDisplayMode</div><div class="ttdoc">Режим отображения меша (сетки).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:9</div></div>
+<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da04ad97208e096e92952808d930d57412">MeshDisplayMode::SurfaceOnly</a></div><div class="ttdeci">@ SurfaceOnly</div><div class="ttdoc">Отображаются только грани (surface).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:11</div></div>
+<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></div><div class="ttdeci">@ Both</div><div class="ttdoc">Отображаются и рёбра, и грани (surface + edge visibility).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:12</div></div>
+<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da8735674e5128acae25eec86c8a1bf88d">MeshDisplayMode::EdgesOnly</a></div><div class="ttdeci">@ EdgesOnly</div><div class="ttdoc">Отображаются только рёбра (wireframe).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:10</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_4c791095a0ee53d431cd5dcd5a84e62f.html">include</a></li><li class="navelem"><a href="dir_b0d9f5ecffc097cecdea7d6ece65e560.html">render-data</a></li><li class="navelem"><a href="_basic_types_8h.html">BasicTypes.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

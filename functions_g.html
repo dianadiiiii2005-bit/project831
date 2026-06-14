@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Члены классов</title>
+<title>PressureIdentification: Члены классов</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -82,6 +79,20 @@ document.addEventListener('DOMContentLoaded', () => {
   </ul>
 </div><!-- main-nav -->
 </div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_g.html','',''); });
+</script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -105,55 +116,92 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 
 <div class="contents">
-<div class="textblock">Список всех документированных членов классов со ссылками на документацию по классу для каждого члена.</div><br/>
-<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a></div>
+<div class="textblock">Список всех членов классов со ссылками на классы, к которым они принадлежат.</div><br/>
+<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_j.html#index_j">J</a><div class="alphasepar"></div><a class="qindex" href="functions_k.html#index_k">K</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_q.html#index_q">Q</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_x.html#index_x">X</a><div class="alphasepar"></div><a class="qindex" href="functions_y.html#index_y">Y</a><div class="alphasepar"></div><a class="qindex" href="functions_z.html#index_z">Z</a><div class="alphasepar"></div><a class="qindex" href="functions_~.html#index_~">~</a></div>
 
 
 <h3 class="doxsection"><a id="index_g" name="index_g"></a>- g -</h3><ul>
-<li>get_active_pick_mode()&#160;:&#160;<a class="el" href="a00770.html#a9e9f4ef2f926e730f466f6d766a01921">RenderDataViewer</a></li>
-<li>get_boundary_conditions_controller()&#160;:&#160;<a class="el" href="a01226.html#afcb0fa2af53596782e410c361daf4f13">fem::project::ProcessManager</a></li>
-<li>get_clockwise()&#160;:&#160;<a class="el" href="a00850.html#a99c23ba87e36b0f57619e697a992c98c">HueCircleWidget</a></li>
-<li>get_error_description()&#160;:&#160;<a class="el" href="a00946.html#aa76b7de3128d44e7af9873aeb72652fe">Aggregator</a></li>
-<li>get_fem_node_of_sample_id_start()&#160;:&#160;<a class="el" href="a01082.html#af181ecb7b80bb7479fb4a9b781183e3d">ISolver</a></li>
-<li>get_fem_rhs_id_shift()&#160;:&#160;<a class="el" href="a01078.html#a33ba7e37ed8fe322806312e96cc8abf8">IHeatConductionSolver</a>, <a class="el" href="a01082.html#aa7cec2dc9f63dff54a17ec41df00733f">ISolver</a>, <a class="el" href="a01094.html#a6b23d4729bf3b97359326241bbe75931">ViscoplasticityQuasi3DSolver</a>, <a class="el" href="a01098.html#ae14ebf4cf0235172a73129e25d16d4c7">ViscoplasticityShellProductSolver</a>, <a class="el" href="a01102.html#a46b7bd2017379fcb2a6d545433ed8059">ViscoplasticitySimple2DSolver</a></li>
-<li>get_fem_solution_id_shift()&#160;:&#160;<a class="el" href="a01078.html#ac7974b0487fc244b632a50584329c702">IHeatConductionSolver</a>, <a class="el" href="a01082.html#a2fd12988b7dbf2f16ec3c57dfdeeadc0">ISolver</a>, <a class="el" href="a01094.html#acd01faab17564445371939a35a68cf1c">ViscoplasticityQuasi3DSolver</a>, <a class="el" href="a01098.html#af8d64b36fd4da3731907e47eb9d6aa39">ViscoplasticityShellProductSolver</a>, <a class="el" href="a01102.html#a79bd465f3f6932856b6ee426790abd25">ViscoplasticitySimple2DSolver</a></li>
-<li>get_instrument_force()&#160;:&#160;<a class="el" href="a00946.html#a4465f1dfe5a4cff6948f49a45ba93566">Aggregator</a></li>
-<li>get_instruments_task_controller()&#160;:&#160;<a class="el" href="a01226.html#ab10283c7b86f7ea2cc0fc989aaeab164">fem::project::ProcessManager</a></li>
-<li>get_instruments_tasks()&#160;:&#160;<a class="el" href="a01226.html#a33644dcd49ea7b9d952850f06236ec07">fem::project::ProcessManager</a></li>
-<li>get_json()&#160;:&#160;<a class="el" href="a01002.html#ae625b235c19f09594e4cb6a23d51f71f">ArrheniusTypeMaterial</a>, <a class="el" href="a01006.html#afeedbc326e224e0b732fd94cd7551a6c">BackofenMaterial</a>, <a class="el" href="a01010.html#a7650161a6ebf09e24546094ad4512712">BackofenPolynomialMaterial</a>, <a class="el" href="a01250.html#ac7d810946634d30be46407cbb17fbedb">fem::project::BoundaryConditionsControllerFixed</a>, <a class="el" href="a01254.html#a138744a4be5ac87c250d26777192d9f9">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe</a>, <a class="el" href="a01262.html#a3ce743cf979a5726d28a25cdb79cfc3b">fem::project::BoundaryConditionsControllerPressureInnerBound2DFixed</a>, <a class="el" href="a01266.html#ac05af52f95f4bf19bbf1b44983187da5">fem::project::BoundaryConditionsControllerPressureShellProductFixed</a>, <a class="el" href="a01214.html#a3a0bf0e62c599882f91092a1465e249f">fem::project::IController</a>, <a class="el" href="a01226.html#af7b3dda9ba8595b638355bc9334a4649">fem::project::ProcessManager</a>, <a class="el" href="a01282.html#adbfcae16186e19ed696d558cb7ebfe5d">fem::project::RemeshingControllerChangeable</a>, <a class="el" href="a01286.html#a9d671c2166fdf4d17c308a567220407a">fem::project::RemeshingControllerFixed</a>, <a class="el" href="a01290.html#a0c0b51cd7f6517dfd6f82c6b817c0856">fem::project::SavingControllerInterval</a>, <a class="el" href="a01298.html#a740c2de073a5b3ccbe78d8ad0878418a">fem::project::StepControllerFixed</a>, <a class="el" href="a01302.html#a162b45fe9e6326b5c6253e1d6c5a4571">fem::project::StepControllerMultiplicative</a>, <a class="el" href="a01306.html#a5f41f5f1e5be7d27c0891302263a5c95">fem::project::StopConditionStep</a>, <a class="el" href="a01310.html#af1a2ee934cc36954a5e3a76ee045c273">fem::project::StopConditionTime</a>, <a class="el" href="a00986.html#a56990da0f227f68ae5bd2592470817cb">HeatConductorConstMaterial</a>, <a class="el" href="a00994.html#a917a1a5126f6c351a80a78793e3fa0be">IMaterial</a></li>
-<li>get_max_t()&#160;:&#160;<a class="el" href="a00846.html#a539b81ce818ec29189cad9dd7c30c753">GradientBarWidget</a></li>
-<li>get_mesh_edge_length()&#160;:&#160;<a class="el" href="a01190.html#ac1b370753dca802ce7e06aa00dfab23c">fem::project::IRemeshingController</a>, <a class="el" href="a01226.html#a00c4c2930adb225d3499707ba2613fa3">fem::project::ProcessManager</a>, <a class="el" href="a01282.html#a3c231463232149f96a8da95b5b48058f">fem::project::RemeshingControllerChangeable</a>, <a class="el" href="a01286.html#a5fb993653986aaa2ef3d802cd831e0ea">fem::project::RemeshingControllerFixed</a></li>
-<li>get_min_t()&#160;:&#160;<a class="el" href="a00846.html#a3c9c33d38701c258d9a9c70d56003246">GradientBarWidget</a></li>
-<li>get_point()&#160;:&#160;<a class="el" href="a00926.html#a896efac48b36adc12d42c6f8feeccbd1">mesh2d::Foundation</a></li>
-<li>get_point_index()&#160;:&#160;<a class="el" href="a00926.html#a5c19563475f7cf9c35609f34d1dad9db">mesh2d::Foundation</a></li>
-<li>get_remeshing_controller()&#160;:&#160;<a class="el" href="a01226.html#a81abf298c1aa1b8341dccfca01ec699b">fem::project::ProcessManager</a></li>
-<li>get_sample_elements_bound_number()&#160;:&#160;<a class="el" href="a00946.html#a4e7c890b8889e6f14f106fb4af0efb2f">Aggregator</a></li>
-<li>get_sample_elements_number()&#160;:&#160;<a class="el" href="a00946.html#ad6b21ec94d04031a52309cb0f1f4e371">Aggregator</a></li>
-<li>get_sample_json()&#160;:&#160;<a class="el" href="a00754.html#a9f5076f4795e32153bcbaf952a793dcb">SampleEditorDialog</a></li>
-<li>get_sample_nodes_bound_number()&#160;:&#160;<a class="el" href="a00946.html#a7eab6a9ddecf30a426ed882f29e5c7c8">Aggregator</a></li>
-<li>get_sample_nodes_in_bound_number()&#160;:&#160;<a class="el" href="a00946.html#a74fd9f1efe3a17b41e54c2e21f301eff">Aggregator</a></li>
-<li>get_sample_nodes_in_element_number()&#160;:&#160;<a class="el" href="a00946.html#a82d887ea58434ec228abd9645ced9067">Aggregator</a></li>
-<li>get_sample_nodes_number()&#160;:&#160;<a class="el" href="a00946.html#a5ab270ae6262e8b1a72efcd49901fc4d">Aggregator</a></li>
-<li>get_saving_controller()&#160;:&#160;<a class="el" href="a01226.html#aa8a74c9dacf4ed610feb860b128eeb98">fem::project::ProcessManager</a></li>
-<li>get_saving_path_file()&#160;:&#160;<a class="el" href="a01194.html#a9fa1cac6eb5322d599459a58f64a3216">fem::project::ISavingController</a>, <a class="el" href="a01226.html#a63278a78bff336d8adf1ba168322b6e1">fem::project::ProcessManager</a>, <a class="el" href="a01290.html#a03d22c025876ea4807f9730c682de8b1">fem::project::SavingControllerInterval</a></li>
-<li>get_settings_json()&#160;:&#160;<a class="el" href="a01326.html#a66fed93f0695aa100eadeb07a6876af7">fem::RecordingsLoader</a></li>
-<li>get_solver()&#160;:&#160;<a class="el" href="a00946.html#a3ab95d53115a4cdb6412574f196ab89e">Aggregator</a></li>
-<li>get_solver_task_controller()&#160;:&#160;<a class="el" href="a01226.html#abc1d8d5a4ea28994bc20d8f3350fc338">fem::project::ProcessManager</a></li>
-<li>get_step()&#160;:&#160;<a class="el" href="a01202.html#a7d0b17a4593268187823d76fea4cdbe4">fem::project::IStepController</a>, <a class="el" href="a01226.html#a223523cb94c7e200aba2a6b1b2969326">fem::project::ProcessManager</a>, <a class="el" href="a01298.html#aca05bb5aa07a5187293e6747b0a85a5f">fem::project::StepControllerFixed</a>, <a class="el" href="a01302.html#a6316c1c4626d748cd997ad549c1be587">fem::project::StepControllerMultiplicative</a></li>
-<li>get_step_controller()&#160;:&#160;<a class="el" href="a01226.html#a59a178511375f79a86721a5ef0ee6e6c">fem::project::ProcessManager</a></li>
-<li>get_step_duration()&#160;:&#160;<a class="el" href="a00946.html#a8d432eb8c222370b087f6a4439f9a30a">Aggregator</a>, <a class="el" href="a01202.html#aaf2650a8466efc7aa0c83382800119ab">fem::project::IStepController</a>, <a class="el" href="a01226.html#a5727bb59760bb64bd0eccbdf15cf0883">fem::project::ProcessManager</a>, <a class="el" href="a01298.html#a036b7e34c49e40b4e95f8f1b79e0a0dc">fem::project::StepControllerFixed</a>, <a class="el" href="a01302.html#a8770b2f10325f202ccacb4e045c3d3c9">fem::project::StepControllerMultiplicative</a></li>
-<li>get_stop_condition()&#160;:&#160;<a class="el" href="a01226.html#af16329aa42ff58667f7cb98bd5284aab">fem::project::ProcessManager</a></li>
-<li>get_stop_time()&#160;:&#160;<a class="el" href="a01206.html#a577b4da922086df51c26338cd9504cd0">fem::project::IStopCondition</a>, <a class="el" href="a01306.html#a6fb2e29b8b69cae55c75b496c8afb991">fem::project::StopConditionStep</a>, <a class="el" href="a01310.html#a69d1766e54ea0298c6ff1907e29bc21f">fem::project::StopConditionTime</a></li>
-<li>get_total_time()&#160;:&#160;<a class="el" href="a01202.html#a25612cdd83e4a6796312fb9ebe27bbc3">fem::project::IStepController</a>, <a class="el" href="a01226.html#ad24bf9abf585957726ea8de359abb083">fem::project::ProcessManager</a>, <a class="el" href="a01298.html#ace6c7e22ef9d269a47122834524c4482">fem::project::StepControllerFixed</a>, <a class="el" href="a01302.html#a6939a95c07303b5db9da581531dc5349">fem::project::StepControllerMultiplicative</a></li>
-<li>GetIDs()&#160;:&#160;<a class="el" href="a00882.html#aada4d2c77164d3f9956ee857f1f2be72">BaseFactory&lt; IItem &gt;</a></li>
-<li>GetValue()&#160;:&#160;<a class="el" href="a00926.html#a769fee5a7bbfc05ee4e7013f15fd5e57">mesh2d::Foundation</a></li>
-<li>GetWeight()&#160;:&#160;<a class="el" href="a00926.html#a0ddc1f884f1f58cc0fb2d2aa32465ee0">mesh2d::Foundation</a></li>
+<li>g&#160;:&#160;<a class="el" href="struct_color_r_g_b_a.html#ad7180a154dc683284d99830938852760">ColorRGBA</a></li>
+<li>generate_json()&#160;:&#160;<a class="el" href="class_instrument_editor_dialog.html#ac3d3f231444463f07cc0803fd80179eb">InstrumentEditorDialog</a></li>
+<li>geometry_changed()&#160;:&#160;<a class="el" href="class_instrument_painter_widget.html#a804efe42b29300246c702560f56423b9">InstrumentPainterWidget</a></li>
+<li>get_active_pick_mode()&#160;:&#160;<a class="el" href="class_render_data_viewer.html#a9e9f4ef2f926e730f466f6d766a01921">RenderDataViewer</a></li>
+<li>get_clockwise()&#160;:&#160;<a class="el" href="class_hue_circle_widget.html#a99c23ba87e36b0f57619e697a992c98c">HueCircleWidget</a></li>
+<li>get_condition()&#160;:&#160;<a class="el" href="classfem_1_1_i_command.html#a8f0f1424b358c9beebae4ecd6b7b0898">fem::ICommand</a></li>
+<li>get_current_pressure()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_table.html#a2500633cb2c461f9aa200a6bc2fd33dd">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DTable</a></li>
+<li>get_current_state()&#160;:&#160;<a class="el" href="classfem_1_1_project_job.html#a3c9e3d21741ee4011c158897d537e0c6">fem::ProjectJob</a>, <a class="el" href="classfem_1_1_recording_job.html#a056ec1988635b802be24f8a1d59e6e10">fem::RecordingJob</a></li>
+<li>get_error_description()&#160;:&#160;<a class="el" href="class_aggregator.html#aa76b7de3128d44e7af9873aeb72652fe">Aggregator</a></li>
+<li>get_fem_node_of_sample_id_start()&#160;:&#160;<a class="el" href="class_i_solver.html#af181ecb7b80bb7479fb4a9b781183e3d">ISolver</a></li>
+<li>get_fem_rhs_id_shift()&#160;:&#160;<a class="el" href="class_i_solver.html#a86e7f1724de9170e98ab523afc6f7d76">ISolver</a>, <a class="el" href="class_viscoplasticity_simple2_d_solver.html#a7a28ff5db109d06550e573e97c41a931">ViscoplasticitySimple2DSolver</a></li>
+<li>get_fem_solution_id_shift()&#160;:&#160;<a class="el" href="class_i_solver.html#a52e9cc7d6661fcb7675ccd6be34009c0">ISolver</a>, <a class="el" href="class_viscoplasticity_simple2_d_solver.html#a580a062703fa73ff717b1d8516525e61">ViscoplasticitySimple2DSolver</a></li>
+<li>get_instrument_edges()&#160;:&#160;<a class="el" href="class_aggregator.html#acf5b6124d0b6b0ae0b9d35a2daa61055">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#ac4985b43739cf4afa698a6bd63e4984b">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a789ac0cc0911bfc886c26451b6d26573">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a27fa83b68f3be413f4b1d7c80657feab">fem::RecordingJob</a></li>
+<li>get_instrument_edges_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a5c55981ef20a9a5d81a10874fd0c9559">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a9c3fe4ce014c19df33b5e478a6152906">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a75cb6dd918b6e91526c44f85167be244">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a78d8a2f67d3c8a44036e14b54f2b947b">fem::RecordingJob</a></li>
+<li>get_instrument_faces()&#160;:&#160;<a class="el" href="class_aggregator.html#acbc191ae85f3d7a8016fa8eb366a12fa">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a99d856b5b4bfb163e6dd37f8c9221ceb">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a8bd94c70c1a3ab7dc71a304f4aa77d95">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a11a065ece642c2695f2eaeef8a4295e7">fem::RecordingJob</a></li>
+<li>get_instrument_faces_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a4998f5e8b42ff23b4079f48416e4a4f0">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a5b2aa0a1f4dfc1f395bbfc9ed3e9c955">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a54e7b0e8cc344eaa3eee8ec5ce4acf77">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#af74d217d2b6c5a594507f4076b3b146b">fem::RecordingJob</a></li>
+<li>get_instrument_force()&#160;:&#160;<a class="el" href="class_aggregator.html#a4465f1dfe5a4cff6948f49a45ba93566">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#ab13245ca570b0adbae3e0e0456ba8a3e">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a4664533b4110d36937d55ee151425de6">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#af464886869410f98d1374bd880ca9558">fem::RecordingJob</a></li>
+<li>get_instrument_force_by_power()&#160;:&#160;<a class="el" href="class_aggregator.html#aecdea9446b40667ff2cef98271ec4bc7">Aggregator</a></li>
+<li>get_instrument_force_by_XZ()&#160;:&#160;<a class="el" href="class_aggregator.html#a2c8043ceb6203facbaab2dc27945a434">Aggregator</a></li>
+<li>get_instrument_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#a196d430fd940a9ba86c885cbe8fadcfa">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#aa4893e4c0852e9aea2cb7403b9ea0751">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#acfc75f927d37ad530feb3951bf8ef9ea">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a087826d54dafb3d9cf0db4feb8dd85c1">fem::RecordingJob</a></li>
+<li>get_instrument_json()&#160;:&#160;<a class="el" href="class_aggregator.html#a9848fdf2f0acb34ab2524ec1a317edb9">Aggregator</a>, <a class="el" href="class_instrument_editor_dialog.html#a1e3fab3051c0958296310a045f3309d2">InstrumentEditorDialog</a></li>
+<li>get_instrument_nodes_data()&#160;:&#160;<a class="el" href="class_aggregator.html#a20e1607d61fe69f5ee226985059a1641">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#afa682f8e4ef70454decc242cbb06d150">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#aa653c0d040260650d4657fd363cf55fd">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a5fa7da8c40da49be2b9a1d6b04888ec1">fem::RecordingJob</a></li>
+<li>get_instrument_nodes_data_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#a47592f007ef4836a542f94eb43355754">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#ac5d7937c9588fae88510a28399c51c36">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#acaf166ac7b7219bd36d3ca685dccea5e">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#ac96f598cc4fbf9dd42bade2ad66da876">fem::RecordingJob</a></li>
+<li>get_instrument_nodes_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a8fe54026a0de7335f8e27dbf4a42d407">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a7f6c75af781bd13bf64fe2d2e7f94033">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a4091469e81478e9047f54e2a3047699f">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a293e7e47bdf018b80f256c5cde078ec9">fem::RecordingJob</a></li>
+<li>get_iteration_error()&#160;:&#160;<a class="el" href="class_aggregator.html#a35f0c28efe272e0d5de713257aafc4c1">Aggregator</a>, <a class="el" href="class_i_solver.html#a07d8c31b34b6859553b6a30dcdf334f6">ISolver</a></li>
+<li>get_iterations_per_step_current_number()&#160;:&#160;<a class="el" href="class_aggregator.html#aa8858073b0556980de3f5aa6e905a85e">Aggregator</a>, <a class="el" href="class_i_solver.html#a683fb55d4df6dbca134d9a533bfcb551">ISolver</a></li>
+<li>get_iterations_per_step_maximum_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a12b0bd8f132a4bea6c1ff59143bd7931">Aggregator</a>, <a class="el" href="class_i_solver.html#a5766a0afb784d03764934afbf682f7d4">ISolver</a></li>
+<li>get_json()&#160;:&#160;<a class="el" href="class_backofen_material.html#afeedbc326e224e0b732fd94cd7551a6c">BackofenMaterial</a>, <a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_fixed.html#ac7d810946634d30be46407cbb17fbedb">fem::project::BoundaryConditionsControllerFixed</a>, <a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_fixed_pipe.html#a138744a4be5ac87c250d26777192d9f9">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DFixedPipe</a>, <a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_axisymmetric2_d_table.html#a75e6e51c8d9031382e260b51b258ceff">fem::project::BoundaryConditionsControllerPressureAxisymmetric2DTable</a>, <a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_inner_bound2_d_fixed.html#a3ce743cf979a5726d28a25cdb79cfc3b">fem::project::BoundaryConditionsControllerPressureInnerBound2DFixed</a>, <a class="el" href="classfem_1_1project_1_1_boundary_conditions_controller_pressure_shell_product_fixed.html#ac05af52f95f4bf19bbf1b44983187da5">fem::project::BoundaryConditionsControllerPressureShellProductFixed</a>, <a class="el" href="classfem_1_1project_1_1_instruments_task_controller_copy_paste.html#ad3f50608ba2598c6b1d149841c5c21d7">fem::project::InstrumentsTaskControllerCopyPaste</a>, <a class="el" href="classfem_1_1project_1_1_remeshing_controller_changeable.html#adbfcae16186e19ed696d558cb7ebfe5d">fem::project::RemeshingControllerChangeable</a>, <a class="el" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a9d671c2166fdf4d17c308a567220407a">fem::project::RemeshingControllerFixed</a>, <a class="el" href="classfem_1_1project_1_1_saving_controller_interval.html#a0c0b51cd7f6517dfd6f82c6b817c0856">fem::project::SavingControllerInterval</a>, <a class="el" href="classfem_1_1project_1_1_solver_task_controller_copy_paste.html#a42375300549709a14f012b4fd600ffb6">fem::project::SolverTaskControllerCopyPaste</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_fixed.html#a740c2de073a5b3ccbe78d8ad0878418a">fem::project::StepControllerFixed</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_multiplicative.html#a162b45fe9e6326b5c6253e1d6c5a4571">fem::project::StepControllerMultiplicative</a>, <a class="el" href="classfem_1_1project_1_1_stop_condition_step.html#a5f41f5f1e5be7d27c0891302263a5c95">fem::project::StopConditionStep</a>, <a class="el" href="classfem_1_1project_1_1_stop_condition_time.html#af1a2ee934cc36954a5e3a76ee045c273">fem::project::StopConditionTime</a></li>
+<li>get_material_json()&#160;:&#160;<a class="el" href="class_aggregator.html#a935cf35c17af911d1c8690f77956516e">Aggregator</a></li>
+<li>get_material_path()&#160;:&#160;<a class="el" href="class_material_editor_dialog.html#a6854b1fd7fc9087086fd00a8504aaf84">MaterialEditorDialog</a></li>
+<li>get_max_t()&#160;:&#160;<a class="el" href="class_gradient_bar_widget.html#a539b81ce818ec29189cad9dd7c30c753">GradientBarWidget</a></li>
+<li>get_mesh_edge_length()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_remeshing_controller_changeable.html#a3c231463232149f96a8da95b5b48058f">fem::project::RemeshingControllerChangeable</a>, <a class="el" href="classfem_1_1project_1_1_remeshing_controller_fixed.html#a5fb993653986aaa2ef3d802cd831e0ea">fem::project::RemeshingControllerFixed</a></li>
+<li>get_mesher()&#160;:&#160;<a class="el" href="class_aggregator.html#afb95bac1d357184d24d85eedafb96a93">Aggregator</a></li>
+<li>get_mesher_id()&#160;:&#160;<a class="el" href="class_aggregator.html#af26101811462628bf2108a359f2473bc">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a5ab27ae3be4ecc3760736429f9b76a91">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a19eb0feaf742600a6bc7482c8247c5b4">fem::IFemObservable</a></li>
+<li>get_mesher_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#a33f479eeb108371420f20399e40315c0">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a9c2e1313783037f4b33b443e49448ea3">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a14284a424c1074adacacb74c214493a3">fem::IFemObservable</a></li>
+<li>get_min_t()&#160;:&#160;<a class="el" href="class_gradient_bar_widget.html#a3c9c33d38701c258d9a9c70d56003246">GradientBarWidget</a></li>
+<li>get_model()&#160;:&#160;<a class="el" href="class_aggregator.html#a3fd58e984dc4ae53a1d44e2d511968d5">Aggregator</a></li>
+<li>get_nodes_ids_in_entities()&#160;:&#160;<a class="el" href="class_entity_manager.html#a337913c745fb55ae4912728ad960d46a">EntityManager</a></li>
+<li>get_parser()&#160;:&#160;<a class="el" href="class_aggregator.html#a885b49e607f48712101bee3b57595cc5">Aggregator</a></li>
+<li>get_process_manager()&#160;:&#160;<a class="el" href="classfem_1_1_project_job.html#a0abbd45c9c536ecbbaf9d08cf3221219">fem::ProjectJob</a></li>
+<li>get_sample_bounds_data()&#160;:&#160;<a class="el" href="class_aggregator.html#a059f93fe4f052c477de80244333b17e2">Aggregator</a></li>
+<li>get_sample_bounds_data_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#a79f7aded39cb59018020966358c00d51">Aggregator</a></li>
+<li>get_sample_bounds_number()&#160;:&#160;<a class="el" href="class_aggregator.html#abb7caace2ee2c4dde2130fc752ee47a7">Aggregator</a></li>
+<li>get_sample_elements_bound_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#a8cd37917c64514f46547355cd9d1bdc7">Aggregator</a></li>
+<li>get_sample_elements_data()&#160;:&#160;<a class="el" href="class_aggregator.html#a399847c0f0e3c638dbeee9d754a484ce">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a6eaa5460e553b5436a98376f538a08de">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a01073ed718e8ffbd8e8b06aa427972b1">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#aed3d3f643a78b1c97753b1f022ba6c9c">fem::RecordingJob</a></li>
+<li>get_sample_elements_data_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#adb0064262bd2b5b8832f9c2f29412a03">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a295cf1b58c0539a18a48b72733bdc465">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a73a91f3fa110ace272a6a9d33ae95dac">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#abb4768e173cbf9d08f415531b253b104">fem::RecordingJob</a></li>
+<li>get_sample_elements_number()&#160;:&#160;<a class="el" href="class_aggregator.html#ad6b21ec94d04031a52309cb0f1f4e371">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a8dff1cbb0d1923da480508d04af36d68">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a0340c04fff2a6a28addd47d0e84b235f">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a1f30eb76c933694dcd1213cef0607748">fem::RecordingJob</a></li>
+<li>get_sample_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#adc140a09a6e5a5b5c388bb24adde8782">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a769886684f46de0ccbef513622c952bc">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a2ad17d7ee1c2fb164a0f1625bcf23700">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a38d4c2d09ca1d8acc3f51260adca5127">fem::RecordingJob</a></li>
+<li>get_sample_json()&#160;:&#160;<a class="el" href="class_aggregator.html#a02a41c0d01bf036ce571ac589ce7fe43">Aggregator</a>, <a class="el" href="class_sample_editor_dialog.html#a9f5076f4795e32153bcbaf952a793dcb">SampleEditorDialog</a></li>
+<li>get_sample_nodes_bound_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#a6f9e3d8d80e34b8a3b4274dea9ef93dc">Aggregator</a></li>
+<li>get_sample_nodes_bound_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a7eab6a9ddecf30a426ed882f29e5c7c8">Aggregator</a></li>
+<li>get_sample_nodes_data()&#160;:&#160;<a class="el" href="class_aggregator.html#a2dcd6cff6585ba11bbf69f51a5d8660d">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#aa1329cf0f13224e494eb0d92a451557c">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a37a6a465a0871acbcf8df749104745fd">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#acdc6d295bf58c422da73c8549747b789">fem::RecordingJob</a></li>
+<li>get_sample_nodes_data_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#af676a0b01c03a3702f1c4c1f3f511aed">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a0776965e91722a65bbb46d3409f4c0a7">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a900f5ea023670bc5b38d238d3c4d8fa5">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a7a92764dc3bdb32f44d06beaa3dec798">fem::RecordingJob</a></li>
+<li>get_sample_nodes_ids_in_bounds()&#160;:&#160;<a class="el" href="class_aggregator.html#a0f451ceee5bb048b337c6f22ad40ad99">Aggregator</a></li>
+<li>get_sample_nodes_ids_in_elements()&#160;:&#160;<a class="el" href="class_aggregator.html#ace79aba163c897bc72f308c098af8b35">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a827bcbffa44ba1cc7e4299cd404ff4c1">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#ae9e17dc0bee5a63184c80dfd9c506e9b">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#aa758aa23aca94320686399a5a106002c">fem::RecordingJob</a></li>
+<li>get_sample_nodes_in_bound_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a74fd9f1efe3a17b41e54c2e21f301eff">Aggregator</a></li>
+<li>get_sample_nodes_in_element_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a82d887ea58434ec228abd9645ced9067">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a5dbef6abbee39e3cbc200a870a6d3d29">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#af3f2f0fff3885f9f13ab9064356ff1e6">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#af439ab4ec8f83b689311efb875e3140a">fem::RecordingJob</a></li>
+<li>get_sample_nodes_number()&#160;:&#160;<a class="el" href="class_aggregator.html#a5ab270ae6262e8b1a72efcd49901fc4d">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a0769b6699ef7591d37a259de23367fa4">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a5f3a6b56cab3e78f65eaeefc5414ebee">fem::IFemObservable</a>, <a class="el" href="classfem_1_1_recording_job.html#a46a6dba6dfdf913f3b9ce6c92b9c55c7">fem::RecordingJob</a></li>
+<li>get_saving_path_file()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_saving_controller_interval.html#a03d22c025876ea4807f9730c682de8b1">fem::project::SavingControllerInterval</a></li>
+<li>get_solver()&#160;:&#160;<a class="el" href="class_aggregator.html#a3ab95d53115a4cdb6412574f196ab89e">Aggregator</a></li>
+<li>get_solver_id()&#160;:&#160;<a class="el" href="class_aggregator.html#ad9c728e91706cca575cfaa5790169db7">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a7de61542f26368a8c0be7818d5b8ac73">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a55f7f3f2afc4dcd82cde2ef12a75e469">fem::IFemObservable</a></li>
+<li>get_solver_ids()&#160;:&#160;<a class="el" href="class_aggregator.html#a09bb2e5e328cb6306c2cb1fc38df55ec">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#a3111f36a2e61c9eebf05dbe792b743fd">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#ad350cd38d047c7a38a8329822575dc85">fem::IFemObservable</a></li>
+<li>get_state()&#160;:&#160;<a class="el" href="classfem_1_1_condition.html#a7f4e9fd32011a779dd577430d7783a84">fem::Condition</a></li>
+<li>get_step()&#160;:&#160;<a class="el" href="structfem_1_1_i_fem_getters.html#a7d86de5705db0f7dbd04f5b696f41070">fem::IFemGetters</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_fixed.html#aca05bb5aa07a5187293e6747b0a85a5f">fem::project::StepControllerFixed</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_multiplicative.html#a6316c1c4626d748cd997ad549c1be587">fem::project::StepControllerMultiplicative</a>, <a class="el" href="classfem_1_1_project_job.html#ab7f9a2b6b6ce22a9e2d1ed1bb420a6bc">fem::ProjectJob</a>, <a class="el" href="classfem_1_1_recording_job.html#ac6ecac32f7796a97a29e767adeeb1f72">fem::RecordingJob</a></li>
+<li>get_step_duration()&#160;:&#160;<a class="el" href="class_aggregator.html#a8d432eb8c222370b087f6a4439f9a30a">Aggregator</a>, <a class="el" href="structfem_1_1_i_fem_getters.html#acc2a75ac61631e5416f76d6b99147df6">fem::IFemGetters</a>, <a class="el" href="classfem_1_1_i_fem_observable.html#a4c3690edcbe68ae1be85c2c7720b18b0">fem::IFemObservable</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_fixed.html#a036b7e34c49e40b4e95f8f1b79e0a0dc">fem::project::StepControllerFixed</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_multiplicative.html#a8770b2f10325f202ccacb4e045c3d3c9">fem::project::StepControllerMultiplicative</a>, <a class="el" href="classfem_1_1_project_job.html#a458164cade950f1e513cafb5a7287302">fem::ProjectJob</a>, <a class="el" href="classfem_1_1_recording_job.html#a0536369310ec662ba58d68dccae5fefb">fem::RecordingJob</a></li>
+<li>get_stop_time()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_stop_condition_step.html#a6fb2e29b8b69cae55c75b496c8afb991">fem::project::StopConditionStep</a>, <a class="el" href="classfem_1_1project_1_1_stop_condition_time.html#a69d1766e54ea0298c6ff1907e29bc21f">fem::project::StopConditionTime</a></li>
+<li>get_tasks()&#160;:&#160;<a class="el" href="classfem_1_1project_1_1_instruments_task_controller_copy_paste.html#a59eb60f8fc8cc88de00cbd58e9e926ec">fem::project::InstrumentsTaskControllerCopyPaste</a></li>
+<li>get_total_snapshots_count()&#160;:&#160;<a class="el" href="classfem_1_1_recording_job.html#a136933c2077405804dab25245af7349e">fem::RecordingJob</a></li>
+<li>get_total_time()&#160;:&#160;<a class="el" href="structfem_1_1_i_fem_getters.html#addac2f595e8a4596700b710c0f57109a">fem::IFemGetters</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_fixed.html#ace6c7e22ef9d269a47122834524c4482">fem::project::StepControllerFixed</a>, <a class="el" href="classfem_1_1project_1_1_step_controller_multiplicative.html#a6939a95c07303b5db9da581531dc5349">fem::project::StepControllerMultiplicative</a>, <a class="el" href="classfem_1_1_project_job.html#a20ae322c31d099d903a356dae190475b">fem::ProjectJob</a>, <a class="el" href="classfem_1_1_recording_job.html#a1481cda5a5fd11dc1506347fd8e79738">fem::RecordingJob</a></li>
+<li>get_translator()&#160;:&#160;<a class="el" href="class_aggregator.html#a88d3b5c97bff2d0732b982f80312a377">Aggregator</a></li>
+<li>get_updating_total_snapshots()&#160;:&#160;<a class="el" href="classfem_1_1_recording_job.html#ad70d93979f6bed0f5e90c27805cada9c">fem::RecordingJob</a></li>
+<li>GradientBarWidget()&#160;:&#160;<a class="el" href="class_gradient_bar_widget.html#ab226a5ba747f0272eb8e3739bd6c8d44">GradientBarWidget</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

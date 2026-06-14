@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Файл fem-data-converter/include/fem-data-converter/UpdateRenderData.h</title>
+<title>PressureIdentification: Файл fem-data-converter/include/fem-data-converter/UpdateRenderData.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_update_render_data_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,15 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_02fd7a263d5a4f53850d5c2b3fcad0e7.html">fem-data-converter</a></li><li class="navelem"><a href="dir_dbcfc7c600ce09f7c28b34093c1e6739.html">include</a></li><li class="navelem"><a href="dir_eea375ee3612ffecc5e68d53b51e92b5.html">fem-data-converter</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#func-members">Функции</a>  </div>
   <div class="headertitle"><div class="title">Файл UpdateRenderData.h</div></div>
 </div><!--header-->
 <div class="contents">
@@ -122,15 +127,19 @@ document.addEventListener('DOMContentLoaded', () => {
 Функции</h2></td></tr>
 <tr class="memitem:a0f27bf403c9b707eb385871d888cce6a" id="r_a0f27bf403c9b707eb385871d888cce6a"><td class="memTemplParams" colspan="2">template&lt;typename RenderDataT&gt; </td></tr>
 <tr class="memitem:a0f27bf403c9b707eb385871d888cce6a template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0f27bf403c9b707eb385871d888cce6a">validate_current_fields</a> (const RenderDataT &amp;render_data, const std::set&lt; QString &gt; &amp;available_fields)</td></tr>
-<tr class="memdesc:a0f27bf403c9b707eb385871d888cce6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет является ли x_filed_id, y_field_id, z_field_id и current_field_id допустимыми.  <br /></td></tr>
+<tr class="memdesc:a0f27bf403c9b707eb385871d888cce6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет являются ли x_field_id, y_field_id, z_field_id и current_field_id допустимыми.  <br /></td></tr>
 <tr class="memitem:aa7e0ddde1d244d9513530a5014de28af" id="r_aa7e0ddde1d244d9513530a5014de28af"><td class="memTemplParams" colspan="2">template&lt;typename RenderDataT&gt; </td></tr>
 <tr class="memitem:aa7e0ddde1d244d9513530a5014de28af template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa7e0ddde1d244d9513530a5014de28af">reset_current_fields</a> (RenderDataT &amp;render_data, const std::set&lt; QString &gt; &amp;available_fields)</td></tr>
+<tr class="memdesc:aa7e0ddde1d244d9513530a5014de28af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сбрасывает неактуальные поля и выставляет начальные рекомендации для осей X, Y, Z.  <br /></td></tr>
 <tr class="memitem:a9f0042f81d6beac0915d8a49e20c2b31" id="r_a9f0042f81d6beac0915d8a49e20c2b31"><td class="memTemplParams" colspan="2">template&lt;typename RenderDataT, typename FemT&gt; </td></tr>
 <tr class="memitem:a9f0042f81d6beac0915d8a49e20c2b31 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9f0042f81d6beac0915d8a49e20c2b31">update_render_samples</a> (RenderDataT &amp;render_data, const FemT &amp;fem_interface)</td></tr>
+<tr class="memdesc:a9f0042f81d6beac0915d8a49e20c2b31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет данные образцов для рендеринга.  <br /></td></tr>
 <tr class="memitem:aceae59098a143351cbfbdacb10d32ea7" id="r_aceae59098a143351cbfbdacb10d32ea7"><td class="memTemplParams" colspan="2">template&lt;typename RenderDataT, typename FemT&gt; </td></tr>
 <tr class="memitem:aceae59098a143351cbfbdacb10d32ea7 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aceae59098a143351cbfbdacb10d32ea7">update_render_instruments</a> (RenderDataT &amp;render_data, const FemT &amp;fem_interface)</td></tr>
+<tr class="memdesc:aceae59098a143351cbfbdacb10d32ea7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет данные инструментов для рендеринга.  <br /></td></tr>
 <tr class="memitem:a9a1a9a2dfb5edda43bcac496969cffba" id="r_a9a1a9a2dfb5edda43bcac496969cffba"><td class="memTemplParams" colspan="2">template&lt;typename RenderDataT, typename FemT&gt; </td></tr>
 <tr class="memitem:a9a1a9a2dfb5edda43bcac496969cffba template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9a1a9a2dfb5edda43bcac496969cffba">update_render_all</a> (RenderDataT &amp;render_data, const FemT &amp;fem_interface)</td></tr>
+<tr class="memdesc:a9a1a9a2dfb5edda43bcac496969cffba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет все данные (образцы и инструменты) для рендеринга.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
 <a id="aa7e0ddde1d244d9513530a5014de28af" name="aa7e0ddde1d244d9513530a5014de28af"></a>
@@ -153,6 +162,22 @@ template&lt;typename RenderDataT&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Сбрасывает неактуальные поля и выставляет начальные рекомендации для осей X, Y, Z. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">RenderDataT</td><td>Тип структуры данных для рендеринга. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">render_data</td><td>Данные рендеринга для обновления. </td></tr>
+    <tr><td class="paramname">available_fields</td><td>Набор доступных полей из FEM-интерфейса.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Сбрасывает старые поля, если их больше нет в available_fields. Если все поля X,Y,Z пусты, пытается выставить начальную рекомендацию: для X: "X" или "R", для Y: "Y", для Z: "Z". </p>
 
 </div>
 </div>
@@ -177,6 +202,23 @@ template&lt;typename RenderDataT, typename FemT&gt; </div>
       </table>
 </div><div class="memdoc">
 
+<p>Обновляет все данные (образцы и инструменты) для рендеринга. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">RenderDataT</td><td>Тип структуры данных для рендеринга. </td></tr>
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">render_data</td><td>Данные рендеринга для обновления. </td></tr>
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Получает доступные поля, сбрасывает неактуальные поля, затем получает обновлённые данные образцов и инструментов из FEM-интерфейса. </p>
+
 </div>
 </div>
 <a id="aceae59098a143351cbfbdacb10d32ea7" name="aceae59098a143351cbfbdacb10d32ea7"></a>
@@ -199,6 +241,23 @@ template&lt;typename RenderDataT, typename FemT&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Обновляет данные инструментов для рендеринга. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">RenderDataT</td><td>Тип структуры данных для рендеринга. </td></tr>
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">render_data</td><td>Данные рендеринга для обновления. </td></tr>
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Получает доступные поля, сбрасывает неактуальные поля, затем получает обновлённые данные инструментов из FEM-интерфейса. </p>
 
 </div>
 </div>
@@ -223,6 +282,23 @@ template&lt;typename RenderDataT, typename FemT&gt; </div>
       </table>
 </div><div class="memdoc">
 
+<p>Обновляет данные образцов для рендеринга. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">RenderDataT</td><td>Тип структуры данных для рендеринга. </td></tr>
+    <tr><td class="paramname">FemT</td><td>Тип FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">render_data</td><td>Данные рендеринга для обновления. </td></tr>
+    <tr><td class="paramname">fem_interface</td><td>Интерфейс для получения FEM-данных.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Получает доступные поля, сбрасывает неактуальные поля, затем получает обновлённые данные образцов из FEM-интерфейса. </p>
+
 </div>
 </div>
 <a id="a0f27bf403c9b707eb385871d888cce6a" name="a0f27bf403c9b707eb385871d888cce6a"></a>
@@ -246,15 +322,40 @@ template&lt;typename RenderDataT&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Проверяет является ли x_filed_id, y_field_id, z_field_id и current_field_id допустимыми. </p>
+<p>Проверяет являются ли x_field_id, y_field_id, z_field_id и current_field_id допустимыми. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">RenderDataT</td><td>Тип структуры данных для рендеринга (должна содержать поля x_field_id, y_field_id, z_field_id, current_field_id). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">render_data</td><td>Данные рендеринга для проверки. </td></tr>
+    <tr><td class="paramname">available_fields</td><td>Набор доступных полей из FEM-интерфейса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если все указанные поля присутствуют в available_fields или пустые, false в противном случае. </dd></dl>
 
 </div>
 </div>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_02fd7a263d5a4f53850d5c2b3fcad0e7.html">fem-data-converter</a></li><li class="navelem"><a href="dir_dbcfc7c600ce09f7c28b34093c1e6739.html">include</a></li><li class="navelem"><a href="dir_eea375ee3612ffecc5e68d53b51e92b5.html">fem-data-converter</a></li><li class="navelem"><a href="_update_render_data_8h.html">UpdateRenderData.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

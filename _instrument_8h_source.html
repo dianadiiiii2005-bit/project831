@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Instrument.h</title>
+<title>PressureIdentification: Исходный файл core-wrapper/fem/source/Instrument.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_instrument_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Instrument.h</div></div>
 </div><!--header-->
@@ -113,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="source_2_common_2_types_8h.html">Common/Types.h</a>&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;Common/Types.h&gt;</span></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;map&gt;</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;string&gt;</span></div>
@@ -136,25 +150,25 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_half_edge.html">   36</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="struct_instrument_1_1_half_edge.html">HalfEdge</a> {</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_half_edge.html#ae3c78c15d57bf7c8ea663b687110b35a">   38</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="struct_instrument_1_1_half_edge.html#ae3c78c15d57bf7c8ea663b687110b35a">is_border</a>() const noexcept { <span class="keywordflow">return</span> <a class="code hl_variable" href="struct_instrument_1_1_half_edge.html#aed56b43d5be4991cbdc13aee1a4e8508">twin</a> == <span class="keyword">nullptr</span>; } </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <a class="code hl_struct" href="struct_instrument_1_1_face.html">Face</a>* <a class="code hl_function" href="struct_instrument_1_1_half_edge.html#a1c01634965852e2034b64766995dbfce">neightbour</a>() const noexcept;  </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        uint32_t <a class="code hl_function" href="struct_instrument_1_1_half_edge.html#ad3d65c39c8f688e1d8e609518d289f19">next_node_id</a>() const noexcept; </div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_half_edge.html#afc6b994d0fe16b742c221ee68eee1789">   39</a></span>        <a class="code hl_struct" href="struct_instrument_1_1_face.html">Face</a>* <a class="code hl_function" href="struct_instrument_1_1_half_edge.html#afc6b994d0fe16b742c221ee68eee1789">neightbour</a>() const noexcept;  </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_half_edge.html#ad3d65c39c8f688e1d8e609518d289f19">   40</a></span>        uint32_t <a class="code hl_function" href="struct_instrument_1_1_half_edge.html#ad3d65c39c8f688e1d8e609518d289f19">next_node_id</a>() const noexcept; </div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    public:</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_half_edge.html#ad9332dbd401e0cba7b4551634c36de79">   42</a></span>        uint32_t <a class="code hl_variable" href="struct_instrument_1_1_half_edge.html#ad9332dbd401e0cba7b4551634c36de79">node_id</a> = std::numeric_limits&lt;uint32_t&gt;::max(); </div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_half_edge.html#aed56b43d5be4991cbdc13aee1a4e8508">   43</a></span>        <a class="code hl_struct" href="struct_instrument_1_1_half_edge.html">HalfEdge</a>* <a class="code hl_variable" href="struct_instrument_1_1_half_edge.html#aed56b43d5be4991cbdc13aee1a4e8508">twin</a> = <span class="keywordtype">nullptr</span>; </div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_half_edge.html#a1a274ca9b9ca2d32ea33fe802da4b668">   44</a></span>        <a class="code hl_struct" href="struct_instrument_1_1_face.html">Face</a>* <a class="code hl_variable" href="struct_instrument_1_1_half_edge.html#a1a274ca9b9ca2d32ea33fe802da4b668">parent</a> = <span class="keywordtype">nullptr</span>; </div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    };</div>
-</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>public: </div>
 <div class="foldopen" id="foldopen00047" data-start="{" data-end="};">
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_face.html">   47</a></span>    struct <a class="code hl_struct" href="struct_instrument_1_1_face.html">Face</a> {</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="struct_instrument_1_1_half_edge.html#ae3c78c15d57bf7c8ea663b687110b35a">is_border</a>() <span class="keyword">const</span> <span class="keyword">noexcept</span>; </div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_face.html#a309cc2db80aeccf64e0d06113bb547a2">   49</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="struct_instrument_1_1_face.html#a309cc2db80aeccf64e0d06113bb547a2">is_border</a>() const noexcept; </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    public:</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="struct_instrument_1_1_face.html#a52def93df9f1a3d8aca60de56be4e799">   51</a></span>        <a class="code hl_struct" href="struct_instrument_1_1_half_edge.html">HalfEdge</a>* <a class="code hl_variable" href="struct_instrument_1_1_face.html#a52def93df9f1a3d8aca60de56be4e799">edges</a>[3]{ <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span> }; </div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    };</div>
 </div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="struct_instrument.html#a09875c0ee58206f690027eeb03daf005">compute_twins</a>() noexcept;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="struct_instrument.html#a09875c0ee58206f690027eeb03daf005">   54</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="struct_instrument.html#a09875c0ee58206f690027eeb03daf005">compute_twins</a>() noexcept;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>public:</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="struct_instrument.html#af30319477627faab6c2cb3953575f6d8">   56</a></span>    uint32_t <a class="code hl_variable" href="struct_instrument.html#af30319477627faab6c2cb3953575f6d8">nodes_number</a> = 0;</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="struct_instrument.html#a96ae07741ea63ef13b4de687457cab76">   57</a></span>    std::map&lt;std::<span class="keywordtype">string</span>, <span class="keywordtype">double</span>&gt; <a class="code hl_variable" href="struct_instrument.html#a96ae07741ea63ef13b4de687457cab76">task_data</a>; </div>
@@ -164,29 +178,31 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="struct_instrument.html#ae4e26098a7238a7a5b5be80142b3c359">   61</a></span>    std::vector&lt;uint32_t&gt; <a class="code hl_variable" href="struct_instrument.html#ae4e26098a7238a7a5b5be80142b3c359">bounds_ids</a>; </div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="struct_instrument.html#aa2af6669f1e353dc613e443b6d3771db">   62</a></span>    std::map&lt;std::<span class="keywordtype">string</span>, std::vector&lt;<span class="keywordtype">double</span>&gt;&gt; <a class="code hl_variable" href="struct_instrument.html#aa2af6669f1e353dc613e443b6d3771db">bounds_data</a>; </div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>};</div>
-</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><a class="code hl_function" href="struct_instrument.html#aa1a9947f808b6d8a7fe481ecf52013be">Instrument</a>::<a class="code hl_struct" href="struct_instrument_1_1_face.html">Face</a>* <a class="code hl_function" href="_instrument_8h.html#a6d637f6164dce942c7f2a2e4348b4678">neightbour</a>(const <a class="code hl_function" href="struct_instrument.html#aa1a9947f808b6d8a7fe481ecf52013be">Instrument</a>::<a class="code hl_struct" href="struct_instrument_1_1_half_edge.html">HalfEdge</a>&amp; edge) noexcept;</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="keywordtype">bool</span> <a class="code hl_function" href="_instrument_8h.html#a51135d4e34b6f94ee9d4dcc80ffa2c60">is_border</a>(const <a class="code hl_function" href="struct_instrument.html#aa1a9947f808b6d8a7fe481ecf52013be">Instrument</a>::<a class="code hl_struct" href="struct_instrument_1_1_face.html">Face</a>&amp; face) noexcept;</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="keywordtype">bool</span> <a class="code hl_function" href="_instrument_8h.html#a51135d4e34b6f94ee9d4dcc80ffa2c60">is_border</a>(const <a class="code hl_function" href="struct_instrument.html#aa1a9947f808b6d8a7fe481ecf52013be">Instrument</a>::<a class="code hl_struct" href="struct_instrument_1_1_half_edge.html">HalfEdge</a>&amp; edge) noexcept;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="_instrument_8h.html#a6d637f6164dce942c7f2a2e4348b4678">   65</a></span><a class="code hl_struct" href="struct_instrument.html">Instrument</a>::Face* <a class="code hl_function" href="_instrument_8h.html#a6d637f6164dce942c7f2a2e4348b4678">neightbour</a>(const <a class="code hl_struct" href="struct_instrument.html">Instrument</a>::HalfEdge&amp; edge) noexcept;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="_instrument_8h.html#a51135d4e34b6f94ee9d4dcc80ffa2c60">   66</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="_instrument_8h.html#a51135d4e34b6f94ee9d4dcc80ffa2c60">is_border</a>(const <a class="code hl_struct" href="struct_instrument.html">Instrument</a>::Face&amp; face) noexcept;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="_instrument_8h.html#a1b2c2c33c7cf74365bcc526955d83b8e">   67</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="_instrument_8h.html#a51135d4e34b6f94ee9d4dcc80ffa2c60">is_border</a>(const <a class="code hl_struct" href="struct_instrument.html">Instrument</a>::HalfEdge&amp; edge) noexcept;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>std::vector&lt;<a class="code hl_typedef" href="source_2_common_2_types_8h.html#af2918aa82c0bc07e76135738605f178f">Vector</a>&lt;3&gt;&gt; <a class="code hl_function" href="_instrument_8h.html#a396a2c36cbf62e4defda64a335d4062e">compute_normals</a>(const <a class="code hl_function" href="struct_instrument.html#aa1a9947f808b6d8a7fe481ecf52013be">Instrument</a>&amp; instrument) noexcept;</div>
-<div class="ttc" id="a_instrument_8h_html_a396a2c36cbf62e4defda64a335d4062e"><div class="ttname"><a href="_instrument_8h.html#a396a2c36cbf62e4defda64a335d4062e">compute_normals</a></div><div class="ttdeci">std::vector&lt; Vector&lt; 3 &gt; &gt; compute_normals(const Instrument &amp;instrument) noexcept</div><div class="ttdoc">Вычисляет единичные вектора нормали для граней инструмента.</div><div class="ttdef"><b>Определения</b> Instrument.cpp:104</div></div>
-<div class="ttc" id="a_instrument_8h_html_a51135d4e34b6f94ee9d4dcc80ffa2c60"><div class="ttname"><a href="_instrument_8h.html#a51135d4e34b6f94ee9d4dcc80ffa2c60">is_border</a></div><div class="ttdeci">bool is_border(const Instrument::Face &amp;face) noexcept</div><div class="ttdoc">Проверяет, является ли треугольник граничным для инструмента.</div><div class="ttdef"><b>Определения</b> Instrument.cpp:64</div></div>
-<div class="ttc" id="a_instrument_8h_html_a6d637f6164dce942c7f2a2e4348b4678"><div class="ttname"><a href="_instrument_8h.html#a6d637f6164dce942c7f2a2e4348b4678">neightbour</a></div><div class="ttdeci">Instrument::Face * neightbour(const Instrument::HalfEdge &amp;edge) noexcept</div><div class="ttdoc">Находит треугольник, который граничит с текущим по заданному полуребру.</div><div class="ttdef"><b>Определения</b> Instrument.cpp:44</div></div>
-<div class="ttc" id="asource_2_common_2_types_8h_html"><div class="ttname"><a href="source_2_common_2_types_8h.html">Types.h</a></div></div>
-<div class="ttc" id="asource_2_common_2_types_8h_html_af2918aa82c0bc07e76135738605f178f"><div class="ttname"><a href="source_2_common_2_types_8h.html#af2918aa82c0bc07e76135738605f178f">Vector</a></div><div class="ttdeci">std::array&lt; double, N &gt; Vector</div><div class="ttdef"><b>Определения</b> Types.h:19</div></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="_instrument_8h.html#a396a2c36cbf62e4defda64a335d4062e">   69</a></span>std::vector&lt;Vector&lt;3&gt;&gt; <a class="code hl_function" href="_instrument_8h.html#a396a2c36cbf62e4defda64a335d4062e">compute_normals</a>(const <a class="code hl_struct" href="struct_instrument.html">Instrument</a>&amp; instrument) noexcept;</div>
+</div>
+</div>
+</div>
+<div class="ttc" id="a_instrument_8h_html_a396a2c36cbf62e4defda64a335d4062e"><div class="ttname"><a href="_instrument_8h.html#a396a2c36cbf62e4defda64a335d4062e">compute_normals</a></div><div class="ttdeci">std::vector&lt; Vector&lt; 3 &gt; &gt; compute_normals(const Instrument &amp;instrument) noexcept</div></div>
+<div class="ttc" id="a_instrument_8h_html_a51135d4e34b6f94ee9d4dcc80ffa2c60"><div class="ttname"><a href="_instrument_8h.html#a51135d4e34b6f94ee9d4dcc80ffa2c60">is_border</a></div><div class="ttdeci">bool is_border(const Instrument::Face &amp;face) noexcept</div></div>
+<div class="ttc" id="a_instrument_8h_html_a6d637f6164dce942c7f2a2e4348b4678"><div class="ttname"><a href="_instrument_8h.html#a6d637f6164dce942c7f2a2e4348b4678">neightbour</a></div><div class="ttdeci">Instrument::Face * neightbour(const Instrument::HalfEdge &amp;edge) noexcept</div></div>
 <div class="ttc" id="astruct_instrument_1_1_face_html"><div class="ttname"><a href="struct_instrument_1_1_face.html">Instrument::Face</a></div><div class="ttdoc">Структура, моделлирующая треугольную грань, на которые разбит инструмент.</div><div class="ttdef"><b>Определения</b> Instrument.h:47</div></div>
+<div class="ttc" id="astruct_instrument_1_1_face_html_a309cc2db80aeccf64e0d06113bb547a2"><div class="ttname"><a href="struct_instrument_1_1_face.html#a309cc2db80aeccf64e0d06113bb547a2">Instrument::Face::is_border</a></div><div class="ttdeci">bool is_border() const noexcept</div><div class="ttdoc">Является ли данный треугольник граничным.</div></div>
 <div class="ttc" id="astruct_instrument_1_1_face_html_a52def93df9f1a3d8aca60de56be4e799"><div class="ttname"><a href="struct_instrument_1_1_face.html#a52def93df9f1a3d8aca60de56be4e799">Instrument::Face::edges</a></div><div class="ttdeci">HalfEdge * edges[3]</div><div class="ttdoc">Упорядоченный список полурёбер, принадлежащих треугольной грани.</div><div class="ttdef"><b>Определения</b> Instrument.h:51</div></div>
 <div class="ttc" id="astruct_instrument_1_1_half_edge_html"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html">Instrument::HalfEdge</a></div><div class="ttdef"><b>Определения</b> Instrument.h:36</div></div>
 <div class="ttc" id="astruct_instrument_1_1_half_edge_html_a1a274ca9b9ca2d32ea33fe802da4b668"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#a1a274ca9b9ca2d32ea33fe802da4b668">Instrument::HalfEdge::parent</a></div><div class="ttdeci">Face * parent</div><div class="ttdoc">Треугольник, которому пренадлежит данное полуребро.</div><div class="ttdef"><b>Определения</b> Instrument.h:44</div></div>
-<div class="ttc" id="astruct_instrument_1_1_half_edge_html_a1c01634965852e2034b64766995dbfce"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#a1c01634965852e2034b64766995dbfce">Instrument::HalfEdge::neightbour</a></div><div class="ttdeci">Face * neightbour() const noexcept</div><div class="ttdoc">Геттер на соседний треугольник, смежный текущему через конкретное ребро.</div><div class="ttdef"><b>Определения</b> Instrument.cpp:23</div></div>
-<div class="ttc" id="astruct_instrument_1_1_half_edge_html_ad3d65c39c8f688e1d8e609518d289f19"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#ad3d65c39c8f688e1d8e609518d289f19">Instrument::HalfEdge::next_node_id</a></div><div class="ttdeci">uint32_t next_node_id() const noexcept</div><div class="ttdoc">Геттер на индекс вершины, в которую входит ребро.</div><div class="ttdef"><b>Определения</b> Instrument.cpp:29</div></div>
+<div class="ttc" id="astruct_instrument_1_1_half_edge_html_ad3d65c39c8f688e1d8e609518d289f19"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#ad3d65c39c8f688e1d8e609518d289f19">Instrument::HalfEdge::next_node_id</a></div><div class="ttdeci">uint32_t next_node_id() const noexcept</div><div class="ttdoc">Геттер на индекс вершины, в которую входит ребро.</div></div>
 <div class="ttc" id="astruct_instrument_1_1_half_edge_html_ad9332dbd401e0cba7b4551634c36de79"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#ad9332dbd401e0cba7b4551634c36de79">Instrument::HalfEdge::node_id</a></div><div class="ttdeci">uint32_t node_id</div><div class="ttdoc">Индекс опорной вершины из которой выходит ребро из массива nodes класса Instrument.</div><div class="ttdef"><b>Определения</b> Instrument.h:42</div></div>
 <div class="ttc" id="astruct_instrument_1_1_half_edge_html_ae3c78c15d57bf7c8ea663b687110b35a"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#ae3c78c15d57bf7c8ea663b687110b35a">Instrument::HalfEdge::is_border</a></div><div class="ttdeci">bool is_border() const noexcept</div><div class="ttdoc">Проверка на границу инструмента.</div><div class="ttdef"><b>Определения</b> Instrument.h:38</div></div>
 <div class="ttc" id="astruct_instrument_1_1_half_edge_html_aed56b43d5be4991cbdc13aee1a4e8508"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#aed56b43d5be4991cbdc13aee1a4e8508">Instrument::HalfEdge::twin</a></div><div class="ttdeci">HalfEdge * twin</div><div class="ttdoc">Противонаправленное ребро, которое смежно текущему (при наличии, иначе это граница).</div><div class="ttdef"><b>Определения</b> Instrument.h:43</div></div>
+<div class="ttc" id="astruct_instrument_1_1_half_edge_html_afc6b994d0fe16b742c221ee68eee1789"><div class="ttname"><a href="struct_instrument_1_1_half_edge.html#afc6b994d0fe16b742c221ee68eee1789">Instrument::HalfEdge::neightbour</a></div><div class="ttdeci">Face * neightbour() const noexcept</div><div class="ttdoc">Геттер на соседний треугольник, смежный текущему через конкретное ребро.</div></div>
+<div class="ttc" id="astruct_instrument_html"><div class="ttname"><a href="struct_instrument.html">Instrument</a></div><div class="ttdoc">Структура, представляющая инструмент.</div><div class="ttdef"><b>Определения</b> Instrument.h:27</div></div>
 <div class="ttc" id="astruct_instrument_html_a02e60d978f4dbab3fe59e95252a24889"><div class="ttname"><a href="struct_instrument.html#a02e60d978f4dbab3fe59e95252a24889">Instrument::Instrument</a></div><div class="ttdeci">Instrument(Instrument &amp;&amp;other)=default</div></div>
-<div class="ttc" id="astruct_instrument_html_a09875c0ee58206f690027eeb03daf005"><div class="ttname"><a href="struct_instrument.html#a09875c0ee58206f690027eeb03daf005">Instrument::compute_twins</a></div><div class="ttdeci">void compute_twins() noexcept</div><div class="ttdoc">Вычисляет близнецов полурёбер, при заполненных всех остальных данных.</div><div class="ttdef"><b>Определения</b> Instrument.cpp:76</div></div>
+<div class="ttc" id="astruct_instrument_html_a09875c0ee58206f690027eeb03daf005"><div class="ttname"><a href="struct_instrument.html#a09875c0ee58206f690027eeb03daf005">Instrument::compute_twins</a></div><div class="ttdeci">void compute_twins() noexcept</div></div>
 <div class="ttc" id="astruct_instrument_html_a4954422fc80bafd226b41c762bcf0d1f"><div class="ttname"><a href="struct_instrument.html#a4954422fc80bafd226b41c762bcf0d1f">Instrument::faces</a></div><div class="ttdeci">std::vector&lt; Face &gt; faces</div><div class="ttdoc">Индексируемая последовательность граней.</div><div class="ttdef"><b>Определения</b> Instrument.h:59</div></div>
 <div class="ttc" id="astruct_instrument_html_a4ad442d1461562bf353630f3b674e17e"><div class="ttname"><a href="struct_instrument.html#a4ad442d1461562bf353630f3b674e17e">Instrument::nodes_data</a></div><div class="ttdeci">std::map&lt; std::string, std::vector&lt; double &gt; &gt; nodes_data</div><div class="ttdoc">Данные в вершинах инструмента.</div><div class="ttdef"><b>Определения</b> Instrument.h:58</div></div>
 <div class="ttc" id="astruct_instrument_html_a5512980760a7b8f8d1edd484d46f9112"><div class="ttname"><a href="struct_instrument.html#a5512980760a7b8f8d1edd484d46f9112">Instrument::operator=</a></div><div class="ttdeci">Instrument &amp; operator=(const Instrument &amp;other)=delete</div></div>
@@ -199,10 +215,14 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="ttc" id="astruct_instrument_html_aef6da32335f6cd6b94a59399cf5ade2c"><div class="ttname"><a href="struct_instrument.html#aef6da32335f6cd6b94a59399cf5ade2c">Instrument::edges</a></div><div class="ttdeci">std::vector&lt; HalfEdge &gt; edges</div><div class="ttdoc">Индексируемая последовательность полурёбер.</div><div class="ttdef"><b>Определения</b> Instrument.h:60</div></div>
 <div class="ttc" id="astruct_instrument_html_af30319477627faab6c2cb3953575f6d8"><div class="ttname"><a href="struct_instrument.html#af30319477627faab6c2cb3953575f6d8">Instrument::nodes_number</a></div><div class="ttdeci">uint32_t nodes_number</div><div class="ttdef"><b>Определения</b> Instrument.h:56</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="_instrument_8h.html">Instrument.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

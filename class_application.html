@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс Application</title>
+<title>PressureIdentification: Класс Application</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_application.html','','class_application-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,18 +115,13 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Классы</a> &#124;
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pub-attribs">Открытые атрибуты</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="class_application-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс Application</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Основной класс приложения.  
+ <a href="#details">Подробнее...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_application_8h_source.html">Application.h</a>&gt;</code></p>
 <table class="memberdecls">
@@ -124,21 +132,24 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
 <tr class="memitem:a281649d1055ec5c11f9beb4b06129978" id="r_a281649d1055ec5c11f9beb4b06129978"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a281649d1055ec5c11f9beb4b06129978">Application</a> (int argc, char *argv[]) noexcept</td></tr>
+<tr class="memdesc:a281649d1055ec5c11f9beb4b06129978"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор.  <br /></td></tr>
 <tr class="memitem:a5732683ca0aaaa6b78f919e6dc93a0e2" id="r_a5732683ca0aaaa6b78f919e6dc93a0e2"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a5732683ca0aaaa6b78f919e6dc93a0e2">launch</a> () noexcept</td></tr>
+<tr class="memdesc:a5732683ca0aaaa6b78f919e6dc93a0e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запуск главного цикла приложения.  <br /></td></tr>
 <tr class="memitem:a219184efd3b6af4883f80c8e0e3fd7eb" id="r_a219184efd3b6af4883f80c8e0e3fd7eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a219184efd3b6af4883f80c8e0e3fd7eb">set_next_state</a> (const QString &amp;title, <a class="el" href="struct_i_state_widget.html">IStateWidget</a> *widget) noexcept</td></tr>
+<tr class="memdesc:a219184efd3b6af4883f80c8e0e3fd7eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установка следующего состояния приложения.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Открытые атрибуты</h2></td></tr>
 <tr class="memitem:ad5fa47de6fa00bd7c245369ae3e0531c" id="r_ad5fa47de6fa00bd7c245369ae3e0531c"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#ad5fa47de6fa00bd7c245369ae3e0531c">project_file_res</a></td></tr>
 <tr class="memdesc:ad5fa47de6fa00bd7c245369ae3e0531c"><td class="mdescLeft">&#160;</td><td class="mdescRight">файл, куда сохраняется весь проект (формат .res)  <br /></td></tr>
 <tr class="memitem:ab3fbea9723053433cb487b5d574b8d42" id="r_ab3fbea9723053433cb487b5d574b8d42"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab3fbea9723053433cb487b5d574b8d42">total_time</a> = 0.0</td></tr>
-<tr class="memdesc:ab3fbea9723053433cb487b5d574b8d42"><td class="mdescLeft">&#160;</td><td class="mdescRight">общее время моделирования  <br /></td></tr>
+<tr class="memdesc:ab3fbea9723053433cb487b5d574b8d42"><td class="mdescLeft">&#160;</td><td class="mdescRight">общее время моделирования (секунды)  <br /></td></tr>
 <tr class="memitem:abb484dd95aa84a3431eaee84ea974d29" id="r_abb484dd95aa84a3431eaee84ea974d29"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#abb484dd95aa84a3431eaee84ea974d29">delta_time_initial</a> = 0.0005</td></tr>
-<tr class="memdesc:abb484dd95aa84a3431eaee84ea974d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">изначальный шаг моделирования  <br /></td></tr>
+<tr class="memdesc:abb484dd95aa84a3431eaee84ea974d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">изначальный шаг моделирования (секунды)  <br /></td></tr>
 <tr class="memitem:a10826333959a849debd54b56ea63023d" id="r_a10826333959a849debd54b56ea63023d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a10826333959a849debd54b56ea63023d">delta_time_max</a> = 0.5</td></tr>
-<tr class="memdesc:a10826333959a849debd54b56ea63023d"><td class="mdescLeft">&#160;</td><td class="mdescRight">максимальный шаг моделирования  <br /></td></tr>
+<tr class="memdesc:a10826333959a849debd54b56ea63023d"><td class="mdescLeft">&#160;</td><td class="mdescRight">максимальный шаг моделирования (секунды)  <br /></td></tr>
 <tr class="memitem:a41888c34ff9d374ccf3cb9cf5ad9cff4" id="r_a41888c34ff9d374ccf3cb9cf5ad9cff4"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a41888c34ff9d374ccf3cb9cf5ad9cff4">factor</a> = 1.0</td></tr>
-<tr class="memdesc:a41888c34ff9d374ccf3cb9cf5ad9cff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">как мельчить шаг  <br /></td></tr>
+<tr class="memdesc:a41888c34ff9d374ccf3cb9cf5ad9cff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">как мельчить шаг (коэффициент изменения шага)  <br /></td></tr>
 <tr class="memitem:aa01457a7147c0519d7ac54938f8cc589" id="r_aa01457a7147c0519d7ac54938f8cc589"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aa01457a7147c0519d7ac54938f8cc589">fem_iteration_error</a> = 0.0001</td></tr>
 <tr class="memdesc:aa01457a7147c0519d7ac54938f8cc589"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальное значение невязки при расчёте FEM.  <br /></td></tr>
 <tr class="memitem:a46278677a946280acccb2c246f52210b" id="r_a46278677a946280acccb2c246f52210b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a46278677a946280acccb2c246f52210b">fem_iterations_per_step_maximum_number</a> = 400</td></tr>
@@ -148,21 +159,35 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a1ec0ee1c03672b409923a0c56a21e07e" id="r_a1ec0ee1c03672b409923a0c56a21e07e"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a1ec0ee1c03672b409923a0c56a21e07e">fem_mesh_edge_length</a> = 0.5</td></tr>
 <tr class="memdesc:a1ec0ee1c03672b409923a0c56a21e07e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Размер ребра сетки, используемый при перестроении сетки.  <br /></td></tr>
 <tr class="memitem:ab4602f3ac03398e44d0b317507fdc647" id="r_ab4602f3ac03398e44d0b317507fdc647"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab4602f3ac03398e44d0b317507fdc647">m_mu</a> = 1.0</td></tr>
-<tr class="memdesc:ab4602f3ac03398e44d0b317507fdc647"><td class="mdescLeft">&#160;</td><td class="mdescRight">По умолчанию стоит прилипание (0 - скольжение, 1 - прилипание).  <br /></td></tr>
+<tr class="memdesc:ab4602f3ac03398e44d0b317507fdc647"><td class="mdescLeft">&#160;</td><td class="mdescRight">Коэффициент трения: 0 - скольжение, 1 - прилипание (по умолчанию прилипание).  <br /></td></tr>
 <tr class="memitem:adc8feb46efce736153019434daa0ddbf" id="r_adc8feb46efce736153019434daa0ddbf"><td class="memItemLeft">std::map&lt; double, double &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adc8feb46efce736153019434daa0ddbf">m_time_pressure_table</a></td></tr>
 <tr class="memdesc:adc8feb46efce736153019434daa0ddbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">таблица время-давление (если есть)  <br /></td></tr>
 <tr class="memitem:ad303d29224cd2a9e038beb27e68d1549" id="r_ad303d29224cd2a9e038beb27e68d1549"><td class="memItemLeft"><a class="el" href="struct_render_data.html">RenderData</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad303d29224cd2a9e038beb27e68d1549">m_render_data</a></td></tr>
+<tr class="memdesc:ad303d29224cd2a9e038beb27e68d1549"><td class="mdescLeft">&#160;</td><td class="mdescRight">Данные для рендеринга (образцы, инструменты, поля).  <br /></td></tr>
 <tr class="memitem:a8e5754c10d08db54f37e78246cc92583" id="r_a8e5754c10d08db54f37e78246cc92583"><td class="memItemLeft">QJsonObject&#160;</td><td class="memItemRight"><a class="el" href="#a8e5754c10d08db54f37e78246cc92583">m_current_project_json</a></td></tr>
+<tr class="memdesc:a8e5754c10d08db54f37e78246cc92583"><td class="mdescLeft">&#160;</td><td class="mdescRight">JSON текущего проекта (сериализованное состояние).  <br /></td></tr>
 <tr class="memitem:aa4469222812e2519dc951cfdbe7ff8d8" id="r_aa4469222812e2519dc951cfdbe7ff8d8"><td class="memItemLeft"><a class="el" href="classfem_1_1_project_job.html">fem::ProjectJob</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa4469222812e2519dc951cfdbe7ff8d8">m_project_job</a></td></tr>
-<tr class="memdesc:aa4469222812e2519dc951cfdbe7ff8d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Джоба с которой работаем  <br /></td></tr>
+<tr class="memdesc:aa4469222812e2519dc951cfdbe7ff8d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Джоба с которой работаем (основной FEM-проект).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
 <tr class="memitem:ad96fe0366fcba5afffd160a51447cf97" id="r_ad96fe0366fcba5afffd160a51447cf97"><td class="memItemLeft">struct <a class="el" href="struct_application_1_1_q_t_initializer.html">Application::QTInitializer</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad96fe0366fcba5afffd160a51447cf97">m_initializer</a></td></tr>
+<tr class="memdesc:ad96fe0366fcba5afffd160a51447cf97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Инициализатор Qt-ресурсов (иконки, стили, шрифты).  <br /></td></tr>
 <tr class="memitem:a004bd81c91803ff80aa1e43635b80b33" id="r_a004bd81c91803ff80aa1e43635b80b33"><td class="memItemLeft">QApplication&#160;</td><td class="memItemRight"><a class="el" href="#a004bd81c91803ff80aa1e43635b80b33">m_app</a></td></tr>
+<tr class="memdesc:a004bd81c91803ff80aa1e43635b80b33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Главный объект Qt-приложения.  <br /></td></tr>
 <tr class="memitem:a83239514f14a4dd267dcec3782506e7d" id="r_a83239514f14a4dd267dcec3782506e7d"><td class="memItemLeft"><a class="el" href="class_state_window.html">StateWindow</a>&#160;</td><td class="memItemRight"><a class="el" href="#a83239514f14a4dd267dcec3782506e7d">m_window</a></td></tr>
+<tr class="memdesc:a83239514f14a4dd267dcec3782506e7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Главное окно с управлением состояниями.  <br /></td></tr>
 </table>
-<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Основной класс приложения. </p>
+<p>Управляет жизненным циклом приложения, инициализирует Qt-компоненты, хранит настройки численного метода МКЭ и управляет состоянием окна.</p>
+<p>Является центральным узлом, связывающим:</p><ul>
+<li>Qt-приложение и главное окно</li>
+<li>данные рендеринга</li>
+<li>проект FEM (ProjectJob)</li>
+<li>настройки численного моделирования </li>
+</ul>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
 <a id="a281649d1055ec5c11f9beb4b06129978" name="a281649d1055ec5c11f9beb4b06129978"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a281649d1055ec5c11f9beb4b06129978">&#9670;&#160;</a></span>Application()</h2>
 
@@ -190,6 +215,16 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Конструктор. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">argc</td><td>Количество аргументов командной строки. </td></tr>
+    <tr><td class="paramname">argv</td><td>Массив аргументов командной строки. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Заметки</dt><dd>Инициализирует QApplication и <a class="el" href="class_state_window.html" title="Главное окно приложения с поддержкой переключения состояний.">StateWindow</a>. </dd></dl>
+
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
@@ -215,6 +250,10 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Запуск главного цикла приложения. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Код возврата приложения (0 при успешном завершении).</dd></dl>
+<p>Запускает главный цикл обработки событий Qt. </p>
 
 </div>
 </div>
@@ -245,6 +284,16 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Установка следующего состояния приложения. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">title</td><td>Заголовок окна. </td></tr>
+    <tr><td class="paramname">widget</td><td>Виджет состояния для отображения.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Позволяет переключаться между различными состояниями (например, главное меню, настройки, моделирование). </p>
+
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
@@ -260,7 +309,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>изначальный шаг моделирования </p>
+<p>изначальный шаг моделирования (секунды) </p>
 
 </div>
 </div>
@@ -276,7 +325,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>максимальный шаг моделирования </p>
+<p>максимальный шаг моделирования (секунды) </p>
 
 </div>
 </div>
@@ -292,7 +341,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>как мельчить шаг </p>
+<p>как мельчить шаг (коэффициент изменения шага) </p>
 
 </div>
 </div>
@@ -380,6 +429,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Главный объект Qt-приложения. </p>
+
 </div>
 </div>
 <a id="a8e5754c10d08db54f37e78246cc92583" name="a8e5754c10d08db54f37e78246cc92583"></a>
@@ -393,6 +444,8 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>JSON текущего проекта (сериализованное состояние). </p>
 
 </div>
 </div>
@@ -416,6 +469,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Инициализатор Qt-ресурсов (иконки, стили, шрифты). </p>
+
 </div>
 </div>
 <a id="ab4602f3ac03398e44d0b317507fdc647" name="ab4602f3ac03398e44d0b317507fdc647"></a>
@@ -430,7 +485,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>По умолчанию стоит прилипание (0 - скольжение, 1 - прилипание). </p>
+<p>Коэффициент трения: 0 - скольжение, 1 - прилипание (по умолчанию прилипание). </p>
 
 </div>
 </div>
@@ -446,7 +501,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>Джоба с которой работаем </p>
+<p>Джоба с которой работаем (основной FEM-проект). </p>
 
 </div>
 </div>
@@ -461,6 +516,8 @@ document.addEventListener('DOMContentLoaded', () => {
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Данные для рендеринга (образцы, инструменты, поля). </p>
 
 </div>
 </div>
@@ -500,6 +557,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Главное окно с управлением состояниями. </p>
+
 </div>
 </div>
 <a id="ad5fa47de6fa00bd7c245369ae3e0531c" name="ad5fa47de6fa00bd7c245369ae3e0531c"></a>
@@ -530,7 +589,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
 </div><div class="memdoc">
 
-<p>общее время моделирования </p>
+<p>общее время моделирования (секунды) </p>
 
 </div>
 </div>
@@ -539,10 +598,21 @@ document.addEventListener('DOMContentLoaded', () => {
 <li>source/Application/<a class="el" href="_application_8cpp.html">Application.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_application.html">Application</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

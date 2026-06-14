@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс MaterialEditorDialog</title>
+<title>PressureIdentification: Класс MaterialEditorDialog</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_material_editor_dialog.html','','class_material_editor_dialog-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,17 +115,13 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="class_material_editor_dialog-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс MaterialEditorDialog</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Диалоговое окно для создания и редактирования материалов.  
+ <a href="#details">Подробнее...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_material_dialog_8h_source.html">MaterialDialog.h</a>&gt;</code></p>
 <div class="dynheader">
@@ -125,23 +134,38 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
 <tr class="memitem:ad286a4453d90eef21a49f24f6cf3edd4" id="r_ad286a4453d90eef21a49f24f6cf3edd4"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad286a4453d90eef21a49f24f6cf3edd4">MaterialEditorDialog</a> (const QString &amp;currentPath=&quot;&quot;, QWidget *parent=nullptr)</td></tr>
+<tr class="memdesc:ad286a4453d90eef21a49f24f6cf3edd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор диалога редактирования материала.  <br /></td></tr>
 <tr class="memitem:a6854b1fd7fc9087086fd00a8504aaf84" id="r_a6854b1fd7fc9087086fd00a8504aaf84"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a6854b1fd7fc9087086fd00a8504aaf84">get_material_path</a> () const</td></tr>
+<tr class="memdesc:a6854b1fd7fc9087086fd00a8504aaf84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает путь к файлу материала.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Закрытые члены</h2></td></tr>
 <tr class="memitem:a01e9de5baf72d06fd3a2f9cf04bcaaab" id="r_a01e9de5baf72d06fd3a2f9cf04bcaaab"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a01e9de5baf72d06fd3a2f9cf04bcaaab">load_from_file</a> (const QString &amp;path)</td></tr>
+<tr class="memdesc:a01e9de5baf72d06fd3a2f9cf04bcaaab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает параметры материала из JSON-файла.  <br /></td></tr>
 <tr class="memitem:a8cf31f93618c0c5a1639fb08b470c639" id="r_a8cf31f93618c0c5a1639fb08b470c639"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8cf31f93618c0c5a1639fb08b470c639">save_material</a> (const QString &amp;type, const QMap&lt; QString, double &gt; &amp;params)</td></tr>
+<tr class="memdesc:a8cf31f93618c0c5a1639fb08b470c639"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет материал в файл.  <br /></td></tr>
 <tr class="memitem:a3df80c7c0380e29d27322e045c9338ce" id="r_a3df80c7c0380e29d27322e045c9338ce"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3df80c7c0380e29d27322e045c9338ce">add_material_type</a> (const QString &amp;name, const QString &amp;id, const QMap&lt; QString, QPair&lt; double, double &gt; &gt; &amp;params)</td></tr>
+<tr class="memdesc:a3df80c7c0380e29d27322e045c9338ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавляет новый тип материала в комбобокс.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
 <tr class="memitem:aed1dbbb381b2626f82a4e95b275dd4ef" id="r_aed1dbbb381b2626f82a4e95b275dd4ef"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#aed1dbbb381b2626f82a4e95b275dd4ef">m_material_path</a> = &quot;&quot;</td></tr>
+<tr class="memdesc:aed1dbbb381b2626f82a4e95b275dd4ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Путь к текущему файлу материала  <br /></td></tr>
 <tr class="memitem:a7a3c0c1ad84f687c84c96bdc8a3d28e9" id="r_a7a3c0c1ad84f687c84c96bdc8a3d28e9"><td class="memItemLeft">QComboBox *&#160;</td><td class="memItemRight"><a class="el" href="#a7a3c0c1ad84f687c84c96bdc8a3d28e9">m_type_combo</a> = nullptr</td></tr>
+<tr class="memdesc:a7a3c0c1ad84f687c84c96bdc8a3d28e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выпадающий список типов материалов  <br /></td></tr>
 <tr class="memitem:ada6fb31d297d4f95ce6bed9defb05aba" id="r_ada6fb31d297d4f95ce6bed9defb05aba"><td class="memItemLeft">QStackedWidget *&#160;</td><td class="memItemRight"><a class="el" href="#ada6fb31d297d4f95ce6bed9defb05aba">m_params_stack</a> = nullptr</td></tr>
+<tr class="memdesc:ada6fb31d297d4f95ce6bed9defb05aba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Стек страниц с параметрами (по одной на тип материала).  <br /></td></tr>
 <tr class="memitem:ae06ad9ac9408e883eb86c0133fd1e613" id="r_ae06ad9ac9408e883eb86c0133fd1e613"><td class="memItemLeft">QMap&lt; QString, QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae06ad9ac9408e883eb86c0133fd1e613">m_type_id</a></td></tr>
+<tr class="memdesc:ae06ad9ac9408e883eb86c0133fd1e613"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображаемое имя → идентификатор типа  <br /></td></tr>
 <tr class="memitem:af6fc7c610e8308d41dc9605ee9f182ff" id="r_af6fc7c610e8308d41dc9605ee9f182ff"><td class="memItemLeft">QMap&lt; QString, QMap&lt; QString, QDoubleSpinBox * &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af6fc7c610e8308d41dc9605ee9f182ff">m_type_to_spins</a></td></tr>
+<tr class="memdesc:af6fc7c610e8308d41dc9605ee9f182ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип материала → (параметр → виджет ввода).  <br /></td></tr>
 </table>
-<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Диалоговое окно для создания и редактирования материалов. </p>
+<p>Позволяет пользователю выбрать тип материала (например, "Backofen") и задать его физические параметры (модуль упругости, коэффициент Пуассона, плотность и т.д.).</p>
+<p>Интерфейс динамический: при выборе типа материала из комбобокса подставляется соответствующая панель с полями ввода параметров. Материал сохраняется в файл.</p>
+<p>Используется в проектах FEM-моделирования для задания свойств материала образца. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
 <a id="ad286a4453d90eef21a49f24f6cf3edd4" name="ad286a4453d90eef21a49f24f6cf3edd4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad286a4453d90eef21a49f24f6cf3edd4">&#9670;&#160;</a></span>MaterialEditorDialog()</h2>
 
@@ -168,6 +192,16 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Конструктор диалога редактирования материала. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">currentPath</td><td>Путь к файлу материала, который нужно загрузить (может быть пустым) </td></tr>
+    <tr><td class="paramname">parent</td><td>Родительский виджет</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Если currentPath не пуст, диалог загружает существующий материал из файла. Если пуст — создаётся новый материал с параметрами по умолчанию. </p>
 
 </div>
 </div>
@@ -204,6 +238,17 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Добавляет новый тип материала в комбобокс. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">name</td><td>Отображаемое имя типа материала </td></tr>
+    <tr><td class="paramname">id</td><td>Идентификатор типа (используется при сохранении) </td></tr>
+    <tr><td class="paramname">params</td><td>Словарь параметров: название → (минимальное значение, максимальное значение)</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Создаёт страницу в QStackedWidget с QDoubleSpinBox для каждого параметра, устанавливает диапазоны допустимых значений. </p>
+
 </div>
 </div>
 <a id="a6854b1fd7fc9087086fd00a8504aaf84" name="a6854b1fd7fc9087086fd00a8504aaf84"></a>
@@ -229,6 +274,10 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Возвращает путь к файлу материала. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Строка с путём, куда был сохранён или откуда был загружен материал</dd></dl>
+<p>После сохранения материала в диалоге этот путь можно использовать для установки материала в проекте. </p>
+
 </div>
 </div>
 <a id="a01e9de5baf72d06fd3a2f9cf04bcaaab" name="a01e9de5baf72d06fd3a2f9cf04bcaaab"></a>
@@ -253,6 +302,15 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Загружает параметры материала из JSON-файла. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>Путь к файлу материала</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Читает тип материала и его параметры, обновляет комбобокс и поля ввода. </p>
 
 </div>
 </div>
@@ -283,6 +341,16 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Сохраняет материал в файл. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">type</td><td>Тип материала (например, "Steel") </td></tr>
+    <tr><td class="paramname">params</td><td>Словарь параметров (название параметра → значение)</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Создаёт JSON-файл с информацией о материале и обновляет m_material_path. </p>
+
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
@@ -306,6 +374,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Путь к текущему файлу материала </p>
+
 </div>
 </div>
 <a id="ada6fb31d297d4f95ce6bed9defb05aba" name="ada6fb31d297d4f95ce6bed9defb05aba"></a>
@@ -327,6 +397,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Стек страниц с параметрами (по одной на тип материала). </p>
 
 </div>
 </div>
@@ -350,6 +422,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Выпадающий список типов материалов </p>
+
 </div>
 </div>
 <a id="ae06ad9ac9408e883eb86c0133fd1e613" name="ae06ad9ac9408e883eb86c0133fd1e613"></a>
@@ -371,6 +445,8 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Отображаемое имя → идентификатор типа </p>
 
 </div>
 </div>
@@ -394,6 +470,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Тип материала → (параметр → виджет ввода). </p>
+
 </div>
 </div>
 <hr/>Объявления и описания членов классов находятся в файлах:<ul>
@@ -401,10 +479,21 @@ document.addEventListener('DOMContentLoaded', () => {
 <li>source/States/Project/<a class="el" href="_material_dialog_8cpp.html">MaterialDialog.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_material_editor_dialog.html">MaterialEditorDialog</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

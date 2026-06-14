@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс fem::IFemObservable</title>
+<title>PressureIdentification: Класс fem::IFemObservable</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classfem_1_1_i_fem_observable.html','','classfem_1_1_i_fem_observable-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,20 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_i_fem_observable.html">IFemObservable</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pro-attribs">Защищенные данные</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="#friends">Друзья</a> &#124;
-<a href="classfem_1_1_i_fem_observable-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс fem::IFemObservable</div></div>
 </div><!--header-->
 <div class="contents">
@@ -127,11 +127,10 @@ document.addEventListener('DOMContentLoaded', () => {
  <div class="center">
   <img src="classfem_1_1_i_fem_observable.png" usemap="#fem_3A_3AIFemObservable_map" alt=""/>
   <map id="fem_3A_3AIFemObservable_map" name="fem_3A_3AIFemObservable_map">
-<area href="structfem_1_1_i_fem_getters.html" alt="fem::IFemGetters" shape="rect" coords="141,0,272,24"/>
-<area href="classfem_1_1_i_fem_job.html" alt="fem::IFemJob" shape="rect" coords="141,112,272,136"/>
-<area href="classfem_1_1_editor_job.html" alt="fem::EditorJob" shape="rect" coords="0,168,131,192"/>
-<area href="classfem_1_1_project_job.html" alt="fem::ProjectJob" shape="rect" coords="141,168,272,192"/>
-<area href="classfem_1_1_recording_job.html" title="Job для отображения результатов моделирования." alt="fem::RecordingJob" shape="rect" coords="282,168,413,192"/>
+<area href="structfem_1_1_i_fem_getters.html" alt="fem::IFemGetters" shape="rect" coords="70,0,201,24"/>
+<area href="classfem_1_1_i_fem_job.html" alt="fem::IFemJob" shape="rect" coords="70,112,201,136"/>
+<area href="classfem_1_1_project_job.html" alt="fem::ProjectJob" shape="rect" coords="0,168,131,192"/>
+<area href="classfem_1_1_recording_job.html" title="Job для отображения результатов моделирования." alt="fem::RecordingJob" shape="rect" coords="141,168,272,192"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -183,9 +182,9 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a75cb6dd918b6e91526c44f85167be244"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе полурёбер в инструменте.  <br /></td></tr>
 <tr class="memitem:aa653c0d040260650d4657fd363cf55fd" id="r_aa653c0d040260650d4657fd363cf55fd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa653c0d040260650d4657fd363cf55fd">get_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, double *data) const noexcept override</td></tr>
 <tr class="memdesc:aa653c0d040260650d4657fd363cf55fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к данным инструмента, хранящихся в его узлах.  <br /></td></tr>
-<tr class="memitem:a8bd94c70c1a3ab7dc71a304f4aa77d95" id="r_a8bd94c70c1a3ab7dc71a304f4aa77d95"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8bd94c70c1a3ab7dc71a304f4aa77d95">get_instrument_faces</a> (const char *instrument_id, <a class="el" href="struct_face.html">Face</a> *faces_data) const noexcept override</td></tr>
+<tr class="memitem:a8bd94c70c1a3ab7dc71a304f4aa77d95" id="r_a8bd94c70c1a3ab7dc71a304f4aa77d95"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8bd94c70c1a3ab7dc71a304f4aa77d95">get_instrument_faces</a> (const char *instrument_id, Face *faces_data) const noexcept override</td></tr>
 <tr class="memdesc:a8bd94c70c1a3ab7dc71a304f4aa77d95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к граням инструмента.  <br /></td></tr>
-<tr class="memitem:a789ac0cc0911bfc886c26451b6d26573" id="r_a789ac0cc0911bfc886c26451b6d26573"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a789ac0cc0911bfc886c26451b6d26573">get_instrument_edges</a> (const char *instrument_id, <a class="el" href="struct_half_edge.html">HalfEdge</a> *edges_data) const noexcept override</td></tr>
+<tr class="memitem:a789ac0cc0911bfc886c26451b6d26573" id="r_a789ac0cc0911bfc886c26451b6d26573"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a789ac0cc0911bfc886c26451b6d26573">get_instrument_edges</a> (const char *instrument_id, HalfEdge *edges_data) const noexcept override</td></tr>
 <tr class="memdesc:a789ac0cc0911bfc886c26451b6d26573"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полурёбрам инструмента.  <br /></td></tr>
 <tr class="memitem:a4664533b4110d36937d55ee151425de6" id="r_a4664533b4110d36937d55ee151425de6"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a4664533b4110d36937d55ee151425de6">get_instrument_force</a> (const char *instrument_id) const noexcept override</td></tr>
 <tr class="memdesc:a4664533b4110d36937d55ee151425de6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает силу с которой образец воздействует на инструмент.  <br /></td></tr>
@@ -287,7 +286,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_half_edge.html">HalfEdge</a> *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;) const</td>
+          <td class="paramtype">HalfEdge *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -353,7 +352,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_face.html">Face</a> *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;) const</td>
+          <td class="paramtype">Face *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -1166,15 +1165,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
 <li>core-wrapper/include/core_wrapper/Primitives/<a class="el" href="_i_fem_observable_8h_source.html">IFemObservable.h</a></li>
-<li>core-wrapper/source/Primitives/<a class="el" href="_i_fem_observable_8cpp.html">IFemObservable.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_i_fem_observable.html">IFemObservable</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

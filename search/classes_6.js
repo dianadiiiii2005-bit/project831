@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['halfedge_0',['HalfEdge',['../a00894.html',1,'']]],
-  ['heatconductorconstmaterial_1',['HeatConductorConstMaterial',['../a00986.html',1,'']]],
-  ['huecirclewidget_2',['HueCircleWidget',['../a00850.html',1,'']]],
-  ['huerangecontrol_3',['HueRangeControl',['../a00854.html',1,'']]]
+  ['halfedge_0',['HalfEdge',['../struct_instrument_1_1_half_edge.html',1,'Instrument']]],
+  ['huecirclewidget_1',['HueCircleWidget',['../class_hue_circle_widget.html',1,'']]],
+  ['huerangecontrol_2',['HueRangeControl',['../class_hue_range_control.html',1,'']]]
 ];

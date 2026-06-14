@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Mesher/2D/AxisymmetricMesher.h</title>
+<title>PressureIdentification: Исходный файл core-wrapper/fem/source/Mesher/2D/AxisymmetricMesher.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_axisymmetric_mesher_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_b882421dd43ec25152a730cd34961166.html">Mesher</a></li><li class="navelem"><a href="dir_40cdcc359eec07bc3200bb606b77cb37.html">2D</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">AxisymmetricMesher.h</div></div>
 </div><!--header-->
@@ -129,12 +143,16 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="ttc" id="aclass_axisymmetric_mesher_html_a12556d0a14bf8b0edab2facddd669063"><div class="ttname"><a href="class_axisymmetric_mesher.html#a12556d0a14bf8b0edab2facddd669063">AxisymmetricMesher::compute_geometric_fields</a></div><div class="ttdeci">void compute_geometric_fields(Sample &amp;sample) override</div><div class="ttdef"><b>Определения</b> AxisymmetricMesher.cpp:10</div></div>
 <div class="ttc" id="aclass_axisymmetric_mesher_html_a74e343439e13796994abc9d63f7e08f6"><div class="ttname"><a href="class_axisymmetric_mesher.html#a74e343439e13796994abc9d63f7e08f6">AxisymmetricMesher::normalize</a></div><div class="ttdeci">void normalize(const Sample &amp;sample_old, Sample &amp;sample_new) override</div><div class="ttdef"><b>Определения</b> AxisymmetricMesher.cpp:22</div></div>
 <div class="ttc" id="aclass_triangular_mesher_html"><div class="ttname"><a href="class_triangular_mesher.html">TriangularMesher</a></div><div class="ttdoc">Базовый класс для мешера, основанного на треугольных элементах (в элементе три узла с полями XY).</div><div class="ttdef"><b>Определения</b> TriangularMesher.h:13</div></div>
-<div class="ttc" id="astruct_sample_html"><div class="ttname"><a href="struct_sample.html">Sample</a></div><div class="ttdoc">Структура, объединяющая внутренние данные образца.</div><div class="ttdef"><b>Определения</b> Sample.h:38</div></div>
+<div class="ttc" id="astruct_sample_html"><div class="ttname"><a href="struct_sample.html">Sample</a></div><div class="ttdoc">Структура, объединяющая внутренние данные образца.</div><div class="ttdef"><b>Определения</b> Sample.h:39</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_b882421dd43ec25152a730cd34961166.html">Mesher</a></li><li class="navelem"><a href="dir_40cdcc359eec07bc3200bb606b77cb37.html">2D</a></li><li class="navelem"><a href="_axisymmetric_mesher_8h.html">AxisymmetricMesher.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

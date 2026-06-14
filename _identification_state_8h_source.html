@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл source/States/Identification/IdentificationState.h</title>
+<title>PressureIdentification: Исходный файл source/States/Identification/IdentificationState.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_identification_state_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_8143414a7e3ff4698a2d74bbd8fe3a8a.html">States</a></li><li class="navelem"><a href="dir_77de5d02156e3017330785051c3c2242.html">Identification</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">IdentificationState.h</div></div>
 </div><!--header-->
@@ -108,7 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <a href="_identification_state_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="_application_8h.html">Application/Application.h</a>&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;<a class="code" href="_progress_bar_8h.html">qt-widgets/ProgressBar.h</a>&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;qt-widgets/ProgressBar.h&gt;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QtCharts/QChartView&gt;</span></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QtCharts/QLineSeries&gt;</span></div>
@@ -132,82 +146,95 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#include &quot;<a class="code" href="_modeling_view_widget_8h.html">render-data/ModelingViewWidget.h</a>&quot;</span></div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">#include &quot;<a class="code" href="_render_data_8h.html">render-data/RenderData.h</a>&quot;</span></div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">   28</a></span><span class="keyword">using </span><a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> = nlohmann::json;</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
-<div class="foldopen" id="foldopen00030" data-start="{" data-end="};">
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_identification_state.html">   30</a></span><span class="keyword">class </span><a class="code hl_function" href="class_identification_state.html#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState</a> : <span class="keyword">public</span> <a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a>, <span class="keyword">public</span> <a class="code hl_class" href="classfem_1_1_i_fem_observer.html">fem::IFemObserver</a> {</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    Q_OBJECT</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_identification_state.html#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState</a>(<a class="code hl_class" href="class_application.html">Application</a>&amp; app, <span class="keyword">const</span> QString&amp; recordingFilePath);</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_identification_state.html#a06ad58b285984d2a25ba7495a119ed2e">   34</a></span>    <a class="code hl_function" href="class_identification_state.html#a06ad58b285984d2a25ba7495a119ed2e">~IdentificationState</a>() <span class="keyword">override</span> = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#a44569fdefe00e4ca23b6433c8589767e">load_pressure_data</a>();</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_identification_state.html#aa5c3c29546ef6c18f6e8ff696826fbdf">   36</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_identification_state.html#aa5c3c29546ef6c18f6e8ff696826fbdf">try_close</a>()<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>signals:</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_identification_state.html#a2fa3af4e631d7ac2794a996467c4d939">   39</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#a2fa3af4e631d7ac2794a996467c4d939">request_exit</a>();</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="class_identification_state.html#a02efee1bda8332d7ec69af097976858d">   40</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#a02efee1bda8332d7ec69af097976858d">fem_data_updated</a>();</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_identification_state.html#ac83bff3f6971b314ce175db25b298e3b">   41</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#ac83bff3f6971b314ce175db25b298e3b">job_data_updated</a>();</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="class_identification_state.html#ace3a8df5caea3ad8b91ac077434f9b32">   42</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#ace3a8df5caea3ad8b91ac077434f9b32">job_state_updated</a>();</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#a7fc076cf5e319e5366f9379425e90c0f">update_fem_data</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_identification_state.html#ab7c72020b4731ea17ca6f955440c9ccc">   46</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#ab7c72020b4731ea17ca6f955440c9ccc">update_job_data</a>()<span class="keyword"> override </span>{ }</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="class_identification_state.html#ad22902f9f7b2d031f6a5e4712587e45d">   47</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#ad22902f9f7b2d031f6a5e4712587e45d">update_job_state</a>()<span class="keyword"> override </span>{ }</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#ab3086ba38dd0a5c9e0b6d32b8a59f13a">connect_to_job_and_reset_camera</a>();</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_identification_state.html#a2b7132fed64c9594681ce917b09780b4">   51</a></span>    <a class="code hl_class" href="class_application.html">Application</a>&amp; <a class="code hl_variable" href="class_identification_state.html#a2b7132fed64c9594681ce917b09780b4">m_app</a>;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="class_identification_state.html#afa5d9345e585aee1d9b653dce28ff608">   52</a></span>    <a class="code hl_class" href="classfem_1_1_recording_job.html">fem::RecordingJob</a> <a class="code hl_variable" href="class_identification_state.html#afa5d9345e585aee1d9b653dce28ff608">m_recording_job</a>;</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="class_identification_state.html#af841996cd21dc98e652ec616c6b9e341">   53</a></span>    QString <a class="code hl_variable" href="class_identification_state.html#af841996cd21dc98e652ec616c6b9e341">m_recording_file_path</a>;</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="class_identification_state.html#a80712627f00ddfde0ee6ea174fd1ae6e">   55</a></span>    <a class="code hl_class" href="class_modeling_view_widget.html">ModelingViewWidget</a>* <a class="code hl_variable" href="class_identification_state.html#a80712627f00ddfde0ee6ea174fd1ae6e">m_modeling_view</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="class_identification_state.html#ae67a57d8a48e3122283a1278f62527d0">   56</a></span>    <a class="code hl_class" href="class_progress_bar.html">ProgressBar</a>* <a class="code hl_variable" href="class_identification_state.html#ae67a57d8a48e3122283a1278f62527d0">m_progress_bar</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="class_identification_state.html#a16dc405009dfd6c42a43dda610dd4016">   57</a></span>    QMutex <a class="code hl_variable" href="class_identification_state.html#a16dc405009dfd6c42a43dda610dd4016">m_mutex_fem_data</a>;</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="class_identification_state.html#a215fea6348372ece314274b676f99ed7">   58</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="class_identification_state.html#a215fea6348372ece314274b676f99ed7">m_is_running</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="class_identification_state.html#af39e16b8371ec7e80adfecf96daf7e74">   60</a></span>    QChartView* <a class="code hl_variable" href="class_identification_state.html#af39e16b8371ec7e80adfecf96daf7e74">m_chart_view</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="class_identification_state.html#a4acf0ff40ba8e7cd270c2b93c36a88bd">   61</a></span>    QLineSeries* <a class="code hl_variable" href="class_identification_state.html#a4acf0ff40ba8e7cd270c2b93c36a88bd">m_series</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>};</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">using </span><a class="code hl_typedef" href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> = nlohmann::json;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="};">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_identification_state.html">   36</a></span><span class="keyword">class </span><a class="code hl_function" href="class_identification_state.html#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState</a> : <span class="keyword">public</span> <a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a>, <span class="keyword">public</span> <a class="code hl_class" href="classfem_1_1_i_fem_observer.html">fem::IFemObserver</a> {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    Q_OBJECT</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_identification_state.html#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState</a>(<a class="code hl_class" href="class_application.html">Application</a>&amp; app, <span class="keyword">const</span> QString&amp; recordingFilePath);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="class_identification_state.html#a06ad58b285984d2a25ba7495a119ed2e">   47</a></span>    <a class="code hl_function" href="class_identification_state.html#a06ad58b285984d2a25ba7495a119ed2e">~IdentificationState</a>() <span class="keyword">override</span> = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#a44569fdefe00e4ca23b6433c8589767e">load_pressure_data</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="class_identification_state.html#aa5c3c29546ef6c18f6e8ff696826fbdf">   59</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_identification_state.html#aa5c3c29546ef6c18f6e8ff696826fbdf">try_close</a>()<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <span class="keyword">true</span>; }</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>signals:</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="class_identification_state.html#a2fa3af4e631d7ac2794a996467c4d939">   63</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#a2fa3af4e631d7ac2794a996467c4d939">request_exit</a>();</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="class_identification_state.html#a02efee1bda8332d7ec69af097976858d">   66</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#a02efee1bda8332d7ec69af097976858d">fem_data_updated</a>();</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="class_identification_state.html#ac83bff3f6971b314ce175db25b298e3b">   69</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#ac83bff3f6971b314ce175db25b298e3b">job_data_updated</a>();</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="class_identification_state.html#ace3a8df5caea3ad8b91ac077434f9b32">   72</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_identification_state.html#ace3a8df5caea3ad8b91ac077434f9b32">job_state_updated</a>();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#a7fc076cf5e319e5366f9379425e90c0f">update_fem_data</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="class_identification_state.html#ab7c72020b4731ea17ca6f955440c9ccc">   83</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#ab7c72020b4731ea17ca6f955440c9ccc">update_job_data</a>()<span class="keyword"> override </span>{ }</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="class_identification_state.html#ad22902f9f7b2d031f6a5e4712587e45d">   86</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#ad22902f9f7b2d031f6a5e4712587e45d">update_job_state</a>()<span class="keyword"> override </span>{ }</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_identification_state.html#ab3086ba38dd0a5c9e0b6d32b8a59f13a">connect_to_job_and_reset_camera</a>();</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="class_identification_state.html#a2b7132fed64c9594681ce917b09780b4">   96</a></span>    <a class="code hl_class" href="class_application.html">Application</a>&amp; <a class="code hl_variable" href="class_identification_state.html#a2b7132fed64c9594681ce917b09780b4">m_app</a>;                              </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="class_identification_state.html#afa5d9345e585aee1d9b653dce28ff608">   97</a></span>    <a class="code hl_class" href="classfem_1_1_recording_job.html">fem::RecordingJob</a> <a class="code hl_variable" href="class_identification_state.html#afa5d9345e585aee1d9b653dce28ff608">m_recording_job</a>;               </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="class_identification_state.html#af841996cd21dc98e652ec616c6b9e341">   98</a></span>    QString <a class="code hl_variable" href="class_identification_state.html#af841996cd21dc98e652ec616c6b9e341">m_recording_file_path</a>;                   </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="class_identification_state.html#a80712627f00ddfde0ee6ea174fd1ae6e">  100</a></span>    <a class="code hl_class" href="class_modeling_view_widget.html">ModelingViewWidget</a>* <a class="code hl_variable" href="class_identification_state.html#a80712627f00ddfde0ee6ea174fd1ae6e">m_modeling_view</a> = <span class="keyword">nullptr</span>;   </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="class_identification_state.html#ae67a57d8a48e3122283a1278f62527d0">  101</a></span>    ProgressBar* <a class="code hl_variable" href="class_identification_state.html#ae67a57d8a48e3122283a1278f62527d0">m_progress_bar</a> = <span class="keyword">nullptr</span>;           </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="class_identification_state.html#a1f8a78b99d701100100f514ca0c95f27">  102</a></span>    QPushButton* <a class="code hl_variable" href="class_identification_state.html#a1f8a78b99d701100100f514ca0c95f27">m_button_play</a> = <span class="keyword">nullptr</span>;            </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="class_identification_state.html#a16dc405009dfd6c42a43dda610dd4016">  103</a></span>    QMutex <a class="code hl_variable" href="class_identification_state.html#a16dc405009dfd6c42a43dda610dd4016">m_mutex_fem_data</a>;                         </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="class_identification_state.html#a215fea6348372ece314274b676f99ed7">  104</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="class_identification_state.html#a215fea6348372ece314274b676f99ed7">m_is_running</a> = <span class="keyword">false</span>;                       </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="class_identification_state.html#af39e16b8371ec7e80adfecf96daf7e74">  106</a></span>    QChartView* <a class="code hl_variable" href="class_identification_state.html#af39e16b8371ec7e80adfecf96daf7e74">m_chart_view</a> = <span class="keyword">nullptr</span>;              </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="class_identification_state.html#a4acf0ff40ba8e7cd270c2b93c36a88bd">  107</a></span>    QLineSeries* <a class="code hl_variable" href="class_identification_state.html#a4acf0ff40ba8e7cd270c2b93c36a88bd">m_series</a> = <span class="keyword">nullptr</span>;                 </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>};</div>
 </div>
 <div class="ttc" id="a_application_8h_html"><div class="ttname"><a href="_application_8h.html">Application.h</a></div></div>
+<div class="ttc" id="a_fem_to_vtk_getters_8h_html_a8c10f98f38a89244f09101c73f133b8c"><div class="ttname"><a href="_fem_to_vtk_getters_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a></div><div class="ttdeci">nlohmann::json json_t</div><div class="ttdef"><b>Определения</b> FemToVtkGetters.h:19</div></div>
 <div class="ttc" id="a_i_fem_observer_8h_html"><div class="ttname"><a href="_i_fem_observer_8h.html">IFemObserver.h</a></div></div>
-<div class="ttc" id="a_identification_state_8h_html_a8c10f98f38a89244f09101c73f133b8c"><div class="ttname"><a href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a></div><div class="ttdeci">nlohmann::json json_t</div><div class="ttdef"><b>Определения</b> IdentificationState.h:28</div></div>
 <div class="ttc" id="a_modeling_view_widget_8h_html"><div class="ttname"><a href="_modeling_view_widget_8h.html">ModelingViewWidget.h</a></div></div>
-<div class="ttc" id="a_progress_bar_8h_html"><div class="ttname"><a href="_progress_bar_8h.html">ProgressBar.h</a></div></div>
 <div class="ttc" id="a_recording_job_8h_html"><div class="ttname"><a href="_recording_job_8h.html">RecordingJob.h</a></div></div>
 <div class="ttc" id="a_render_data_8h_html"><div class="ttname"><a href="_render_data_8h.html">RenderData.h</a></div></div>
-<div class="ttc" id="aclass_application_html"><div class="ttname"><a href="class_application.html">Application</a></div><div class="ttdef"><b>Определения</b> Application.h:12</div></div>
-<div class="ttc" id="aclass_identification_state_html_a02efee1bda8332d7ec69af097976858d"><div class="ttname"><a href="class_identification_state.html#a02efee1bda8332d7ec69af097976858d">IdentificationState::fem_data_updated</a></div><div class="ttdeci">void fem_data_updated()</div></div>
-<div class="ttc" id="aclass_identification_state_html_a06ad58b285984d2a25ba7495a119ed2e"><div class="ttname"><a href="class_identification_state.html#a06ad58b285984d2a25ba7495a119ed2e">IdentificationState::~IdentificationState</a></div><div class="ttdeci">~IdentificationState() override=default</div></div>
-<div class="ttc" id="aclass_identification_state_html_a16dc405009dfd6c42a43dda610dd4016"><div class="ttname"><a href="class_identification_state.html#a16dc405009dfd6c42a43dda610dd4016">IdentificationState::m_mutex_fem_data</a></div><div class="ttdeci">QMutex m_mutex_fem_data</div><div class="ttdef"><b>Определения</b> IdentificationState.h:57</div></div>
-<div class="ttc" id="aclass_identification_state_html_a215fea6348372ece314274b676f99ed7"><div class="ttname"><a href="class_identification_state.html#a215fea6348372ece314274b676f99ed7">IdentificationState::m_is_running</a></div><div class="ttdeci">bool m_is_running</div><div class="ttdef"><b>Определения</b> IdentificationState.h:58</div></div>
-<div class="ttc" id="aclass_identification_state_html_a2b7132fed64c9594681ce917b09780b4"><div class="ttname"><a href="class_identification_state.html#a2b7132fed64c9594681ce917b09780b4">IdentificationState::m_app</a></div><div class="ttdeci">Application &amp; m_app</div><div class="ttdef"><b>Определения</b> IdentificationState.h:51</div></div>
-<div class="ttc" id="aclass_identification_state_html_a2fa3af4e631d7ac2794a996467c4d939"><div class="ttname"><a href="class_identification_state.html#a2fa3af4e631d7ac2794a996467c4d939">IdentificationState::request_exit</a></div><div class="ttdeci">void request_exit()</div></div>
-<div class="ttc" id="aclass_identification_state_html_a44569fdefe00e4ca23b6433c8589767e"><div class="ttname"><a href="class_identification_state.html#a44569fdefe00e4ca23b6433c8589767e">IdentificationState::load_pressure_data</a></div><div class="ttdeci">void load_pressure_data()</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:194</div></div>
-<div class="ttc" id="aclass_identification_state_html_a4acf0ff40ba8e7cd270c2b93c36a88bd"><div class="ttname"><a href="class_identification_state.html#a4acf0ff40ba8e7cd270c2b93c36a88bd">IdentificationState::m_series</a></div><div class="ttdeci">QLineSeries * m_series</div><div class="ttdef"><b>Определения</b> IdentificationState.h:61</div></div>
-<div class="ttc" id="aclass_identification_state_html_a7fc076cf5e319e5366f9379425e90c0f"><div class="ttname"><a href="class_identification_state.html#a7fc076cf5e319e5366f9379425e90c0f">IdentificationState::update_fem_data</a></div><div class="ttdeci">void update_fem_data() override</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:173</div></div>
-<div class="ttc" id="aclass_identification_state_html_a80712627f00ddfde0ee6ea174fd1ae6e"><div class="ttname"><a href="class_identification_state.html#a80712627f00ddfde0ee6ea174fd1ae6e">IdentificationState::m_modeling_view</a></div><div class="ttdeci">ModelingViewWidget * m_modeling_view</div><div class="ttdef"><b>Определения</b> IdentificationState.h:55</div></div>
-<div class="ttc" id="aclass_identification_state_html_aa29eb3b522556b307f23b210d9cc1f07"><div class="ttname"><a href="class_identification_state.html#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState::IdentificationState</a></div><div class="ttdeci">IdentificationState(Application &amp;app, const QString &amp;recordingFilePath)</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:10</div></div>
-<div class="ttc" id="aclass_identification_state_html_aa5c3c29546ef6c18f6e8ff696826fbdf"><div class="ttname"><a href="class_identification_state.html#aa5c3c29546ef6c18f6e8ff696826fbdf">IdentificationState::try_close</a></div><div class="ttdeci">bool try_close() override</div><div class="ttdoc">Вызывается при запросе на закрытие окна (если вернёт true, то закроется).</div><div class="ttdef"><b>Определения</b> IdentificationState.h:36</div></div>
-<div class="ttc" id="aclass_identification_state_html_ab3086ba38dd0a5c9e0b6d32b8a59f13a"><div class="ttname"><a href="class_identification_state.html#ab3086ba38dd0a5c9e0b6d32b8a59f13a">IdentificationState::connect_to_job_and_reset_camera</a></div><div class="ttdeci">void connect_to_job_and_reset_camera()</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:153</div></div>
-<div class="ttc" id="aclass_identification_state_html_ab7c72020b4731ea17ca6f955440c9ccc"><div class="ttname"><a href="class_identification_state.html#ab7c72020b4731ea17ca6f955440c9ccc">IdentificationState::update_job_data</a></div><div class="ttdeci">void update_job_data() override</div><div class="ttdef"><b>Определения</b> IdentificationState.h:46</div></div>
-<div class="ttc" id="aclass_identification_state_html_ac83bff3f6971b314ce175db25b298e3b"><div class="ttname"><a href="class_identification_state.html#ac83bff3f6971b314ce175db25b298e3b">IdentificationState::job_data_updated</a></div><div class="ttdeci">void job_data_updated()</div></div>
-<div class="ttc" id="aclass_identification_state_html_ace3a8df5caea3ad8b91ac077434f9b32"><div class="ttname"><a href="class_identification_state.html#ace3a8df5caea3ad8b91ac077434f9b32">IdentificationState::job_state_updated</a></div><div class="ttdeci">void job_state_updated()</div></div>
-<div class="ttc" id="aclass_identification_state_html_ad22902f9f7b2d031f6a5e4712587e45d"><div class="ttname"><a href="class_identification_state.html#ad22902f9f7b2d031f6a5e4712587e45d">IdentificationState::update_job_state</a></div><div class="ttdeci">void update_job_state() override</div><div class="ttdef"><b>Определения</b> IdentificationState.h:47</div></div>
-<div class="ttc" id="aclass_identification_state_html_ae67a57d8a48e3122283a1278f62527d0"><div class="ttname"><a href="class_identification_state.html#ae67a57d8a48e3122283a1278f62527d0">IdentificationState::m_progress_bar</a></div><div class="ttdeci">ProgressBar * m_progress_bar</div><div class="ttdef"><b>Определения</b> IdentificationState.h:56</div></div>
-<div class="ttc" id="aclass_identification_state_html_af39e16b8371ec7e80adfecf96daf7e74"><div class="ttname"><a href="class_identification_state.html#af39e16b8371ec7e80adfecf96daf7e74">IdentificationState::m_chart_view</a></div><div class="ttdeci">QChartView * m_chart_view</div><div class="ttdef"><b>Определения</b> IdentificationState.h:60</div></div>
-<div class="ttc" id="aclass_identification_state_html_af841996cd21dc98e652ec616c6b9e341"><div class="ttname"><a href="class_identification_state.html#af841996cd21dc98e652ec616c6b9e341">IdentificationState::m_recording_file_path</a></div><div class="ttdeci">QString m_recording_file_path</div><div class="ttdef"><b>Определения</b> IdentificationState.h:53</div></div>
-<div class="ttc" id="aclass_identification_state_html_afa5d9345e585aee1d9b653dce28ff608"><div class="ttname"><a href="class_identification_state.html#afa5d9345e585aee1d9b653dce28ff608">IdentificationState::m_recording_job</a></div><div class="ttdeci">fem::RecordingJob m_recording_job</div><div class="ttdef"><b>Определения</b> IdentificationState.h:52</div></div>
-<div class="ttc" id="aclass_modeling_view_widget_html"><div class="ttname"><a href="class_modeling_view_widget.html">ModelingViewWidget</a></div><div class="ttdoc">Класс для отображения моделирования, содержащий сам виджет отображения моделирования и виджет настрое...</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:15</div></div>
-<div class="ttc" id="aclass_progress_bar_html"><div class="ttname"><a href="class_progress_bar.html">ProgressBar</a></div><div class="ttdef"><b>Определения</b> ProgressBar.h:7</div></div>
+<div class="ttc" id="aclass_application_html"><div class="ttname"><a href="class_application.html">Application</a></div><div class="ttdoc">Основной класс приложения.</div><div class="ttdef"><b>Определения</b> Application.h:23</div></div>
+<div class="ttc" id="aclass_identification_state_html_a02efee1bda8332d7ec69af097976858d"><div class="ttname"><a href="class_identification_state.html#a02efee1bda8332d7ec69af097976858d">IdentificationState::fem_data_updated</a></div><div class="ttdeci">void fem_data_updated()</div><div class="ttdoc">Сигнал об обновлении FEM-данных (вызывается при обновлении визуализации).</div></div>
+<div class="ttc" id="aclass_identification_state_html_a06ad58b285984d2a25ba7495a119ed2e"><div class="ttname"><a href="class_identification_state.html#a06ad58b285984d2a25ba7495a119ed2e">IdentificationState::~IdentificationState</a></div><div class="ttdeci">~IdentificationState() override=default</div><div class="ttdoc">Деструктор по умолчанию.</div></div>
+<div class="ttc" id="aclass_identification_state_html_a16dc405009dfd6c42a43dda610dd4016"><div class="ttname"><a href="class_identification_state.html#a16dc405009dfd6c42a43dda610dd4016">IdentificationState::m_mutex_fem_data</a></div><div class="ttdeci">QMutex m_mutex_fem_data</div><div class="ttdoc">Мьютекс для потокобезопасного доступа к FEM-данным.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:103</div></div>
+<div class="ttc" id="aclass_identification_state_html_a1f8a78b99d701100100f514ca0c95f27"><div class="ttname"><a href="class_identification_state.html#a1f8a78b99d701100100f514ca0c95f27">IdentificationState::m_button_play</a></div><div class="ttdeci">QPushButton * m_button_play</div><div class="ttdoc">Сохраняем указатель на кнопку play.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:102</div></div>
+<div class="ttc" id="aclass_identification_state_html_a215fea6348372ece314274b676f99ed7"><div class="ttname"><a href="class_identification_state.html#a215fea6348372ece314274b676f99ed7">IdentificationState::m_is_running</a></div><div class="ttdeci">bool m_is_running</div><div class="ttdoc">Флаг выполнения процесса идентификации.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:104</div></div>
+<div class="ttc" id="aclass_identification_state_html_a2b7132fed64c9594681ce917b09780b4"><div class="ttname"><a href="class_identification_state.html#a2b7132fed64c9594681ce917b09780b4">IdentificationState::m_app</a></div><div class="ttdeci">Application &amp; m_app</div><div class="ttdoc">Ссылка на главное приложение.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:96</div></div>
+<div class="ttc" id="aclass_identification_state_html_a2fa3af4e631d7ac2794a996467c4d939"><div class="ttname"><a href="class_identification_state.html#a2fa3af4e631d7ac2794a996467c4d939">IdentificationState::request_exit</a></div><div class="ttdeci">void request_exit()</div><div class="ttdoc">Сигнал запроса на выход из состояния.</div></div>
+<div class="ttc" id="aclass_identification_state_html_a44569fdefe00e4ca23b6433c8589767e"><div class="ttname"><a href="class_identification_state.html#a44569fdefe00e4ca23b6433c8589767e">IdentificationState::load_pressure_data</a></div><div class="ttdeci">void load_pressure_data()</div><div class="ttdoc">Загрузка данных о давлении из файла.</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:233</div></div>
+<div class="ttc" id="aclass_identification_state_html_a4acf0ff40ba8e7cd270c2b93c36a88bd"><div class="ttname"><a href="class_identification_state.html#a4acf0ff40ba8e7cd270c2b93c36a88bd">IdentificationState::m_series</a></div><div class="ttdeci">QLineSeries * m_series</div><div class="ttdoc">Серия данных для графика давления (время-давление).</div><div class="ttdef"><b>Определения</b> IdentificationState.h:107</div></div>
+<div class="ttc" id="aclass_identification_state_html_a7fc076cf5e319e5366f9379425e90c0f"><div class="ttname"><a href="class_identification_state.html#a7fc076cf5e319e5366f9379425e90c0f">IdentificationState::update_fem_data</a></div><div class="ttdeci">void update_fem_data() override</div><div class="ttdoc">Обновление FEM-данных (реализация IFemObserver).</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:212</div></div>
+<div class="ttc" id="aclass_identification_state_html_a80712627f00ddfde0ee6ea174fd1ae6e"><div class="ttname"><a href="class_identification_state.html#a80712627f00ddfde0ee6ea174fd1ae6e">IdentificationState::m_modeling_view</a></div><div class="ttdeci">ModelingViewWidget * m_modeling_view</div><div class="ttdoc">Виджет 3D-визуализации FEM-модели.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:100</div></div>
+<div class="ttc" id="aclass_identification_state_html_aa29eb3b522556b307f23b210d9cc1f07"><div class="ttname"><a href="class_identification_state.html#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState::IdentificationState</a></div><div class="ttdeci">IdentificationState(Application &amp;app, const QString &amp;recordingFilePath)</div><div class="ttdoc">Конструктор.</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:10</div></div>
+<div class="ttc" id="aclass_identification_state_html_aa5c3c29546ef6c18f6e8ff696826fbdf"><div class="ttname"><a href="class_identification_state.html#aa5c3c29546ef6c18f6e8ff696826fbdf">IdentificationState::try_close</a></div><div class="ttdeci">bool try_close() override</div><div class="ttdoc">Проверка возможности закрытия состояния.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:59</div></div>
+<div class="ttc" id="aclass_identification_state_html_ab3086ba38dd0a5c9e0b6d32b8a59f13a"><div class="ttname"><a href="class_identification_state.html#ab3086ba38dd0a5c9e0b6d32b8a59f13a">IdentificationState::connect_to_job_and_reset_camera</a></div><div class="ttdeci">void connect_to_job_and_reset_camera()</div><div class="ttdoc">Подключение к задаче и сброс камеры.</div><div class="ttdef"><b>Определения</b> IdentificationState.cpp:192</div></div>
+<div class="ttc" id="aclass_identification_state_html_ab7c72020b4731ea17ca6f955440c9ccc"><div class="ttname"><a href="class_identification_state.html#ab7c72020b4731ea17ca6f955440c9ccc">IdentificationState::update_job_data</a></div><div class="ttdeci">void update_job_data() override</div><div class="ttdoc">Обновление данных задачи (реализация IFemObserver).</div><div class="ttdef"><b>Определения</b> IdentificationState.h:83</div></div>
+<div class="ttc" id="aclass_identification_state_html_ac83bff3f6971b314ce175db25b298e3b"><div class="ttname"><a href="class_identification_state.html#ac83bff3f6971b314ce175db25b298e3b">IdentificationState::job_data_updated</a></div><div class="ttdeci">void job_data_updated()</div><div class="ttdoc">Сигнал об обновлении данных задачи.</div></div>
+<div class="ttc" id="aclass_identification_state_html_ace3a8df5caea3ad8b91ac077434f9b32"><div class="ttname"><a href="class_identification_state.html#ace3a8df5caea3ad8b91ac077434f9b32">IdentificationState::job_state_updated</a></div><div class="ttdeci">void job_state_updated()</div><div class="ttdoc">Сигнал об обновлении состояния задачи.</div></div>
+<div class="ttc" id="aclass_identification_state_html_ad22902f9f7b2d031f6a5e4712587e45d"><div class="ttname"><a href="class_identification_state.html#ad22902f9f7b2d031f6a5e4712587e45d">IdentificationState::update_job_state</a></div><div class="ttdeci">void update_job_state() override</div><div class="ttdoc">Обновление состояния задачи (реализация IFemObserver).</div><div class="ttdef"><b>Определения</b> IdentificationState.h:86</div></div>
+<div class="ttc" id="aclass_identification_state_html_ae67a57d8a48e3122283a1278f62527d0"><div class="ttname"><a href="class_identification_state.html#ae67a57d8a48e3122283a1278f62527d0">IdentificationState::m_progress_bar</a></div><div class="ttdeci">ProgressBar * m_progress_bar</div><div class="ttdoc">Прогресс-бар для отображения прогресса воспроизведения.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:101</div></div>
+<div class="ttc" id="aclass_identification_state_html_af39e16b8371ec7e80adfecf96daf7e74"><div class="ttname"><a href="class_identification_state.html#af39e16b8371ec7e80adfecf96daf7e74">IdentificationState::m_chart_view</a></div><div class="ttdeci">QChartView * m_chart_view</div><div class="ttdoc">Виджет для отображения графика зависимости давления от времени.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:106</div></div>
+<div class="ttc" id="aclass_identification_state_html_af841996cd21dc98e652ec616c6b9e341"><div class="ttname"><a href="class_identification_state.html#af841996cd21dc98e652ec616c6b9e341">IdentificationState::m_recording_file_path</a></div><div class="ttdeci">QString m_recording_file_path</div><div class="ttdoc">Путь к файлу записи.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:98</div></div>
+<div class="ttc" id="aclass_identification_state_html_afa5d9345e585aee1d9b653dce28ff608"><div class="ttname"><a href="class_identification_state.html#afa5d9345e585aee1d9b653dce28ff608">IdentificationState::m_recording_job</a></div><div class="ttdeci">fem::RecordingJob m_recording_job</div><div class="ttdoc">Задача для воспроизведения записи.</div><div class="ttdef"><b>Определения</b> IdentificationState.h:97</div></div>
+<div class="ttc" id="aclass_modeling_view_widget_html"><div class="ttname"><a href="class_modeling_view_widget.html">ModelingViewWidget</a></div><div class="ttdoc">Класс для отображения моделирования, содержащий сам виджет отображения моделирования и виджет настрое...</div><div class="ttdef"><b>Определения</b> ModelingViewWidget.h:20</div></div>
 <div class="ttc" id="aclassfem_1_1_i_fem_observer_html"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html">fem::IFemObserver</a></div><div class="ttdef"><b>Определения</b> IFemObserver.h:8</div></div>
 <div class="ttc" id="aclassfem_1_1_recording_job_html"><div class="ttname"><a href="classfem_1_1_recording_job.html">fem::RecordingJob</a></div><div class="ttdoc">Job для отображения результатов моделирования.</div><div class="ttdef"><b>Определения</b> RecordingJob.h:17</div></div>
-<div class="ttc" id="astruct_i_state_widget_html"><div class="ttname"><a href="struct_i_state_widget.html">IStateWidget</a></div><div class="ttdef"><b>Определения</b> StateWindow.h:5</div></div>
+<div class="ttc" id="astruct_i_state_widget_html"><div class="ttname"><a href="struct_i_state_widget.html">IStateWidget</a></div><div class="ttdoc">Интерфейс виджета состояния.</div><div class="ttdef"><b>Определения</b> StateWindow.h:21</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_8143414a7e3ff4698a2d74bbd8fe3a8a.html">States</a></li><li class="navelem"><a href="dir_77de5d02156e3017330785051c3c2242.html">Identification</a></li><li class="navelem"><a href="_identification_state_8h.html">IdentificationState.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс RenderDataViewer</title>
+<title>PressureIdentification: Класс RenderDataViewer</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_render_data_viewer.html','','class_render_data_viewer-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,16 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-slots">Открытые слоты</a> &#124;
-<a href="#signals">Сигналы</a> &#124;
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="class_render_data_viewer-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс RenderDataViewer</div></div>
 </div><!--header-->
 <div class="contents">
@@ -135,22 +139,28 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a57929d8d716818ebdd628033a2d0a58b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображает/убирает оси.  <br /></td></tr>
 <tr class="memitem:a039b9cf7120ffb119fb50b8ddd90116c" id="r_a039b9cf7120ffb119fb50b8ddd90116c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a039b9cf7120ffb119fb50b8ddd90116c">changed_grid_visibility</a> (bool visible)</td></tr>
 <tr class="memdesc:a039b9cf7120ffb119fb50b8ddd90116c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображает/убирает координатные оси.  <br /></td></tr>
-<tr class="memitem:ad8803dca6520cb9eada0f8202898eede" id="r_ad8803dca6520cb9eada0f8202898eede"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad8803dca6520cb9eada0f8202898eede">changed_samples_mesh_visibility</a> (bool visible)</td></tr>
-<tr class="memdesc:ad8803dca6520cb9eada0f8202898eede"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображает/убирает сетку образца.  <br /></td></tr>
-<tr class="memitem:aa10e9d90ed7b290173d446dbad4a8a41" id="r_aa10e9d90ed7b290173d446dbad4a8a41"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa10e9d90ed7b290173d446dbad4a8a41">changed_instruments_mesh_visibility</a> (bool visible)</td></tr>
-<tr class="memdesc:aa10e9d90ed7b290173d446dbad4a8a41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображает/убирает сетку инструмента.  <br /></td></tr>
 <tr class="memitem:a3c28cc219c4bda962cd478cd61a49f8e" id="r_a3c28cc219c4bda962cd478cd61a49f8e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3c28cc219c4bda962cd478cd61a49f8e">set_instrument_opacity</a> (double opacity)</td></tr>
 <tr class="memdesc:a3c28cc219c4bda962cd478cd61a49f8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает указанную прозрачность инструмента.  <br /></td></tr>
-<tr class="memitem:a2b3f6439ef089823c2401b842d8bd738" id="r_a2b3f6439ef089823c2401b842d8bd738"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2b3f6439ef089823c2401b842d8bd738">set_sample_opacity</a> (double opacity)</td></tr>
-<tr class="memdesc:a2b3f6439ef089823c2401b842d8bd738"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает указанную прозрачность образца.  <br /></td></tr>
-<tr class="memitem:a95646889094c92774cfc466e5c4998f1" id="r_a95646889094c92774cfc466e5c4998f1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a95646889094c92774cfc466e5c4998f1">set_sample_display_mode</a> (<a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> mode)</td></tr>
-<tr class="memdesc:a95646889094c92774cfc466e5c4998f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает режим отображения меша образца (рёбра/грани/оба).  <br /></td></tr>
+<tr class="memitem:a10e1fe76b89c855db95ab31115bf420a" id="r_a10e1fe76b89c855db95ab31115bf420a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a10e1fe76b89c855db95ab31115bf420a">set_sample_opacity</a> (float opacity)</td></tr>
+<tr class="memdesc:a10e1fe76b89c855db95ab31115bf420a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает указанную прозрачность образца.  <br /></td></tr>
+<tr class="memitem:a2de25af7126da2124e056cc169d2a8f3" id="r_a2de25af7126da2124e056cc169d2a8f3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2de25af7126da2124e056cc169d2a8f3">set_sample_mesh_visible</a> (bool visible)</td></tr>
+<tr class="memdesc:a2de25af7126da2124e056cc169d2a8f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включает/выключает отображение рёбер меша образца.  <br /></td></tr>
+<tr class="memitem:ac12a0783f5119c8481126d45d6721f6b" id="r_ac12a0783f5119c8481126d45d6721f6b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac12a0783f5119c8481126d45d6721f6b">set_sample_fill_visible</a> (bool visible)</td></tr>
+<tr class="memdesc:ac12a0783f5119c8481126d45d6721f6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включает/выключает отображение заливки (граней) меша образца.  <br /></td></tr>
+<tr class="memitem:aefbb8df5d6cbe137e4ed5b591ef79512" id="r_aefbb8df5d6cbe137e4ed5b591ef79512"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aefbb8df5d6cbe137e4ed5b591ef79512">set_sample_contour_lines_visible</a> (bool visible)</td></tr>
+<tr class="memdesc:aefbb8df5d6cbe137e4ed5b591ef79512"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включает/выключает отображение изолиний контурного режима образца.  <br /></td></tr>
 <tr class="memitem:aa21e70217fcfbbba6632bf29507a9beb" id="r_aa21e70217fcfbbba6632bf29507a9beb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa21e70217fcfbbba6632bf29507a9beb">set_instrument_display_mode</a> (<a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> mode)</td></tr>
 <tr class="memdesc:aa21e70217fcfbbba6632bf29507a9beb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает режим отображения меша инструмента (рёбра/грани/оба).  <br /></td></tr>
 <tr class="memitem:a6907bacf0297268dc24e19f0d3755e07" id="r_a6907bacf0297268dc24e19f0d3755e07"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6907bacf0297268dc24e19f0d3755e07">changed_color_bar_visibility</a> (bool visible)</td></tr>
 <tr class="memdesc:a6907bacf0297268dc24e19f0d3755e07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображает/убирает колор бар.  <br /></td></tr>
 <tr class="memitem:a1642596919aec47386fae78037e2b546" id="r_a1642596919aec47386fae78037e2b546"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1642596919aec47386fae78037e2b546">changed_perspective</a> (double t)</td></tr>
 <tr class="memdesc:a1642596919aec47386fae78037e2b546"><td class="mdescLeft">&#160;</td><td class="mdescRight">Меняет 3D перспективу где от 0 = ортографическая проекция до 1 = максимальная перспектива.  <br /></td></tr>
+<tr class="memitem:aafde48f584ff64b7dd1bedefc7409115" id="r_aafde48f584ff64b7dd1bedefc7409115"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aafde48f584ff64b7dd1bedefc7409115">set_auto_track_camera_enabled</a> (bool enabled)</td></tr>
+<tr class="memdesc:aafde48f584ff64b7dd1bedefc7409115"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включает/выключает автоматическо отслеживание сцены камерой.  <br /></td></tr>
+<tr class="memitem:a7c45af3989fd0ea3b51694957b59fe56" id="r_a7c45af3989fd0ea3b51694957b59fe56"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7c45af3989fd0ea3b51694957b59fe56">set_selection_enabled</a> (bool enabled)</td></tr>
+<tr class="memdesc:a7c45af3989fd0ea3b51694957b59fe56"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включает/выключает интерактивный выбор узлов/элементов.  <br /></td></tr>
+<tr class="memitem:a1530343edd5c5d235a5142d45e017929" id="r_a1530343edd5c5d235a5142d45e017929"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1530343edd5c5d235a5142d45e017929">show_selection_values_popup</a> (const QString &amp;sample_id, qint64 entity_id, bool is_node, const QString &amp;values_text, const QPoint &amp;global_pos)</td></tr>
+<tr class="memdesc:a1530343edd5c5d235a5142d45e017929"><td class="mdescLeft">&#160;</td><td class="mdescRight">Показывает всплывающее окно со значениями выбранной сущности.  <br /></td></tr>
 <tr class="memitem:a945d33be1dba3fe3922ea55074252aa0" id="r_a945d33be1dba3fe3922ea55074252aa0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a945d33be1dba3fe3922ea55074252aa0">changed_colors_number</a> (int number)</td></tr>
 <tr class="memdesc:a945d33be1dba3fe3922ea55074252aa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Изменение количества цветов для отображения поля.  <br /></td></tr>
 <tr class="memitem:a3a08fbc24c427b2099fac3ddd3f8542a" id="r_a3a08fbc24c427b2099fac3ddd3f8542a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3a08fbc24c427b2099fac3ddd3f8542a">changed_saturation</a> (int value)</td></tr>
@@ -162,12 +172,20 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:ab96c173b4489149c2245afdb2b659fcf" id="r_ab96c173b4489149c2245afdb2b659fcf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab96c173b4489149c2245afdb2b659fcf">update_value_range_colored</a> (double min_value, double max_value)</td></tr>
 <tr class="memdesc:ab96c173b4489149c2245afdb2b659fcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Изменение диапазона значений для раскраски.  <br /></td></tr>
 <tr class="memitem:a9fa1ccc7e19a3cbaf23a0374d71a8fc2" id="r_a9fa1ccc7e19a3cbaf23a0374d71a8fc2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9fa1ccc7e19a3cbaf23a0374d71a8fc2">update_lut_table</a> ()</td></tr>
-<tr class="memdesc:a9fa1ccc7e19a3cbaf23a0374d71a8fc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пересобираем Look Up Table, исходя из текущих параметров RenderMode.  <br /></td></tr>
+<tr class="memdesc:a9fa1ccc7e19a3cbaf23a0374d71a8fc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пересобираем Look Up Table, исходя из текущих параметров <a class="el" href="struct_render_mode.html">RenderMode</a>.  <br /></td></tr>
+<tr class="memitem:aca1ea31f2bbe9a7b222189e539b58cf1" id="r_aca1ea31f2bbe9a7b222189e539b58cf1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aca1ea31f2bbe9a7b222189e539b58cf1">set_contour_mode_enabled</a> (bool enabled)</td></tr>
+<tr class="memdesc:aca1ea31f2bbe9a7b222189e539b58cf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включает/выключает режим контурных линий (banded contour).  <br /></td></tr>
+<tr class="memitem:a297dcff296bcaf6b2d15ae666d9051a5" id="r_a297dcff296bcaf6b2d15ae666d9051a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a297dcff296bcaf6b2d15ae666d9051a5">set_sample_display_mode</a> (<a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a> mode)</td></tr>
+<tr class="memdesc:a297dcff296bcaf6b2d15ae666d9051a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запоминает текущий режим отображения (Nodes/Elements/Contour) для логики пикинга.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
 Сигналы</h2></td></tr>
 <tr class="memitem:a6fd2a3b6a5c94710c926588bc00b8055" id="r_a6fd2a3b6a5c94710c926588bc00b8055"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6fd2a3b6a5c94710c926588bc00b8055">value_range_limits_updated</a> (double min, double max)</td></tr>
 <tr class="memdesc:a6fd2a3b6a5c94710c926588bc00b8055"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнализирует об обновлении диапазона скалярных значений.  <br /></td></tr>
+<tr class="memitem:ab91da4970d2b9f9412c0093b9011a24f" id="r_ab91da4970d2b9f9412c0093b9011a24f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab91da4970d2b9f9412c0093b9011a24f">node_values_requested</a> (const QString &amp;sample_id, qint64 node_id, const QPoint &amp;global_pos)</td></tr>
+<tr class="memdesc:ab91da4970d2b9f9412c0093b9011a24f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрос значений выбранного узла у FEM.  <br /></td></tr>
+<tr class="memitem:a38e305b656f5430188fcb67920012b11" id="r_a38e305b656f5430188fcb67920012b11"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a38e305b656f5430188fcb67920012b11">element_values_requested</a> (const QString &amp;sample_id, qint64 element_id, const QPoint &amp;global_pos)</td></tr>
+<tr class="memdesc:a38e305b656f5430188fcb67920012b11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрос значений выбранного элемента у FEM.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
@@ -175,10 +193,72 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a6c65bf589a0e2baae4a36d6eb68bb26e" id="r_a6c65bf589a0e2baae4a36d6eb68bb26e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6c65bf589a0e2baae4a36d6eb68bb26e">update_visualisation</a> (const <a class="el" href="struct_render_data.html">RenderData</a> &amp;render_data, bool lock_mutex=true)</td></tr>
 <tr class="memdesc:a6c65bf589a0e2baae4a36d6eb68bb26e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод обновляет отображение образцов/инструментов в виджете.  <br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:a85198955481148a4a3879c8e2d801f6a" id="r_a85198955481148a4a3879c8e2d801f6a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a85198955481148a4a3879c8e2d801f6a">eventFilter</a> (QObject *watched, QEvent *event) override</td></tr>
+<tr class="memdesc:a85198955481148a4a3879c8e2d801f6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обрабатывает hover/leave/wheel события Qt для независимой от mouseTracking подсветки.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Закрытые члены</h2></td></tr>
+<tr class="memitem:ade6b098403def216dcce17e198d5a13d" id="r_ade6b098403def216dcce17e198d5a13d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ade6b098403def216dcce17e198d5a13d">refresh_selection_pick_lists</a> ()</td></tr>
+<tr class="memdesc:ade6b098403def216dcce17e198d5a13d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пересобирает pick-list после обновления акторов образцов.  <br /></td></tr>
+<tr class="memitem:aa7afa906273f5787fa1992623ecd0cbf" id="r_aa7afa906273f5787fa1992623ecd0cbf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa7afa906273f5787fa1992623ecd0cbf">clear_hover_highlight</a> ()</td></tr>
+<tr class="memdesc:aa7afa906273f5787fa1992623ecd0cbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Скрывает подсветку текущей hover-сущности.  <br /></td></tr>
+<tr class="memitem:a290950430b0bb598e17809d521d641f9" id="r_a290950430b0bb598e17809d521d641f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a290950430b0bb598e17809d521d641f9">clear_hover_feedback</a> (bool render_if_needed)</td></tr>
+<tr class="memdesc:a290950430b0bb598e17809d521d641f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Скрывает hover-подсветку.  <br /></td></tr>
+<tr class="memitem:a1f9cc8bc52e7cccf8722595ba9a99656" id="r_a1f9cc8bc52e7cccf8722595ba9a99656"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1f9cc8bc52e7cccf8722595ba9a99656">clear_selection_feedback</a> (bool render_if_needed)</td></tr>
+<tr class="memdesc:a1f9cc8bc52e7cccf8722595ba9a99656"><td class="mdescLeft">&#160;</td><td class="mdescRight">Скрывает подсветку выбранной сущности и popup со значениями.  <br /></td></tr>
+<tr class="memitem:a6b322a02ff00ea6d781468174ef219a9" id="r_a6b322a02ff00ea6d781468174ef219a9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6b322a02ff00ea6d781468174ef219a9">clear_visual_feedback</a> (bool render_if_needed)</td></tr>
+<tr class="memdesc:a6b322a02ff00ea6d781468174ef219a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Скрывает все визуальные подсказки выбора: hover и выбранную сущность.  <br /></td></tr>
+<tr class="memitem:a98fef77a9fbbbe43fa9463c9879c0dc6" id="r_a98fef77a9fbbbe43fa9463c9879c0dc6"><td class="memItemLeft">QPoint&#160;</td><td class="memItemRight"><a class="el" href="#a98fef77a9fbbbe43fa9463c9879c0dc6">widget_pos_to_display_pos</a> (const QPointF &amp;widget_pos) const</td></tr>
+<tr class="memdesc:a98fef77a9fbbbe43fa9463c9879c0dc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переводит координаты Qt-виджета в display-координаты VTK.  <br /></td></tr>
+<tr class="memitem:a09a8a7b67e8d01841b4233da2b79ec4a" id="r_a09a8a7b67e8d01841b4233da2b79ec4a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a09a8a7b67e8d01841b4233da2b79ec4a">update_hover_highlight</a> (const QString &amp;sample_id, vtkIdType entity_id, bool is_node)</td></tr>
+<tr class="memdesc:a09a8a7b67e8d01841b4233da2b79ec4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет подсветку для узла/элемента под курсором.  <br /></td></tr>
+<tr class="memitem:acfdd2b89d6338d7aba2262ab6a50a93b" id="r_acfdd2b89d6338d7aba2262ab6a50a93b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acfdd2b89d6338d7aba2262ab6a50a93b">update_selection_highlight</a> (const QString &amp;sample_id, vtkIdType entity_id, bool is_node)</td></tr>
+<tr class="memdesc:acfdd2b89d6338d7aba2262ab6a50a93b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет подсветку выбранной сущности.  <br /></td></tr>
+<tr class="memitem:a8375cf775628a77bd7ac9ffb291bbcbc" id="r_a8375cf775628a77bd7ac9ffb291bbcbc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8375cf775628a77bd7ac9ffb291bbcbc">configure_highlight_actor</a> (vtkExtractCells *extract_cells, vtkDataSetSurfaceFilter *surface_filter, vtkSphereSource *sphere_source, vtkPolyDataMapper *mapper, vtkActor *actor, const QString &amp;sample_id, vtkIdType entity_id, bool is_node)</td></tr>
+<tr class="memdesc:a8375cf775628a77bd7ac9ffb291bbcbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подготавливает геометрию и вид actor для подсветки узла/элемента.  <br /></td></tr>
+<tr class="memitem:a2c0793cd34f547059f0f7600cdd181f6" id="r_a2c0793cd34f547059f0f7600cdd181f6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2c0793cd34f547059f0f7600cdd181f6">try_pick_sample_entity</a> (int x, int y, <a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a> mode, QString &amp;sample_id, vtkIdType &amp;entity_id) const</td></tr>
+<tr class="memdesc:a2c0793cd34f547059f0f7600cdd181f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пытается подобрать sample-сущность под курсором.  <br /></td></tr>
+<tr class="memitem:a5301df3fff6fe4373e8a05e11bcb79c7" id="r_a5301df3fff6fe4373e8a05e11bcb79c7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5301df3fff6fe4373e8a05e11bcb79c7">try_pick_contour_line</a> (int x, int y, QString &amp;sample_id, double &amp;value) const</td></tr>
+<tr class="memdesc:a5301df3fff6fe4373e8a05e11bcb79c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пытается подобрать изолинию под курсором.  <br /></td></tr>
+<tr class="memitem:a9e9f4ef2f926e730f466f6d766a01921" id="r_a9e9f4ef2f926e730f466f6d766a01921"><td class="memItemLeft"><a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9e9f4ef2f926e730f466f6d766a01921">get_active_pick_mode</a> () const</td></tr>
+<tr class="memdesc:a9e9f4ef2f926e730f466f6d766a01921"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает режим пикинга, актуальный для текущего состояния модификаторов и отображения.  <br /></td></tr>
+<tr class="memitem:a2689632f9badfb23f26f1ab475ccf452" id="r_a2689632f9badfb23f26f1ab475ccf452"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2689632f9badfb23f26f1ab475ccf452">update_contour_highlight</a> (const QString &amp;sample_id, double value, vtkThreshold *threshold, vtkActor *actor, bool &amp;valid)</td></tr>
+<tr class="memdesc:a2689632f9badfb23f26f1ab475ccf452"><td class="mdescLeft">&#160;</td><td class="mdescRight">Общая логика обновления подсветки изолинии (hover или selection).  <br /></td></tr>
+<tr class="memitem:a3115ca6c324e613b60ddef1f0173c1cd" id="r_a3115ca6c324e613b60ddef1f0173c1cd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3115ca6c324e613b60ddef1f0173c1cd">show_contour_line_popup</a> (const QString &amp;sample_id, double value, const QPoint &amp;global_pos)</td></tr>
+<tr class="memdesc:a3115ca6c324e613b60ddef1f0173c1cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Показывает popup со значением выбранной изолинии.  <br /></td></tr>
+<tr class="memitem:a571eedab6f7ab7147514b34ef7bde03c" id="r_a571eedab6f7ab7147514b34ef7bde03c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a571eedab6f7ab7147514b34ef7bde03c">position_and_show_popup</a> (const QPoint &amp;global_pos)</td></tr>
+<tr class="memdesc:a571eedab6f7ab7147514b34ef7bde03c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиционирует и показывает m_selection_popup относительно глобальных координат курсора.  <br /></td></tr>
+<tr class="memitem:ab8fe65261b35e320571c30d0db947258" id="r_ab8fe65261b35e320571c30d0db947258"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab8fe65261b35e320571c30d0db947258">rebuild_contour_pipelines</a> ()</td></tr>
+<tr class="memdesc:ab8fe65261b35e320571c30d0db947258"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пересобирает пайплайны контурного отображения для всех образцов.  <br /></td></tr>
+<tr class="memitem:a8fc84370c98d5d52b2b33290c9bad0b1" id="r_a8fc84370c98d5d52b2b33290c9bad0b1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8fc84370c98d5d52b2b33290c9bad0b1">apply_sample_visibility</a> ()</td></tr>
+<tr class="memdesc:a8fc84370c98d5d52b2b33290c9bad0b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Применяет текущие настройки видимости меша/заливки/изолиний ко всем акторам образцов.  <br /></td></tr>
+<tr class="memitem:ad34e010f18950c9d1dcce5faa832860b" id="r_ad34e010f18950c9d1dcce5faa832860b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad34e010f18950c9d1dcce5faa832860b">configure_sample_actor</a> (vtkActor *actor)</td></tr>
+<tr class="memdesc:ad34e010f18950c9d1dcce5faa832860b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает представление и видимость одного актора образца по текущим флагам.  <br /></td></tr>
+<tr class="memitem:a5e2cac4233f8d6b4707c18527279402c" id="r_a5e2cac4233f8d6b4707c18527279402c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5e2cac4233f8d6b4707c18527279402c">do_hover_update</a> (int display_x, int display_y)</td></tr>
+<tr class="memdesc:a5e2cac4233f8d6b4707c18527279402c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполняет hover-пикинг по display-координатам и обновляет подсветку.  <br /></td></tr>
 <tr class="memitem:a0f6cccb824c55ef249e5f389849d780a" id="r_a0f6cccb824c55ef249e5f389849d780a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0f6cccb824c55ef249e5f389849d780a">update_axis</a> ()</td></tr>
 <tr class="memdesc:a0f6cccb824c55ef249e5f389849d780a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перерасчет осей.  <br /></td></tr>
+<tr class="memitem:a255537995feeb44b41361d8f6a2f5275" id="r_a255537995feeb44b41361d8f6a2f5275"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a255537995feeb44b41361d8f6a2f5275">update_grid_screen_size</a> ()</td></tr>
+<tr class="memdesc:a255537995feeb44b41361d8f6a2f5275"><td class="mdescLeft">&#160;</td><td class="mdescRight">Корректирует ScreenSize сетки для компенсации масштаба при параллельной проекции.  <br /></td></tr>
+<tr class="memitem:a52f3da5c3752a5193f1823e82a387542" id="r_a52f3da5c3752a5193f1823e82a387542"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a52f3da5c3752a5193f1823e82a387542">compute_visible_scene_bounds</a> (double bounds[6]) const</td></tr>
+<tr class="memdesc:a52f3da5c3752a5193f1823e82a387542"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает границы видимой сцены, если они валидны.  <br /></td></tr>
+<tr class="memitem:a918ed1c036ebb79e6b4d6cd5dbb23fb3" id="r_a918ed1c036ebb79e6b4d6cd5dbb23fb3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a918ed1c036ebb79e6b4d6cd5dbb23fb3">capture_camera_tracking_baseline</a> ()</td></tr>
+<tr class="memdesc:a918ed1c036ebb79e6b4d6cd5dbb23fb3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет текущий ракурс как базовый для автотрекинга.  <br /></td></tr>
+<tr class="memitem:a8337905783b25e29439fd9bb1eaa8d7b" id="r_a8337905783b25e29439fd9bb1eaa8d7b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8337905783b25e29439fd9bb1eaa8d7b">apply_auto_track_camera</a> ()</td></tr>
+<tr class="memdesc:a8337905783b25e29439fd9bb1eaa8d7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подгоняет дистанцию камеры под новые границы сцены, не меняя ракурс.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Закрытые статические члены</h2></td></tr>
+<tr class="memitem:a0254ae86a2df68ee08ab7879910d4bec" id="r_a0254ae86a2df68ee08ab7879910d4bec"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a0254ae86a2df68ee08ab7879910d4bec">on_interactor_start_interaction</a> (vtkObject *caller, unsigned long event_id, void *client_data, void *call_data)</td></tr>
+<tr class="memdesc:a0254ae86a2df68ee08ab7879910d4bec"><td class="mdescLeft">&#160;</td><td class="mdescRight">VTK-callback начала ручной интеракции: временно блокирует авто-трекинг.  <br /></td></tr>
+<tr class="memitem:ae13bdd11e5531a3c6ba85c30b90fd903" id="r_ae13bdd11e5531a3c6ba85c30b90fd903"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae13bdd11e5531a3c6ba85c30b90fd903">on_interactor_end_interaction</a> (vtkObject *caller, unsigned long event_id, void *client_data, void *call_data)</td></tr>
+<tr class="memdesc:ae13bdd11e5531a3c6ba85c30b90fd903"><td class="mdescLeft">&#160;</td><td class="mdescRight">VTK-callback завершения интеракции: снимает блок и обновляет baseline под новый ракурс.  <br /></td></tr>
+<tr class="memitem:a1be66050799ace00cd6be6e072dddcfb" id="r_a1be66050799ace00cd6be6e072dddcfb"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1be66050799ace00cd6be6e072dddcfb">on_interactor_left_button_press</a> (vtkObject *caller, unsigned long event_id, void *client_data, void *call_data)</td></tr>
+<tr class="memdesc:a1be66050799ace00cd6be6e072dddcfb"><td class="mdescLeft">&#160;</td><td class="mdescRight">VTK-callback фиксации начала клика для выбора.  <br /></td></tr>
+<tr class="memitem:aadbe8357deb2db434975ace14bdc8306" id="r_aadbe8357deb2db434975ace14bdc8306"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aadbe8357deb2db434975ace14bdc8306">on_interactor_left_button_release</a> (vtkObject *caller, unsigned long event_id, void *client_data, void *call_data)</td></tr>
+<tr class="memdesc:aadbe8357deb2db434975ace14bdc8306"><td class="mdescLeft">&#160;</td><td class="mdescRight">VTK-callback завершения клика и запроса значений.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
@@ -204,20 +284,76 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a19cd07fabee5127f7f69c394dba71971"><td class="mdescLeft">&#160;</td><td class="mdescRight">LookUpTable для образцов. Отвечает за то, как "раскрашивать" образцы.  <br /></td></tr>
 <tr class="memitem:a226d08147b3834717c988db9a4105b50" id="r_a226d08147b3834717c988db9a4105b50"><td class="memItemLeft">vtkSmartPointer&lt; vtkScalarBarActor &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a226d08147b3834717c988db9a4105b50">m_color_bar</a></td></tr>
 <tr class="memdesc:a226d08147b3834717c988db9a4105b50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Колор бар.  <br /></td></tr>
+<tr class="memitem:aaf8db31498fac37a16262b78328d58a0" id="r_aaf8db31498fac37a16262b78328d58a0"><td class="memItemLeft">vtkSmartPointer&lt; vtkCallbackCommand &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aaf8db31498fac37a16262b78328d58a0">m_start_interaction_callback</a></td></tr>
+<tr class="memdesc:aaf8db31498fac37a16262b78328d58a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback начала ручной навигации камерой.  <br /></td></tr>
+<tr class="memitem:a9565493d900da3ecfdce9720d067ab88" id="r_a9565493d900da3ecfdce9720d067ab88"><td class="memItemLeft">vtkSmartPointer&lt; vtkCallbackCommand &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9565493d900da3ecfdce9720d067ab88">m_end_interaction_callback</a></td></tr>
+<tr class="memdesc:a9565493d900da3ecfdce9720d067ab88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback для фиксации базового ракурса после ручной навигации.  <br /></td></tr>
+<tr class="memitem:a0740804c5ce652f08f4b4103f0ec7794" id="r_a0740804c5ce652f08f4b4103f0ec7794"><td class="memItemLeft">vtkSmartPointer&lt; vtkCallbackCommand &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0740804c5ce652f08f4b4103f0ec7794">m_left_press_callback</a></td></tr>
+<tr class="memdesc:a0740804c5ce652f08f4b4103f0ec7794"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback нажатия ЛКМ для фиксации начала выбора.  <br /></td></tr>
+<tr class="memitem:ab781d7957fc5d9939a2cd997ea61b1a9" id="r_ab781d7957fc5d9939a2cd997ea61b1a9"><td class="memItemLeft">vtkSmartPointer&lt; vtkCallbackCommand &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab781d7957fc5d9939a2cd997ea61b1a9">m_left_release_callback</a></td></tr>
+<tr class="memdesc:ab781d7957fc5d9939a2cd997ea61b1a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback отпускания ЛКМ для выбора сущности.  <br /></td></tr>
+<tr class="memitem:ade25408d828ebb748ff064e8ce6b99c6" id="r_ade25408d828ebb748ff064e8ce6b99c6"><td class="memItemLeft">vtkSmartPointer&lt; vtkCellPicker &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ade25408d828ebb748ff064e8ce6b99c6">m_cell_picker</a></td></tr>
+<tr class="memdesc:ade25408d828ebb748ff064e8ce6b99c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Picker для выбора элемента.  <br /></td></tr>
+<tr class="memitem:a3a84ca927a844a89b898364c52a80fe1" id="r_a3a84ca927a844a89b898364c52a80fe1"><td class="memItemLeft">vtkSmartPointer&lt; vtkPointPicker &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3a84ca927a844a89b898364c52a80fe1">m_point_picker</a></td></tr>
+<tr class="memdesc:a3a84ca927a844a89b898364c52a80fe1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Picker для выбора узла.  <br /></td></tr>
+<tr class="memitem:abbd0bb2b28d1818f65112ae1c3b8f691" id="r_abbd0bb2b28d1818f65112ae1c3b8f691"><td class="memItemLeft">vtkSmartPointer&lt; vtkCellPicker &gt;&#160;</td><td class="memItemRight"><a class="el" href="#abbd0bb2b28d1818f65112ae1c3b8f691">m_contour_line_picker</a></td></tr>
+<tr class="memdesc:abbd0bb2b28d1818f65112ae1c3b8f691"><td class="mdescLeft">&#160;</td><td class="mdescRight">Picker для выбора изолинии контурного режима.  <br /></td></tr>
+<tr class="memitem:a1f9887e3c317920cc68c3f69e5013450" id="r_a1f9887e3c317920cc68c3f69e5013450"><td class="memItemLeft">vtkSmartPointer&lt; vtkExtractCells &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1f9887e3c317920cc68c3f69e5013450">m_hover_extract_cells</a></td></tr>
+<tr class="memdesc:a1f9887e3c317920cc68c3f69e5013450"><td class="mdescLeft">&#160;</td><td class="mdescRight">Фильтр извлечения подсвечиваемой ячейки.  <br /></td></tr>
+<tr class="memitem:acc92385564e2ea5172b89f8a271ef805" id="r_acc92385564e2ea5172b89f8a271ef805"><td class="memItemLeft">vtkSmartPointer&lt; vtkDataSetSurfaceFilter &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acc92385564e2ea5172b89f8a271ef805">m_hover_surface_filter</a></td></tr>
+<tr class="memdesc:acc92385564e2ea5172b89f8a271ef805"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразователь extracted-cell -&gt; polydata.  <br /></td></tr>
+<tr class="memitem:a32599a6f641f54b51e1f9974e70d75f5" id="r_a32599a6f641f54b51e1f9974e70d75f5"><td class="memItemLeft">vtkSmartPointer&lt; vtkSphereSource &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a32599a6f641f54b51e1f9974e70d75f5">m_hover_sphere_source</a></td></tr>
+<tr class="memdesc:a32599a6f641f54b51e1f9974e70d75f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геометрия подсветки узла.  <br /></td></tr>
+<tr class="memitem:a345f9f7f2823714865c4c640104eb1a4" id="r_a345f9f7f2823714865c4c640104eb1a4"><td class="memItemLeft">vtkSmartPointer&lt; vtkPolyDataMapper &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a345f9f7f2823714865c4c640104eb1a4">m_hover_mapper</a></td></tr>
+<tr class="memdesc:a345f9f7f2823714865c4c640104eb1a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Маппер подсветки узлов/элементов..  <br /></td></tr>
+<tr class="memitem:a09d5831e260357b67372d36f0cfd5b41" id="r_a09d5831e260357b67372d36f0cfd5b41"><td class="memItemLeft">vtkSmartPointer&lt; vtkActor &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a09d5831e260357b67372d36f0cfd5b41">m_hover_actor</a></td></tr>
+<tr class="memdesc:a09d5831e260357b67372d36f0cfd5b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Актор подсветки узлов/элементов.  <br /></td></tr>
+<tr class="memitem:a1366eac71b6fd65322207fee0917bd80" id="r_a1366eac71b6fd65322207fee0917bd80"><td class="memItemLeft">vtkSmartPointer&lt; vtkExtractCells &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1366eac71b6fd65322207fee0917bd80">m_selection_extract_cells</a></td></tr>
+<tr class="memdesc:a1366eac71b6fd65322207fee0917bd80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Фильтр извлечения выбранной ячейки.  <br /></td></tr>
+<tr class="memitem:aabae0a07e4585adc5fc92e77fa90f9b9" id="r_aabae0a07e4585adc5fc92e77fa90f9b9"><td class="memItemLeft">vtkSmartPointer&lt; vtkDataSetSurfaceFilter &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aabae0a07e4585adc5fc92e77fa90f9b9">m_selection_surface_filter</a></td></tr>
+<tr class="memdesc:aabae0a07e4585adc5fc92e77fa90f9b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразователь selected-cell -&gt; polydata.  <br /></td></tr>
+<tr class="memitem:a6fc9c7b845f1fef875b1fd5ee3c9c698" id="r_a6fc9c7b845f1fef875b1fd5ee3c9c698"><td class="memItemLeft">vtkSmartPointer&lt; vtkSphereSource &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6fc9c7b845f1fef875b1fd5ee3c9c698">m_selection_sphere_source</a></td></tr>
+<tr class="memdesc:a6fc9c7b845f1fef875b1fd5ee3c9c698"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геометрия подсветки выбранного узла.  <br /></td></tr>
+<tr class="memitem:a28995c6d119b39aa14691c24259a32b4" id="r_a28995c6d119b39aa14691c24259a32b4"><td class="memItemLeft">vtkSmartPointer&lt; vtkPolyDataMapper &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a28995c6d119b39aa14691c24259a32b4">m_selection_mapper</a></td></tr>
+<tr class="memdesc:a28995c6d119b39aa14691c24259a32b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Маппер подсветки выбранной сущности.  <br /></td></tr>
+<tr class="memitem:aaca8de4101a8ae3d00990811bfaf660e" id="r_aaca8de4101a8ae3d00990811bfaf660e"><td class="memItemLeft">vtkSmartPointer&lt; vtkActor &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aaca8de4101a8ae3d00990811bfaf660e">m_selection_actor</a></td></tr>
+<tr class="memdesc:aaca8de4101a8ae3d00990811bfaf660e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Актор подсветки выбранной сущности.  <br /></td></tr>
+<tr class="memitem:a8de24aa725bc1e48ffdee30bcb2e58fa" id="r_a8de24aa725bc1e48ffdee30bcb2e58fa"><td class="memItemLeft">vtkSmartPointer&lt; vtkThreshold &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8de24aa725bc1e48ffdee30bcb2e58fa">m_contour_hover_threshold</a></td></tr>
+<tr class="memdesc:a8de24aa725bc1e48ffdee30bcb2e58fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Threshold-фильтр для выделения hover-изолинии по значению.  <br /></td></tr>
+<tr class="memitem:afcd189a6348a4d81d51aa5277895fef5" id="r_afcd189a6348a4d81d51aa5277895fef5"><td class="memItemLeft">vtkSmartPointer&lt; vtkGeometryFilter &gt;&#160;</td><td class="memItemRight"><a class="el" href="#afcd189a6348a4d81d51aa5277895fef5">m_contour_hover_geometry</a></td></tr>
+<tr class="memdesc:afcd189a6348a4d81d51aa5277895fef5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конвертер unstructured -&gt; polydata для hover-изолинии.  <br /></td></tr>
+<tr class="memitem:abad86d3aa1068bd8325ee34d4b1e5ef0" id="r_abad86d3aa1068bd8325ee34d4b1e5ef0"><td class="memItemLeft">vtkSmartPointer&lt; vtkPolyDataMapper &gt;&#160;</td><td class="memItemRight"><a class="el" href="#abad86d3aa1068bd8325ee34d4b1e5ef0">m_contour_hover_mapper</a></td></tr>
+<tr class="memdesc:abad86d3aa1068bd8325ee34d4b1e5ef0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Маппер подсветки hover-изолинии.  <br /></td></tr>
+<tr class="memitem:a2742376a6959908a396be9ca8066c4ac" id="r_a2742376a6959908a396be9ca8066c4ac"><td class="memItemLeft">vtkSmartPointer&lt; vtkActor &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2742376a6959908a396be9ca8066c4ac">m_contour_hover_actor</a></td></tr>
+<tr class="memdesc:a2742376a6959908a396be9ca8066c4ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Актор подсветки hover-изолинии.  <br /></td></tr>
+<tr class="memitem:af374e89cbeb93b6c8cc226b8df6e4b37" id="r_af374e89cbeb93b6c8cc226b8df6e4b37"><td class="memItemLeft">vtkSmartPointer&lt; vtkThreshold &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af374e89cbeb93b6c8cc226b8df6e4b37">m_contour_selection_threshold</a></td></tr>
+<tr class="memdesc:af374e89cbeb93b6c8cc226b8df6e4b37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Threshold-фильтр для выделения выбранной изолинии по значению.  <br /></td></tr>
+<tr class="memitem:a365e1f8bcfd6fb0bc4a447f78c1da3a8" id="r_a365e1f8bcfd6fb0bc4a447f78c1da3a8"><td class="memItemLeft">vtkSmartPointer&lt; vtkGeometryFilter &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a365e1f8bcfd6fb0bc4a447f78c1da3a8">m_contour_selection_geometry</a></td></tr>
+<tr class="memdesc:a365e1f8bcfd6fb0bc4a447f78c1da3a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конвертер unstructured→polydata для выбранной изолинии.  <br /></td></tr>
+<tr class="memitem:a84ca22b833f70c7fb7a882333cc0aad3" id="r_a84ca22b833f70c7fb7a882333cc0aad3"><td class="memItemLeft">vtkSmartPointer&lt; vtkPolyDataMapper &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a84ca22b833f70c7fb7a882333cc0aad3">m_contour_selection_mapper</a></td></tr>
+<tr class="memdesc:a84ca22b833f70c7fb7a882333cc0aad3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Маппер подсветки выбранной изолинии.  <br /></td></tr>
+<tr class="memitem:ab8cd2115154845ce2f23ecd10d92e5ff" id="r_ab8cd2115154845ce2f23ecd10d92e5ff"><td class="memItemLeft">vtkSmartPointer&lt; vtkActor &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab8cd2115154845ce2f23ecd10d92e5ff">m_contour_selection_actor</a></td></tr>
+<tr class="memdesc:ab8cd2115154845ce2f23ecd10d92e5ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Актор подсветки выбранной изолинии.  <br /></td></tr>
+<tr class="memitem:a636354b6301069da3e8d3724bf1b6892" id="r_a636354b6301069da3e8d3724bf1b6892"><td class="memItemLeft">QTextBrowser *&#160;</td><td class="memItemRight"><a class="el" href="#a636354b6301069da3e8d3724bf1b6892">m_selection_popup</a> = nullptr</td></tr>
+<tr class="memdesc:a636354b6301069da3e8d3724bf1b6892"><td class="mdescLeft">&#160;</td><td class="mdescRight">Скроллируемый popup со значениями выбранной сущности.  <br /></td></tr>
 <tr class="memitem:a0323c5fe599bc64563564203d7cfafe1" id="r_a0323c5fe599bc64563564203d7cfafe1"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a0323c5fe599bc64563564203d7cfafe1">m_value_range_limits</a> [2] {0.0, 1.0}</td></tr>
 <tr class="memdesc:a0323c5fe599bc64563564203d7cfafe1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Значения минимального и максимального значения поля для колор бара с учетом всех образцов.  <br /></td></tr>
 <tr class="memitem:a995d97a78be2b3823d80fb80d3286ab7" id="r_a995d97a78be2b3823d80fb80d3286ab7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a995d97a78be2b3823d80fb80d3286ab7">m_has_scalar_range</a> = false</td></tr>
 <tr class="memdesc:a995d97a78be2b3823d80fb80d3286ab7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Может ли быть получен m_scalar_range.  <br /></td></tr>
-<tr class="memitem:a23be56d978573bab4eab401dbdb9918e" id="r_a23be56d978573bab4eab401dbdb9918e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a23be56d978573bab4eab401dbdb9918e">m_samples_mesh_visible</a> = true</td></tr>
-<tr class="memdesc:a23be56d978573bab4eab401dbdb9918e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображать ли сетку образца.  <br /></td></tr>
-<tr class="memitem:a648ee53921f4472b1377ed560ce59173" id="r_a648ee53921f4472b1377ed560ce59173"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a648ee53921f4472b1377ed560ce59173">m_instruments_mesh_visible</a> = false</td></tr>
-<tr class="memdesc:a648ee53921f4472b1377ed560ce59173"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отображать ли сетку инструмента.  <br /></td></tr>
+<tr class="memitem:ae0d41cc82de662887a3c552d2f07affc" id="r_ae0d41cc82de662887a3c552d2f07affc"><td class="memItemLeft">vtkSmartPointer&lt; vtkLookupTable &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae0d41cc82de662887a3c552d2f07affc">m_contour_lut</a></td></tr>
+<tr class="memdesc:ae0d41cc82de662887a3c552d2f07affc"><td class="mdescLeft">&#160;</td><td class="mdescRight">LookUpTable для контурного режима.  <br /></td></tr>
+<tr class="memitem:aaec43b96a98f6b9cf40c31b587a5b69f" id="r_aaec43b96a98f6b9cf40c31b587a5b69f"><td class="memItemLeft">std::unordered_map&lt; QString, <a class="el" href="struct_contour_pipeline.html">ContourPipeline</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aaec43b96a98f6b9cf40c31b587a5b69f">m_contour_pipelines</a></td></tr>
+<tr class="memdesc:aaec43b96a98f6b9cf40c31b587a5b69f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Контурные пайплайны для каждого образца.  <br /></td></tr>
 <tr class="memitem:a9b9e32c5265afe3cd40ae122c9de78f6" id="r_a9b9e32c5265afe3cd40ae122c9de78f6"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a9b9e32c5265afe3cd40ae122c9de78f6">m_instrument_opacity</a> = 1.0</td></tr>
 <tr class="memdesc:a9b9e32c5265afe3cd40ae122c9de78f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прозрачность инструмента (от 0 до 1).  <br /></td></tr>
 <tr class="memitem:ad54aadb22788ce022ad61e0840b3c388" id="r_ad54aadb22788ce022ad61e0840b3c388"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ad54aadb22788ce022ad61e0840b3c388">m_sample_opacity</a> = 1.0</td></tr>
 <tr class="memdesc:ad54aadb22788ce022ad61e0840b3c388"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прозрачность образца (от 0 до 1).  <br /></td></tr>
-<tr class="memitem:a3fd573d03949646d3466d6f3dba55580" id="r_a3fd573d03949646d3466d6f3dba55580"><td class="memItemLeft"><a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3fd573d03949646d3466d6f3dba55580">m_sample_display_mode</a> = <a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></td></tr>
-<tr class="memdesc:a3fd573d03949646d3466d6f3dba55580"><td class="mdescLeft">&#160;</td><td class="mdescRight">Режим отображения меша образца.  <br /></td></tr>
+<tr class="memitem:a948b953f696d83ca5db65c187f1f6d2b" id="r_a948b953f696d83ca5db65c187f1f6d2b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a948b953f696d83ca5db65c187f1f6d2b">m_sample_mesh_visible</a> = true</td></tr>
+<tr class="memdesc:a948b953f696d83ca5db65c187f1f6d2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Видимость рёбер меша образца.  <br /></td></tr>
+<tr class="memitem:ad8b3ba0b11c51bca6bd5c516c92a6cde" id="r_ad8b3ba0b11c51bca6bd5c516c92a6cde"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad8b3ba0b11c51bca6bd5c516c92a6cde">m_sample_fill_visible</a> = true</td></tr>
+<tr class="memdesc:ad8b3ba0b11c51bca6bd5c516c92a6cde"><td class="mdescLeft">&#160;</td><td class="mdescRight">Видимость заливки (граней) меша образца.  <br /></td></tr>
+<tr class="memitem:a72f72660d4cf93079209c16a7bdb3cbb" id="r_a72f72660d4cf93079209c16a7bdb3cbb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a72f72660d4cf93079209c16a7bdb3cbb">m_sample_contour_lines_visible</a> = false</td></tr>
+<tr class="memdesc:a72f72660d4cf93079209c16a7bdb3cbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Видимость изолиний контурного режима образца.  <br /></td></tr>
 <tr class="memitem:a4ed141e15fcc785b92c9c37aa0eeed22" id="r_a4ed141e15fcc785b92c9c37aa0eeed22"><td class="memItemLeft"><a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4ed141e15fcc785b92c9c37aa0eeed22">m_instrument_display_mode</a> = <a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></td></tr>
 <tr class="memdesc:a4ed141e15fcc785b92c9c37aa0eeed22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Режим отображения меша инструмента.  <br /></td></tr>
 <tr class="memitem:a81d2c4621651efe1aac76e2df70897ab" id="r_a81d2c4621651efe1aac76e2df70897ab"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a81d2c4621651efe1aac76e2df70897ab">m_hue_min</a> = 0.0</td></tr>
@@ -236,9 +372,64 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memdesc:a21946921f7e902a76bd4f61fa7c50bc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Минимальное значение диапазона для раскраски (значения меньше отображаются серым).  <br /></td></tr>
 <tr class="memitem:a014d83d044fd17b237a225ef20d31400" id="r_a014d83d044fd17b237a225ef20d31400"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a014d83d044fd17b237a225ef20d31400">m_value_range_colored_max</a> = 1.0</td></tr>
 <tr class="memdesc:a014d83d044fd17b237a225ef20d31400"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальное значение диапазона для раскраски (значения больше отображаются серым).  <br /></td></tr>
+<tr class="memitem:a2e0794ce2cbd75a1f4467e8dd7943ea1" id="r_a2e0794ce2cbd75a1f4467e8dd7943ea1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2e0794ce2cbd75a1f4467e8dd7943ea1">m_contour_mode_enabled</a> = false</td></tr>
+<tr class="memdesc:a2e0794ce2cbd75a1f4467e8dd7943ea1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включен ли режим контурных линий.  <br /></td></tr>
+<tr class="memitem:a88beb438e96532e4c1f81267248452dc" id="r_a88beb438e96532e4c1f81267248452dc"><td class="memItemLeft"><a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a88beb438e96532e4c1f81267248452dc">m_sample_display_mode</a> = <a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238aaa56a2e65d8106aef3c61e4f6bf94fdb">SampleDisplayMode::Elements</a></td></tr>
+<tr class="memdesc:a88beb438e96532e4c1f81267248452dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущий режим отображения (Nodes/Elements/Contour) — определяет дефолтный таргет пикинга.  <br /></td></tr>
+<tr class="memitem:ad94a8fccf14a0389f30d9dce43d29c7e" id="r_ad94a8fccf14a0389f30d9dce43d29c7e"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#ad94a8fccf14a0389f30d9dce43d29c7e">m_current_field_id</a></td></tr>
+<tr class="memdesc:ad94a8fccf14a0389f30d9dce43d29c7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">ID текущего поля (для отображения в popup изолиний).  <br /></td></tr>
+<tr class="memitem:a0a8850e9e42b3f99c6d05cc34d733aa0" id="r_a0a8850e9e42b3f99c6d05cc34d733aa0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0a8850e9e42b3f99c6d05cc34d733aa0">m_auto_track_camera_enabled</a> = false</td></tr>
+<tr class="memdesc:a0a8850e9e42b3f99c6d05cc34d733aa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Включен ли режим автоподстройки дистанции камеры.  <br /></td></tr>
+<tr class="memitem:af05355d4c7604424376d1b0c56070920" id="r_af05355d4c7604424376d1b0c56070920"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af05355d4c7604424376d1b0c56070920">m_camera_user_interacting</a> = false</td></tr>
+<tr class="memdesc:af05355d4c7604424376d1b0c56070920"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сейчас пользователь вручную двигает камеру.  <br /></td></tr>
+<tr class="memitem:af8b57c83909fa8de17d1396ad2ef91ef" id="r_af8b57c83909fa8de17d1396ad2ef91ef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af8b57c83909fa8de17d1396ad2ef91ef">m_interactions_enabled</a> = true</td></tr>
+<tr class="memdesc:af8b57c83909fa8de17d1396ad2ef91ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разрешены ли вообще интеракции viewer: навигация, hover, выбор и popup.  <br /></td></tr>
+<tr class="memitem:adbe1a01e74c9365e276b495d055146c0" id="r_adbe1a01e74c9365e276b495d055146c0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adbe1a01e74c9365e276b495d055146c0">m_selection_enabled</a> = true</td></tr>
+<tr class="memdesc:adbe1a01e74c9365e276b495d055146c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разрешен ли интерактивный выбор узлов/элементов.  <br /></td></tr>
+<tr class="memitem:a4dd3c99ace43a6429f75df3951559c41" id="r_a4dd3c99ace43a6429f75df3951559c41"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4dd3c99ace43a6429f75df3951559c41">m_left_press_active</a> = false</td></tr>
+<tr class="memdesc:a4dd3c99ace43a6429f75df3951559c41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сейчас зафиксировано нажатие ЛКМ, ожидается завершение выбора на release.  <br /></td></tr>
+<tr class="memitem:a98a0d2f5a441dfd1fa4b1b1af287d5c4" id="r_a98a0d2f5a441dfd1fa4b1b1af287d5c4"><td class="memItemLeft"><a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a98a0d2f5a441dfd1fa4b1b1af287d5c4">m_left_press_pick_mode</a> = <a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6adf97f83acf6453d4a6a4b1070f3754">PickMode::None</a></td></tr>
+<tr class="memdesc:a98a0d2f5a441dfd1fa4b1b1af287d5c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Режим пикинга, зафиксированный в момент нажатия ЛКМ.  <br /></td></tr>
+<tr class="memitem:a276abdd6bb37a764a3f0e8713feb92c3" id="r_a276abdd6bb37a764a3f0e8713feb92c3"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a276abdd6bb37a764a3f0e8713feb92c3">m_hover_valid</a> = false</td></tr>
+<tr class="memdesc:a276abdd6bb37a764a3f0e8713feb92c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Есть ли сейчас валидная hover-сущность (cell/node).  <br /></td></tr>
+<tr class="memitem:a4d2024ba7722a00b1cd5447ccb609e74" id="r_a4d2024ba7722a00b1cd5447ccb609e74"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4d2024ba7722a00b1cd5447ccb609e74">m_hover_is_node</a> = false</td></tr>
+<tr class="memdesc:a4d2024ba7722a00b1cd5447ccb609e74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип текущей hover-сущности (cell/node).  <br /></td></tr>
+<tr class="memitem:a7f535db344417454305187895415ac7d" id="r_a7f535db344417454305187895415ac7d"><td class="memItemLeft">vtkIdType&#160;</td><td class="memItemRight"><a class="el" href="#a7f535db344417454305187895415ac7d">m_hover_entity_id</a> = -1</td></tr>
+<tr class="memdesc:a7f535db344417454305187895415ac7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Индекс текущей hover-сущности.  <br /></td></tr>
+<tr class="memitem:a9079a7eca4fee0c73b43f44e5739d4d9" id="r_a9079a7eca4fee0c73b43f44e5739d4d9"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a9079a7eca4fee0c73b43f44e5739d4d9">m_hover_sample_id</a></td></tr>
+<tr class="memdesc:a9079a7eca4fee0c73b43f44e5739d4d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Имя образца текущей hover-сущности.  <br /></td></tr>
+<tr class="memitem:a8ebaa0b0a8dd494b5fb9d3f67c690bbc" id="r_a8ebaa0b0a8dd494b5fb9d3f67c690bbc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8ebaa0b0a8dd494b5fb9d3f67c690bbc">m_contour_hover_valid</a> = false</td></tr>
+<tr class="memdesc:a8ebaa0b0a8dd494b5fb9d3f67c690bbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Есть ли сейчас валидная hover-изолиния.  <br /></td></tr>
+<tr class="memitem:a8d7feefa4c86a95f00f7a31ff9cb017d" id="r_a8d7feefa4c86a95f00f7a31ff9cb017d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a8d7feefa4c86a95f00f7a31ff9cb017d">m_contour_hover_value</a> = 0.0</td></tr>
+<tr class="memdesc:a8d7feefa4c86a95f00f7a31ff9cb017d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Значение hover-изолинии.  <br /></td></tr>
+<tr class="memitem:a510194d3b2389c9329c09d0133c839e5" id="r_a510194d3b2389c9329c09d0133c839e5"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a510194d3b2389c9329c09d0133c839e5">m_contour_hover_sample_id</a></td></tr>
+<tr class="memdesc:a510194d3b2389c9329c09d0133c839e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Имя образца hover-изолинии.  <br /></td></tr>
+<tr class="memitem:acca1cbbaafed65463451cad2cfa371ae" id="r_acca1cbbaafed65463451cad2cfa371ae"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acca1cbbaafed65463451cad2cfa371ae">m_selection_valid</a> = false</td></tr>
+<tr class="memdesc:acca1cbbaafed65463451cad2cfa371ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Есть ли сейчас валидная выбранная сущность (cell/node).  <br /></td></tr>
+<tr class="memitem:a448899041f0ce20c826444620fb029e0" id="r_a448899041f0ce20c826444620fb029e0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a448899041f0ce20c826444620fb029e0">m_selection_is_node</a> = false</td></tr>
+<tr class="memdesc:a448899041f0ce20c826444620fb029e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип текущей выбранной сущности.  <br /></td></tr>
+<tr class="memitem:aa83c78b5e9d415584e80d5cf608e4c2b" id="r_aa83c78b5e9d415584e80d5cf608e4c2b"><td class="memItemLeft">vtkIdType&#160;</td><td class="memItemRight"><a class="el" href="#aa83c78b5e9d415584e80d5cf608e4c2b">m_selection_entity_id</a> = -1</td></tr>
+<tr class="memdesc:aa83c78b5e9d415584e80d5cf608e4c2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Индекс текущей выбранной сущности.  <br /></td></tr>
+<tr class="memitem:aa9399f4e771a488502d385aacd2f794e" id="r_aa9399f4e771a488502d385aacd2f794e"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#aa9399f4e771a488502d385aacd2f794e">m_selection_sample_id</a></td></tr>
+<tr class="memdesc:aa9399f4e771a488502d385aacd2f794e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Имя образца текущей выбранной сущности.  <br /></td></tr>
+<tr class="memitem:a118a739867e3a9dd2572f5b33ad74c77" id="r_a118a739867e3a9dd2572f5b33ad74c77"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a118a739867e3a9dd2572f5b33ad74c77">m_contour_selection_valid</a> = false</td></tr>
+<tr class="memdesc:a118a739867e3a9dd2572f5b33ad74c77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Есть ли сейчас валидная выбранная изолиния.  <br /></td></tr>
+<tr class="memitem:a45b6392dc2c62ef0f49177cfe3eb639e" id="r_a45b6392dc2c62ef0f49177cfe3eb639e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a45b6392dc2c62ef0f49177cfe3eb639e">m_camera_tracking_baseline_valid</a> = false</td></tr>
+<tr class="memdesc:a45b6392dc2c62ef0f49177cfe3eb639e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валиден ли базовый ракурс для автотрекинга.  <br /></td></tr>
+<tr class="memitem:ab7c5cd95c209871677af2c0ab1d801ff" id="r_ab7c5cd95c209871677af2c0ab1d801ff"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab7c5cd95c209871677af2c0ab1d801ff">m_camera_tracking_dir</a> [3] {0.0, 0.0, 1.0}</td></tr>
+<tr class="memdesc:ab7c5cd95c209871677af2c0ab1d801ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Нормализованный вектор от фокуса к позиции камеры.  <br /></td></tr>
+<tr class="memitem:ae2b673ab21c7f2f9a2221220966f8ea7" id="r_ae2b673ab21c7f2f9a2221220966f8ea7"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ae2b673ab21c7f2f9a2221220966f8ea7">m_camera_tracking_view_up</a> [3] {0.0, 1.0, 0.0}</td></tr>
+<tr class="memdesc:ae2b673ab21c7f2f9a2221220966f8ea7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ориентация "вверх" для сохранения ракурса.  <br /></td></tr>
+<tr class="memitem:a31242cfdfa6de578a6b1bfe02e4e8305" id="r_a31242cfdfa6de578a6b1bfe02e4e8305"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a31242cfdfa6de578a6b1bfe02e4e8305">m_camera_tracking_focal_offset</a> [3] {0.0, 0.0, 0.0}</td></tr>
+<tr class="memdesc:a31242cfdfa6de578a6b1bfe02e4e8305"><td class="mdescLeft">&#160;</td><td class="mdescRight">Смещение фокуса от центра bounds (сохраняет панорамирование).  <br /></td></tr>
+<tr class="memitem:aa76759b6db6c398a9c5911f294c46b1f" id="r_aa76759b6db6c398a9c5911f294c46b1f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aa76759b6db6c398a9c5911f294c46b1f">m_camera_tracking_view_angle</a> = 30.0</td></tr>
+<tr class="memdesc:aa76759b6db6c398a9c5911f294c46b1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Базовый угол обзора для перспективной камеры.  <br /></td></tr>
+<tr class="memitem:a1ef9fd39c9257e4e34adca0886ab9bd1" id="r_a1ef9fd39c9257e4e34adca0886ab9bd1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1ef9fd39c9257e4e34adca0886ab9bd1">m_camera_tracking_parallel_projection</a> = false</td></tr>
+<tr class="memdesc:a1ef9fd39c9257e4e34adca0886ab9bd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип проекции базового ракурса.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Класс для отображения моделирования. </p>
+<p>Основной виджет 3D-визуализации FEM-моделирования на основе VTK. Управляет отображением образцов, инструментов, осей, сетки, колор бара. Поддерживает интерактивный выбор узлов/элементов/изолиний, hover-подсветку, контурный режим, автотрекинг камеры и настройки визуализации. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
 <a id="a30282c64aec3269028a5655dc520e170" name="a30282c64aec3269028a5655dc520e170"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a30282c64aec3269028a5655dc520e170">&#9670;&#160;</a></span>RenderDataViewer()</h2>
@@ -275,6 +466,87 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a8337905783b25e29439fd9bb1eaa8d7b" name="a8337905783b25e29439fd9bb1eaa8d7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8337905783b25e29439fd9bb1eaa8d7b">&#9670;&#160;</a></span>apply_auto_track_camera()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::apply_auto_track_camera </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Подгоняет дистанцию камеры под новые границы сцены, не меняя ракурс. </p>
+
+</div>
+</div>
+<a id="a8fc84370c98d5d52b2b33290c9bad0b1" name="a8fc84370c98d5d52b2b33290c9bad0b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fc84370c98d5d52b2b33290c9bad0b1">&#9670;&#160;</a></span>apply_sample_visibility()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::apply_sample_visibility </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Применяет текущие настройки видимости меша/заливки/изолиний ко всем акторам образцов. </p>
+
+</div>
+</div>
+<a id="a918ed1c036ebb79e6b4d6cd5dbb23fb3" name="a918ed1c036ebb79e6b4d6cd5dbb23fb3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a918ed1c036ebb79e6b4d6cd5dbb23fb3">&#9670;&#160;</a></span>capture_camera_tracking_baseline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::capture_camera_tracking_baseline </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сохраняет текущий ракурс как базовый для автотрекинга. </p>
+
+</div>
+</div>
 <a id="a57929d8d716818ebdd628033a2d0a58b" name="a57929d8d716818ebdd628033a2d0a58b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a57929d8d716818ebdd628033a2d0a58b">&#9670;&#160;</a></span>changed_axis_visibility</h2>
 
@@ -383,33 +655,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="aa10e9d90ed7b290173d446dbad4a8a41" name="aa10e9d90ed7b290173d446dbad4a8a41"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa10e9d90ed7b290173d446dbad4a8a41">&#9670;&#160;</a></span>changed_instruments_mesh_visibility</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void RenderDataViewer::changed_instruments_mesh_visibility </td>
-          <td>(</td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>visible</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Отображает/убирает сетку инструмента. </p>
-
-</div>
-</div>
 <a id="a7ede5df678e46b0d4593ef438751b497" name="a7ede5df678e46b0d4593ef438751b497"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7ede5df678e46b0d4593ef438751b497">&#9670;&#160;</a></span>changed_lightness</h2>
 
@@ -464,33 +709,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="ad8803dca6520cb9eada0f8202898eede" name="ad8803dca6520cb9eada0f8202898eede"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad8803dca6520cb9eada0f8202898eede">&#9670;&#160;</a></span>changed_samples_mesh_visibility</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void RenderDataViewer::changed_samples_mesh_visibility </td>
-          <td>(</td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>visible</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Отображает/убирает сетку образца. </p>
-
-</div>
-</div>
 <a id="a3a08fbc24c427b2099fac3ddd3f8542a" name="a3a08fbc24c427b2099fac3ddd3f8542a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3a08fbc24c427b2099fac3ddd3f8542a">&#9670;&#160;</a></span>changed_saturation</h2>
 
@@ -515,6 +733,689 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Изменение насыщенности колор бара. </p>
+
+</div>
+</div>
+<a id="a290950430b0bb598e17809d521d641f9" name="a290950430b0bb598e17809d521d641f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a290950430b0bb598e17809d521d641f9">&#9670;&#160;</a></span>clear_hover_feedback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::clear_hover_feedback </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>render_if_needed</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Скрывает hover-подсветку. </p>
+
+</div>
+</div>
+<a id="aa7afa906273f5787fa1992623ecd0cbf" name="aa7afa906273f5787fa1992623ecd0cbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7afa906273f5787fa1992623ecd0cbf">&#9670;&#160;</a></span>clear_hover_highlight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::clear_hover_highlight </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Скрывает подсветку текущей hover-сущности. </p>
+
+</div>
+</div>
+<a id="a1f9cc8bc52e7cccf8722595ba9a99656" name="a1f9cc8bc52e7cccf8722595ba9a99656"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f9cc8bc52e7cccf8722595ba9a99656">&#9670;&#160;</a></span>clear_selection_feedback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::clear_selection_feedback </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>render_if_needed</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Скрывает подсветку выбранной сущности и popup со значениями. </p>
+
+</div>
+</div>
+<a id="a6b322a02ff00ea6d781468174ef219a9" name="a6b322a02ff00ea6d781468174ef219a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b322a02ff00ea6d781468174ef219a9">&#9670;&#160;</a></span>clear_visual_feedback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::clear_visual_feedback </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>render_if_needed</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Скрывает все визуальные подсказки выбора: hover и выбранную сущность. </p>
+
+</div>
+</div>
+<a id="a52f3da5c3752a5193f1823e82a387542" name="a52f3da5c3752a5193f1823e82a387542"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52f3da5c3752a5193f1823e82a387542">&#9670;&#160;</a></span>compute_visible_scene_bounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::compute_visible_scene_bounds </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>bounds</em></span>[6]</td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает границы видимой сцены, если они валидны. </p>
+
+</div>
+</div>
+<a id="a8375cf775628a77bd7ac9ffb291bbcbc" name="a8375cf775628a77bd7ac9ffb291bbcbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8375cf775628a77bd7ac9ffb291bbcbc">&#9670;&#160;</a></span>configure_highlight_actor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::configure_highlight_actor </td>
+          <td>(</td>
+          <td class="paramtype">vtkExtractCells *</td>          <td class="paramname"><span class="paramname"><em>extract_cells</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkDataSetSurfaceFilter *</td>          <td class="paramname"><span class="paramname"><em>surface_filter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkSphereSource *</td>          <td class="paramname"><span class="paramname"><em>sphere_source</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkPolyDataMapper *</td>          <td class="paramname"><span class="paramname"><em>mapper</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkActor *</td>          <td class="paramname"><span class="paramname"><em>actor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkIdType</td>          <td class="paramname"><span class="paramname"><em>entity_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>is_node</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Подготавливает геометрию и вид actor для подсветки узла/элемента. </p>
+
+</div>
+</div>
+<a id="ad34e010f18950c9d1dcce5faa832860b" name="ad34e010f18950c9d1dcce5faa832860b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad34e010f18950c9d1dcce5faa832860b">&#9670;&#160;</a></span>configure_sample_actor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::configure_sample_actor </td>
+          <td>(</td>
+          <td class="paramtype">vtkActor *</td>          <td class="paramname"><span class="paramname"><em>actor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Устанавливает представление и видимость одного актора образца по текущим флагам. </p>
+
+</div>
+</div>
+<a id="a5e2cac4233f8d6b4707c18527279402c" name="a5e2cac4233f8d6b4707c18527279402c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e2cac4233f8d6b4707c18527279402c">&#9670;&#160;</a></span>do_hover_update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::do_hover_update </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>display_x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>display_y</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Выполняет hover-пикинг по display-координатам и обновляет подсветку. </p>
+
+</div>
+</div>
+<a id="a38e305b656f5430188fcb67920012b11" name="a38e305b656f5430188fcb67920012b11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38e305b656f5430188fcb67920012b11">&#9670;&#160;</a></span>element_values_requested</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::element_values_requested </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">qint64</td>          <td class="paramname"><span class="paramname"><em>element_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>global_pos</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрос значений выбранного элемента у FEM. </p>
+
+</div>
+</div>
+<a id="a85198955481148a4a3879c8e2d801f6a" name="a85198955481148a4a3879c8e2d801f6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85198955481148a4a3879c8e2d801f6a">&#9670;&#160;</a></span>eventFilter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::eventFilter </td>
+          <td>(</td>
+          <td class="paramtype">QObject *</td>          <td class="paramname"><span class="paramname"><em>watched</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QEvent *</td>          <td class="paramname"><span class="paramname"><em>event</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обрабатывает hover/leave/wheel события Qt для независимой от mouseTracking подсветки. </p>
+
+</div>
+</div>
+<a id="a9e9f4ef2f926e730f466f6d766a01921" name="a9e9f4ef2f926e730f466f6d766a01921"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e9f4ef2f926e730f466f6d766a01921">&#9670;&#160;</a></span>get_active_pick_mode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a> RenderDataViewer::get_active_pick_mode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает режим пикинга, актуальный для текущего состояния модификаторов и отображения. </p>
+
+</div>
+</div>
+<a id="ab91da4970d2b9f9412c0093b9011a24f" name="ab91da4970d2b9f9412c0093b9011a24f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab91da4970d2b9f9412c0093b9011a24f">&#9670;&#160;</a></span>node_values_requested</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::node_values_requested </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">qint64</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>global_pos</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрос значений выбранного узла у FEM. </p>
+
+</div>
+</div>
+<a id="ae13bdd11e5531a3c6ba85c30b90fd903" name="ae13bdd11e5531a3c6ba85c30b90fd903"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae13bdd11e5531a3c6ba85c30b90fd903">&#9670;&#160;</a></span>on_interactor_end_interaction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::on_interactor_end_interaction </td>
+          <td>(</td>
+          <td class="paramtype">vtkObject *</td>          <td class="paramname"><span class="paramname"><em>caller</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>event_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>client_data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>call_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>VTK-callback завершения интеракции: снимает блок и обновляет baseline под новый ракурс. </p>
+
+</div>
+</div>
+<a id="a1be66050799ace00cd6be6e072dddcfb" name="a1be66050799ace00cd6be6e072dddcfb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1be66050799ace00cd6be6e072dddcfb">&#9670;&#160;</a></span>on_interactor_left_button_press()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::on_interactor_left_button_press </td>
+          <td>(</td>
+          <td class="paramtype">vtkObject *</td>          <td class="paramname"><span class="paramname"><em>caller</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>event_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>client_data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>call_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>VTK-callback фиксации начала клика для выбора. </p>
+
+</div>
+</div>
+<a id="aadbe8357deb2db434975ace14bdc8306" name="aadbe8357deb2db434975ace14bdc8306"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadbe8357deb2db434975ace14bdc8306">&#9670;&#160;</a></span>on_interactor_left_button_release()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::on_interactor_left_button_release </td>
+          <td>(</td>
+          <td class="paramtype">vtkObject *</td>          <td class="paramname"><span class="paramname"><em>caller</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>event_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>client_data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>call_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>VTK-callback завершения клика и запроса значений. </p>
+
+</div>
+</div>
+<a id="a0254ae86a2df68ee08ab7879910d4bec" name="a0254ae86a2df68ee08ab7879910d4bec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0254ae86a2df68ee08ab7879910d4bec">&#9670;&#160;</a></span>on_interactor_start_interaction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::on_interactor_start_interaction </td>
+          <td>(</td>
+          <td class="paramtype">vtkObject *</td>          <td class="paramname"><span class="paramname"><em>caller</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>event_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>client_data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>call_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>VTK-callback начала ручной интеракции: временно блокирует авто-трекинг. </p>
+
+</div>
+</div>
+<a id="a571eedab6f7ab7147514b34ef7bde03c" name="a571eedab6f7ab7147514b34ef7bde03c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a571eedab6f7ab7147514b34ef7bde03c">&#9670;&#160;</a></span>position_and_show_popup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::position_and_show_popup </td>
+          <td>(</td>
+          <td class="paramtype">const QPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>global_pos</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позиционирует и показывает m_selection_popup относительно глобальных координат курсора. </p>
+
+</div>
+</div>
+<a id="ab8fe65261b35e320571c30d0db947258" name="ab8fe65261b35e320571c30d0db947258"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8fe65261b35e320571c30d0db947258">&#9670;&#160;</a></span>rebuild_contour_pipelines()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::rebuild_contour_pipelines </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пересобирает пайплайны контурного отображения для всех образцов. </p>
+
+</div>
+</div>
+<a id="ade6b098403def216dcce17e198d5a13d" name="ade6b098403def216dcce17e198d5a13d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade6b098403def216dcce17e198d5a13d">&#9670;&#160;</a></span>refresh_selection_pick_lists()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::refresh_selection_pick_lists </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пересобирает pick-list после обновления акторов образцов. </p>
+
+</div>
+</div>
+<a id="aafde48f584ff64b7dd1bedefc7409115" name="aafde48f584ff64b7dd1bedefc7409115"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafde48f584ff64b7dd1bedefc7409115">&#9670;&#160;</a></span>set_auto_track_camera_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::set_auto_track_camera_enabled </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Включает/выключает автоматическо отслеживание сцены камерой. </p>
+
+</div>
+</div>
+<a id="aca1ea31f2bbe9a7b222189e539b58cf1" name="aca1ea31f2bbe9a7b222189e539b58cf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca1ea31f2bbe9a7b222189e539b58cf1">&#9670;&#160;</a></span>set_contour_mode_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::set_contour_mode_enabled </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Включает/выключает режим контурных линий (banded contour). </p>
 
 </div>
 </div>
@@ -572,8 +1473,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a95646889094c92774cfc466e5c4998f1" name="a95646889094c92774cfc466e5c4998f1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a95646889094c92774cfc466e5c4998f1">&#9670;&#160;</a></span>set_sample_display_mode</h2>
+<a id="aefbb8df5d6cbe137e4ed5b591ef79512" name="aefbb8df5d6cbe137e4ed5b591ef79512"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefbb8df5d6cbe137e4ed5b591ef79512">&#9670;&#160;</a></span>set_sample_contour_lines_visible</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -582,9 +1483,9 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void RenderDataViewer::set_sample_display_mode </td>
+          <td class="memname">void RenderDataViewer::set_sample_contour_lines_visible </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span></td><td>)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>visible</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -595,12 +1496,93 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
-<p>Устанавливает режим отображения меша образца (рёбра/грани/оба). </p>
+<p>Включает/выключает отображение изолиний контурного режима образца. </p>
 
 </div>
 </div>
-<a id="a2b3f6439ef089823c2401b842d8bd738" name="a2b3f6439ef089823c2401b842d8bd738"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2b3f6439ef089823c2401b842d8bd738">&#9670;&#160;</a></span>set_sample_opacity</h2>
+<a id="a297dcff296bcaf6b2d15ae666d9051a5" name="a297dcff296bcaf6b2d15ae666d9051a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a297dcff296bcaf6b2d15ae666d9051a5">&#9670;&#160;</a></span>set_sample_display_mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::set_sample_display_mode </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запоминает текущий режим отображения (Nodes/Elements/Contour) для логики пикинга. </p>
+
+</div>
+</div>
+<a id="ac12a0783f5119c8481126d45d6721f6b" name="ac12a0783f5119c8481126d45d6721f6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac12a0783f5119c8481126d45d6721f6b">&#9670;&#160;</a></span>set_sample_fill_visible</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::set_sample_fill_visible </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>visible</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Включает/выключает отображение заливки (граней) меша образца. </p>
+
+</div>
+</div>
+<a id="a2de25af7126da2124e056cc169d2a8f3" name="a2de25af7126da2124e056cc169d2a8f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2de25af7126da2124e056cc169d2a8f3">&#9670;&#160;</a></span>set_sample_mesh_visible</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::set_sample_mesh_visible </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>visible</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Включает/выключает отображение рёбер меша образца. </p>
+
+</div>
+</div>
+<a id="a10e1fe76b89c855db95ab31115bf420a" name="a10e1fe76b89c855db95ab31115bf420a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10e1fe76b89c855db95ab31115bf420a">&#9670;&#160;</a></span>set_sample_opacity</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -611,7 +1593,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="memname">void RenderDataViewer::set_sample_opacity </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>opacity</em></span></td><td>)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>opacity</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -623,6 +1605,33 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Устанавливает указанную прозрачность образца. </p>
+
+</div>
+</div>
+<a id="a7c45af3989fd0ea3b51694957b59fe56" name="a7c45af3989fd0ea3b51694957b59fe56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c45af3989fd0ea3b51694957b59fe56">&#9670;&#160;</a></span>set_selection_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::set_selection_enabled </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Включает/выключает интерактивный выбор узлов/элементов. </p>
 
 </div>
 </div>
@@ -657,6 +1666,175 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
+<a id="a3115ca6c324e613b60ddef1f0173c1cd" name="a3115ca6c324e613b60ddef1f0173c1cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3115ca6c324e613b60ddef1f0173c1cd">&#9670;&#160;</a></span>show_contour_line_popup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::show_contour_line_popup </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>global_pos</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Показывает popup со значением выбранной изолинии. </p>
+
+</div>
+</div>
+<a id="a1530343edd5c5d235a5142d45e017929" name="a1530343edd5c5d235a5142d45e017929"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1530343edd5c5d235a5142d45e017929">&#9670;&#160;</a></span>show_selection_values_popup</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::show_selection_values_popup </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">qint64</td>          <td class="paramname"><span class="paramname"><em>entity_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>is_node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>values_text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>global_pos</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Показывает всплывающее окно со значениями выбранной сущности. </p>
+
+</div>
+</div>
+<a id="a5301df3fff6fe4373e8a05e11bcb79c7" name="a5301df3fff6fe4373e8a05e11bcb79c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5301df3fff6fe4373e8a05e11bcb79c7">&#9670;&#160;</a></span>try_pick_contour_line()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::try_pick_contour_line </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пытается подобрать изолинию под курсором. </p>
+
+</div>
+</div>
+<a id="a2c0793cd34f547059f0f7600cdd181f6" name="a2c0793cd34f547059f0f7600cdd181f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c0793cd34f547059f0f7600cdd181f6">&#9670;&#160;</a></span>try_pick_sample_entity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::try_pick_sample_entity </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkIdType &amp;</td>          <td class="paramname"><span class="paramname"><em>entity_id</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Пытается подобрать sample-сущность под курсором. </p>
+
+</div>
+</div>
 <a id="a0f6cccb824c55ef249e5f389849d780a" name="a0f6cccb824c55ef249e5f389849d780a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0f6cccb824c55ef249e5f389849d780a">&#9670;&#160;</a></span>update_axis()</h2>
 
@@ -681,6 +1859,115 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Перерасчет осей. </p>
+
+</div>
+</div>
+<a id="a2689632f9badfb23f26f1ab475ccf452" name="a2689632f9badfb23f26f1ab475ccf452"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2689632f9badfb23f26f1ab475ccf452">&#9670;&#160;</a></span>update_contour_highlight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::update_contour_highlight </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkThreshold *</td>          <td class="paramname"><span class="paramname"><em>threshold</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkActor *</td>          <td class="paramname"><span class="paramname"><em>actor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;</td>          <td class="paramname"><span class="paramname"><em>valid</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Общая логика обновления подсветки изолинии (hover или selection). </p>
+
+</div>
+</div>
+<a id="a255537995feeb44b41361d8f6a2f5275" name="a255537995feeb44b41361d8f6a2f5275"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a255537995feeb44b41361d8f6a2f5275">&#9670;&#160;</a></span>update_grid_screen_size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::update_grid_screen_size </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Корректирует ScreenSize сетки для компенсации масштаба при параллельной проекции. </p>
+
+</div>
+</div>
+<a id="a09a8a7b67e8d01841b4233da2b79ec4a" name="a09a8a7b67e8d01841b4233da2b79ec4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09a8a7b67e8d01841b4233da2b79ec4a">&#9670;&#160;</a></span>update_hover_highlight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::update_hover_highlight </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkIdType</td>          <td class="paramname"><span class="paramname"><em>entity_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>is_node</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обновляет подсветку для узла/элемента под курсором. </p>
 
 </div>
 </div>
@@ -743,7 +2030,43 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
-<p>Пересобираем Look Up Table, исходя из текущих параметров RenderMode. </p>
+<p>Пересобираем Look Up Table, исходя из текущих параметров <a class="el" href="struct_render_mode.html">RenderMode</a>. </p>
+
+</div>
+</div>
+<a id="acfdd2b89d6338d7aba2262ab6a50a93b" name="acfdd2b89d6338d7aba2262ab6a50a93b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfdd2b89d6338d7aba2262ab6a50a93b">&#9670;&#160;</a></span>update_selection_highlight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RenderDataViewer::update_selection_highlight </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vtkIdType</td>          <td class="paramname"><span class="paramname"><em>entity_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>is_node</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обновляет подсветку выбранной сущности. </p>
 
 </div>
 </div>
@@ -832,7 +2155,58 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
+<a id="a98fef77a9fbbbe43fa9463c9879c0dc6" name="a98fef77a9fbbbe43fa9463c9879c0dc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98fef77a9fbbbe43fa9463c9879c0dc6">&#9670;&#160;</a></span>widget_pos_to_display_pos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPoint RenderDataViewer::widget_pos_to_display_pos </td>
+          <td>(</td>
+          <td class="paramtype">const QPointF &amp;</td>          <td class="paramname"><span class="paramname"><em>widget_pos</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Переводит координаты Qt-виджета в display-координаты VTK. </p>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a0a8850e9e42b3f99c6d05cc34d733aa0" name="a0a8850e9e42b3f99c6d05cc34d733aa0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a8850e9e42b3f99c6d05cc34d733aa0">&#9670;&#160;</a></span>m_auto_track_camera_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_auto_track_camera_enabled = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Включен ли режим автоподстройки дистанции камеры. </p>
+
+</div>
+</div>
 <a id="ad50ae616f49fc4fa1ea64b5d3f1bf691" name="ad50ae616f49fc4fa1ea64b5d3f1bf691"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad50ae616f49fc4fa1ea64b5d3f1bf691">&#9670;&#160;</a></span>m_axis</h2>
 
@@ -854,6 +2228,198 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Оси. </p>
+
+</div>
+</div>
+<a id="a45b6392dc2c62ef0f49177cfe3eb639e" name="a45b6392dc2c62ef0f49177cfe3eb639e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45b6392dc2c62ef0f49177cfe3eb639e">&#9670;&#160;</a></span>m_camera_tracking_baseline_valid</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_camera_tracking_baseline_valid = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Валиден ли базовый ракурс для автотрекинга. </p>
+
+</div>
+</div>
+<a id="ab7c5cd95c209871677af2c0ab1d801ff" name="ab7c5cd95c209871677af2c0ab1d801ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7c5cd95c209871677af2c0ab1d801ff">&#9670;&#160;</a></span>m_camera_tracking_dir</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double RenderDataViewer::m_camera_tracking_dir[3] {0.0, 0.0, 1.0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Нормализованный вектор от фокуса к позиции камеры. </p>
+
+</div>
+</div>
+<a id="a31242cfdfa6de578a6b1bfe02e4e8305" name="a31242cfdfa6de578a6b1bfe02e4e8305"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31242cfdfa6de578a6b1bfe02e4e8305">&#9670;&#160;</a></span>m_camera_tracking_focal_offset</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double RenderDataViewer::m_camera_tracking_focal_offset[3] {0.0, 0.0, 0.0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Смещение фокуса от центра bounds (сохраняет панорамирование). </p>
+
+</div>
+</div>
+<a id="a1ef9fd39c9257e4e34adca0886ab9bd1" name="a1ef9fd39c9257e4e34adca0886ab9bd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ef9fd39c9257e4e34adca0886ab9bd1">&#9670;&#160;</a></span>m_camera_tracking_parallel_projection</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_camera_tracking_parallel_projection = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Тип проекции базового ракурса. </p>
+
+</div>
+</div>
+<a id="aa76759b6db6c398a9c5911f294c46b1f" name="aa76759b6db6c398a9c5911f294c46b1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa76759b6db6c398a9c5911f294c46b1f">&#9670;&#160;</a></span>m_camera_tracking_view_angle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double RenderDataViewer::m_camera_tracking_view_angle = 30.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Базовый угол обзора для перспективной камеры. </p>
+
+</div>
+</div>
+<a id="ae2b673ab21c7f2f9a2221220966f8ea7" name="ae2b673ab21c7f2f9a2221220966f8ea7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2b673ab21c7f2f9a2221220966f8ea7">&#9670;&#160;</a></span>m_camera_tracking_view_up</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double RenderDataViewer::m_camera_tracking_view_up[3] {0.0, 1.0, 0.0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ориентация "вверх" для сохранения ракурса. </p>
+
+</div>
+</div>
+<a id="af05355d4c7604424376d1b0c56070920" name="af05355d4c7604424376d1b0c56070920"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af05355d4c7604424376d1b0c56070920">&#9670;&#160;</a></span>m_camera_user_interacting</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_camera_user_interacting = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сейчас пользователь вручную двигает камеру. </p>
+
+</div>
+</div>
+<a id="ade25408d828ebb748ff064e8ce6b99c6" name="ade25408d828ebb748ff064e8ce6b99c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade25408d828ebb748ff064e8ce6b99c6">&#9670;&#160;</a></span>m_cell_picker</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkCellPicker&gt; RenderDataViewer::m_cell_picker</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Picker для выбора элемента. </p>
 
 </div>
 </div>
@@ -905,6 +2471,438 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
+<a id="a2742376a6959908a396be9ca8066c4ac" name="a2742376a6959908a396be9ca8066c4ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2742376a6959908a396be9ca8066c4ac">&#9670;&#160;</a></span>m_contour_hover_actor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkActor&gt; RenderDataViewer::m_contour_hover_actor</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Актор подсветки hover-изолинии. </p>
+
+</div>
+</div>
+<a id="afcd189a6348a4d81d51aa5277895fef5" name="afcd189a6348a4d81d51aa5277895fef5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcd189a6348a4d81d51aa5277895fef5">&#9670;&#160;</a></span>m_contour_hover_geometry</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkGeometryFilter&gt; RenderDataViewer::m_contour_hover_geometry</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конвертер unstructured -&gt; polydata для hover-изолинии. </p>
+
+</div>
+</div>
+<a id="abad86d3aa1068bd8325ee34d4b1e5ef0" name="abad86d3aa1068bd8325ee34d4b1e5ef0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abad86d3aa1068bd8325ee34d4b1e5ef0">&#9670;&#160;</a></span>m_contour_hover_mapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkPolyDataMapper&gt; RenderDataViewer::m_contour_hover_mapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Маппер подсветки hover-изолинии. </p>
+
+</div>
+</div>
+<a id="a510194d3b2389c9329c09d0133c839e5" name="a510194d3b2389c9329c09d0133c839e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a510194d3b2389c9329c09d0133c839e5">&#9670;&#160;</a></span>m_contour_hover_sample_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderDataViewer::m_contour_hover_sample_id</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Имя образца hover-изолинии. </p>
+
+</div>
+</div>
+<a id="a8de24aa725bc1e48ffdee30bcb2e58fa" name="a8de24aa725bc1e48ffdee30bcb2e58fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8de24aa725bc1e48ffdee30bcb2e58fa">&#9670;&#160;</a></span>m_contour_hover_threshold</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkThreshold&gt; RenderDataViewer::m_contour_hover_threshold</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Threshold-фильтр для выделения hover-изолинии по значению. </p>
+
+</div>
+</div>
+<a id="a8ebaa0b0a8dd494b5fb9d3f67c690bbc" name="a8ebaa0b0a8dd494b5fb9d3f67c690bbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ebaa0b0a8dd494b5fb9d3f67c690bbc">&#9670;&#160;</a></span>m_contour_hover_valid</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_contour_hover_valid = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Есть ли сейчас валидная hover-изолиния. </p>
+
+</div>
+</div>
+<a id="a8d7feefa4c86a95f00f7a31ff9cb017d" name="a8d7feefa4c86a95f00f7a31ff9cb017d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d7feefa4c86a95f00f7a31ff9cb017d">&#9670;&#160;</a></span>m_contour_hover_value</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double RenderDataViewer::m_contour_hover_value = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Значение hover-изолинии. </p>
+
+</div>
+</div>
+<a id="abbd0bb2b28d1818f65112ae1c3b8f691" name="abbd0bb2b28d1818f65112ae1c3b8f691"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abbd0bb2b28d1818f65112ae1c3b8f691">&#9670;&#160;</a></span>m_contour_line_picker</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkCellPicker&gt; RenderDataViewer::m_contour_line_picker</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Picker для выбора изолинии контурного режима. </p>
+
+</div>
+</div>
+<a id="ae0d41cc82de662887a3c552d2f07affc" name="ae0d41cc82de662887a3c552d2f07affc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0d41cc82de662887a3c552d2f07affc">&#9670;&#160;</a></span>m_contour_lut</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkLookupTable&gt; RenderDataViewer::m_contour_lut</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>LookUpTable для контурного режима. </p>
+
+</div>
+</div>
+<a id="a2e0794ce2cbd75a1f4467e8dd7943ea1" name="a2e0794ce2cbd75a1f4467e8dd7943ea1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e0794ce2cbd75a1f4467e8dd7943ea1">&#9670;&#160;</a></span>m_contour_mode_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_contour_mode_enabled = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Включен ли режим контурных линий. </p>
+
+</div>
+</div>
+<a id="aaec43b96a98f6b9cf40c31b587a5b69f" name="aaec43b96a98f6b9cf40c31b587a5b69f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaec43b96a98f6b9cf40c31b587a5b69f">&#9670;&#160;</a></span>m_contour_pipelines</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_map&lt;QString, <a class="el" href="struct_contour_pipeline.html">ContourPipeline</a>&gt; RenderDataViewer::m_contour_pipelines</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Контурные пайплайны для каждого образца. </p>
+
+</div>
+</div>
+<a id="ab8cd2115154845ce2f23ecd10d92e5ff" name="ab8cd2115154845ce2f23ecd10d92e5ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8cd2115154845ce2f23ecd10d92e5ff">&#9670;&#160;</a></span>m_contour_selection_actor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkActor&gt; RenderDataViewer::m_contour_selection_actor</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Актор подсветки выбранной изолинии. </p>
+
+</div>
+</div>
+<a id="a365e1f8bcfd6fb0bc4a447f78c1da3a8" name="a365e1f8bcfd6fb0bc4a447f78c1da3a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a365e1f8bcfd6fb0bc4a447f78c1da3a8">&#9670;&#160;</a></span>m_contour_selection_geometry</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkGeometryFilter&gt; RenderDataViewer::m_contour_selection_geometry</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конвертер unstructured→polydata для выбранной изолинии. </p>
+
+</div>
+</div>
+<a id="a84ca22b833f70c7fb7a882333cc0aad3" name="a84ca22b833f70c7fb7a882333cc0aad3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84ca22b833f70c7fb7a882333cc0aad3">&#9670;&#160;</a></span>m_contour_selection_mapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkPolyDataMapper&gt; RenderDataViewer::m_contour_selection_mapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Маппер подсветки выбранной изолинии. </p>
+
+</div>
+</div>
+<a id="af374e89cbeb93b6c8cc226b8df6e4b37" name="af374e89cbeb93b6c8cc226b8df6e4b37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af374e89cbeb93b6c8cc226b8df6e4b37">&#9670;&#160;</a></span>m_contour_selection_threshold</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkThreshold&gt; RenderDataViewer::m_contour_selection_threshold</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Threshold-фильтр для выделения выбранной изолинии по значению. </p>
+
+</div>
+</div>
+<a id="a118a739867e3a9dd2572f5b33ad74c77" name="a118a739867e3a9dd2572f5b33ad74c77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a118a739867e3a9dd2572f5b33ad74c77">&#9670;&#160;</a></span>m_contour_selection_valid</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_contour_selection_valid = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Есть ли сейчас валидная выбранная изолиния. </p>
+
+</div>
+</div>
+<a id="ad94a8fccf14a0389f30d9dce43d29c7e" name="ad94a8fccf14a0389f30d9dce43d29c7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad94a8fccf14a0389f30d9dce43d29c7e">&#9670;&#160;</a></span>m_current_field_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderDataViewer::m_current_field_id</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ID текущего поля (для отображения в popup изолиний). </p>
+
+</div>
+</div>
+<a id="a9565493d900da3ecfdce9720d067ab88" name="a9565493d900da3ecfdce9720d067ab88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9565493d900da3ecfdce9720d067ab88">&#9670;&#160;</a></span>m_end_interaction_callback</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkCallbackCommand&gt; RenderDataViewer::m_end_interaction_callback</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Callback для фиксации базового ракурса после ручной навигации. </p>
+
+</div>
+</div>
 <a id="a867f06b698556e368d8a3c6b914af0a8" name="a867f06b698556e368d8a3c6b914af0a8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a867f06b698556e368d8a3c6b914af0a8">&#9670;&#160;</a></span>m_grid</h2>
 
@@ -950,6 +2948,222 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Может ли быть получен m_scalar_range. </p>
+
+</div>
+</div>
+<a id="a09d5831e260357b67372d36f0cfd5b41" name="a09d5831e260357b67372d36f0cfd5b41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09d5831e260357b67372d36f0cfd5b41">&#9670;&#160;</a></span>m_hover_actor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkActor&gt; RenderDataViewer::m_hover_actor</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Актор подсветки узлов/элементов. </p>
+
+</div>
+</div>
+<a id="a7f535db344417454305187895415ac7d" name="a7f535db344417454305187895415ac7d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f535db344417454305187895415ac7d">&#9670;&#160;</a></span>m_hover_entity_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkIdType RenderDataViewer::m_hover_entity_id = -1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Индекс текущей hover-сущности. </p>
+
+</div>
+</div>
+<a id="a1f9887e3c317920cc68c3f69e5013450" name="a1f9887e3c317920cc68c3f69e5013450"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f9887e3c317920cc68c3f69e5013450">&#9670;&#160;</a></span>m_hover_extract_cells</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkExtractCells&gt; RenderDataViewer::m_hover_extract_cells</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Фильтр извлечения подсвечиваемой ячейки. </p>
+
+</div>
+</div>
+<a id="a4d2024ba7722a00b1cd5447ccb609e74" name="a4d2024ba7722a00b1cd5447ccb609e74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d2024ba7722a00b1cd5447ccb609e74">&#9670;&#160;</a></span>m_hover_is_node</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_hover_is_node = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Тип текущей hover-сущности (cell/node). </p>
+
+</div>
+</div>
+<a id="a345f9f7f2823714865c4c640104eb1a4" name="a345f9f7f2823714865c4c640104eb1a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a345f9f7f2823714865c4c640104eb1a4">&#9670;&#160;</a></span>m_hover_mapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkPolyDataMapper&gt; RenderDataViewer::m_hover_mapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Маппер подсветки узлов/элементов.. </p>
+
+</div>
+</div>
+<a id="a9079a7eca4fee0c73b43f44e5739d4d9" name="a9079a7eca4fee0c73b43f44e5739d4d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9079a7eca4fee0c73b43f44e5739d4d9">&#9670;&#160;</a></span>m_hover_sample_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderDataViewer::m_hover_sample_id</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Имя образца текущей hover-сущности. </p>
+
+</div>
+</div>
+<a id="a32599a6f641f54b51e1f9974e70d75f5" name="a32599a6f641f54b51e1f9974e70d75f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32599a6f641f54b51e1f9974e70d75f5">&#9670;&#160;</a></span>m_hover_sphere_source</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkSphereSource&gt; RenderDataViewer::m_hover_sphere_source</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Геометрия подсветки узла. </p>
+
+</div>
+</div>
+<a id="acc92385564e2ea5172b89f8a271ef805" name="acc92385564e2ea5172b89f8a271ef805"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc92385564e2ea5172b89f8a271ef805">&#9670;&#160;</a></span>m_hover_surface_filter</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkDataSetSurfaceFilter&gt; RenderDataViewer::m_hover_surface_filter</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразователь extracted-cell -&gt; polydata. </p>
+
+</div>
+</div>
+<a id="a276abdd6bb37a764a3f0e8713feb92c3" name="a276abdd6bb37a764a3f0e8713feb92c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a276abdd6bb37a764a3f0e8713feb92c3">&#9670;&#160;</a></span>m_hover_valid</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_hover_valid = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Есть ли сейчас валидная hover-сущность (cell/node). </p>
 
 </div>
 </div>
@@ -1097,8 +3311,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a648ee53921f4472b1377ed560ce59173" name="a648ee53921f4472b1377ed560ce59173"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a648ee53921f4472b1377ed560ce59173">&#9670;&#160;</a></span>m_instruments_mesh_visible</h2>
+<a id="af8b57c83909fa8de17d1396ad2ef91ef" name="af8b57c83909fa8de17d1396ad2ef91ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8b57c83909fa8de17d1396ad2ef91ef">&#9670;&#160;</a></span>m_interactions_enabled</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1107,7 +3321,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool RenderDataViewer::m_instruments_mesh_visible = false</td>
+          <td class="memname">bool RenderDataViewer::m_interactions_enabled = true</td>
         </tr>
       </table>
   </td>
@@ -1117,7 +3331,103 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
-<p>Отображать ли сетку инструмента. </p>
+<p>Разрешены ли вообще интеракции viewer: навигация, hover, выбор и popup. </p>
+
+</div>
+</div>
+<a id="a4dd3c99ace43a6429f75df3951559c41" name="a4dd3c99ace43a6429f75df3951559c41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4dd3c99ace43a6429f75df3951559c41">&#9670;&#160;</a></span>m_left_press_active</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_left_press_active = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сейчас зафиксировано нажатие ЛКМ, ожидается завершение выбора на release. </p>
+
+</div>
+</div>
+<a id="a0740804c5ce652f08f4b4103f0ec7794" name="a0740804c5ce652f08f4b4103f0ec7794"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0740804c5ce652f08f4b4103f0ec7794">&#9670;&#160;</a></span>m_left_press_callback</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkCallbackCommand&gt; RenderDataViewer::m_left_press_callback</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Callback нажатия ЛКМ для фиксации начала выбора. </p>
+
+</div>
+</div>
+<a id="a98a0d2f5a441dfd1fa4b1b1af287d5c4" name="a98a0d2f5a441dfd1fa4b1b1af287d5c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98a0d2f5a441dfd1fa4b1b1af287d5c4">&#9670;&#160;</a></span>m_left_press_pick_mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02f">PickMode</a> RenderDataViewer::m_left_press_pick_mode = <a class="el" href="_basic_types_8h.html#a4f44bbb539091368597114a3ec9ef02fa6adf97f83acf6453d4a6a4b1070f3754">PickMode::None</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Режим пикинга, зафиксированный в момент нажатия ЛКМ. </p>
+
+</div>
+</div>
+<a id="ab781d7957fc5d9939a2cd997ea61b1a9" name="ab781d7957fc5d9939a2cd997ea61b1a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab781d7957fc5d9939a2cd997ea61b1a9">&#9670;&#160;</a></span>m_left_release_callback</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkCallbackCommand&gt; RenderDataViewer::m_left_release_callback</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Callback отпускания ЛКМ для выбора сущности. </p>
 
 </div>
 </div>
@@ -1166,6 +3476,30 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Количество цветов в палитре градиента. </p>
+
+</div>
+</div>
+<a id="a3a84ca927a844a89b898364c52a80fe1" name="a3a84ca927a844a89b898364c52a80fe1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a84ca927a844a89b898364c52a80fe1">&#9670;&#160;</a></span>m_point_picker</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkPointPicker&gt; RenderDataViewer::m_point_picker</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Picker для выбора узла. </p>
 
 </div>
 </div>
@@ -1241,8 +3575,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a3fd573d03949646d3466d6f3dba55580" name="a3fd573d03949646d3466d6f3dba55580"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3fd573d03949646d3466d6f3dba55580">&#9670;&#160;</a></span>m_sample_display_mode</h2>
+<a id="a72f72660d4cf93079209c16a7bdb3cbb" name="a72f72660d4cf93079209c16a7bdb3cbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72f72660d4cf93079209c16a7bdb3cbb">&#9670;&#160;</a></span>m_sample_contour_lines_visible</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1251,7 +3585,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> RenderDataViewer::m_sample_display_mode = <a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></td>
+          <td class="memname">bool RenderDataViewer::m_sample_contour_lines_visible = false</td>
         </tr>
       </table>
   </td>
@@ -1261,7 +3595,55 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
-<p>Режим отображения меша образца. </p>
+<p>Видимость изолиний контурного режима образца. </p>
+
+</div>
+</div>
+<a id="a88beb438e96532e4c1f81267248452dc" name="a88beb438e96532e4c1f81267248452dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88beb438e96532e4c1f81267248452dc">&#9670;&#160;</a></span>m_sample_display_mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238">SampleDisplayMode</a> RenderDataViewer::m_sample_display_mode = <a class="el" href="_basic_types_8h.html#a97c86a9e54fb66f54ef9c687efbbe238aaa56a2e65d8106aef3c61e4f6bf94fdb">SampleDisplayMode::Elements</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Текущий режим отображения (Nodes/Elements/Contour) — определяет дефолтный таргет пикинга. </p>
+
+</div>
+</div>
+<a id="ad8b3ba0b11c51bca6bd5c516c92a6cde" name="ad8b3ba0b11c51bca6bd5c516c92a6cde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8b3ba0b11c51bca6bd5c516c92a6cde">&#9670;&#160;</a></span>m_sample_fill_visible</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_sample_fill_visible = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Видимость заливки (граней) меша образца. </p>
 
 </div>
 </div>
@@ -1286,6 +3668,30 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Мапперы всех образцов. </p>
+
+</div>
+</div>
+<a id="a948b953f696d83ca5db65c187f1f6d2b" name="a948b953f696d83ca5db65c187f1f6d2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a948b953f696d83ca5db65c187f1f6d2b">&#9670;&#160;</a></span>m_sample_mesh_visible</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_sample_mesh_visible = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Видимость рёбер меша образца. </p>
 
 </div>
 </div>
@@ -1337,30 +3743,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<a id="a23be56d978573bab4eab401dbdb9918e" name="a23be56d978573bab4eab401dbdb9918e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a23be56d978573bab4eab401dbdb9918e">&#9670;&#160;</a></span>m_samples_mesh_visible</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool RenderDataViewer::m_samples_mesh_visible = true</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Отображать ли сетку образца. </p>
-
-</div>
-</div>
 <a id="a0054ac28909033af229991606aed39be" name="a0054ac28909033af229991606aed39be"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0054ac28909033af229991606aed39be">&#9670;&#160;</a></span>m_saturation</h2>
 
@@ -1382,6 +3764,294 @@ document.addEventListener('DOMContentLoaded', () => {
 </div><div class="memdoc">
 
 <p>Насыщенность градиента. </p>
+
+</div>
+</div>
+<a id="aaca8de4101a8ae3d00990811bfaf660e" name="aaca8de4101a8ae3d00990811bfaf660e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaca8de4101a8ae3d00990811bfaf660e">&#9670;&#160;</a></span>m_selection_actor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkActor&gt; RenderDataViewer::m_selection_actor</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Актор подсветки выбранной сущности. </p>
+
+</div>
+</div>
+<a id="adbe1a01e74c9365e276b495d055146c0" name="adbe1a01e74c9365e276b495d055146c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbe1a01e74c9365e276b495d055146c0">&#9670;&#160;</a></span>m_selection_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_selection_enabled = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Разрешен ли интерактивный выбор узлов/элементов. </p>
+
+</div>
+</div>
+<a id="aa83c78b5e9d415584e80d5cf608e4c2b" name="aa83c78b5e9d415584e80d5cf608e4c2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa83c78b5e9d415584e80d5cf608e4c2b">&#9670;&#160;</a></span>m_selection_entity_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkIdType RenderDataViewer::m_selection_entity_id = -1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Индекс текущей выбранной сущности. </p>
+
+</div>
+</div>
+<a id="a1366eac71b6fd65322207fee0917bd80" name="a1366eac71b6fd65322207fee0917bd80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1366eac71b6fd65322207fee0917bd80">&#9670;&#160;</a></span>m_selection_extract_cells</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkExtractCells&gt; RenderDataViewer::m_selection_extract_cells</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Фильтр извлечения выбранной ячейки. </p>
+
+</div>
+</div>
+<a id="a448899041f0ce20c826444620fb029e0" name="a448899041f0ce20c826444620fb029e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a448899041f0ce20c826444620fb029e0">&#9670;&#160;</a></span>m_selection_is_node</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_selection_is_node = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Тип текущей выбранной сущности. </p>
+
+</div>
+</div>
+<a id="a28995c6d119b39aa14691c24259a32b4" name="a28995c6d119b39aa14691c24259a32b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28995c6d119b39aa14691c24259a32b4">&#9670;&#160;</a></span>m_selection_mapper</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkPolyDataMapper&gt; RenderDataViewer::m_selection_mapper</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Маппер подсветки выбранной сущности. </p>
+
+</div>
+</div>
+<a id="a636354b6301069da3e8d3724bf1b6892" name="a636354b6301069da3e8d3724bf1b6892"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a636354b6301069da3e8d3724bf1b6892">&#9670;&#160;</a></span>m_selection_popup</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QTextBrowser* RenderDataViewer::m_selection_popup = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Скроллируемый popup со значениями выбранной сущности. </p>
+
+</div>
+</div>
+<a id="aa9399f4e771a488502d385aacd2f794e" name="aa9399f4e771a488502d385aacd2f794e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9399f4e771a488502d385aacd2f794e">&#9670;&#160;</a></span>m_selection_sample_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderDataViewer::m_selection_sample_id</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Имя образца текущей выбранной сущности. </p>
+
+</div>
+</div>
+<a id="a6fc9c7b845f1fef875b1fd5ee3c9c698" name="a6fc9c7b845f1fef875b1fd5ee3c9c698"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fc9c7b845f1fef875b1fd5ee3c9c698">&#9670;&#160;</a></span>m_selection_sphere_source</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkSphereSource&gt; RenderDataViewer::m_selection_sphere_source</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Геометрия подсветки выбранного узла. </p>
+
+</div>
+</div>
+<a id="aabae0a07e4585adc5fc92e77fa90f9b9" name="aabae0a07e4585adc5fc92e77fa90f9b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabae0a07e4585adc5fc92e77fa90f9b9">&#9670;&#160;</a></span>m_selection_surface_filter</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkDataSetSurfaceFilter&gt; RenderDataViewer::m_selection_surface_filter</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразователь selected-cell -&gt; polydata. </p>
+
+</div>
+</div>
+<a id="acca1cbbaafed65463451cad2cfa371ae" name="acca1cbbaafed65463451cad2cfa371ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acca1cbbaafed65463451cad2cfa371ae">&#9670;&#160;</a></span>m_selection_valid</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool RenderDataViewer::m_selection_valid = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Есть ли сейчас валидная выбранная сущность (cell/node). </p>
+
+</div>
+</div>
+<a id="aaf8db31498fac37a16262b78328d58a0" name="aaf8db31498fac37a16262b78328d58a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf8db31498fac37a16262b78328d58a0">&#9670;&#160;</a></span>m_start_interaction_callback</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt;vtkCallbackCommand&gt; RenderDataViewer::m_start_interaction_callback</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Callback начала ручной навигации камерой. </p>
 
 </div>
 </div>
@@ -1486,10 +4156,21 @@ document.addEventListener('DOMContentLoaded', () => {
 <li>render-data/source/<a class="el" href="_render_data_viewer_8cpp.html">RenderDataViewer.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_render_data_viewer.html">RenderDataViewer</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

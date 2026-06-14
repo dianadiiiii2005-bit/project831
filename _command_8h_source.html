@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл core-wrapper/include/core_wrapper/Primitives/Command.h</title>
+<title>PressureIdentification: Исходный файл core-wrapper/include/core_wrapper/Primitives/Command.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_command_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_1612bb547362108de5c4412d9a1b7e4e.html">include</a></li><li class="navelem"><a href="dir_5c81fac524cfe80b95a31cddbf4b4034.html">core_wrapper</a></li><li class="navelem"><a href="dir_da71a232c8b1afdf5ab402096bc0bab4.html">Primitives</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Command.h</div></div>
 </div><!--header-->
@@ -115,6 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;condition_variable&gt;</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;atomic&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefem.html">fem</a> {</div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
 <div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
@@ -138,11 +153,11 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#afd5d19e9f569ecac47b981915b9b3a38">   29</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classfem_1_1_condition.html#afd5d19e9f569ecac47b981915b9b3a38">is_wait_in_queue</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classfem_1_1_condition.html#a664f3885cdd16cb46b2d7670d8fc5730">m_state</a>.load() == <a class="code hl_enumvalue" href="classfem_1_1_condition.html#a4e94951e7381496f387d736dbc5d8ff3aeb8ed8d3da65138f7baa1c810f413645">STATE::WAIT_IN_QUEUE</a>; }</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#ab137c071e2d8c65000534dee7d5a4e96">   30</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classfem_1_1_condition.html#ab137c071e2d8c65000534dee7d5a4e96">is_execution</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classfem_1_1_condition.html#a664f3885cdd16cb46b2d7670d8fc5730">m_state</a>.load() == <a class="code hl_enumvalue" href="classfem_1_1_condition.html#a4e94951e7381496f387d736dbc5d8ff3a65e53f0d00733750044f3a002608329c">STATE::EXECUTION</a>; }</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#a347ad68640e9eb4d7cd1368f3be3f68e">   31</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="classfem_1_1_condition.html#a347ad68640e9eb4d7cd1368f3be3f68e">is_complete</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classfem_1_1_condition.html#a664f3885cdd16cb46b2d7670d8fc5730">m_state</a>.load() == <a class="code hl_enumvalue" href="classfem_1_1_condition.html#a4e94951e7381496f387d736dbc5d8ff3a3de44296982e58199afc513a715b12ba">STATE::COMPLETE</a>; }</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordtype">void</span> wait();</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#a9b415beff636416abf74d218d78694dc">   32</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_condition.html#a9b415beff636416abf74d218d78694dc">wait</a>();</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordtype">void</span> set_state(STATE state);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">void</span> complete();</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordtype">void</span> deprecate();</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#a40a456229cad620584f9e8b0b254279e">   34</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_condition.html#a40a456229cad620584f9e8b0b254279e">set_state</a>(<a class="code hl_enumeration" href="classfem_1_1_condition.html#a4e94951e7381496f387d736dbc5d8ff3">STATE</a> state);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#a4a32c5a2de50f047e9aa0a68f487fbf5">   35</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_condition.html#a4a32c5a2de50f047e9aa0a68f487fbf5">complete</a>();</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#aa7e24adc62f36fa9d376b016d1bbc27b">   36</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_condition.html#aa7e24adc62f36fa9d376b016d1bbc27b">deprecate</a>();</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">protected</span>:</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#a664f3885cdd16cb46b2d7670d8fc5730">   38</a></span>        std::atomic&lt;STATE&gt; <a class="code hl_variable" href="classfem_1_1_condition.html#a664f3885cdd16cb46b2d7670d8fc5730">m_state</a>;</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classfem_1_1_condition.html#a9608c7a5fa418cc03ec78dfa6e25aa60">   39</a></span>        std::condition_variable <a class="code hl_variable" href="classfem_1_1_condition.html#a9608c7a5fa418cc03ec78dfa6e25aa60">m_cond_var</a>;</div>
@@ -155,7 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752a41dc7c9e385c4d2b6c1f7836973951bf">   44</a></span>        <span class="keyword">enum class</span> <a class="code hl_enumeration" href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a> { SEQUENTIAL, INTERMEDIATE }; </div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classfem_1_1_i_command.html#a1930610d63a45c983f2755259e1b6709a04d77525ac06bb7f113ae919853b0d00">   45</a></span>        <span class="keyword">enum class</span> <a class="code hl_enumeration" href="classfem_1_1_i_command.html#a1930610d63a45c983f2755259e1b6709">ExecutionType</a> { ASYNCHRONOUS, SYNCHRONOUS }; </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <a class="code hl_class" href="classfem_1_1_i_command.html">ICommand</a>(QueuePriority priority);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">   47</a></span>        <a class="code hl_function" href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a>(<a class="code hl_enumeration" href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a> <a class="code hl_function" href="classfem_1_1_i_command.html#ac2717fa518127e4e68ee8dbe292ef1d0">priority</a>);</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classfem_1_1_i_command.html#a851e345c97b5af9203579f29c7098db7">   48</a></span>        <a class="code hl_function" href="classfem_1_1_i_command.html#a851e345c97b5af9203579f29c7098db7">ICommand</a>(<a class="code hl_function" href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a>&amp;&amp; obj) = <span class="keywordflow">default</span>;</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classfem_1_1_i_command.html#a8521df8857baa37f146237297ad252e8">   49</a></span>        <a class="code hl_function" href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a>&amp; operator = (<a class="code hl_function" href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a>&amp;&amp; obj) = <span class="keywordflow">default</span>;</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classfem_1_1_i_command.html#a8f0f1424b358c9beebae4ecd6b7b0898">   50</a></span>        std::shared_ptr&lt;Condition&gt; <a class="code hl_function" href="classfem_1_1_i_command.html#a8f0f1424b358c9beebae4ecd6b7b0898">get_condition</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classfem_1_1_i_command.html#aa68303ac94ce44fd97d6c098d5860ab3">m_condition</a>; }</div>
@@ -205,12 +220,14 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    }</div>
 </div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>}</div>
-<div class="ttc" id="aclassfem_1_1_command_html"><div class="ttname"><a href="classfem_1_1_command.html">fem::Command</a></div><div class="ttdoc">Вызываемый объект команды. Объекты этого класса получаются в результате последней стадии интерпретаци...</div><div class="ttdef"><b>Определения</b> Command.h:62</div></div>
+<div class="ttc" id="aclassfem_1_1_command_html"><div class="ttname"><a href="classfem_1_1_command.html">fem::Command</a></div><div class="ttdef"><b>Определения</b> Command.h:62</div></div>
 <div class="ttc" id="aclassfem_1_1_command_html_a103a5cd25f14b5cf8f50036f3929fb43"><div class="ttname"><a href="classfem_1_1_command.html#a103a5cd25f14b5cf8f50036f3929fb43">fem::Command::Command</a></div><div class="ttdeci">Command(QueuePriority priority, Callback callback, ArgsT &amp;&amp;... args)</div><div class="ttdef"><b>Определения</b> Command.h:64</div></div>
 <div class="ttc" id="aclassfem_1_1_command_html_a5c5ec2b3c87f2294de0dd89a92353262"><div class="ttname"><a href="classfem_1_1_command.html#a5c5ec2b3c87f2294de0dd89a92353262">fem::Command::m_args</a></div><div class="ttdeci">std::tuple&lt; ArgsT... &gt; m_args</div><div class="ttdef"><b>Определения</b> Command.h:72</div></div>
 <div class="ttc" id="aclassfem_1_1_command_html_ab0526343770e91302e1d2efe7fdd8a2e"><div class="ttname"><a href="classfem_1_1_command.html#ab0526343770e91302e1d2efe7fdd8a2e">fem::Command::execute</a></div><div class="ttdeci">void execute() override</div><div class="ttdef"><b>Определения</b> Command.h:66</div></div>
 <div class="ttc" id="aclassfem_1_1_command_html_ad070c715f13d4def8a046f5d55c46073"><div class="ttname"><a href="classfem_1_1_command.html#ad070c715f13d4def8a046f5d55c46073">fem::Command::m_callback</a></div><div class="ttdeci">Callback m_callback</div><div class="ttdef"><b>Определения</b> Command.h:73</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_a347ad68640e9eb4d7cd1368f3be3f68e"><div class="ttname"><a href="classfem_1_1_condition.html#a347ad68640e9eb4d7cd1368f3be3f68e">fem::Condition::is_complete</a></div><div class="ttdeci">bool is_complete() const</div><div class="ttdef"><b>Определения</b> Command.h:31</div></div>
+<div class="ttc" id="aclassfem_1_1_condition_html_a40a456229cad620584f9e8b0b254279e"><div class="ttname"><a href="classfem_1_1_condition.html#a40a456229cad620584f9e8b0b254279e">fem::Condition::set_state</a></div><div class="ttdeci">void set_state(STATE state)</div></div>
+<div class="ttc" id="aclassfem_1_1_condition_html_a4a32c5a2de50f047e9aa0a68f487fbf5"><div class="ttname"><a href="classfem_1_1_condition.html#a4a32c5a2de50f047e9aa0a68f487fbf5">fem::Condition::complete</a></div><div class="ttdeci">void complete()</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_a4e94951e7381496f387d736dbc5d8ff3"><div class="ttname"><a href="classfem_1_1_condition.html#a4e94951e7381496f387d736dbc5d8ff3">fem::Condition::STATE</a></div><div class="ttdeci">STATE</div><div class="ttdef"><b>Определения</b> Command.h:16</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_a4e94951e7381496f387d736dbc5d8ff3a3de44296982e58199afc513a715b12ba"><div class="ttname"><a href="classfem_1_1_condition.html#a4e94951e7381496f387d736dbc5d8ff3a3de44296982e58199afc513a715b12ba">fem::Condition::STATE::COMPLETE</a></div><div class="ttdeci">@ COMPLETE</div><div class="ttdef"><b>Определения</b> Command.h:20</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_a4e94951e7381496f387d736dbc5d8ff3a65e53f0d00733750044f3a002608329c"><div class="ttname"><a href="classfem_1_1_condition.html#a4e94951e7381496f387d736dbc5d8ff3a65e53f0d00733750044f3a002608329c">fem::Condition::STATE::EXECUTION</a></div><div class="ttdeci">@ EXECUTION</div><div class="ttdef"><b>Определения</b> Command.h:19</div></div>
@@ -222,10 +239,11 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="ttc" id="aclassfem_1_1_condition_html_a664f3885cdd16cb46b2d7670d8fc5730"><div class="ttname"><a href="classfem_1_1_condition.html#a664f3885cdd16cb46b2d7670d8fc5730">fem::Condition::m_state</a></div><div class="ttdeci">std::atomic&lt; STATE &gt; m_state</div><div class="ttdef"><b>Определения</b> Command.h:38</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_a7f4e9fd32011a779dd577430d7783a84"><div class="ttname"><a href="classfem_1_1_condition.html#a7f4e9fd32011a779dd577430d7783a84">fem::Condition::get_state</a></div><div class="ttdeci">STATE get_state() const</div><div class="ttdef"><b>Определения</b> Command.h:27</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_a9608c7a5fa418cc03ec78dfa6e25aa60"><div class="ttname"><a href="classfem_1_1_condition.html#a9608c7a5fa418cc03ec78dfa6e25aa60">fem::Condition::m_cond_var</a></div><div class="ttdeci">std::condition_variable m_cond_var</div><div class="ttdef"><b>Определения</b> Command.h:39</div></div>
+<div class="ttc" id="aclassfem_1_1_condition_html_a9b415beff636416abf74d218d78694dc"><div class="ttname"><a href="classfem_1_1_condition.html#a9b415beff636416abf74d218d78694dc">fem::Condition::wait</a></div><div class="ttdeci">void wait()</div></div>
+<div class="ttc" id="aclassfem_1_1_condition_html_aa7e24adc62f36fa9d376b016d1bbc27b"><div class="ttname"><a href="classfem_1_1_condition.html#aa7e24adc62f36fa9d376b016d1bbc27b">fem::Condition::deprecate</a></div><div class="ttdeci">void deprecate()</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_ab137c071e2d8c65000534dee7d5a4e96"><div class="ttname"><a href="classfem_1_1_condition.html#ab137c071e2d8c65000534dee7d5a4e96">fem::Condition::is_execution</a></div><div class="ttdeci">bool is_execution() const</div><div class="ttdef"><b>Определения</b> Command.h:30</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_ac57aa7c36efee07919402b8d179c8963"><div class="ttname"><a href="classfem_1_1_condition.html#ac57aa7c36efee07919402b8d179c8963">fem::Condition::Condition</a></div><div class="ttdeci">Condition(STATE state)</div><div class="ttdef"><b>Определения</b> Command.h:23</div></div>
 <div class="ttc" id="aclassfem_1_1_condition_html_afd5d19e9f569ecac47b981915b9b3a38"><div class="ttname"><a href="classfem_1_1_condition.html#afd5d19e9f569ecac47b981915b9b3a38">fem::Condition::is_wait_in_queue</a></div><div class="ttdeci">bool is_wait_in_queue() const</div><div class="ttdef"><b>Определения</b> Command.h:29</div></div>
-<div class="ttc" id="aclassfem_1_1_i_command_html"><div class="ttname"><a href="classfem_1_1_i_command.html">fem::ICommand</a></div><div class="ttdef"><b>Определения</b> Command.h:42</div></div>
 <div class="ttc" id="aclassfem_1_1_i_command_html_a038a7066714ce7bca8f7aca72658f17f"><div class="ttname"><a href="classfem_1_1_i_command.html#a038a7066714ce7bca8f7aca72658f17f">fem::ICommand::~ICommand</a></div><div class="ttdeci">virtual ~ICommand()=default</div></div>
 <div class="ttc" id="aclassfem_1_1_i_command_html_a1930610d63a45c983f2755259e1b6709"><div class="ttname"><a href="classfem_1_1_i_command.html#a1930610d63a45c983f2755259e1b6709">fem::ICommand::ExecutionType</a></div><div class="ttdeci">ExecutionType</div><div class="ttdef"><b>Определения</b> Command.h:45</div></div>
 <div class="ttc" id="aclassfem_1_1_i_command_html_a1f87f6b0556dfa4ceb4a9e254bc14752"><div class="ttname"><a href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752">fem::ICommand::QueuePriority</a></div><div class="ttdeci">QueuePriority</div><div class="ttdef"><b>Определения</b> Command.h:44</div></div>
@@ -235,16 +253,20 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="ttc" id="aclassfem_1_1_i_command_html_ac2717fa518127e4e68ee8dbe292ef1d0"><div class="ttname"><a href="classfem_1_1_i_command.html#ac2717fa518127e4e68ee8dbe292ef1d0">fem::ICommand::priority</a></div><div class="ttdeci">QueuePriority priority() const</div><div class="ttdef"><b>Определения</b> Command.h:51</div></div>
 <div class="ttc" id="aclassfem_1_1_i_command_html_ad01871eff4d4950d9b6a0921d46e0b9c"><div class="ttname"><a href="classfem_1_1_i_command.html#ad01871eff4d4950d9b6a0921d46e0b9c">fem::ICommand::m_priority</a></div><div class="ttdeci">QueuePriority m_priority</div><div class="ttdef"><b>Определения</b> Command.h:57</div></div>
 <div class="ttc" id="aclassfem_1_1_i_command_html_aee0c15560bea10edf24baba2c39709d4"><div class="ttname"><a href="classfem_1_1_i_command.html#aee0c15560bea10edf24baba2c39709d4">fem::ICommand::execute</a></div><div class="ttdeci">virtual void execute()=0</div></div>
-<div class="ttc" id="aclassfem_1_1_i_command_html_aefea6f13416742ef20a63c1c8eb1fdf3"><div class="ttname"><a href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">fem::ICommand::ICommand</a></div><div class="ttdeci">ICommand(QueuePriority priority)</div><div class="ttdef"><b>Определения</b> Command.cpp:26</div></div>
+<div class="ttc" id="aclassfem_1_1_i_command_html_aefea6f13416742ef20a63c1c8eb1fdf3"><div class="ttname"><a href="classfem_1_1_i_command.html#aefea6f13416742ef20a63c1c8eb1fdf3">fem::ICommand::ICommand</a></div><div class="ttdeci">ICommand(QueuePriority priority)</div></div>
 <div class="ttc" id="aclassfem_1_1_i_command_html_af42f574f771e92794bfba1359935588e"><div class="ttname"><a href="classfem_1_1_i_command.html#af42f574f771e92794bfba1359935588e">fem::ICommand::set_wait_in_queue</a></div><div class="ttdeci">void set_wait_in_queue()</div><div class="ttdef"><b>Определения</b> Command.h:54</div></div>
-<div class="ttc" id="anamespacefem_html"><div class="ttname"><a href="namespacefem.html">fem</a></div><div class="ttdoc">TODO docs.</div><div class="ttdef"><b>Определения</b> IController.h:10</div></div>
+<div class="ttc" id="anamespacefem_html"><div class="ttname"><a href="namespacefem.html">fem</a></div><div class="ttdef"><b>Определения</b> IJob.h:15</div></div>
 <div class="ttc" id="anamespacefem_html_a107f6caeaaebf8f7baf7b8c5802341ed"><div class="ttname"><a href="namespacefem.html#a107f6caeaaebf8f7baf7b8c5802341ed">fem::make_command</a></div><div class="ttdeci">std::unique_ptr&lt; ICommand &gt; make_command(ICommand::QueuePriority priority, Callback callback, ArgsT &amp;&amp;...args)</div><div class="ttdef"><b>Определения</b> Command.h:77</div></div>
 <div class="ttc" id="anamespacefem_html_a151d2f2c01a7c16a2730c5672adac71a"><div class="ttname"><a href="namespacefem.html#a151d2f2c01a7c16a2730c5672adac71a">fem::operator&lt;</a></div><div class="ttdeci">bool operator&lt;(const std::unique_ptr&lt; ICommand &gt; &amp;left, const std::unique_ptr&lt; ICommand &gt; &amp;right)</div><div class="ttdef"><b>Определения</b> Command.h:83</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_1612bb547362108de5c4412d9a1b7e4e.html">include</a></li><li class="navelem"><a href="dir_5c81fac524cfe80b95a31cddbf4b4034.html">core_wrapper</a></li><li class="navelem"><a href="dir_da71a232c8b1afdf5ab402096bc0bab4.html">Primitives</a></li><li class="navelem"><a href="_command_8h.html">Command.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

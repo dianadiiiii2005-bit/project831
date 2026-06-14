@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс InstrumentEditorDialog</title>
+<title>PressureIdentification: Класс InstrumentEditorDialog</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_instrument_editor_dialog.html','','class_instrument_editor_dialog-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,17 +115,13 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pri-slots">Закрытые слоты</a> &#124;
-<a href="#pri-attribs">Закрытые данные</a> &#124;
-<a href="class_instrument_editor_dialog-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс InstrumentEditorDialog</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Виджет для редактирования инструмента.  
+ <a href="#details">Подробнее...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_instrument_editor_dialog_8h_source.html">InstrumentEditorDialog.h</a>&gt;</code></p>
 <div class="dynheader">
@@ -122,23 +131,85 @@ document.addEventListener('DOMContentLoaded', () => {
   <img src="class_instrument_editor_dialog.png" alt=""/>
  </div></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a1537e53ae575d1965e9ad9b8f0338ff9" id="r_a1537e53ae575d1965e9ad9b8f0338ff9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1537e53ae575d1965e9ad9b8f0338ff9">instrument_ready</a> (const QJsonObject &amp;data)</td></tr>
+<tr class="memdesc:a1537e53ae575d1965e9ad9b8f0338ff9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал о готовности инструмента.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
-<tr class="memitem:a472bb8a645ffb4e42d4db017fccbd5c7" id="r_a472bb8a645ffb4e42d4db017fccbd5c7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a472bb8a645ffb4e42d4db017fccbd5c7">InstrumentEditorDialog</a> (const QString &amp;current_path=&quot;&quot;, QWidget *parent=nullptr)</td></tr>
-<tr class="memitem:a4add28c764fb375c5074e025523390f3" id="r_a4add28c764fb375c5074e025523390f3"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a4add28c764fb375c5074e025523390f3">get_instrument_path</a> () const</td></tr>
+<tr class="memitem:aa4702fc52bbe78d8c33a1d666190bc6b" id="r_aa4702fc52bbe78d8c33a1d666190bc6b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa4702fc52bbe78d8c33a1d666190bc6b">InstrumentEditorDialog</a> (const QJsonObject &amp;current_instrument_json=QJsonObject(), QWidget *parent=nullptr)</td></tr>
+<tr class="memdesc:aa4702fc52bbe78d8c33a1d666190bc6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор.  <br /></td></tr>
+<tr class="memitem:a1e3fab3051c0958296310a045f3309d2" id="r_a1e3fab3051c0958296310a045f3309d2"><td class="memItemLeft">QJsonObject&#160;</td><td class="memItemRight"><a class="el" href="#a1e3fab3051c0958296310a045f3309d2">get_instrument_json</a> () const</td></tr>
+<tr class="memdesc:a1e3fab3051c0958296310a045f3309d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение JSON с данными инструмента.  <br /></td></tr>
+<tr class="memitem:a74abbfb92d852d9a7486b1954e9006fb" id="r_a74abbfb92d852d9a7486b1954e9006fb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a74abbfb92d852d9a7486b1954e9006fb">set_sample_geometry</a> (const double height)</td></tr>
+<tr class="memdesc:a74abbfb92d852d9a7486b1954e9006fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установка геометрии образца.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
 Закрытые слоты</h2></td></tr>
-<tr class="memitem:a354f4414250aa3a9d9f7c3db5ee4db7c" id="r_a354f4414250aa3a9d9f7c3db5ee4db7c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a354f4414250aa3a9d9f7c3db5ee4db7c">save_instrument</a> ()</td></tr>
-<tr class="memitem:a9d99a0fc8b1ff95e3df53661d5b2d4ae" id="r_a9d99a0fc8b1ff95e3df53661d5b2d4ae"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9d99a0fc8b1ff95e3df53661d5b2d4ae">load_instrument</a> ()</td></tr>
+<tr class="memitem:aa3511e5acdd09942e652364ee4330750" id="r_aa3511e5acdd09942e652364ee4330750"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa3511e5acdd09942e652364ee4330750">on_save</a> ()</td></tr>
+<tr class="memdesc:aa3511e5acdd09942e652364ee4330750"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохранение инструмента.  <br /></td></tr>
+<tr class="memitem:a884ee6756b98daf9a906fdd3d3f3f563" id="r_a884ee6756b98daf9a906fdd3d3f3f563"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a884ee6756b98daf9a906fdd3d3f3f563">on_load</a> ()</td></tr>
+<tr class="memdesc:a884ee6756b98daf9a906fdd3d3f3f563"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загрузка инструмента из файла.  <br /></td></tr>
+<tr class="memitem:a2384253978370a4e5aca2cc07e4df061" id="r_a2384253978370a4e5aca2cc07e4df061"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2384253978370a4e5aca2cc07e4df061">on_spline_params_changed</a> ()</td></tr>
+<tr class="memdesc:a2384253978370a4e5aca2cc07e4df061"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обработка изменения параметров сплайна.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:ac3d3f231444463f07cc0803fd80179eb" id="r_ac3d3f231444463f07cc0803fd80179eb"><td class="memItemLeft">QJsonObject&#160;</td><td class="memItemRight"><a class="el" href="#ac3d3f231444463f07cc0803fd80179eb">generate_json</a> () const</td></tr>
+<tr class="memdesc:ac3d3f231444463f07cc0803fd80179eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерация JSON из текущих параметров.  <br /></td></tr>
+<tr class="memitem:afdbc344a87d484ef03a0bfa93bb8f724" id="r_afdbc344a87d484ef03a0bfa93bb8f724"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afdbc344a87d484ef03a0bfa93bb8f724">load_from_json</a> (const QJsonObject &amp;obj)</td></tr>
+<tr class="memdesc:afdbc344a87d484ef03a0bfa93bb8f724"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загрузка параметров из JSON.  <br /></td></tr>
+<tr class="memitem:a7a0333975cf1763c95bd29c150527dea" id="r_a7a0333975cf1763c95bd29c150527dea"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7a0333975cf1763c95bd29c150527dea">sync_spline_group</a> ()</td></tr>
+<tr class="memdesc:a7a0333975cf1763c95bd29c150527dea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Синхронизация группы параметров сплайна.  <br /></td></tr>
+<tr class="memitem:a74d256f29b7fe30fa4a0643b38caf839" id="r_a74d256f29b7fe30fa4a0643b38caf839"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a74d256f29b7fe30fa4a0643b38caf839">keyPressEvent</a> (QKeyEvent *ev) override</td></tr>
+<tr class="memdesc:a74d256f29b7fe30fa4a0643b38caf839"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обработка нажатий клавиш.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
-<tr class="memitem:aee0036421ac771885ee9ee8d9fedb3de" id="r_aee0036421ac771885ee9ee8d9fedb3de"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#aee0036421ac771885ee9ee8d9fedb3de">m_instrument_path</a> = &quot;&quot;</td></tr>
+<tr class="memitem:a0bec31d288e91acc2e02d371d3000494" id="r_a0bec31d288e91acc2e02d371d3000494"><td class="memItemLeft"><a class="el" href="class_instrument_painter_widget.html">InstrumentPainterWidget</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a0bec31d288e91acc2e02d371d3000494">m_editor</a> = nullptr</td></tr>
+<tr class="memdesc:a0bec31d288e91acc2e02d371d3000494"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет с редактором инструмента.  <br /></td></tr>
+<tr class="memitem:aaf315a270abfc6aed5f53c17c5f292c0" id="r_aaf315a270abfc6aed5f53c17c5f292c0"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aaf315a270abfc6aed5f53c17c5f292c0">m_width</a> = 50.0</td></tr>
+<tr class="memdesc:aaf315a270abfc6aed5f53c17c5f292c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ширина матрицы.  <br /></td></tr>
+<tr class="memitem:aa39b66d926becef321656726c05d2b54" id="r_aa39b66d926becef321656726c05d2b54"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aa39b66d926becef321656726c05d2b54">m_height</a> = 50.0</td></tr>
+<tr class="memdesc:aa39b66d926becef321656726c05d2b54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Высота матрицы.  <br /></td></tr>
+<tr class="memitem:a824822feb460c49aa7629ff261a33984" id="r_a824822feb460c49aa7629ff261a33984"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a824822feb460c49aa7629ff261a33984">m_splin_x1</a> = 0.0</td></tr>
+<tr class="memdesc:a824822feb460c49aa7629ff261a33984"><td class="mdescLeft">&#160;</td><td class="mdescRight">X-координата первой точки сплайна.  <br /></td></tr>
+<tr class="memitem:aed263949fb9995244dbcf6cbd0ba943b" id="r_aed263949fb9995244dbcf6cbd0ba943b"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aed263949fb9995244dbcf6cbd0ba943b">m_splin_x2</a> = 50.0</td></tr>
+<tr class="memdesc:aed263949fb9995244dbcf6cbd0ba943b"><td class="mdescLeft">&#160;</td><td class="mdescRight">X-координата второй точки сплайна.  <br /></td></tr>
+<tr class="memitem:a5cf485100c256b2f545e042d03d8e0f9" id="r_a5cf485100c256b2f545e042d03d8e0f9"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a5cf485100c256b2f545e042d03d8e0f9">m_splin_y1</a> = 50.0</td></tr>
+<tr class="memdesc:a5cf485100c256b2f545e042d03d8e0f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Y-координата первой точки сплайна.  <br /></td></tr>
+<tr class="memitem:a5a28c9da78b2ff464284a05de7ac90e6" id="r_a5a28c9da78b2ff464284a05de7ac90e6"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a5a28c9da78b2ff464284a05de7ac90e6">m_splin_y2</a> = 0.0</td></tr>
+<tr class="memdesc:a5a28c9da78b2ff464284a05de7ac90e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Y-координата второй точки сплайна.  <br /></td></tr>
+<tr class="memitem:a428ca8c529ae4fd148749065fce5adcd" id="r_a428ca8c529ae4fd148749065fce5adcd"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a428ca8c529ae4fd148749065fce5adcd">m_radius</a> = 0.0</td></tr>
+<tr class="memdesc:a428ca8c529ae4fd148749065fce5adcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Радиус скругления.  <br /></td></tr>
+<tr class="memitem:aded69f26b368d0833ac5378ae2c97cff" id="r_aded69f26b368d0833ac5378ae2c97cff"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aded69f26b368d0833ac5378ae2c97cff">m_number</a> = 0</td></tr>
+<tr class="memdesc:aded69f26b368d0833ac5378ae2c97cff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество сегментов.  <br /></td></tr>
+<tr class="memitem:ae08007132a32dadad33cd98b5cff2165" id="r_ae08007132a32dadad33cd98b5cff2165"><td class="memItemLeft">InputBoxDoubleSpinWidget *&#160;</td><td class="memItemRight"><a class="el" href="#ae08007132a32dadad33cd98b5cff2165">m_spline_x1</a> = nullptr</td></tr>
+<tr class="memdesc:ae08007132a32dadad33cd98b5cff2165"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет ввода X1 сплайна.  <br /></td></tr>
+<tr class="memitem:a1b04194c9b735339db1ff7266e087861" id="r_a1b04194c9b735339db1ff7266e087861"><td class="memItemLeft">InputBoxDoubleSpinWidget *&#160;</td><td class="memItemRight"><a class="el" href="#a1b04194c9b735339db1ff7266e087861">m_spline_x2</a> = nullptr</td></tr>
+<tr class="memdesc:a1b04194c9b735339db1ff7266e087861"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет ввода X2 сплайна.  <br /></td></tr>
+<tr class="memitem:abdb65daa01a20175a9ca5a015f88c064" id="r_abdb65daa01a20175a9ca5a015f88c064"><td class="memItemLeft">InputBoxDoubleSpinWidget *&#160;</td><td class="memItemRight"><a class="el" href="#abdb65daa01a20175a9ca5a015f88c064">m_spline_y1</a> = nullptr</td></tr>
+<tr class="memdesc:abdb65daa01a20175a9ca5a015f88c064"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет ввода Y1 сплайна.  <br /></td></tr>
+<tr class="memitem:a2725e4a8d890ff1b6cd314dfc3da2acb" id="r_a2725e4a8d890ff1b6cd314dfc3da2acb"><td class="memItemLeft">InputBoxDoubleSpinWidget *&#160;</td><td class="memItemRight"><a class="el" href="#a2725e4a8d890ff1b6cd314dfc3da2acb">m_spline_y2</a> = nullptr</td></tr>
+<tr class="memdesc:a2725e4a8d890ff1b6cd314dfc3da2acb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет ввода Y2 сплайна.  <br /></td></tr>
+<tr class="memitem:ab7cf5e02a281a96dc5c952131087b8da" id="r_ab7cf5e02a281a96dc5c952131087b8da"><td class="memItemLeft">InputBoxDoubleSpinWidget *&#160;</td><td class="memItemRight"><a class="el" href="#ab7cf5e02a281a96dc5c952131087b8da">m_spline_r</a> = nullptr</td></tr>
+<tr class="memdesc:ab7cf5e02a281a96dc5c952131087b8da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет ввода радиуса.  <br /></td></tr>
+<tr class="memitem:a0e19aa8e04dd60804ca004291076aac6" id="r_a0e19aa8e04dd60804ca004291076aac6"><td class="memItemLeft">InputBoxIntWidget *&#160;</td><td class="memItemRight"><a class="el" href="#a0e19aa8e04dd60804ca004291076aac6">m_spline_n</a> = nullptr</td></tr>
+<tr class="memdesc:a0e19aa8e04dd60804ca004291076aac6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет ввода количества сегментов.  <br /></td></tr>
+<tr class="memitem:aefbd1f9104970afba772ac378281bf24" id="r_aefbd1f9104970afba772ac378281bf24"><td class="memItemLeft">QSpinBox *&#160;</td><td class="memItemRight"><a class="el" href="#aefbd1f9104970afba772ac378281bf24">m_nSpin</a> = nullptr</td></tr>
+<tr class="memdesc:aefbd1f9104970afba772ac378281bf24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Спинбокс для количества.  <br /></td></tr>
+<tr class="memitem:a7f6479a7ce274769128b610f2aad849b" id="r_a7f6479a7ce274769128b610f2aad849b"><td class="memItemLeft">QJsonObject&#160;</td><td class="memItemRight"><a class="el" href="#a7f6479a7ce274769128b610f2aad849b">m_instrument_json</a></td></tr>
+<tr class="memdesc:a7f6479a7ce274769128b610f2aad849b"><td class="mdescLeft">&#160;</td><td class="mdescRight">JSON с данными инструмента.  <br /></td></tr>
+<tr class="memitem:ace967abc3f5f53805a7ba5f623cce7c4" id="r_ace967abc3f5f53805a7ba5f623cce7c4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ace967abc3f5f53805a7ba5f623cce7c4">m_typing</a> = false</td></tr>
+<tr class="memdesc:ace967abc3f5f53805a7ba5f623cce7c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Флаг активного ввода с клавиатуры.  <br /></td></tr>
 </table>
-<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
-<a id="a472bb8a645ffb4e42d4db017fccbd5c7" name="a472bb8a645ffb4e42d4db017fccbd5c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a472bb8a645ffb4e42d4db017fccbd5c7">&#9670;&#160;</a></span>InstrumentEditorDialog()</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Виджет для редактирования инструмента. </p>
+<p>Предоставляет диалоговое окно для создания и редактирования геометрии инструмента. Позволяет задавать параметры сплайна, радиус, количество сегментов, а также визуально редактировать форму инструмента через виджет <a class="el" href="class_instrument_painter_widget.html" title="Интерактивный редактор профиля инструмента для FEM-моделирования.">InstrumentPainterWidget</a>. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="aa4702fc52bbe78d8c33a1d666190bc6b" name="aa4702fc52bbe78d8c33a1d666190bc6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4702fc52bbe78d8c33a1d666190bc6b">&#9670;&#160;</a></span>InstrumentEditorDialog()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149,7 +220,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <tr>
           <td class="memname">InstrumentEditorDialog::InstrumentEditorDialog </td>
           <td>(</td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>current_path</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>, </td>
+          <td class="paramtype">const QJsonObject &amp;</td>          <td class="paramname"><span class="paramname"><em>current_instrument_json</em></span><span class="paramdefsep"> = </span><span class="paramdefval">QJsonObject()</span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -164,11 +235,20 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Конструктор. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">current_instrument_json</td><td>JSON с данными текущего инструмента (по умолчанию пустой). </td></tr>
+    <tr><td class="paramname">parent</td><td>Родительский виджет (по умолчанию nullptr). </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
-<a id="a4add28c764fb375c5074e025523390f3" name="a4add28c764fb375c5074e025523390f3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4add28c764fb375c5074e025523390f3">&#9670;&#160;</a></span>get_instrument_path()</h2>
+<a id="ac3d3f231444463f07cc0803fd80179eb" name="ac3d3f231444463f07cc0803fd80179eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3d3f231444463f07cc0803fd80179eb">&#9670;&#160;</a></span>generate_json()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -177,7 +257,34 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">QString InstrumentEditorDialog::get_instrument_path </td>
+          <td class="memname">QJsonObject InstrumentEditorDialog::generate_json </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Генерация JSON из текущих параметров. </p>
+
+</div>
+</div>
+<a id="a1e3fab3051c0958296310a045f3309d2" name="a1e3fab3051c0958296310a045f3309d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e3fab3051c0958296310a045f3309d2">&#9670;&#160;</a></span>get_instrument_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QJsonObject InstrumentEditorDialog::get_instrument_json </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -190,10 +297,13 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Получение JSON с данными инструмента. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>QJsonObject с параметрами инструмента. </dd></dl>
+
 </div>
 </div>
-<a id="a9d99a0fc8b1ff95e3df53661d5b2d4ae" name="a9d99a0fc8b1ff95e3df53661d5b2d4ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9d99a0fc8b1ff95e3df53661d5b2d4ae">&#9670;&#160;</a></span>load_instrument</h2>
+<a id="a1537e53ae575d1965e9ad9b8f0338ff9" name="a1537e53ae575d1965e9ad9b8f0338ff9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1537e53ae575d1965e9ad9b8f0338ff9">&#9670;&#160;</a></span>instrument_ready</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -202,23 +312,25 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void InstrumentEditorDialog::load_instrument </td>
+          <td class="memname">void InstrumentEditorDialog::instrument_ready </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">const QJsonObject &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
+<p>Сигнал о готовности инструмента. </p>
+
 </div>
 </div>
-<a id="a354f4414250aa3a9d9f7c3db5ee4db7c" name="a354f4414250aa3a9d9f7c3db5ee4db7c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a354f4414250aa3a9d9f7c3db5ee4db7c">&#9670;&#160;</a></span>save_instrument</h2>
+<a id="a74d256f29b7fe30fa4a0643b38caf839" name="a74d256f29b7fe30fa4a0643b38caf839"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74d256f29b7fe30fa4a0643b38caf839">&#9670;&#160;</a></span>keyPressEvent()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -227,24 +339,25 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void InstrumentEditorDialog::save_instrument </td>
+          <td class="memname">void InstrumentEditorDialog::keyPressEvent </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">QKeyEvent *</td>          <td class="paramname"><span class="paramname"><em>ev</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
+<p>Обработка нажатий клавиш. </p>
+
 </div>
 </div>
-<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
-<a id="aee0036421ac771885ee9ee8d9fedb3de" name="aee0036421ac771885ee9ee8d9fedb3de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee0036421ac771885ee9ee8d9fedb3de">&#9670;&#160;</a></span>m_instrument_path</h2>
+<a id="afdbc344a87d484ef03a0bfa93bb8f724" name="afdbc344a87d484ef03a0bfa93bb8f724"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdbc344a87d484ef03a0bfa93bb8f724">&#9670;&#160;</a></span>load_from_json()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253,7 +366,10 @@ document.addEventListener('DOMContentLoaded', () => {
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">QString InstrumentEditorDialog::m_instrument_path = &quot;&quot;</td>
+          <td class="memname">void InstrumentEditorDialog::load_from_json </td>
+          <td>(</td>
+          <td class="paramtype">const QJsonObject &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
   </td>
@@ -263,6 +379,583 @@ document.addEventListener('DOMContentLoaded', () => {
 </table>
 </div><div class="memdoc">
 
+<p>Загрузка параметров из JSON. </p>
+
+</div>
+</div>
+<a id="a884ee6756b98daf9a906fdd3d3f3f563" name="a884ee6756b98daf9a906fdd3d3f3f563"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a884ee6756b98daf9a906fdd3d3f3f563">&#9670;&#160;</a></span>on_load</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void InstrumentEditorDialog::on_load </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Загрузка инструмента из файла. </p>
+
+</div>
+</div>
+<a id="aa3511e5acdd09942e652364ee4330750" name="aa3511e5acdd09942e652364ee4330750"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3511e5acdd09942e652364ee4330750">&#9670;&#160;</a></span>on_save</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void InstrumentEditorDialog::on_save </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сохранение инструмента. </p>
+
+</div>
+</div>
+<a id="a2384253978370a4e5aca2cc07e4df061" name="a2384253978370a4e5aca2cc07e4df061"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2384253978370a4e5aca2cc07e4df061">&#9670;&#160;</a></span>on_spline_params_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void InstrumentEditorDialog::on_spline_params_changed </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обработка изменения параметров сплайна. </p>
+
+</div>
+</div>
+<a id="a74abbfb92d852d9a7486b1954e9006fb" name="a74abbfb92d852d9a7486b1954e9006fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74abbfb92d852d9a7486b1954e9006fb">&#9670;&#160;</a></span>set_sample_geometry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void InstrumentEditorDialog::set_sample_geometry </td>
+          <td>(</td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>height</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Установка геометрии образца. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">height</td><td>Высота образца.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Устанавливает высоту образца для корректного отображения в редакторе. </p>
+
+</div>
+</div>
+<a id="a7a0333975cf1763c95bd29c150527dea" name="a7a0333975cf1763c95bd29c150527dea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a0333975cf1763c95bd29c150527dea">&#9670;&#160;</a></span>sync_spline_group()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void InstrumentEditorDialog::sync_spline_group </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Синхронизация группы параметров сплайна. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a0bec31d288e91acc2e02d371d3000494" name="a0bec31d288e91acc2e02d371d3000494"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bec31d288e91acc2e02d371d3000494">&#9670;&#160;</a></span>m_editor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_instrument_painter_widget.html">InstrumentPainterWidget</a>* InstrumentEditorDialog::m_editor = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет с редактором инструмента. </p>
+
+</div>
+</div>
+<a id="aa39b66d926becef321656726c05d2b54" name="aa39b66d926becef321656726c05d2b54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa39b66d926becef321656726c05d2b54">&#9670;&#160;</a></span>m_height</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double InstrumentEditorDialog::m_height = 50.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Высота матрицы. </p>
+
+</div>
+</div>
+<a id="a7f6479a7ce274769128b610f2aad849b" name="a7f6479a7ce274769128b610f2aad849b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f6479a7ce274769128b610f2aad849b">&#9670;&#160;</a></span>m_instrument_json</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QJsonObject InstrumentEditorDialog::m_instrument_json</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>JSON с данными инструмента. </p>
+
+</div>
+</div>
+<a id="aefbd1f9104970afba772ac378281bf24" name="aefbd1f9104970afba772ac378281bf24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefbd1f9104970afba772ac378281bf24">&#9670;&#160;</a></span>m_nSpin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QSpinBox* InstrumentEditorDialog::m_nSpin = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Спинбокс для количества. </p>
+
+</div>
+</div>
+<a id="aded69f26b368d0833ac5378ae2c97cff" name="aded69f26b368d0833ac5378ae2c97cff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aded69f26b368d0833ac5378ae2c97cff">&#9670;&#160;</a></span>m_number</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int InstrumentEditorDialog::m_number = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Количество сегментов. </p>
+
+</div>
+</div>
+<a id="a428ca8c529ae4fd148749065fce5adcd" name="a428ca8c529ae4fd148749065fce5adcd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a428ca8c529ae4fd148749065fce5adcd">&#9670;&#160;</a></span>m_radius</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double InstrumentEditorDialog::m_radius = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Радиус скругления. </p>
+
+</div>
+</div>
+<a id="a824822feb460c49aa7629ff261a33984" name="a824822feb460c49aa7629ff261a33984"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a824822feb460c49aa7629ff261a33984">&#9670;&#160;</a></span>m_splin_x1</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double InstrumentEditorDialog::m_splin_x1 = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>X-координата первой точки сплайна. </p>
+
+</div>
+</div>
+<a id="aed263949fb9995244dbcf6cbd0ba943b" name="aed263949fb9995244dbcf6cbd0ba943b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed263949fb9995244dbcf6cbd0ba943b">&#9670;&#160;</a></span>m_splin_x2</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double InstrumentEditorDialog::m_splin_x2 = 50.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>X-координата второй точки сплайна. </p>
+
+</div>
+</div>
+<a id="a5cf485100c256b2f545e042d03d8e0f9" name="a5cf485100c256b2f545e042d03d8e0f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cf485100c256b2f545e042d03d8e0f9">&#9670;&#160;</a></span>m_splin_y1</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double InstrumentEditorDialog::m_splin_y1 = 50.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Y-координата первой точки сплайна. </p>
+
+</div>
+</div>
+<a id="a5a28c9da78b2ff464284a05de7ac90e6" name="a5a28c9da78b2ff464284a05de7ac90e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a28c9da78b2ff464284a05de7ac90e6">&#9670;&#160;</a></span>m_splin_y2</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double InstrumentEditorDialog::m_splin_y2 = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Y-координата второй точки сплайна. </p>
+
+</div>
+</div>
+<a id="a0e19aa8e04dd60804ca004291076aac6" name="a0e19aa8e04dd60804ca004291076aac6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e19aa8e04dd60804ca004291076aac6">&#9670;&#160;</a></span>m_spline_n</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">InputBoxIntWidget* InstrumentEditorDialog::m_spline_n = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет ввода количества сегментов. </p>
+
+</div>
+</div>
+<a id="ab7cf5e02a281a96dc5c952131087b8da" name="ab7cf5e02a281a96dc5c952131087b8da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7cf5e02a281a96dc5c952131087b8da">&#9670;&#160;</a></span>m_spline_r</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">InputBoxDoubleSpinWidget* InstrumentEditorDialog::m_spline_r = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет ввода радиуса. </p>
+
+</div>
+</div>
+<a id="ae08007132a32dadad33cd98b5cff2165" name="ae08007132a32dadad33cd98b5cff2165"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae08007132a32dadad33cd98b5cff2165">&#9670;&#160;</a></span>m_spline_x1</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">InputBoxDoubleSpinWidget* InstrumentEditorDialog::m_spline_x1 = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет ввода X1 сплайна. </p>
+
+</div>
+</div>
+<a id="a1b04194c9b735339db1ff7266e087861" name="a1b04194c9b735339db1ff7266e087861"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b04194c9b735339db1ff7266e087861">&#9670;&#160;</a></span>m_spline_x2</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">InputBoxDoubleSpinWidget* InstrumentEditorDialog::m_spline_x2 = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет ввода X2 сплайна. </p>
+
+</div>
+</div>
+<a id="abdb65daa01a20175a9ca5a015f88c064" name="abdb65daa01a20175a9ca5a015f88c064"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdb65daa01a20175a9ca5a015f88c064">&#9670;&#160;</a></span>m_spline_y1</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">InputBoxDoubleSpinWidget* InstrumentEditorDialog::m_spline_y1 = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет ввода Y1 сплайна. </p>
+
+</div>
+</div>
+<a id="a2725e4a8d890ff1b6cd314dfc3da2acb" name="a2725e4a8d890ff1b6cd314dfc3da2acb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2725e4a8d890ff1b6cd314dfc3da2acb">&#9670;&#160;</a></span>m_spline_y2</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">InputBoxDoubleSpinWidget* InstrumentEditorDialog::m_spline_y2 = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет ввода Y2 сплайна. </p>
+
+</div>
+</div>
+<a id="ace967abc3f5f53805a7ba5f623cce7c4" name="ace967abc3f5f53805a7ba5f623cce7c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace967abc3f5f53805a7ba5f623cce7c4">&#9670;&#160;</a></span>m_typing</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool InstrumentEditorDialog::m_typing = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Флаг активного ввода с клавиатуры. </p>
+
+</div>
+</div>
+<a id="aaf315a270abfc6aed5f53c17c5f292c0" name="aaf315a270abfc6aed5f53c17c5f292c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf315a270abfc6aed5f53c17c5f292c0">&#9670;&#160;</a></span>m_width</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double InstrumentEditorDialog::m_width = 50.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ширина матрицы. </p>
+
 </div>
 </div>
 <hr/>Объявления и описания членов классов находятся в файлах:<ul>
@@ -270,10 +963,21 @@ document.addEventListener('DOMContentLoaded', () => {
 <li>source/States/Project/InstrumentDialog/<a class="el" href="_instrument_editor_dialog_8cpp.html">InstrumentEditorDialog.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_instrument_editor_dialog.html">InstrumentEditorDialog</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

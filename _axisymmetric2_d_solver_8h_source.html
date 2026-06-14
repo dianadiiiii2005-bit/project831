@@ -5,10 +5,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Solver/Viscoplasticity/Axisymmetric2DSolver.h</title>
+<title>PressureIdentification: Исходный файл core-wrapper/fem/source/Solver/Viscoplasticity/Axisymmetric2DSolver.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -27,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -46,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -74,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_axisymmetric2_d_solver_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -95,12 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_9586589549862380d19eb583cfbc2237.html">Solver</a></li><li class="navelem"><a href="dir_e25508d401e763de0ac6ab43565adcf2.html">Viscoplasticity</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">Axisymmetric2DSolver.h</div></div>
 </div><!--header-->
@@ -120,26 +134,32 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">using </span><a class="code hl_function" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver::ViscoplasticitySimple2DSolver</a>;</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a4d5f4b2f913b028e87f317bf621be7ef">set_solver_task_additional</a>(<span class="keyword">const</span> nlohmann::json&amp; task_json) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a09a4c6ff6ccce177fd8d2de58af89176">compute_fem_matrix_and_fem_rhs</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#ad2b9c0c275b90c6a6516dc4495225393">apply_boundary_conditions_solution_additional</a>() <span class="keyword">override</span>; </div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    std::array&lt;double, 6&gt; <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a2c79075b229529fca39d8921fcc98c2c">compute_SR</a>(<span class="keywordtype">size_t</span> element_id, <span class="keywordtype">bool</span> global) <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>};</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_viscoplasticity_axisymmetric2_d_solver.html#a685341b8cde5274e2682641e6badca14">   23</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a685341b8cde5274e2682641e6badca14">fem_rhs_value_bound_to_nodes</a>(uint32_t bound_id, <span class="keywordtype">double</span> distributed_pressure) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_viscoplasticity_axisymmetric2_d_solver.html#a4d5f4b2f913b028e87f317bf621be7ef">   24</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a4d5f4b2f913b028e87f317bf621be7ef">set_solver_task_additional</a>(<span class="keyword">const</span> nlohmann::json&amp; task_json) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_viscoplasticity_axisymmetric2_d_solver.html#a09a4c6ff6ccce177fd8d2de58af89176">   25</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a09a4c6ff6ccce177fd8d2de58af89176">compute_fem_matrix_and_fem_rhs</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_viscoplasticity_axisymmetric2_d_solver.html#a3b57d82758150f8825ca7891a6f63a51">   26</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a3b57d82758150f8825ca7891a6f63a51">compute_solver_boundary_conditions_additional</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_viscoplasticity_axisymmetric2_d_solver.html#a2c79075b229529fca39d8921fcc98c2c">   28</a></span>    std::array&lt;double, 6&gt; <a class="code hl_function" href="class_viscoplasticity_axisymmetric2_d_solver.html#a2c79075b229529fca39d8921fcc98c2c">compute_SR</a>(<span class="keywordtype">size_t</span> element_id, <span class="keywordtype">bool</span> global) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>};</div>
 </div>
 <div class="ttc" id="a_simple2_d_solver_8h_html"><div class="ttname"><a href="_simple2_d_solver_8h.html">Simple2DSolver.h</a></div></div>
 <div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html">ViscoplasticityAxisymmetric2DSolver</a></div><div class="ttdoc">Класс для моделирования формоизменения материала в осесимметричной постановке задачи с помощью треуго...</div><div class="ttdef"><b>Определения</b> Axisymmetric2DSolver.h:19</div></div>
-<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a09a4c6ff6ccce177fd8d2de58af89176"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a09a4c6ff6ccce177fd8d2de58af89176">ViscoplasticityAxisymmetric2DSolver::compute_fem_matrix_and_fem_rhs</a></div><div class="ttdeci">void compute_fem_matrix_and_fem_rhs() override</div><div class="ttdoc">Вычисление матрицы жесткости</div><div class="ttdef"><b>Определения</b> Axisymmetric2DSolver.cpp:32</div></div>
-<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a2c79075b229529fca39d8921fcc98c2c"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a2c79075b229529fca39d8921fcc98c2c">ViscoplasticityAxisymmetric2DSolver::compute_SR</a></div><div class="ttdeci">std::array&lt; double, 6 &gt; compute_SR(size_t element_id, bool global) const override</div><div class="ttdoc">Вычисляет компоненты тензора скорости деформации элемента. @detail Результат вычисления компонент тен...</div><div class="ttdef"><b>Определения</b> Axisymmetric2DSolver.cpp:90</div></div>
+<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a09a4c6ff6ccce177fd8d2de58af89176"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a09a4c6ff6ccce177fd8d2de58af89176">ViscoplasticityAxisymmetric2DSolver::compute_fem_matrix_and_fem_rhs</a></div><div class="ttdeci">void compute_fem_matrix_and_fem_rhs() override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a2c79075b229529fca39d8921fcc98c2c"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a2c79075b229529fca39d8921fcc98c2c">ViscoplasticityAxisymmetric2DSolver::compute_SR</a></div><div class="ttdeci">std::array&lt; double, 6 &gt; compute_SR(size_t element_id, bool global) const override</div></div>
 <div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a36b5b9089355228cf63b2794971e10b2"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticityAxisymmetric2DSolver::ViscoplasticitySimple2DSolver</a></div><div class="ttdeci">ViscoplasticitySimple2DSolver(const char *id)</div><div class="ttdef"><b>Определения</b> Simple2DSolver.h:15</div></div>
-<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a4d5f4b2f913b028e87f317bf621be7ef"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a4d5f4b2f913b028e87f317bf621be7ef">ViscoplasticityAxisymmetric2DSolver::set_solver_task_additional</a></div><div class="ttdeci">void set_solver_task_additional(const nlohmann::json &amp;task_json) override</div><div class="ttdef"><b>Определения</b> Axisymmetric2DSolver.cpp:16</div></div>
-<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_ad2b9c0c275b90c6a6516dc4495225393"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#ad2b9c0c275b90c6a6516dc4495225393">ViscoplasticityAxisymmetric2DSolver::apply_boundary_conditions_solution_additional</a></div><div class="ttdeci">void apply_boundary_conditions_solution_additional() override</div><div class="ttdoc">Внедрение кинематических условий на симметрию вокруг оси Y.</div><div class="ttdef"><b>Определения</b> Axisymmetric2DSolver.cpp:119</div></div>
+<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a3b57d82758150f8825ca7891a6f63a51"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a3b57d82758150f8825ca7891a6f63a51">ViscoplasticityAxisymmetric2DSolver::compute_solver_boundary_conditions_additional</a></div><div class="ttdeci">void compute_solver_boundary_conditions_additional() override</div><div class="ttdoc">Внедрение кинематических условий на симметрию вокруг оси Y.</div></div>
+<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a4d5f4b2f913b028e87f317bf621be7ef"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a4d5f4b2f913b028e87f317bf621be7ef">ViscoplasticityAxisymmetric2DSolver::set_solver_task_additional</a></div><div class="ttdeci">void set_solver_task_additional(const nlohmann::json &amp;task_json) override</div></div>
+<div class="ttc" id="aclass_viscoplasticity_axisymmetric2_d_solver_html_a685341b8cde5274e2682641e6badca14"><div class="ttname"><a href="class_viscoplasticity_axisymmetric2_d_solver.html#a685341b8cde5274e2682641e6badca14">ViscoplasticityAxisymmetric2DSolver::fem_rhs_value_bound_to_nodes</a></div><div class="ttdeci">void fem_rhs_value_bound_to_nodes(uint32_t bound_id, double distributed_pressure) override</div></div>
 <div class="ttc" id="aclass_viscoplasticity_simple2_d_solver_html_a36b5b9089355228cf63b2794971e10b2"><div class="ttname"><a href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver::ViscoplasticitySimple2DSolver</a></div><div class="ttdeci">ViscoplasticitySimple2DSolver(const char *id)</div><div class="ttdef"><b>Определения</b> Simple2DSolver.h:15</div></div>
 </div><!-- fragment --></div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_9586589549862380d19eb583cfbc2237.html">Solver</a></li><li class="navelem"><a href="dir_e25508d401e763de0ac6ab43565adcf2.html">Viscoplasticity</a></li><li class="navelem"><a href="_axisymmetric2_d_solver_8h.html">Axisymmetric2DSolver.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -5,21 +5,17 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Pressure Identification: Класс ViscoplasticityAxisymmetric2DSolver</title>
+<title>PressureIdentification: Класс ViscoplasticityAxisymmetric2DSolver</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
-</script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -34,8 +30,9 @@ mermaid.initialize({ startOnLoad: true, theme: theme });
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Pressure Identification
+   <div id="projectname">PressureIdentification
    </div>
+   <div id="projectbrief">Программное обеспечение для прогнозирования формоизменения сверхпластичной формовки в осесимметричной постановке</div>
   </td>
  </tr>
  </tbody>
@@ -53,7 +50,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 document.addEventListener('DOMContentLoaded', () => {
-  initMenu('',false);
+  initMenu('',true);
   init_search();
 });
 </script>
@@ -81,6 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
     </li>
   </ul>
 </div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_viscoplasticity_axisymmetric2_d_solver.html','','class_viscoplasticity_axisymmetric2_d_solver-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -102,19 +115,12 @@ document.addEventListener('DOMContentLoaded', () => {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Открытые члены</a> &#124;
-<a href="#pro-methods">Защищенные члены</a> &#124;
-<a href="#pri-methods">Закрытые члены</a> &#124;
-<a href="class_viscoplasticity_axisymmetric2_d_solver-members.html">Полный список членов класса</a>  </div>
   <div class="headertitle"><div class="title">Класс ViscoplasticityAxisymmetric2DSolver</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Класс для моделирования формоизменения материала в осесимметричной постановке задачи с помощью треугольных элементов. @detail В осесимметричной постановке обозначения полей X = R, Y = Z, Z = θ. Все компоненты СЛАУ с обоих сторон сокращены на 2*Pi =&gt; все уравнения написаны для одного радиана. Это важно учитывать при внесении силовых условий (компоненты в векторе правой части) или чтении объёма (будет объём одного радиана).  
+<p>Класс для моделирования формоизменения материала в осесимметричной постановке задачи с помощью треугольных элементов. @detail В осесимметричной постановке обозначения полей X = R, Y = Z, Z = θ. Все компоненты СЛАУ с обеих сторон сокращены на 2*Pi =&gt; все уравнения написаны для одного радиана. Это важно учитывать при внесении силовых условий (компоненты в векторе правой части) или чтении объёма (будет объём одного радиана).  
  <a href="#details">Подробнее...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_axisymmetric2_d_solver_8h_source.html">Axisymmetric2DSolver.h</a>&gt;</code></p>
@@ -124,10 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
  <div class="center">
   <img src="class_viscoplasticity_axisymmetric2_d_solver.png" usemap="#ViscoplasticityAxisymmetric2DSolver_map" alt=""/>
   <map id="ViscoplasticityAxisymmetric2DSolver_map" name="ViscoplasticityAxisymmetric2DSolver_map">
-<area href="class_viscoplasticity_simple2_d_solver.html" title="Класс для моделирования формоизменения материала в плоской постановке задачи с помощью треугольных эл..." alt="ViscoplasticitySimple2DSolver" shape="rect" coords="0,168,220,192"/>
-<area href="class_i_viscoplasticity_solver.html" title="Абстрактный класс для солверов для расчета уравнения равновесия (деформация тела)." alt="IViscoplasticitySolver" shape="rect" coords="0,112,220,136"/>
-<area href="class_i_solver.html" title="Класс, предоставляющий интерфейс для решения специализированной задачи моделирования итеративным мето..." alt="ISolver" shape="rect" coords="0,56,220,80"/>
-<area href="class_item_with_i_d.html" alt="ItemWithID" shape="rect" coords="0,0,220,24"/>
+<area href="class_viscoplasticity_simple2_d_solver.html" title="Класс для моделирования формоизменения материала в плоской постановке задачи с помощью треугольных эл..." alt="ViscoplasticitySimple2DSolver" shape="rect" coords="0,56,220,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -136,166 +139,39 @@ document.addEventListener('DOMContentLoaded', () => {
 <tr class="memitem:a36b5b9089355228cf63b2794971e10b2" id="r_a36b5b9089355228cf63b2794971e10b2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver</a> (const char *id)</td></tr>
 <tr class="inherit_header pub_methods_class_viscoplasticity_simple2_d_solver"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_viscoplasticity_simple2_d_solver.html">ViscoplasticitySimple2DSolver</a></td></tr>
 <tr class="memitem:a36b5b9089355228cf63b2794971e10b2 pub_methods_class_viscoplasticity_simple2_d_solver" id="r_a36b5b9089355228cf63b2794971e10b2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a36b5b9089355228cf63b2794971e10b2">ViscoplasticitySimple2DSolver</a> (const char *id)</td></tr>
-<tr class="inherit_header pub_methods_class_i_viscoplasticity_solver"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_i_viscoplasticity_solver.html">IViscoplasticitySolver</a></td></tr>
-<tr class="memitem:aca4438c16f7497a99bb8b561de2245c4 pub_methods_class_i_viscoplasticity_solver" id="r_aca4438c16f7497a99bb8b561de2245c4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#aca4438c16f7497a99bb8b561de2245c4">set_material</a> (const <a class="el" href="struct_i_viscoplasticity_material.html">IViscoplasticityMaterial</a> &amp;material) override</td></tr>
-<tr class="memdesc:aca4438c16f7497a99bb8b561de2245c4 pub_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hook: заменить, если подходит.  <br /></td></tr>
-<tr class="memitem:a4153415e8cd627a1ad15ba777df114f4 pub_methods_class_i_viscoplasticity_solver" id="r_a4153415e8cd627a1ad15ba777df114f4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a4153415e8cd627a1ad15ba777df114f4">set_iteration_error</a> (double iteration_error) override</td></tr>
-<tr class="memitem:af284fcf95ebdf8d0fbb073a8bf60acee pub_methods_class_i_viscoplasticity_solver" id="r_af284fcf95ebdf8d0fbb073a8bf60acee"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#af284fcf95ebdf8d0fbb073a8bf60acee">set_iterations_per_step_maximum_number</a> (uint32_t iterations_number) override</td></tr>
-<tr class="memitem:abdf544518f52b120900ae8140061b2ab pub_methods_class_i_viscoplasticity_solver" id="r_abdf544518f52b120900ae8140061b2ab"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#abdf544518f52b120900ae8140061b2ab">set_solver_task</a> (const nlohmann::json &amp;task_json) override</td></tr>
-<tr class="memdesc:abdf544518f52b120900ae8140061b2ab pub_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает задание.  <br /></td></tr>
-<tr class="memitem:abf0a6ceda1ad0eaff6487d22254fd71e pub_methods_class_i_viscoplasticity_solver" id="r_abf0a6ceda1ad0eaff6487d22254fd71e"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#abf0a6ceda1ad0eaff6487d22254fd71e">get_iteration_error</a> () const noexcept override</td></tr>
-<tr class="memitem:a112ef256dde184a624ad2d4745a5fc81 pub_methods_class_i_viscoplasticity_solver" id="r_a112ef256dde184a624ad2d4745a5fc81"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a112ef256dde184a624ad2d4745a5fc81">get_iterations_per_step_current_number</a> () const noexcept override</td></tr>
-<tr class="memitem:a6117f25628197b94c46012e2529c52e1 pub_methods_class_i_viscoplasticity_solver" id="r_a6117f25628197b94c46012e2529c52e1"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a6117f25628197b94c46012e2529c52e1">get_iterations_per_step_maximum_number</a> () const noexcept override</td></tr>
-<tr class="inherit_header pub_methods_class_i_solver"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_i_solver.html">ISolver</a></td></tr>
-<tr class="memitem:ad8f40538e917942249bb8fff274009d1 pub_methods_class_i_solver" id="r_ad8f40538e917942249bb8fff274009d1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#ad8f40538e917942249bb8fff274009d1">ISolver</a> (const char *id, uint32_t solution_components_number)</td></tr>
-<tr class="memitem:a28004b941809734fa051efa273ecb149 pub_methods_class_i_solver" id="r_a28004b941809734fa051efa273ecb149"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a28004b941809734fa051efa273ecb149">~ISolver</a> ()=default</td></tr>
-<tr class="memitem:a6b54a4dbbf4e68b95b8d66c3a031a785 pub_methods_class_i_solver" id="r_a6b54a4dbbf4e68b95b8d66c3a031a785"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a6b54a4dbbf4e68b95b8d66c3a031a785">set_material</a> (const <a class="el" href="struct_i_heat_conductivity_material.html">IHeatConductivityMaterial</a> &amp;)</td></tr>
-<tr class="memdesc:a6b54a4dbbf4e68b95b8d66c3a031a785 pub_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hook: заменить, если подходит.  <br /></td></tr>
-<tr class="memitem:acd4a47c84e3769d9dc894c19650e3ba5 pub_methods_class_i_solver" id="r_acd4a47c84e3769d9dc894c19650e3ba5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#acd4a47c84e3769d9dc894c19650e3ba5">set_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
-<tr class="memdesc:acd4a47c84e3769d9dc894c19650e3ba5 pub_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает граничные условия первого рода в узел.  <br /></td></tr>
-<tr class="memitem:a616493f6b393fe9846fceb7d901b67a2 pub_methods_class_i_solver" id="r_a616493f6b393fe9846fceb7d901b67a2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a616493f6b393fe9846fceb7d901b67a2">remove_fixed_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
-<tr class="memitem:ad2fb8ad91d1d47e14672dd5c998cede5 pub_methods_class_i_solver" id="r_ad2fb8ad91d1d47e14672dd5c998cede5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#ad2fb8ad91d1d47e14672dd5c998cede5">clear_fixed_fem_solution</a> () noexcept</td></tr>
-<tr class="memitem:aff31bdb31d13302e4780a98345aa9171 pub_methods_class_i_solver" id="r_aff31bdb31d13302e4780a98345aa9171"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#aff31bdb31d13302e4780a98345aa9171">set_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
-<tr class="memdesc:aff31bdb31d13302e4780a98345aa9171 pub_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает граничные условия второго рода в узел.  <br /></td></tr>
-<tr class="memitem:abf77517d70051b357816d3d6a76021fb pub_methods_class_i_solver" id="r_abf77517d70051b357816d3d6a76021fb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#abf77517d70051b357816d3d6a76021fb">remove_fixed_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
-<tr class="memitem:a684b36afd9ff2662842f88451bd8074a pub_methods_class_i_solver" id="r_a684b36afd9ff2662842f88451bd8074a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a684b36afd9ff2662842f88451bd8074a">clear_fixed_fem_rhs</a> () noexcept</td></tr>
-<tr class="memitem:ab45f9ff3c896477a2f52eec11108dba5 pub_methods_class_i_solver" id="r_ab45f9ff3c896477a2f52eec11108dba5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#ab45f9ff3c896477a2f52eec11108dba5">prepare_to_compute</a> ()</td></tr>
-<tr class="memdesc:ab45f9ff3c896477a2f52eec11108dba5 pub_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Приводит Solver к виду, в котором можно запускать моделирование.  <br /></td></tr>
-<tr class="memitem:ab1cfa02238df5189e381fd6c8a8d0c93 pub_methods_class_i_solver" id="r_ab1cfa02238df5189e381fd6c8a8d0c93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#ab1cfa02238df5189e381fd6c8a8d0c93">compute_solution</a> ()</td></tr>
-<tr class="memdesc:ab1cfa02238df5189e381fd6c8a8d0c93 pub_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполняет один шаг моделирования.  <br /></td></tr>
-<tr class="memitem:af0f7a8d69dba4e40e76ae4fdac307492 pub_methods_class_i_solver" id="r_af0f7a8d69dba4e40e76ae4fdac307492"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#af0f7a8d69dba4e40e76ae4fdac307492">is_ready</a> () const noexcept</td></tr>
-<tr class="memitem:a5bcb77135a818bd805b036aa3b3261f0 pub_methods_class_i_solver" id="r_a5bcb77135a818bd805b036aa3b3261f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a5bcb77135a818bd805b036aa3b3261f0">set_not_ready</a> () noexcept</td></tr>
-<tr class="inherit_header pub_methods_class_item_with_i_d"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_item_with_i_d.html">ItemWithID</a></td></tr>
-<tr class="memitem:ac9993c989488690684554da75a23e7ec pub_methods_class_item_with_i_d" id="r_ac9993c989488690684554da75a23e7ec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ac9993c989488690684554da75a23e7ec">ItemWithID</a> (const char *id)</td></tr>
-<tr class="memitem:ae8c44ab0a981a5eec0216947e90989be pub_methods_class_item_with_i_d" id="r_ae8c44ab0a981a5eec0216947e90989be"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ae8c44ab0a981a5eec0216947e90989be">get_id</a> () const noexcept</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Защищенные члены</h2></td></tr>
+<tr class="memitem:a685341b8cde5274e2682641e6badca14" id="r_a685341b8cde5274e2682641e6badca14"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a685341b8cde5274e2682641e6badca14">fem_rhs_value_bound_to_nodes</a> (uint32_t bound_id, double distributed_pressure) override</td></tr>
 <tr class="memitem:a4d5f4b2f913b028e87f317bf621be7ef" id="r_a4d5f4b2f913b028e87f317bf621be7ef"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4d5f4b2f913b028e87f317bf621be7ef">set_solver_task_additional</a> (const nlohmann::json &amp;task_json) override</td></tr>
 <tr class="memitem:a09a4c6ff6ccce177fd8d2de58af89176" id="r_a09a4c6ff6ccce177fd8d2de58af89176"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a09a4c6ff6ccce177fd8d2de58af89176">compute_fem_matrix_and_fem_rhs</a> () override</td></tr>
-<tr class="memdesc:a09a4c6ff6ccce177fd8d2de58af89176"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление матрицы жесткости  <br /></td></tr>
-<tr class="memitem:ad2b9c0c275b90c6a6516dc4495225393" id="r_ad2b9c0c275b90c6a6516dc4495225393"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad2b9c0c275b90c6a6516dc4495225393">apply_boundary_conditions_solution_additional</a> () override</td></tr>
-<tr class="memdesc:ad2b9c0c275b90c6a6516dc4495225393"><td class="mdescLeft">&#160;</td><td class="mdescRight">Внедрение кинематических условий на симметрию вокруг оси Y.  <br /></td></tr>
+<tr class="memitem:a3b57d82758150f8825ca7891a6f63a51" id="r_a3b57d82758150f8825ca7891a6f63a51"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3b57d82758150f8825ca7891a6f63a51">compute_solver_boundary_conditions_additional</a> () override</td></tr>
+<tr class="memdesc:a3b57d82758150f8825ca7891a6f63a51"><td class="mdescLeft">&#160;</td><td class="mdescRight">Внедрение кинематических условий на симметрию вокруг оси Y.  <br /></td></tr>
 <tr class="inherit_header pro_methods_class_viscoplasticity_simple2_d_solver"><td colspan="2">Защищенные члены унаследованные от <a class="el" href="class_viscoplasticity_simple2_d_solver.html">ViscoplasticitySimple2DSolver</a></td></tr>
+<tr class="memitem:adbdfa1a10e635ea7bc886fc0d5888c37 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_adbdfa1a10e635ea7bc886fc0d5888c37"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#adbdfa1a10e635ea7bc886fc0d5888c37">fem_rhs_value_bound_to_nodes</a> (uint32_t bound_id, double distributed_pressure) override</td></tr>
 <tr class="memitem:aa16cdace20973f842fc48658d1e69dc2 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_aa16cdace20973f842fc48658d1e69dc2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#aa16cdace20973f842fc48658d1e69dc2">set_solver_task_additional</a> (const nlohmann::json &amp;task_json) override</td></tr>
-<tr class="memitem:a79bd465f3f6932856b6ee426790abd25 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_a79bd465f3f6932856b6ee426790abd25"><td class="memItemLeft">std::optional&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a79bd465f3f6932856b6ee426790abd25">get_fem_solution_id_shift</a> (const char *component_id) override</td></tr>
-<tr class="memdesc:a79bd465f3f6932856b6ee426790abd25 pro_methods_class_viscoplasticity_simple2_d_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает размер смещения индекса в решении m_fem_solution, под которым находятся данные о компоненте решения component_id (если такой id извествен для соответствующего наследника).  <br /></td></tr>
-<tr class="memitem:a46b7bd2017379fcb2a6d545433ed8059 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_a46b7bd2017379fcb2a6d545433ed8059"><td class="memItemLeft">std::optional&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a46b7bd2017379fcb2a6d545433ed8059">get_fem_rhs_id_shift</a> (const char *component_id) override</td></tr>
-<tr class="memdesc:a46b7bd2017379fcb2a6d545433ed8059 pro_methods_class_viscoplasticity_simple2_d_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает размер смещения индекса в векторе правой части m_fem_rhs, под которым находятся данные о компоненте решения component_id (если такой id извествен для соответствующего наследника).  <br /></td></tr>
+<tr class="memitem:a580a062703fa73ff717b1d8516525e61 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_a580a062703fa73ff717b1d8516525e61"><td class="memItemLeft">std::optional&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a580a062703fa73ff717b1d8516525e61">get_fem_solution_id_shift</a> (const char *component_id) const override</td></tr>
+<tr class="memitem:a7a28ff5db109d06550e573e97c41a931 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_a7a28ff5db109d06550e573e97c41a931"><td class="memItemLeft">std::optional&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a7a28ff5db109d06550e573e97c41a931">get_fem_rhs_id_shift</a> (const char *component_id) const override</td></tr>
 <tr class="memitem:a54386b5816ed7ebabfccd1005baec87b pro_methods_class_viscoplasticity_simple2_d_solver" id="r_a54386b5816ed7ebabfccd1005baec87b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a54386b5816ed7ebabfccd1005baec87b">compute_interactions</a> () override</td></tr>
 <tr class="memdesc:a54386b5816ed7ebabfccd1005baec87b pro_methods_class_viscoplasticity_simple2_d_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Полный перерасчёт точек контакта образца с инструментами.  <br /></td></tr>
-<tr class="memitem:a220375a1aba2f609792f3e92bb6df299 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_a220375a1aba2f609792f3e92bb6df299"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a220375a1aba2f609792f3e92bb6df299">update_interactions</a> () override</td></tr>
-<tr class="memdesc:a220375a1aba2f609792f3e92bb6df299 pro_methods_class_viscoplasticity_simple2_d_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавляет новые точки касания, уменьшая время (не удаляя старые т.к. они прилипли навсегда).  <br /></td></tr>
+<tr class="memitem:aeff19986511bd709f4931c83b30ec5ca pro_methods_class_viscoplasticity_simple2_d_solver" id="r_aeff19986511bd709f4931c83b30ec5ca"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#aeff19986511bd709f4931c83b30ec5ca">post_solve_contact_update</a> () override</td></tr>
 <tr class="memitem:ad2c2b5da53c62197307fcc85f599b991 pro_methods_class_viscoplasticity_simple2_d_solver" id="r_ad2c2b5da53c62197307fcc85f599b991"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#ad2c2b5da53c62197307fcc85f599b991">compute_fem_matrix_and_fem_rhs</a> () override</td></tr>
-<tr class="memdesc:ad2c2b5da53c62197307fcc85f599b991 pro_methods_class_viscoplasticity_simple2_d_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление матрицы жесткости  <br /></td></tr>
 <tr class="memitem:a25f7ba266e674105961cebd88684b3cd pro_methods_class_viscoplasticity_simple2_d_solver" id="r_a25f7ba266e674105961cebd88684b3cd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a25f7ba266e674105961cebd88684b3cd">save_solution</a> () override</td></tr>
 <tr class="memdesc:a25f7ba266e674105961cebd88684b3cd pro_methods_class_viscoplasticity_simple2_d_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет из m_fem_solution скорости V_X, V_Y, V_Z в узлы образца.  <br /></td></tr>
-<tr class="inherit_header pro_methods_class_i_viscoplasticity_solver"><td colspan="2">Защищенные члены унаследованные от <a class="el" href="class_i_viscoplasticity_solver.html">IViscoplasticitySolver</a></td></tr>
-<tr class="memitem:a7c0139639cbd89e006cc316c3d8bb9c1 pro_methods_class_i_viscoplasticity_solver" id="r_a7c0139639cbd89e006cc316c3d8bb9c1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a7c0139639cbd89e006cc316c3d8bb9c1">is_node_in_contact</a> (uint32_t node_id) const</td></tr>
-<tr class="memdesc:a7c0139639cbd89e006cc316c3d8bb9c1 pro_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, находится ли точка в контакте с каким-либо инструментом.  <br /></td></tr>
-<tr class="memitem:af07b3766e1d97e22eb2c9e059bcbf776 pro_methods_class_i_viscoplasticity_solver" id="r_af07b3766e1d97e22eb2c9e059bcbf776"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#af07b3766e1d97e22eb2c9e059bcbf776">prepare_to_compute_solver_category</a> () override</td></tr>
-<tr class="memdesc:af07b3766e1d97e22eb2c9e059bcbf776 pro_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Приведение Solver'а к виду, в котором можно запускать моделирование.  <br /></td></tr>
-<tr class="memitem:a83d617de4861cee7ff45aec8ce05f27a pro_methods_class_i_viscoplasticity_solver" id="r_a83d617de4861cee7ff45aec8ce05f27a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a83d617de4861cee7ff45aec8ce05f27a">compute_additional_values_initial</a> () override</td></tr>
-<tr class="memdesc:a83d617de4861cee7ff45aec8ce05f27a pro_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет начальные скорость деформации "SR" и кажущийся коэффициент вязкости "MU".  <br /></td></tr>
-<tr class="memitem:a8b82a5cdb6874db547da325039a1807c pro_methods_class_i_viscoplasticity_solver" id="r_a8b82a5cdb6874db547da325039a1807c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a8b82a5cdb6874db547da325039a1807c">compute_additional_values_current</a> () override</td></tr>
-<tr class="memdesc:a8b82a5cdb6874db547da325039a1807c pro_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет текущие скорость деформации "SR" и кажущийся коэффициент вязкости "MU".  <br /></td></tr>
-<tr class="memitem:ac2418f47741f5f17d9770a7228107127 pro_methods_class_i_viscoplasticity_solver" id="r_ac2418f47741f5f17d9770a7228107127"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#ac2418f47741f5f17d9770a7228107127">save_additional_values</a> () override</td></tr>
-<tr class="memdesc:ac2418f47741f5f17d9770a7228107127 pro_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет в образец вспомогательные значения шага моделирования.  <br /></td></tr>
-<tr class="memitem:a2a2350d53ee983b411be34c22bf7c38f pro_methods_class_i_viscoplasticity_solver" id="r_a2a2350d53ee983b411be34c22bf7c38f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a2a2350d53ee983b411be34c22bf7c38f">compute_KK</a> (double viscosity_coef) const</td></tr>
-<tr class="memdesc:a2a2350d53ee983b411be34c22bf7c38f pro_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">KK - обозначение.  <br /></td></tr>
-<tr class="memitem:a2c047d540299f9c3ba7d8e06d3717a5d pro_methods_class_i_viscoplasticity_solver" id="r_a2c047d540299f9c3ba7d8e06d3717a5d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a2c047d540299f9c3ba7d8e06d3717a5d">compute_fem_solution</a> () override</td></tr>
-<tr class="memdesc:a2c047d540299f9c3ba7d8e06d3717a5d pro_methods_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполняет расчёт одной итерации.  <br /></td></tr>
-<tr class="inherit_header pro_methods_class_i_solver"><td colspan="2">Защищенные члены унаследованные от <a class="el" href="class_i_solver.html">ISolver</a></td></tr>
-<tr class="memitem:a41cf88402bc4e2ca5d8900392b94a451 pro_methods_class_i_solver" id="r_a41cf88402bc4e2ca5d8900392b94a451"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a41cf88402bc4e2ca5d8900392b94a451">resize_fem_arrays</a> (uint32_t nodes_number, uint32_t maximum_indices_differences)</td></tr>
-<tr class="memitem:a33a7d071a7e55d27e2beffb98ab19e6e pro_methods_class_i_solver" id="r_a33a7d071a7e55d27e2beffb98ab19e6e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a33a7d071a7e55d27e2beffb98ab19e6e">fix_fem_solution</a> (size_t i, double value)</td></tr>
-<tr class="memdesc:a33a7d071a7e55d27e2beffb98ab19e6e pro_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Меняет размер МКЭ массивов в соответствие с количеством узлов и элементов.  <br /></td></tr>
-<tr class="memitem:af181ecb7b80bb7479fb4a9b781183e3d pro_methods_class_i_solver" id="r_af181ecb7b80bb7479fb4a9b781183e3d"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#af181ecb7b80bb7479fb4a9b781183e3d">get_fem_node_of_sample_id_start</a> (const char *sample_id, uint32_t node_id)</td></tr>
-<tr class="memdesc:af181ecb7b80bb7479fb4a9b781183e3d pro_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает страрт номера строки для узла node_id в sample_id.  <br /></td></tr>
-<tr class="memitem:a60ef573a83669b536ba6972d7d8ecaed pro_methods_class_i_solver" id="r_a60ef573a83669b536ba6972d7d8ecaed"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a60ef573a83669b536ba6972d7d8ecaed">apply_boundary_conditions_rhs_additional</a> ()</td></tr>
-<tr class="memdesc:a60ef573a83669b536ba6972d7d8ecaed pro_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Внедряет граничные условия 2-го рода в вектор правой части.  <br /></td></tr>
-<tr class="memitem:a735d42a79fc1d3d6a909adceed927706 pro_methods_class_i_solver" id="r_a735d42a79fc1d3d6a909adceed927706"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a735d42a79fc1d3d6a909adceed927706">compute_error</a> (const std::vector&lt; double &gt; &amp;old_fem_solution) const</td></tr>
-<tr class="memdesc:a735d42a79fc1d3d6a909adceed927706 pro_methods_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Рассчитывает невязку между текущим решением m_fem_solution и старым, полученным из аргументов.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Закрытые члены</h2></td></tr>
 <tr class="memitem:a2c79075b229529fca39d8921fcc98c2c" id="r_a2c79075b229529fca39d8921fcc98c2c"><td class="memItemLeft">std::array&lt; double, 6 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2c79075b229529fca39d8921fcc98c2c">compute_SR</a> (size_t element_id, bool global) const override</td></tr>
-<tr class="memdesc:a2c79075b229529fca39d8921fcc98c2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет компоненты тензора скорости деформации элемента. @detail Результат вычисления компонент тензора скоростей деформации в локальном и глобальном базисах совпадают. Из условия осевой симметрии (независимость от z=θ): SR_xz = SR_yz = 0.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Дополнительные унаследованные члены</h2></td></tr>
 <tr class="inherit_header pro_attribs_class_viscoplasticity_simple2_d_solver"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_viscoplasticity_simple2_d_solver.html">ViscoplasticitySimple2DSolver</a></td></tr>
-<tr class="memitem:a0665abba9d366cd85e7bf5390c4a1740 pro_attribs_class_viscoplasticity_simple2_d_solver" id="r_a0665abba9d366cd85e7bf5390c4a1740"><td class="memItemLeft">std::map&lt; const <a class="el" href="struct_instrument.html">Instrument</a> *, std::vector&lt; <a class="el" href="source_2_common_2_types_8h.html#af2918aa82c0bc07e76135738605f178f">Vector</a>&lt; 3 &gt; &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">m_faces_normals_in_instrument</a></td></tr>
+<tr class="memitem:a0665abba9d366cd85e7bf5390c4a1740 pro_attribs_class_viscoplasticity_simple2_d_solver" id="r_a0665abba9d366cd85e7bf5390c4a1740"><td class="memItemLeft">std::map&lt; const <a class="el" href="struct_instrument.html">Instrument</a> *, std::vector&lt; Vector&lt; 3 &gt; &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_viscoplasticity_simple2_d_solver.html#a0665abba9d366cd85e7bf5390c4a1740">m_faces_normals_in_instrument</a></td></tr>
 <tr class="memdesc:a0665abba9d366cd85e7bf5390c4a1740 pro_attribs_class_viscoplasticity_simple2_d_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вектора нормалей у граней соответствующего инструмента.  <br /></td></tr>
-<tr class="inherit_header pro_attribs_class_i_viscoplasticity_solver"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_i_viscoplasticity_solver.html">IViscoplasticitySolver</a></td></tr>
-<tr class="memitem:a2b363da152ad96dc9b8bf8ef0f28437b pro_attribs_class_i_viscoplasticity_solver" id="r_a2b363da152ad96dc9b8bf8ef0f28437b"><td class="memItemLeft">const <a class="el" href="struct_i_viscoplasticity_material.html">IViscoplasticityMaterial</a> *&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a2b363da152ad96dc9b8bf8ef0f28437b">m_ptr_material</a> = nullptr</td></tr>
-<tr class="memitem:acdd2902f7c239621ed2da3a062986660 pro_attribs_class_i_viscoplasticity_solver" id="r_acdd2902f7c239621ed2da3a062986660"><td class="memItemLeft">std::map&lt; const <a class="el" href="struct_instrument.html">Instrument</a> *, std::set&lt; uint32_t &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#acdd2902f7c239621ed2da3a062986660">m_node_ids_in_contact_with_instrument</a></td></tr>
-<tr class="memdesc:acdd2902f7c239621ed2da3a062986660 pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Индексы узлов образцов контактирующих с соответствующим по ключу инструментом.  <br /></td></tr>
-<tr class="memitem:a01b113f524ba5a8c1e3fd8e7257434d5 pro_attribs_class_i_viscoplasticity_solver" id="r_a01b113f524ba5a8c1e3fd8e7257434d5"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a01b113f524ba5a8c1e3fd8e7257434d5">m_initial_strain_rate</a> = 0.0001</td></tr>
-<tr class="memdesc:a01b113f524ba5a8c1e3fd8e7257434d5 pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Значение для начального приближения скоростей деформации.  <br /></td></tr>
-<tr class="memitem:a722b7efaaa0c0b77b0374255270b93bf pro_attribs_class_i_viscoplasticity_solver" id="r_a722b7efaaa0c0b77b0374255270b93bf"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a722b7efaaa0c0b77b0374255270b93bf">m_coef_volume_compression</a> = 1000000</td></tr>
-<tr class="memdesc:a722b7efaaa0c0b77b0374255270b93bf pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Коэффициент объемного сжатия.  <br /></td></tr>
-<tr class="memitem:aaaf027a1f6909cae326f3455ad227617 pro_attribs_class_i_viscoplasticity_solver" id="r_aaaf027a1f6909cae326f3455ad227617"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#aaaf027a1f6909cae326f3455ad227617">m_iterations_per_step_current_number</a> = 0</td></tr>
-<tr class="memdesc:aaaf027a1f6909cae326f3455ad227617 pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество итераций, потребовавшихся для расчёта одного шага моделирования.  <br /></td></tr>
-<tr class="memitem:a979d26a54c58ba8997c1454a1e13b8ab pro_attribs_class_i_viscoplasticity_solver" id="r_a979d26a54c58ba8997c1454a1e13b8ab"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a979d26a54c58ba8997c1454a1e13b8ab">m_iterations_per_step_maximum_number</a> = 400</td></tr>
-<tr class="memdesc:a979d26a54c58ba8997c1454a1e13b8ab pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ограничение на максимально количество итераций, требуемых для расчёта одного шага моделирования.  <br /></td></tr>
-<tr class="memitem:adc5bed5f8edb56cdf9b5842ebdc438f8 pro_attribs_class_i_viscoplasticity_solver" id="r_adc5bed5f8edb56cdf9b5842ebdc438f8"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#adc5bed5f8edb56cdf9b5842ebdc438f8">m_iteration_error</a> = 0.0001</td></tr>
-<tr class="memdesc:adc5bed5f8edb56cdf9b5842ebdc438f8 pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Значение невязки (сравнение результатов разных итераций в одном шаге).  <br /></td></tr>
-<tr class="memitem:a0e360cab3358b84cd3a450aec9c9f0e2 pro_attribs_class_i_viscoplasticity_solver" id="r_a0e360cab3358b84cd3a450aec9c9f0e2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a0e360cab3358b84cd3a450aec9c9f0e2">m_is_symmetry_xz</a> = false</td></tr>
-<tr class="memdesc:a0e360cab3358b84cd3a450aec9c9f0e2 pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Является ли XZ плоскостью симметрии.  <br /></td></tr>
-<tr class="memitem:ace08aa741b22a7fdec63ac2bff6badef pro_attribs_class_i_viscoplasticity_solver" id="r_ace08aa741b22a7fdec63ac2bff6badef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#ace08aa741b22a7fdec63ac2bff6badef">m_is_symmetry_yz</a> = false</td></tr>
-<tr class="memdesc:ace08aa741b22a7fdec63ac2bff6badef pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Является ли YZ плоскостью симметрии.  <br /></td></tr>
-<tr class="memitem:a7d5c7c9f1431a8d411ce40c56a5ab286 pro_attribs_class_i_viscoplasticity_solver" id="r_a7d5c7c9f1431a8d411ce40c56a5ab286"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_i_viscoplasticity_solver.html#a7d5c7c9f1431a8d411ce40c56a5ab286">m_is_symmetry_xy</a> = false</td></tr>
-<tr class="memdesc:a7d5c7c9f1431a8d411ce40c56a5ab286 pro_attribs_class_i_viscoplasticity_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Является ли XY плоскостью симметрии.  <br /></td></tr>
-<tr class="inherit_header pro_attribs_class_i_solver"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_i_solver.html">ISolver</a></td></tr>
-<tr class="memitem:ae6fcfe830e13563ba622ba658828b99a pro_attribs_class_i_solver" id="r_ae6fcfe830e13563ba622ba658828b99a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#ae6fcfe830e13563ba622ba658828b99a">m_is_ready</a> = false</td></tr>
-<tr class="memdesc:ae6fcfe830e13563ba622ba658828b99a pro_attribs_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подготовлены ли ресурсы численного метода.  <br /></td></tr>
-<tr class="memitem:a768f0e5f2d59f8660e9bfe09b7be4e15 pro_attribs_class_i_solver" id="r_a768f0e5f2d59f8660e9bfe09b7be4e15"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a768f0e5f2d59f8660e9bfe09b7be4e15">m_solution_components_number</a> = 0</td></tr>
-<tr class="memdesc:a768f0e5f2d59f8660e9bfe09b7be4e15 pro_attribs_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Число переменных, от которых зависит целевая функция (размерность целевой функции).  <br /></td></tr>
-<tr class="memitem:a8a45b003b1de5066bc61ec2da04f4e53 pro_attribs_class_i_solver" id="r_a8a45b003b1de5066bc61ec2da04f4e53"><td class="memItemLeft"><a class="el" href="source_2_common_2_types_8h.html#add0e09d03963b383774792c70e8818fc">FemMatrix</a>&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a8a45b003b1de5066bc61ec2da04f4e53">m_fem_matrix</a></td></tr>
-<tr class="memdesc:a8a45b003b1de5066bc61ec2da04f4e53 pro_attribs_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разряженная матрица в ленточном виде, т.е. двумерный массив - ((количество узлов * размерность целевой функции)[высота матрицы] * isl [ширина ленты матрицы жесткости]).  <br /></td></tr>
-<tr class="memitem:a2a0454da07798e0d20ec490b21bae61c pro_attribs_class_i_solver" id="r_a2a0454da07798e0d20ec490b21bae61c"><td class="memItemLeft">std::vector&lt; double &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a2a0454da07798e0d20ec490b21bae61c">m_fem_rhs</a></td></tr>
-<tr class="memdesc:a2a0454da07798e0d20ec490b21bae61c pro_attribs_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Правая часть - количество узлов * размерность целевой функции (rhs - right hand side).  <br /></td></tr>
-<tr class="memitem:a3cd61f9ce1eb7cbe8d14bf0b2ef49b14 pro_attribs_class_i_solver" id="r_a3cd61f9ce1eb7cbe8d14bf0b2ef49b14"><td class="memItemLeft">std::vector&lt; double &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a3cd61f9ce1eb7cbe8d14bf0b2ef49b14">m_fem_solution</a></td></tr>
-<tr class="memdesc:a3cd61f9ce1eb7cbe8d14bf0b2ef49b14 pro_attribs_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Решение - количество узлов * размерность целевой функции.  <br /></td></tr>
-<tr class="memitem:a9ef1fa8a959812e149526a4b958071b7 pro_attribs_class_i_solver" id="r_a9ef1fa8a959812e149526a4b958071b7"><td class="memItemLeft">std::map&lt; uint32_t, double &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#a9ef1fa8a959812e149526a4b958071b7">m_fixed_fem_rhs</a></td></tr>
-<tr class="memdesc:a9ef1fa8a959812e149526a4b958071b7 pro_attribs_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">пары индекса и значения фиксируемых производных решений уравнения (граничные условия второго рода)  <br /></td></tr>
-<tr class="memitem:ad06d9fd9b0569b01d23c8ee8f6d1bf32 pro_attribs_class_i_solver" id="r_ad06d9fd9b0569b01d23c8ee8f6d1bf32"><td class="memItemLeft">std::map&lt; uint32_t, double &gt;&#160;</td><td class="memItemRight"><a class="el" href="class_i_solver.html#ad06d9fd9b0569b01d23c8ee8f6d1bf32">m_fixed_fem_solution</a></td></tr>
-<tr class="memdesc:ad06d9fd9b0569b01d23c8ee8f6d1bf32 pro_attribs_class_i_solver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пары индекса и значения фиксируемых решений уравнения (граничные условия первого рода).  <br /></td></tr>
-<tr class="inherit_header pro_attribs_class_item_with_i_d"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_item_with_i_d.html">ItemWithID</a></td></tr>
-<tr class="memitem:ae6ce0d2576a69872b3d4897cf76142d9 pro_attribs_class_item_with_i_d" id="r_ae6ce0d2576a69872b3d4897cf76142d9"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ae6ce0d2576a69872b3d4897cf76142d9">m_id</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
-<div class="textblock"><p>Класс для моделирования формоизменения материала в осесимметричной постановке задачи с помощью треугольных элементов. @detail В осесимметричной постановке обозначения полей X = R, Y = Z, Z = θ. Все компоненты СЛАУ с обоих сторон сокращены на 2*Pi =&gt; все уравнения написаны для одного радиана. Это важно учитывать при внесении силовых условий (компоненты в векторе правой части) или чтении объёма (будет объём одного радиана). </p>
+<div class="textblock"><p>Класс для моделирования формоизменения материала в осесимметричной постановке задачи с помощью треугольных элементов. @detail В осесимметричной постановке обозначения полей X = R, Y = Z, Z = θ. Все компоненты СЛАУ с обеих сторон сокращены на 2*Pi =&gt; все уравнения написаны для одного радиана. Это важно учитывать при внесении силовых условий (компоненты в векторе правой части) или чтении объёма (будет объём одного радиана). </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
-<a id="ad2b9c0c275b90c6a6516dc4495225393" name="ad2b9c0c275b90c6a6516dc4495225393"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad2b9c0c275b90c6a6516dc4495225393">&#9670;&#160;</a></span>apply_boundary_conditions_solution_additional()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void ViscoplasticityAxisymmetric2DSolver::apply_boundary_conditions_solution_additional </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Внедрение кинематических условий на симметрию вокруг оси Y. </p>
-
-<p>Переопределяет метод предка <a class="el" href="class_i_viscoplasticity_solver.html#a551215792d9dddcb797e97f92577409b">IViscoplasticitySolver</a>.</p>
-
-</div>
-</div>
 <a id="a09a4c6ff6ccce177fd8d2de58af89176" name="a09a4c6ff6ccce177fd8d2de58af89176"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a09a4c6ff6ccce177fd8d2de58af89176">&#9670;&#160;</a></span>compute_fem_matrix_and_fem_rhs()</h2>
 
@@ -314,15 +190,37 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Вычисление матрицы жесткости </p>
-<p>Матрица жесткости каждого элемента, то есть локальная матрица жесткости, состоит из 9 подматриц, каждая из которых 2 x 2. Для каждого элемента необходимо вычислить локальную матрицу жесткости и добавить ее компоненты к глобальной матрице жесткости. Так как локальная матрица жесткости является симметричной, то заполняться будет только правая верхняя часть. Аналогичую процедуру нужно сделать при вычислении локального вектора правой части и добавить его в глобальный вектор. </p>
+</div>
+</div>
+<a id="a3b57d82758150f8825ca7891a6f63a51" name="a3b57d82758150f8825ca7891a6f63a51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b57d82758150f8825ca7891a6f63a51">&#9670;&#160;</a></span>compute_solver_boundary_conditions_additional()</h2>
 
-<p>Замещает <a class="el" href="class_i_solver.html#a2f9cd9d23eb921a8875cba06a81d8b3c">ISolver</a>.</p>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ViscoplasticityAxisymmetric2DSolver::compute_solver_boundary_conditions_additional </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Внедрение кинематических условий на симметрию вокруг оси Y. </p>
 
 </div>
 </div>
@@ -348,21 +246,39 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Вычисляет компоненты тензора скорости деформации элемента. @detail Результат вычисления компонент тензора скоростей деформации в локальном и глобальном базисах совпадают. Из условия осевой симметрии (независимость от z=θ): SR_xz = SR_yz = 0. </p>
-<dl class="params"><dt>Аргументы</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">element_id</td><td>индекс элемента. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Возвращает</dt><dd>массив из 6 элементов вида: [SR_xx, SR_xy, SR_xz, SR_yy, SR_yz, SR_zz] </dd></dl>
+</div>
+</div>
+<a id="a685341b8cde5274e2682641e6badca14" name="a685341b8cde5274e2682641e6badca14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a685341b8cde5274e2682641e6badca14">&#9670;&#160;</a></span>fem_rhs_value_bound_to_nodes()</h2>
 
-<p>Замещает <a class="el" href="class_i_viscoplasticity_solver.html#aa81861300a07a6a1dcf48a89376d09bd">IViscoplasticitySolver</a>.</p>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ViscoplasticityAxisymmetric2DSolver::fem_rhs_value_bound_to_nodes </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>bound_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>distributed_pressure</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -384,12 +300,10 @@ document.addEventListener('DOMContentLoaded', () => {
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
-
-<p>Переопределяет метод предка <a class="el" href="class_i_viscoplasticity_solver.html#a6e20a7308843baba24d80dec2ea790a0">IViscoplasticitySolver</a>.</p>
 
 </div>
 </div>
@@ -418,15 +332,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </div>
 </div>
-<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
 <li>core-wrapper/fem/source/Solver/Viscoplasticity/<a class="el" href="_axisymmetric2_d_solver_8h_source.html">Axisymmetric2DSolver.h</a></li>
-<li>core-wrapper/fem/source/Solver/Viscoplasticity/<a class="el" href="_axisymmetric2_d_solver_8cpp.html">Axisymmetric2DSolver.cpp</a></li>
 </ul>
 </div><!-- contents -->
-<!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
-</small></address>
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_viscoplasticity_axisymmetric2_d_solver.html">ViscoplasticityAxisymmetric2DSolver</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
 </body>
 </html>
