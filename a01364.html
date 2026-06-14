@@ -1,0 +1,227 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Файл core-wrapper/fem/time_logger/include/time_logger/TimeLogger.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_27e11f69d61be4c6cf936cb67d63a03e.html">time_logger</a></li><li class="navelem"><a href="dir_b10ef352914f0db375527233b442be59.html">include</a></li><li class="navelem"><a href="dir_1d950773aa01c2a9a8eb1ecb640b2135.html">time_logger</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#namespaces">Пространства имен</a> &#124;
+<a href="#define-members">Макросы</a> &#124;
+<a href="#typedef-members">Определения типов</a>  </div>
+  <div class="headertitle"><div class="title">Файл TimeLogger.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &quot;time_logger_export.h&quot;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;chrono&gt;</code><br />
+<code>#include &lt;thread&gt;</code><br />
+<code>#include &lt;mutex&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &lt;atomic&gt;</code><br />
+</div>
+<p><a href="a01364_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:Profiling_3A_3AProfileResult" id="r_Profiling_3A_3AProfileResult"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="a01086.html">Profiling::ProfileResult</a></td></tr>
+<tr class="memitem:Profiling_3A_3ATimeLogger" id="r_Profiling_3A_3ATimeLogger"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="a01090.html">Profiling::TimeLogger</a></td></tr>
+<tr class="memitem:Profiling_3A_3ATimeCapture" id="r_Profiling_3A_3ATimeCapture"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="a01094.html">Profiling::TimeCapture</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Пространства имен</h2></td></tr>
+<tr class="memitem:Profiling" id="r_Profiling"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="a00694.html">Profiling</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Макросы</h2></td></tr>
+<tr class="memitem:a3156d7f892ec366d5b4107ee55c573f0" id="r_a3156d7f892ec366d5b4107ee55c573f0"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a3156d7f892ec366d5b4107ee55c573f0">TIME_LOGGER_START_SESSION</a>(path)</td></tr>
+<tr class="memitem:a1839f73ee27e48c5ed35d18227d57596" id="r_a1839f73ee27e48c5ed35d18227d57596"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a1839f73ee27e48c5ed35d18227d57596">TIME_LOGGER_END_SESSION</a>&#160;&#160;&#160;<a class="el" href="a01090.html#a5f3c1233c19815c5fbbb434b669393f7">Profiling::TimeLogger::Instance</a>().end_session()</td></tr>
+<tr class="memitem:a609444d636973feb3285ae2e50852d0e" id="r_a609444d636973feb3285ae2e50852d0e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a609444d636973feb3285ae2e50852d0e">TIME_LOGGER_PROFILE_SCOPE</a>(name)</td></tr>
+<tr class="memitem:ac7ff38483285f269b019568c6e9cc16f" id="r_ac7ff38483285f269b019568c6e9cc16f"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ac7ff38483285f269b019568c6e9cc16f">TIME_LOGGER_PROFILE_FUNCTION</a>&#160;&#160;&#160;<a class="el" href="#a609444d636973feb3285ae2e50852d0e">TIME_LOGGER_PROFILE_SCOPE</a>(__FUNCTION__)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Определения типов</h2></td></tr>
+<tr class="memitem:a95a1d7042674fd12ea7c7ac9ecf4d88e" id="r_a95a1d7042674fd12ea7c7ac9ecf4d88e"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="a00694.html#a95a1d7042674fd12ea7c7ac9ecf4d88e">Profiling::clock</a> = std::chrono::high_resolution_clock</td></tr>
+<tr class="memitem:a622a8fae21777fb0bc73ea488301032e" id="r_a622a8fae21777fb0bc73ea488301032e"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="a00694.html#a622a8fae21777fb0bc73ea488301032e">Profiling::time_point</a> = std::chrono::time_point&lt;<a class="el" href="a00694.html#a95a1d7042674fd12ea7c7ac9ecf4d88e">clock</a>&gt;</td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Макросы</h2>
+<a id="a1839f73ee27e48c5ed35d18227d57596" name="a1839f73ee27e48c5ed35d18227d57596"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1839f73ee27e48c5ed35d18227d57596">&#9670;&#160;</a></span>TIME_LOGGER_END_SESSION</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TIME_LOGGER_END_SESSION&#160;&#160;&#160;<a class="el" href="a01090.html#a5f3c1233c19815c5fbbb434b669393f7">Profiling::TimeLogger::Instance</a>().end_session()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac7ff38483285f269b019568c6e9cc16f" name="ac7ff38483285f269b019568c6e9cc16f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7ff38483285f269b019568c6e9cc16f">&#9670;&#160;</a></span>TIME_LOGGER_PROFILE_FUNCTION</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TIME_LOGGER_PROFILE_FUNCTION&#160;&#160;&#160;<a class="el" href="#a609444d636973feb3285ae2e50852d0e">TIME_LOGGER_PROFILE_SCOPE</a>(__FUNCTION__)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a609444d636973feb3285ae2e50852d0e" name="a609444d636973feb3285ae2e50852d0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a609444d636973feb3285ae2e50852d0e">&#9670;&#160;</a></span>TIME_LOGGER_PROFILE_SCOPE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TIME_LOGGER_PROFILE_SCOPE</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Макроопределение:</b><div class="fragment"><div class="line"><a class="code hl_class" href="a01094.html">Profiling::TimeCapture</a> time_capture = name</div>
+<div class="ttc" id="aa01094_html"><div class="ttname"><a href="a01094.html">Profiling::TimeCapture</a></div><div class="ttdef"><b>Определения</b> TimeLogger.h:52</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a3156d7f892ec366d5b4107ee55c573f0" name="a3156d7f892ec366d5b4107ee55c573f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3156d7f892ec366d5b4107ee55c573f0">&#9670;&#160;</a></span>TIME_LOGGER_START_SESSION</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TIME_LOGGER_START_SESSION</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Макроопределение:</b><div class="fragment"><div class="line"><a class="code hl_function" href="a01090.html#a5f3c1233c19815c5fbbb434b669393f7">Profiling::TimeLogger::Instance</a>().<a class="code hl_function" href="a01090.html#aedd2eee45e3e600be7b16f1007942803">start_session</a>(path)</div>
+<div class="ttc" id="aa01090_html_a5f3c1233c19815c5fbbb434b669393f7"><div class="ttname"><a href="a01090.html#a5f3c1233c19815c5fbbb434b669393f7">Profiling::TimeLogger::Instance</a></div><div class="ttdeci">static TimeLogger &amp; Instance()</div><div class="ttdef"><b>Определения</b> TimeLogger.h:32</div></div>
+<div class="ttc" id="aa01090_html_aedd2eee45e3e600be7b16f1007942803"><div class="ttname"><a href="a01090.html#aedd2eee45e3e600be7b16f1007942803">Profiling::TimeLogger::start_session</a></div><div class="ttdeci">void start_session(const std::string &amp;file_path=&quot;log_time.json&quot;)</div><div class="ttdef"><b>Определения</b> TimeLogger.cpp:15</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

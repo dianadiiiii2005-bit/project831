@@ -1,0 +1,150 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл render-data/include/render-data/RenderData.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>render-data</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>render-data</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">RenderData.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;renderdata_export.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QString&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;vtkPolyData.h&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;vtkSmartPointer.h&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vtkUnstructuredGrid.h&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;unordered_map&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;set&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;shared_mutex&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span></div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="a00762.html">   17</a></span><span class="keyword">struct </span>RENDERDATA_EXPORT <a class="code hl_struct" href="a00762.html">RenderData</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="a00762.html#a8932a6ae19251f01006359a346768cb0">   18</a></span>    <span class="keyword">inline</span> <span class="keyword">const</span> <span class="keyword">static</span> QString <a class="code hl_variable" href="a00762.html#a8932a6ae19251f01006359a346768cb0">nan</a> = <span class="stringliteral">&quot;&lt;nan&gt;&quot;</span>; </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="a00762.html#a72744fae206b2f291b3673b2cfab9ae7">   19</a></span>    <span class="keyword">mutable</span> std::shared_mutex <a class="code hl_variable" href="a00762.html#a72744fae206b2f291b3673b2cfab9ae7">mutex</a>; </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="a00762.html#a4bce4989bb36993e6dc0daa01328213d">   20</a></span>    std::set&lt;QString&gt; <a class="code hl_variable" href="a00762.html#a4bce4989bb36993e6dc0daa01328213d">available_fields</a>; </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="a00762.html#a1a99734b2afa3050f24487d4d22f8c79">   21</a></span>    QString x_field_id, y_field_id, <a class="code hl_variable" href="a00762.html#a1a99734b2afa3050f24487d4d22f8c79">z_field_id</a>; </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="a00762.html#ad6ac50d71193de466a700d641004c4db">   22</a></span>    <span class="keyword">enum</span> FieldType{ NODES, ELEMENTS } current_field_type = ELEMENTS; </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="a00762.html#a2f9231d7697e9f0fb604307a324c6ed0">   23</a></span>    QString <a class="code hl_variable" href="a00762.html#a2f9231d7697e9f0fb604307a324c6ed0">current_field_id</a>; </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="a00762.html#adb4c56301456ade23c4c9b9fe2508506">   24</a></span>    std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkUnstructuredGrid&gt;&gt; <a class="code hl_variable" href="a00762.html#adb4c56301456ade23c4c9b9fe2508506">samples</a>; </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="a00762.html#a90a0bbb7962bf50579bf65be1d21dc5b">   25</a></span>    std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkPolyData&gt;&gt; <a class="code hl_variable" href="a00762.html#a90a0bbb7962bf50579bf65be1d21dc5b">instruments</a>; </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>};</div>
+</div>
+<div class="ttc" id="aa00762_html"><div class="ttname"><a href="a00762.html">RenderData</a></div><div class="ttdoc">Класс для обработки данных для отображения.</div><div class="ttdef"><b>Определения</b> RenderData.h:17</div></div>
+<div class="ttc" id="aa00762_html_a1a99734b2afa3050f24487d4d22f8c79"><div class="ttname"><a href="a00762.html#a1a99734b2afa3050f24487d4d22f8c79">RenderData::z_field_id</a></div><div class="ttdeci">QString z_field_id</div><div class="ttdoc">Название полей для данных по осям X, Y, Z (выбраны из перечня available_fields).</div><div class="ttdef"><b>Определения</b> RenderData.h:21</div></div>
+<div class="ttc" id="aa00762_html_a2f9231d7697e9f0fb604307a324c6ed0"><div class="ttname"><a href="a00762.html#a2f9231d7697e9f0fb604307a324c6ed0">RenderData::current_field_id</a></div><div class="ttdeci">QString current_field_id</div><div class="ttdoc">Имя поля для отображения (выбраны из перечня available_fields).</div><div class="ttdef"><b>Определения</b> RenderData.h:23</div></div>
+<div class="ttc" id="aa00762_html_a4bce4989bb36993e6dc0daa01328213d"><div class="ttname"><a href="a00762.html#a4bce4989bb36993e6dc0daa01328213d">RenderData::available_fields</a></div><div class="ttdeci">std::set&lt; QString &gt; available_fields</div><div class="ttdoc">Перечень доступных полей.</div><div class="ttdef"><b>Определения</b> RenderData.h:20</div></div>
+<div class="ttc" id="aa00762_html_a72744fae206b2f291b3673b2cfab9ae7"><div class="ttname"><a href="a00762.html#a72744fae206b2f291b3673b2cfab9ae7">RenderData::mutex</a></div><div class="ttdeci">std::shared_mutex mutex</div><div class="ttdoc">Мьютекс для потокобезопасного чтения/записи данных.</div><div class="ttdef"><b>Определения</b> RenderData.h:19</div></div>
+<div class="ttc" id="aa00762_html_a8932a6ae19251f01006359a346768cb0"><div class="ttname"><a href="a00762.html#a8932a6ae19251f01006359a346768cb0">RenderData::nan</a></div><div class="ttdeci">static const QString nan</div><div class="ttdoc">Обозначение полей в случае, когда они пустые т.е. QString{}.</div><div class="ttdef"><b>Определения</b> RenderData.h:18</div></div>
+<div class="ttc" id="aa00762_html_a90a0bbb7962bf50579bf65be1d21dc5b"><div class="ttname"><a href="a00762.html#a90a0bbb7962bf50579bf65be1d21dc5b">RenderData::instruments</a></div><div class="ttdeci">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkPolyData &gt; &gt; instruments</div><div class="ttdoc">vtkPolyData всех инструментов для отображения в сцене.</div><div class="ttdef"><b>Определения</b> RenderData.h:25</div></div>
+<div class="ttc" id="aa00762_html_adb4c56301456ade23c4c9b9fe2508506"><div class="ttname"><a href="a00762.html#adb4c56301456ade23c4c9b9fe2508506">RenderData::samples</a></div><div class="ttdeci">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkUnstructuredGrid &gt; &gt; samples</div><div class="ttdoc">vtkUnstructuredGrid всех образцов для отображения в сцене.</div><div class="ttdef"><b>Определения</b> RenderData.h:24</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

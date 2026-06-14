@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Файл core-wrapper/logger/include_header_only/spd-logger-wrapper/logger.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_299a55038b61878009fe64db399581f4.html">logger</a></li><li class="navelem"><a href="dir_f30d140880bbbf7841a893192384399e.html">include_header_only</a></li><li class="navelem"><a href="dir_2316d3a977e88506bec7ca6368ad9bbf.html">spd-logger-wrapper</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#define-members">Макросы</a>  </div>
+  <div class="headertitle"><div class="title">Файл logger.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a href="a01376_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Макросы</h2></td></tr>
+<tr class="memitem:aeb40af1d26e2a0d96f21ed0ffcd9d27d" id="r_aeb40af1d26e2a0d96f21ed0ffcd9d27d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aeb40af1d26e2a0d96f21ed0ffcd9d27d">MESSAGE_LOGGER_SET_WORKDIR</a>(...)</td></tr>
+<tr class="memitem:a2f488e0242e4a76d1c3b31707b067180" id="r_a2f488e0242e4a76d1c3b31707b067180"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a2f488e0242e4a76d1c3b31707b067180">MESSAGE_LOGGER_INFO</a>(...)</td></tr>
+<tr class="memitem:a5bdfb18e1de212b0da87ec349a5114f6" id="r_a5bdfb18e1de212b0da87ec349a5114f6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a5bdfb18e1de212b0da87ec349a5114f6">MESSAGE_LOGGER_WARN</a>(...)</td></tr>
+<tr class="memitem:a6c5060bbc0925758862fa44ab32fbf49" id="r_a6c5060bbc0925758862fa44ab32fbf49"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a6c5060bbc0925758862fa44ab32fbf49">MESSAGE_LOGGER_CRIT</a>(...)</td></tr>
+<tr class="memitem:a891011db1a267489d32fc9986384b208" id="r_a891011db1a267489d32fc9986384b208"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a891011db1a267489d32fc9986384b208">MESSAGE_LOGGER_COMMAND</a>(...)</td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Макросы</h2>
+<a id="a891011db1a267489d32fc9986384b208" name="a891011db1a267489d32fc9986384b208"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a891011db1a267489d32fc9986384b208">&#9670;&#160;</a></span>MESSAGE_LOGGER_COMMAND</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MESSAGE_LOGGER_COMMAND</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em></em></span>...</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6c5060bbc0925758862fa44ab32fbf49" name="a6c5060bbc0925758862fa44ab32fbf49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c5060bbc0925758862fa44ab32fbf49">&#9670;&#160;</a></span>MESSAGE_LOGGER_CRIT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MESSAGE_LOGGER_CRIT</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em></em></span>...</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2f488e0242e4a76d1c3b31707b067180" name="a2f488e0242e4a76d1c3b31707b067180"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f488e0242e4a76d1c3b31707b067180">&#9670;&#160;</a></span>MESSAGE_LOGGER_INFO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MESSAGE_LOGGER_INFO</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em></em></span>...</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aeb40af1d26e2a0d96f21ed0ffcd9d27d" name="aeb40af1d26e2a0d96f21ed0ffcd9d27d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb40af1d26e2a0d96f21ed0ffcd9d27d">&#9670;&#160;</a></span>MESSAGE_LOGGER_SET_WORKDIR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MESSAGE_LOGGER_SET_WORKDIR</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em></em></span>...</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5bdfb18e1de212b0da87ec349a5114f6" name="a5bdfb18e1de212b0da87ec349a5114f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bdfb18e1de212b0da87ec349a5114f6">&#9670;&#160;</a></span>MESSAGE_LOGGER_WARN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MESSAGE_LOGGER_WARN</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em></em></span>...</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

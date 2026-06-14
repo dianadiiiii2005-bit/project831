@@ -1,0 +1,463 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс ModelingViewWidget</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="class_modeling_view_widget-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс ModelingViewWidget</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для отображения моделирования, содержащий сам виджет отображения моделирования и виджет настроек.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_modeling_view_widget_8h_source.html">ModelingViewWidget.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:ModelingViewWidget:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_modeling_view_widget.png" alt=""/>
+ </div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:ac84b5506300a48cbd584bab92857090a" id="r_ac84b5506300a48cbd584bab92857090a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac84b5506300a48cbd584bab92857090a">request_update_render_data</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a52180515eb638ddf9778a1c981cc960c" id="r_a52180515eb638ddf9778a1c981cc960c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a52180515eb638ddf9778a1c981cc960c">ModelingViewWidget</a> (<a class="el" href="struct_render_data.html">RenderData</a> &amp;render_data, QWidget *parent=nullptr, const QColor &amp;background_color=QColor(42, 38, 39))</td></tr>
+<tr class="memitem:ab059aef6c55cee07e86e39b5f63bbd54" id="r_ab059aef6c55cee07e86e39b5f63bbd54"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab059aef6c55cee07e86e39b5f63bbd54">on_redner_data_updated</a> ()</td></tr>
+<tr class="memdesc:ab059aef6c55cee07e86e39b5f63bbd54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод для обновления отображения при изменении данных моделирования.  <br /></td></tr>
+<tr class="memitem:a325132406d8eb3c61faafb7946cd7004" id="r_a325132406d8eb3c61faafb7946cd7004"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a325132406d8eb3c61faafb7946cd7004">reset_camera_to_scene</a> ()</td></tr>
+<tr class="memdesc:a325132406d8eb3c61faafb7946cd7004"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сбрасывает камеру на стандартный ракурс и показывает всю сцену.  <br /></td></tr>
+<tr class="memitem:a6a59b1288f3be9c2e9b5278fad737757" id="r_a6a59b1288f3be9c2e9b5278fad737757"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6a59b1288f3be9c2e9b5278fad737757">reset_tools_location</a> ()</td></tr>
+<tr class="memdesc:a6a59b1288f3be9c2e9b5278fad737757"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод, чтобы разместить виджеты настроек отображения в дефолтные места.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:ab2cfe9405f5c39b040afa26bedfc403c" id="r_ab2cfe9405f5c39b040afa26bedfc403c"><td class="memItemLeft">QSize&#160;</td><td class="memItemRight"><a class="el" href="#ab2cfe9405f5c39b040afa26bedfc403c">minimumSizeHint</a> () const override</td></tr>
+<tr class="memitem:a44dd76a08f224b5b6755392d89ebc4f7" id="r_a44dd76a08f224b5b6755392d89ebc4f7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a44dd76a08f224b5b6755392d89ebc4f7">resizeEvent</a> (QResizeEvent *event) override</td></tr>
+<tr class="memdesc:a44dd76a08f224b5b6755392d89ebc4f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод для нормального отображения при изменении размера окна (с учетом виджетов настроек).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ac3c9c3fd4a5055d385c2d439762d7577" id="r_ac3c9c3fd4a5055d385c2d439762d7577"><td class="memItemLeft"><a class="el" href="struct_render_data.html">RenderData</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac3c9c3fd4a5055d385c2d439762d7577">m_render_data</a></td></tr>
+<tr class="memitem:a840f9a7c0f092c268d2ae2e4ef0cff4e" id="r_a840f9a7c0f092c268d2ae2e4ef0cff4e"><td class="memItemLeft"><a class="el" href="class_render_data_viewer.html">RenderDataViewer</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a840f9a7c0f092c268d2ae2e4ef0cff4e">m_viewer</a> = nullptr</td></tr>
+<tr class="memdesc:a840f9a7c0f092c268d2ae2e4ef0cff4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет, отображающий моделирование.  <br /></td></tr>
+<tr class="memitem:afe253a8912bdd9c6dfc143e22d410894" id="r_afe253a8912bdd9c6dfc143e22d410894"><td class="memItemLeft"><a class="el" href="class_view_preferences.html">ViewPreferences</a> *&#160;</td><td class="memItemRight"><a class="el" href="#afe253a8912bdd9c6dfc143e22d410894">m_view_preferences</a> = nullptr</td></tr>
+<tr class="memdesc:afe253a8912bdd9c6dfc143e22d410894"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет с настройками отображения моделирования.  <br /></td></tr>
+<tr class="memitem:a58a53006e2ee2e97136acf93addccdfc" id="r_a58a53006e2ee2e97136acf93addccdfc"><td class="memItemLeft"><a class="el" href="class_color_bar_preferences.html">ColorBarPreferences</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a58a53006e2ee2e97136acf93addccdfc">m_color_bar_preferences</a> = nullptr</td></tr>
+<tr class="memdesc:a58a53006e2ee2e97136acf93addccdfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет с настройками колор бара.  <br /></td></tr>
+<tr class="memitem:a9ae17b3df6f6eaba18ad48a5ef5da157" id="r_a9ae17b3df6f6eaba18ad48a5ef5da157"><td class="memItemLeft">QPushButton *&#160;</td><td class="memItemRight"><a class="el" href="#a9ae17b3df6f6eaba18ad48a5ef5da157">m_preferences_toggle_button</a> = nullptr</td></tr>
+<tr class="memdesc:a9ae17b3df6f6eaba18ad48a5ef5da157"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка, скрытия виджета с настройками.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для отображения моделирования, содержащий сам виджет отображения моделирования и виджет настроек. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a52180515eb638ddf9778a1c981cc960c" name="a52180515eb638ddf9778a1c981cc960c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52180515eb638ddf9778a1c981cc960c">&#9670;&#160;</a></span>ModelingViewWidget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ModelingViewWidget::ModelingViewWidget </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_render_data.html">RenderData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>render_data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QColor &amp;</td>          <td class="paramname"><span class="paramname"><em>background_color</em></span><span class="paramdefsep"> = </span><span class="paramdefval">QColor(42,&#160;38,&#160;39)</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ab2cfe9405f5c39b040afa26bedfc403c" name="ab2cfe9405f5c39b040afa26bedfc403c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2cfe9405f5c39b040afa26bedfc403c">&#9670;&#160;</a></span>minimumSizeHint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QSize ModelingViewWidget::minimumSizeHint </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab059aef6c55cee07e86e39b5f63bbd54" name="ab059aef6c55cee07e86e39b5f63bbd54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab059aef6c55cee07e86e39b5f63bbd54">&#9670;&#160;</a></span>on_redner_data_updated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ModelingViewWidget::on_redner_data_updated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Метод для обновления отображения при изменении данных моделирования. </p>
+
+</div>
+</div>
+<a id="ac84b5506300a48cbd584bab92857090a" name="ac84b5506300a48cbd584bab92857090a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac84b5506300a48cbd584bab92857090a">&#9670;&#160;</a></span>request_update_render_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ModelingViewWidget::request_update_render_data </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a325132406d8eb3c61faafb7946cd7004" name="a325132406d8eb3c61faafb7946cd7004"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a325132406d8eb3c61faafb7946cd7004">&#9670;&#160;</a></span>reset_camera_to_scene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ModelingViewWidget::reset_camera_to_scene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сбрасывает камеру на стандартный ракурс и показывает всю сцену. </p>
+
+</div>
+</div>
+<a id="a6a59b1288f3be9c2e9b5278fad737757" name="a6a59b1288f3be9c2e9b5278fad737757"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a59b1288f3be9c2e9b5278fad737757">&#9670;&#160;</a></span>reset_tools_location()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ModelingViewWidget::reset_tools_location </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Метод, чтобы разместить виджеты настроек отображения в дефолтные места. </p>
+
+</div>
+</div>
+<a id="a44dd76a08f224b5b6755392d89ebc4f7" name="a44dd76a08f224b5b6755392d89ebc4f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44dd76a08f224b5b6755392d89ebc4f7">&#9670;&#160;</a></span>resizeEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ModelingViewWidget::resizeEvent </td>
+          <td>(</td>
+          <td class="paramtype">QResizeEvent *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Метод для нормального отображения при изменении размера окна (с учетом виджетов настроек). </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a58a53006e2ee2e97136acf93addccdfc" name="a58a53006e2ee2e97136acf93addccdfc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58a53006e2ee2e97136acf93addccdfc">&#9670;&#160;</a></span>m_color_bar_preferences</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_color_bar_preferences.html">ColorBarPreferences</a>* ModelingViewWidget::m_color_bar_preferences = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет с настройками колор бара. </p>
+
+</div>
+</div>
+<a id="a9ae17b3df6f6eaba18ad48a5ef5da157" name="a9ae17b3df6f6eaba18ad48a5ef5da157"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ae17b3df6f6eaba18ad48a5ef5da157">&#9670;&#160;</a></span>m_preferences_toggle_button</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPushButton* ModelingViewWidget::m_preferences_toggle_button = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Кнопка, скрытия виджета с настройками. </p>
+
+</div>
+</div>
+<a id="ac3c9c3fd4a5055d385c2d439762d7577" name="ac3c9c3fd4a5055d385c2d439762d7577"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3c9c3fd4a5055d385c2d439762d7577">&#9670;&#160;</a></span>m_render_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_render_data.html">RenderData</a>&amp; ModelingViewWidget::m_render_data</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afe253a8912bdd9c6dfc143e22d410894" name="afe253a8912bdd9c6dfc143e22d410894"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe253a8912bdd9c6dfc143e22d410894">&#9670;&#160;</a></span>m_view_preferences</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_view_preferences.html">ViewPreferences</a>* ModelingViewWidget::m_view_preferences = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет с настройками отображения моделирования. </p>
+
+</div>
+</div>
+<a id="a840f9a7c0f092c268d2ae2e4ef0cff4e" name="a840f9a7c0f092c268d2ae2e4ef0cff4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a840f9a7c0f092c268d2ae2e4ef0cff4e">&#9670;&#160;</a></span>m_viewer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_render_data_viewer.html">RenderDataViewer</a>* ModelingViewWidget::m_viewer = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет, отображающий моделирование. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/include/render-data/<a class="el" href="_modeling_view_widget_8h_source.html">ModelingViewWidget.h</a></li>
+<li>render-data/source/<a class="el" href="_modeling_view_widget_8cpp.html">ModelingViewWidget.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

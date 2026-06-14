@@ -1,0 +1,220 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::project::ProcessManager</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>fem</b></li><li class="navelem"><b>project</b></li><li class="navelem"><a href="a01226.html">ProcessManager</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="a01223.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::project::ProcessManager</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс, хранящий и управляющий всеми сущностями, необходимые для установки и проведения моделирования.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00503_source.html">ProcessManager.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:fem::project::ProcessManager:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a01226.png" usemap="#fem_3A_3Aproject_3A_3AProcessManager_map" alt=""/>
+  <map id="fem_3A_3Aproject_3A_3AProcessManager_map" name="fem_3A_3Aproject_3A_3AProcessManager_map">
+<area href="a01214.html" title="Общий интерфейсный класс для всех контроллеров." alt="fem::project::IController" shape="rect" coords="0,0,240,24"/>
+<area href="a01218.html" title="Включает в себя все контроллеры и чекеры." alt="fem::project::IControllerCheckerServices" shape="rect" coords="250,0,490,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ad841f5acfd658432c7237f500e20f094" id="r_ad841f5acfd658432c7237f500e20f094"><td class="memItemLeft"><a id="ad841f5acfd658432c7237f500e20f094" name="ad841f5acfd658432c7237f500e20f094"></a>
+void&#160;</td><td class="memItemRight"><b>load</b> (json_t &amp;&amp;data) override</td></tr>
+<tr class="memdesc:ad841f5acfd658432c7237f500e20f094"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает состояние контроллера из json представления. <br /></td></tr>
+<tr class="memitem:af7b3dda9ba8595b638355bc9334a4649" id="r_af7b3dda9ba8595b638355bc9334a4649"><td class="memItemLeft"><a id="af7b3dda9ba8595b638355bc9334a4649" name="af7b3dda9ba8595b638355bc9334a4649"></a>
+json_t&#160;</td><td class="memItemRight"><b>get_json</b> () const override</td></tr>
+<tr class="memdesc:af7b3dda9ba8595b638355bc9334a4649"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает представление контроллера в json формате. <br /></td></tr>
+<tr class="memitem:a30c1d2497feb7f6309219de12e5ab159" id="r_a30c1d2497feb7f6309219de12e5ab159"><td class="memItemLeft"><a id="a30c1d2497feb7f6309219de12e5ab159" name="a30c1d2497feb7f6309219de12e5ab159"></a>
+void&#160;</td><td class="memItemRight"><b>next</b> (double step_duration) override</td></tr>
+<tr class="memdesc:a30c1d2497feb7f6309219de12e5ab159"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вызывается на каждом шаге моделирования, внутри вызывает <a class="el" href="#a30c1d2497feb7f6309219de12e5ab159" title="Вызывается на каждом шаге моделирования, внутри вызывает next() у каждого контроллера.">next()</a> у каждого контроллера. <br /></td></tr>
+<tr class="memitem:a3d7d4b7aa76aa86c2909202086f982c3" id="r_a3d7d4b7aa76aa86c2909202086f982c3"><td class="memItemLeft"><a id="a3d7d4b7aa76aa86c2909202086f982c3" name="a3d7d4b7aa76aa86c2909202086f982c3"></a>
+void&#160;</td><td class="memItemRight"><b>reset</b> (double total_time=0.0, size_t step=0) override</td></tr>
+<tr class="memdesc:a3d7d4b7aa76aa86c2909202086f982c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вызывается на каждом шаге моделирования, внутри вызывает <a class="el" href="#a3d7d4b7aa76aa86c2909202086f982c3" title="Вызывается на каждом шаге моделирования, внутри вызывает reset() у каждого контроллера.">reset()</a> у каждого контроллера. <br /></td></tr>
+<tr class="memitem:a4c992d5009411ea52c6743628fdf783b" id="r_a4c992d5009411ea52c6743628fdf783b"><td class="memItemLeft"><a id="a4c992d5009411ea52c6743628fdf783b" name="a4c992d5009411ea52c6743628fdf783b"></a>
+bool&#160;</td><td class="memItemRight"><b>is_remesh_time</b> () const noexcept</td></tr>
+<tr class="memdesc:a4c992d5009411ea52c6743628fdf783b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перестраивать ли сетку на текущем шаге. <br /></td></tr>
+<tr class="memitem:a2166d679fed86c44c99b1009d070a921" id="r_a2166d679fed86c44c99b1009d070a921"><td class="memItemLeft"><a id="a2166d679fed86c44c99b1009d070a921" name="a2166d679fed86c44c99b1009d070a921"></a>
+bool&#160;</td><td class="memItemRight"><b>is_stop_time</b> () const noexcept</td></tr>
+<tr class="memdesc:a2166d679fed86c44c99b1009d070a921"><td class="mdescLeft">&#160;</td><td class="mdescRight">Остановить ли моделирование на текущем шаге. <br /></td></tr>
+<tr class="memitem:af91d8f3937ec68dd812feffb317a22db" id="r_af91d8f3937ec68dd812feffb317a22db"><td class="memItemLeft"><a id="af91d8f3937ec68dd812feffb317a22db" name="af91d8f3937ec68dd812feffb317a22db"></a>
+bool&#160;</td><td class="memItemRight"><b>is_save_time</b> () const noexcept</td></tr>
+<tr class="memdesc:af91d8f3937ec68dd812feffb317a22db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохранить ли результаты на текущем шаге. <br /></td></tr>
+<tr class="memitem:a1f1702e178d78dfaad036cebc4b592b2" id="r_a1f1702e178d78dfaad036cebc4b592b2"><td class="memItemLeft"><a id="a1f1702e178d78dfaad036cebc4b592b2" name="a1f1702e178d78dfaad036cebc4b592b2"></a>
+bool&#160;</td><td class="memItemRight"><b>try_set_boundary_conditions_to_fem</b> () const</td></tr>
+<tr class="memdesc:a1f1702e178d78dfaad036cebc4b592b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает краевые условия в FEM (возвращает выставлены ли). <br /></td></tr>
+<tr class="memitem:a6e0af81d493b82b061950bae6a822870" id="r_a6e0af81d493b82b061950bae6a822870"><td class="memItemLeft"><a id="a6e0af81d493b82b061950bae6a822870" name="a6e0af81d493b82b061950bae6a822870"></a>
+bool&#160;</td><td class="memItemRight"><b>try_set_solver_task_to_fem</b> () const</td></tr>
+<tr class="memdesc:a6e0af81d493b82b061950bae6a822870"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает задание в FEM, которое устанавливает особенные условия для заданного солвера. <br /></td></tr>
+<tr class="memitem:a33644dcd49ea7b9d952850f06236ec07" id="r_a33644dcd49ea7b9d952850f06236ec07"><td class="memItemLeft"><a id="a33644dcd49ea7b9d952850f06236ec07" name="a33644dcd49ea7b9d952850f06236ec07"></a>
+std::unordered_map&lt; std::string, std::string &gt;&#160;</td><td class="memItemRight"><b>get_instruments_tasks</b> () const</td></tr>
+<tr class="memdesc:a33644dcd49ea7b9d952850f06236ec07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить задания инструментов. <br /></td></tr>
+<tr class="memitem:a5727bb59760bb64bd0eccbdf15cf0883" id="r_a5727bb59760bb64bd0eccbdf15cf0883"><td class="memItemLeft"><a id="a5727bb59760bb64bd0eccbdf15cf0883" name="a5727bb59760bb64bd0eccbdf15cf0883"></a>
+double&#160;</td><td class="memItemRight"><b>get_step_duration</b> () const</td></tr>
+<tr class="memdesc:a5727bb59760bb64bd0eccbdf15cf0883"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить время, за которое смещается инструмент. <br /></td></tr>
+<tr class="memitem:ad24bf9abf585957726ea8de359abb083" id="r_ad24bf9abf585957726ea8de359abb083"><td class="memItemLeft"><a id="ad24bf9abf585957726ea8de359abb083" name="ad24bf9abf585957726ea8de359abb083"></a>
+double&#160;</td><td class="memItemRight"><b>get_total_time</b> () const</td></tr>
+<tr class="memdesc:ad24bf9abf585957726ea8de359abb083"><td class="mdescLeft">&#160;</td><td class="mdescRight">Суммарное время с начала моделирования. <br /></td></tr>
+<tr class="memitem:a223523cb94c7e200aba2a6b1b2969326" id="r_a223523cb94c7e200aba2a6b1b2969326"><td class="memItemLeft"><a id="a223523cb94c7e200aba2a6b1b2969326" name="a223523cb94c7e200aba2a6b1b2969326"></a>
+size_t&#160;</td><td class="memItemRight"><b>get_step</b> () const</td></tr>
+<tr class="memdesc:a223523cb94c7e200aba2a6b1b2969326"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущий шаг моделирования. <br /></td></tr>
+<tr class="memitem:a00c4c2930adb225d3499707ba2613fa3" id="r_a00c4c2930adb225d3499707ba2613fa3"><td class="memItemLeft"><a id="a00c4c2930adb225d3499707ba2613fa3" name="a00c4c2930adb225d3499707ba2613fa3"></a>
+double&#160;</td><td class="memItemRight"><b>get_mesh_edge_length</b> () const</td></tr>
+<tr class="memdesc:a00c4c2930adb225d3499707ba2613fa3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить среднюю длину ребра сетки. <br /></td></tr>
+<tr class="memitem:a63278a78bff336d8adf1ba168322b6e1" id="r_a63278a78bff336d8adf1ba168322b6e1"><td class="memItemLeft"><a id="a63278a78bff336d8adf1ba168322b6e1" name="a63278a78bff336d8adf1ba168322b6e1"></a>
+const std::filesystem::path &amp;&#160;</td><td class="memItemRight"><b>get_saving_path_file</b> () const</td></tr>
+<tr class="memdesc:a63278a78bff336d8adf1ba168322b6e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает путь к файлу для сохранения результатов моделирования. <br /></td></tr>
+<tr class="memitem:aaa099e993e722ab10446aa5e09d57a76" id="r_aaa099e993e722ab10446aa5e09d57a76"><td class="memItemLeft"><a id="aaa099e993e722ab10446aa5e09d57a76" name="aaa099e993e722ab10446aa5e09d57a76"></a>
+void&#160;</td><td class="memItemRight"><b>set_saving_path_file</b> (const std::filesystem::path &amp;path_file)</td></tr>
+<tr class="memdesc:aaa099e993e722ab10446aa5e09d57a76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выставляет путь к файлу для сохранения результатов моделирования. <br /></td></tr>
+<tr class="memitem:a59a178511375f79a86721a5ef0ee6e6c" id="r_a59a178511375f79a86721a5ef0ee6e6c"><td class="memItemLeft"><a id="a59a178511375f79a86721a5ef0ee6e6c" name="a59a178511375f79a86721a5ef0ee6e6c"></a>
+const <a class="el" href="a01202.html">IStepController</a> *&#160;</td><td class="memItemRight"><b>get_step_controller</b> () const override</td></tr>
+<tr class="memdesc:a59a178511375f79a86721a5ef0ee6e6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отдаем контроллер шага в пользование без возможности изменения. <br /></td></tr>
+<tr class="memitem:af16329aa42ff58667f7cb98bd5284aab" id="r_af16329aa42ff58667f7cb98bd5284aab"><td class="memItemLeft"><a id="af16329aa42ff58667f7cb98bd5284aab" name="af16329aa42ff58667f7cb98bd5284aab"></a>
+const <a class="el" href="a01206.html">IStopCondition</a> *&#160;</td><td class="memItemRight"><b>get_stop_condition</b> () const override</td></tr>
+<tr class="memdesc:af16329aa42ff58667f7cb98bd5284aab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отдаем чекер времени остановки в пользование без возможности изменения. <br /></td></tr>
+<tr class="memitem:aa8a74c9dacf4ed610feb860b128eeb98" id="r_aa8a74c9dacf4ed610feb860b128eeb98"><td class="memItemLeft"><a id="aa8a74c9dacf4ed610feb860b128eeb98" name="aa8a74c9dacf4ed610feb860b128eeb98"></a>
+const <a class="el" href="a01194.html">ISavingController</a> *&#160;</td><td class="memItemRight"><b>get_saving_controller</b> () const override</td></tr>
+<tr class="memdesc:aa8a74c9dacf4ed610feb860b128eeb98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отдаем контроллер сохранения в пользование без возможности изменения. <br /></td></tr>
+<tr class="memitem:a81abf298c1aa1b8341dccfca01ec699b" id="r_a81abf298c1aa1b8341dccfca01ec699b"><td class="memItemLeft"><a id="a81abf298c1aa1b8341dccfca01ec699b" name="a81abf298c1aa1b8341dccfca01ec699b"></a>
+const <a class="el" href="a01190.html">IRemeshingController</a> *&#160;</td><td class="memItemRight"><b>get_remeshing_controller</b> () const override</td></tr>
+<tr class="memdesc:a81abf298c1aa1b8341dccfca01ec699b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отдаем контроллер перестроения сетки в пользование без возможности изменения. <br /></td></tr>
+<tr class="memitem:abc1d8d5a4ea28994bc20d8f3350fc338" id="r_abc1d8d5a4ea28994bc20d8f3350fc338"><td class="memItemLeft"><a id="abc1d8d5a4ea28994bc20d8f3350fc338" name="abc1d8d5a4ea28994bc20d8f3350fc338"></a>
+const ISolverTaskController *&#160;</td><td class="memItemRight"><b>get_solver_task_controller</b> () const override</td></tr>
+<tr class="memdesc:abc1d8d5a4ea28994bc20d8f3350fc338"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отдаем контроллер задания для солвера в пользование без возможности изменения. <br /></td></tr>
+<tr class="memitem:ab10283c7b86f7ea2cc0fc989aaeab164" id="r_ab10283c7b86f7ea2cc0fc989aaeab164"><td class="memItemLeft"><a id="ab10283c7b86f7ea2cc0fc989aaeab164" name="ab10283c7b86f7ea2cc0fc989aaeab164"></a>
+const IInstrumentsTaskController *&#160;</td><td class="memItemRight"><b>get_instruments_task_controller</b> () const override</td></tr>
+<tr class="memdesc:ab10283c7b86f7ea2cc0fc989aaeab164"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отдаем контроллер заданий для инструментов в пользование без возможности изменения. <br /></td></tr>
+<tr class="memitem:afcb0fa2af53596782e410c361daf4f13" id="r_afcb0fa2af53596782e410c361daf4f13"><td class="memItemLeft"><a id="afcb0fa2af53596782e410c361daf4f13" name="afcb0fa2af53596782e410c361daf4f13"></a>
+const IBoundaryConditionsController *&#160;</td><td class="memItemRight"><b>get_boundary_conditions_controller</b> () const override</td></tr>
+<tr class="memdesc:afcb0fa2af53596782e410c361daf4f13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отдаем контроллер краевых условий в пользование без возможности изменения. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс, хранящий и управляющий всеми сущностями, необходимые для установки и проведения моделирования. </p>
+<p>Сущности хранятся в private секции. Также этот класс осуществляет доступ к ним. </p>
+</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/include/core_wrapper/Project/<a class="el" href="a00503_source.html">ProcessManager.h</a></li>
+<li>core-wrapper/source/Files/Project/<b>ProcessManager.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

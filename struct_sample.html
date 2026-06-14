@@ -1,0 +1,319 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура Sample</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="struct_sample-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура Sample</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Структура, объединяющая внутренние данные образца.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_sample_8h_source.html">Sample.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a795b1355cf91445a3aec16ee18cdd823" id="r_a795b1355cf91445a3aec16ee18cdd823"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a795b1355cf91445a3aec16ee18cdd823">mesh_ready</a> = false</td></tr>
+<tr class="memdesc:a795b1355cf91445a3aec16ee18cdd823"><td class="mdescLeft">&#160;</td><td class="mdescRight">Готова ли геометрическая составляющая инструмента (материал игнорируется).  <br /></td></tr>
+<tr class="memitem:a811d9470ce44a6b32f83de9c2295fdc6" id="r_a811d9470ce44a6b32f83de9c2295fdc6"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a811d9470ce44a6b32f83de9c2295fdc6">nodes_number</a> = 0</td></tr>
+<tr class="memitem:a1cc612999272f8d0de8f44c30e0ee43d" id="r_a1cc612999272f8d0de8f44c30e0ee43d"><td class="memItemLeft">std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1cc612999272f8d0de8f44c30e0ee43d">nodes_data</a></td></tr>
+<tr class="memitem:a3a7692f7f8ad191a365590b89e115005" id="r_a3a7692f7f8ad191a365590b89e115005"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a3a7692f7f8ad191a365590b89e115005">elements_number</a> = 0</td></tr>
+<tr class="memitem:af3b7f203274b08f3704b7442e3604be2" id="r_af3b7f203274b08f3704b7442e3604be2"><td class="memItemLeft"><a class="el" href="class_entity_manager.html">EntityManager</a>&#160;</td><td class="memItemRight"><a class="el" href="#af3b7f203274b08f3704b7442e3604be2">element_manager</a></td></tr>
+<tr class="memdesc:af3b7f203274b08f3704b7442e3604be2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Элементы могут иметь разный набор узлов: треугольник, тетраэдр...  <br /></td></tr>
+<tr class="memitem:a0ceb8572de5b46724ab165171e6641fe" id="r_a0ceb8572de5b46724ab165171e6641fe"><td class="memItemLeft">std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0ceb8572de5b46724ab165171e6641fe">elements_data</a></td></tr>
+<tr class="memitem:a3005a7c6e06fc996f761121a06011430" id="r_a3005a7c6e06fc996f761121a06011430"><td class="memItemLeft">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3005a7c6e06fc996f761121a06011430">nodes_bound_ids</a></td></tr>
+<tr class="memdesc:a3005a7c6e06fc996f761121a06011430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Номера граничных узлов из массива nodes_data.  <br /></td></tr>
+<tr class="memitem:a6b25823e862083187594bb20c06683d8" id="r_a6b25823e862083187594bb20c06683d8"><td class="memItemLeft">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6b25823e862083187594bb20c06683d8">elements_bound_ids</a></td></tr>
+<tr class="memdesc:a6b25823e862083187594bb20c06683d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Номера граничных элементов из массива elements_data.  <br /></td></tr>
+<tr class="memitem:a331723124642be96a275402483e72c7f" id="r_a331723124642be96a275402483e72c7f"><td class="memItemLeft"><a class="el" href="class_entity_manager.html">EntityManager</a>&#160;</td><td class="memItemRight"><a class="el" href="#a331723124642be96a275402483e72c7f">bound_manager</a></td></tr>
+<tr class="memdesc:a331723124642be96a275402483e72c7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Граничная сущность может иметь разный набор узлов: отрезок (пара узлов), грань (3+ узлов)...  <br /></td></tr>
+<tr class="memitem:a5112f27686c353af78b158724aed90a6" id="r_a5112f27686c353af78b158724aed90a6"><td class="memItemLeft">std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5112f27686c353af78b158724aed90a6">bounds_data</a></td></tr>
+<tr class="memdesc:a5112f27686c353af78b158724aed90a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z.  <br /></td></tr>
+<tr class="memitem:a5784e52c4ce88b05470cd73b08ab537a" id="r_a5784e52c4ce88b05470cd73b08ab537a"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="struct_i_material.html">IMaterial</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5784e52c4ce88b05470cd73b08ab537a">ptr_material</a> = nullptr</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Структура, объединяющая внутренние данные образца. </p>
+</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a331723124642be96a275402483e72c7f" name="a331723124642be96a275402483e72c7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a331723124642be96a275402483e72c7f">&#9670;&#160;</a></span>bound_manager</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_entity_manager.html">EntityManager</a> Sample::bound_manager</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Граничная сущность может иметь разный набор узлов: отрезок (пара узлов), грань (3+ узлов)... </p>
+
+</div>
+</div>
+<a id="a5112f27686c353af78b158724aed90a6" name="a5112f27686c353af78b158724aed90a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5112f27686c353af78b158724aed90a6">&#9670;&#160;</a></span>bounds_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;std::string, std::vector&lt;double&gt; &gt; Sample::bounds_data</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z. </p>
+
+</div>
+</div>
+<a id="af3b7f203274b08f3704b7442e3604be2" name="af3b7f203274b08f3704b7442e3604be2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3b7f203274b08f3704b7442e3604be2">&#9670;&#160;</a></span>element_manager</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_entity_manager.html">EntityManager</a> Sample::element_manager</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Элементы могут иметь разный набор узлов: треугольник, тетраэдр... </p>
+
+</div>
+</div>
+<a id="a6b25823e862083187594bb20c06683d8" name="a6b25823e862083187594bb20c06683d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b25823e862083187594bb20c06683d8">&#9670;&#160;</a></span>elements_bound_ids</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;uint32_t&gt; Sample::elements_bound_ids</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Номера граничных элементов из массива elements_data. </p>
+
+</div>
+</div>
+<a id="a0ceb8572de5b46724ab165171e6641fe" name="a0ceb8572de5b46724ab165171e6641fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ceb8572de5b46724ab165171e6641fe">&#9670;&#160;</a></span>elements_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;std::string, std::vector&lt;double&gt; &gt; Sample::elements_data</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3a7692f7f8ad191a365590b89e115005" name="a3a7692f7f8ad191a365590b89e115005"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a7692f7f8ad191a365590b89e115005">&#9670;&#160;</a></span>elements_number</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Sample::elements_number = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a795b1355cf91445a3aec16ee18cdd823" name="a795b1355cf91445a3aec16ee18cdd823"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a795b1355cf91445a3aec16ee18cdd823">&#9670;&#160;</a></span>mesh_ready</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Sample::mesh_ready = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Готова ли геометрическая составляющая инструмента (материал игнорируется). </p>
+
+</div>
+</div>
+<a id="a3005a7c6e06fc996f761121a06011430" name="a3005a7c6e06fc996f761121a06011430"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3005a7c6e06fc996f761121a06011430">&#9670;&#160;</a></span>nodes_bound_ids</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;uint32_t&gt; Sample::nodes_bound_ids</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Номера граничных узлов из массива nodes_data. </p>
+
+</div>
+</div>
+<a id="a1cc612999272f8d0de8f44c30e0ee43d" name="a1cc612999272f8d0de8f44c30e0ee43d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1cc612999272f8d0de8f44c30e0ee43d">&#9670;&#160;</a></span>nodes_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;std::string, std::vector&lt;double&gt; &gt; Sample::nodes_data</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a811d9470ce44a6b32f83de9c2295fdc6" name="a811d9470ce44a6b32f83de9c2295fdc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a811d9470ce44a6b32f83de9c2295fdc6">&#9670;&#160;</a></span>nodes_number</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Sample::nodes_number = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5784e52c4ce88b05470cd73b08ab537a" name="a5784e52c4ce88b05470cd73b08ab537a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5784e52c4ce88b05470cd73b08ab537a">&#9670;&#160;</a></span>ptr_material</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="struct_i_material.html">IMaterial</a>&gt; Sample::ptr_material = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>core-wrapper/fem/source/<a class="el" href="_sample_8h_source.html">Sample.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

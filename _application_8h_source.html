@@ -1,0 +1,184 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл source/Application/Application.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_7f9bf8e90d51c93da6fcdf3d89e1a72c.html">Application</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">Application.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_application_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="_project_job_8h.html">core_wrapper/Jobs/ProjectJob.h</a>&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;<a class="code" href="_state_window_8h.html">Application/StateWindow.h</a>&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QApplication&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QMainWindow&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="_input_box_widget_8h.html">qt-widgets/InputBoxWidget.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="_render_data_8h.html">render-data/RenderData.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_application.html">   12</a></span><span class="keyword">class </span><a class="code hl_function" href="class_application.html#a281649d1055ec5c11f9beb4b06129978">Application</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <a class="code hl_function" href="class_application.html#a281649d1055ec5c11f9beb4b06129978">Application</a>(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>* argv[]) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_application.html#a5732683ca0aaaa6b78f919e6dc93a0e2">launch</a>() <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_application.html#a219184efd3b6af4883f80c8e0e3fd7eb">set_next_state</a>(<span class="keyword">const</span> QString&amp; title, <a class="code hl_struct" href="struct_i_state_widget.html">IStateWidget</a>* widget) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_application.html#ad96fe0366fcba5afffd160a51447cf97">   18</a></span>    <span class="keyword">struct </span><a class="code hl_function" href="struct_application_1_1_q_t_initializer.html#a221a3151a74c79cb4ae9dc85b218e69a">QTInitializer</a> { <a class="code hl_function" href="struct_application_1_1_q_t_initializer.html#a221a3151a74c79cb4ae9dc85b218e69a">QTInitializer</a>(); } <a class="code hl_variable" href="class_application.html#ad96fe0366fcba5afffd160a51447cf97">m_initializer</a>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_application.html#a004bd81c91803ff80aa1e43635b80b33">   19</a></span>    QApplication <a class="code hl_variable" href="class_application.html#a004bd81c91803ff80aa1e43635b80b33">m_app</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_application.html#a83239514f14a4dd267dcec3782506e7d">   20</a></span>    <a class="code hl_class" href="class_state_window.html">StateWindow</a> <a class="code hl_variable" href="class_application.html#a83239514f14a4dd267dcec3782506e7d">m_window</a>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>: <span class="comment">// Настройки численного метода (МКЭ):</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_application.html#ad5fa47de6fa00bd7c245369ae3e0531c">   22</a></span>    QString <a class="code hl_variable" href="class_application.html#ad5fa47de6fa00bd7c245369ae3e0531c">project_file_res</a>; </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_application.html#ab3fbea9723053433cb487b5d574b8d42">   23</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_application.html#ab3fbea9723053433cb487b5d574b8d42">total_time</a> = 0.0; </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_application.html#abb484dd95aa84a3431eaee84ea974d29">   24</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_application.html#abb484dd95aa84a3431eaee84ea974d29">delta_time_initial</a> = 0.0005; </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_application.html#a10826333959a849debd54b56ea63023d">   25</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_application.html#a10826333959a849debd54b56ea63023d">delta_time_max</a> = 0.5; </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_application.html#a41888c34ff9d374ccf3cb9cf5ad9cff4">   26</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_application.html#a41888c34ff9d374ccf3cb9cf5ad9cff4">factor</a> = 1.0; </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="class_application.html#aa01457a7147c0519d7ac54938f8cc589">   27</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_application.html#aa01457a7147c0519d7ac54938f8cc589">fem_iteration_error</a> = 0.0001; </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_application.html#a46278677a946280acccb2c246f52210b">   28</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_application.html#a46278677a946280acccb2c246f52210b">fem_iterations_per_step_maximum_number</a> = 400; </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_application.html#ae649c13677fbb69a904e3e3554ff4625">   29</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_application.html#ae649c13677fbb69a904e3e3554ff4625">fem_remeshing_step</a> = 0; </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_application.html#a1ec0ee1c03672b409923a0c56a21e07e">   30</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_application.html#a1ec0ee1c03672b409923a0c56a21e07e">fem_mesh_edge_length</a> = 0.5; </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_application.html#ab4602f3ac03398e44d0b317507fdc647">   31</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_application.html#ab4602f3ac03398e44d0b317507fdc647">m_mu</a> = 1.0; </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_application.html#adc8feb46efce736153019434daa0ddbf">   32</a></span>    std::map&lt;double, double&gt; <a class="code hl_variable" href="class_application.html#adc8feb46efce736153019434daa0ddbf">m_time_pressure_table</a>; </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_application.html#ad303d29224cd2a9e038beb27e68d1549">   35</a></span>    <a class="code hl_struct" href="struct_render_data.html">RenderData</a> <a class="code hl_variable" href="class_application.html#ad303d29224cd2a9e038beb27e68d1549">m_render_data</a>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_application.html#a8e5754c10d08db54f37e78246cc92583">   36</a></span>    QJsonObject <a class="code hl_variable" href="class_application.html#a8e5754c10d08db54f37e78246cc92583">m_current_project_json</a>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="class_application.html#aa4469222812e2519dc951cfdbe7ff8d8">   37</a></span>    <a class="code hl_class" href="classfem_1_1_project_job.html">fem::ProjectJob</a> <a class="code hl_variable" href="class_application.html#aa4469222812e2519dc951cfdbe7ff8d8">m_project_job</a>; </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>};</div>
+</div>
+<div class="ttc" id="a_input_box_widget_8h_html"><div class="ttname"><a href="_input_box_widget_8h.html">InputBoxWidget.h</a></div></div>
+<div class="ttc" id="a_project_job_8h_html"><div class="ttname"><a href="_project_job_8h.html">ProjectJob.h</a></div></div>
+<div class="ttc" id="a_render_data_8h_html"><div class="ttname"><a href="_render_data_8h.html">RenderData.h</a></div></div>
+<div class="ttc" id="a_state_window_8h_html"><div class="ttname"><a href="_state_window_8h.html">StateWindow.h</a></div></div>
+<div class="ttc" id="aclass_application_html_a004bd81c91803ff80aa1e43635b80b33"><div class="ttname"><a href="class_application.html#a004bd81c91803ff80aa1e43635b80b33">Application::m_app</a></div><div class="ttdeci">QApplication m_app</div><div class="ttdef"><b>Определения</b> Application.h:19</div></div>
+<div class="ttc" id="aclass_application_html_a10826333959a849debd54b56ea63023d"><div class="ttname"><a href="class_application.html#a10826333959a849debd54b56ea63023d">Application::delta_time_max</a></div><div class="ttdeci">double delta_time_max</div><div class="ttdoc">максимальный шаг моделирования</div><div class="ttdef"><b>Определения</b> Application.h:25</div></div>
+<div class="ttc" id="aclass_application_html_a1ec0ee1c03672b409923a0c56a21e07e"><div class="ttname"><a href="class_application.html#a1ec0ee1c03672b409923a0c56a21e07e">Application::fem_mesh_edge_length</a></div><div class="ttdeci">double fem_mesh_edge_length</div><div class="ttdoc">Размер ребра сетки, используемый при перестроении сетки.</div><div class="ttdef"><b>Определения</b> Application.h:30</div></div>
+<div class="ttc" id="aclass_application_html_a219184efd3b6af4883f80c8e0e3fd7eb"><div class="ttname"><a href="class_application.html#a219184efd3b6af4883f80c8e0e3fd7eb">Application::set_next_state</a></div><div class="ttdeci">void set_next_state(const QString &amp;title, IStateWidget *widget) noexcept</div><div class="ttdef"><b>Определения</b> Application.cpp:46</div></div>
+<div class="ttc" id="aclass_application_html_a281649d1055ec5c11f9beb4b06129978"><div class="ttname"><a href="class_application.html#a281649d1055ec5c11f9beb4b06129978">Application::Application</a></div><div class="ttdeci">Application(int argc, char *argv[]) noexcept</div><div class="ttdef"><b>Определения</b> Application.cpp:19</div></div>
+<div class="ttc" id="aclass_application_html_a41888c34ff9d374ccf3cb9cf5ad9cff4"><div class="ttname"><a href="class_application.html#a41888c34ff9d374ccf3cb9cf5ad9cff4">Application::factor</a></div><div class="ttdeci">double factor</div><div class="ttdoc">как мельчить шаг</div><div class="ttdef"><b>Определения</b> Application.h:26</div></div>
+<div class="ttc" id="aclass_application_html_a46278677a946280acccb2c246f52210b"><div class="ttname"><a href="class_application.html#a46278677a946280acccb2c246f52210b">Application::fem_iterations_per_step_maximum_number</a></div><div class="ttdeci">int fem_iterations_per_step_maximum_number</div><div class="ttdoc">Максимальное количесто итераций на одном шаге FEM (верифицировано с Abaqus при значении 400).</div><div class="ttdef"><b>Определения</b> Application.h:28</div></div>
+<div class="ttc" id="aclass_application_html_a5732683ca0aaaa6b78f919e6dc93a0e2"><div class="ttname"><a href="class_application.html#a5732683ca0aaaa6b78f919e6dc93a0e2">Application::launch</a></div><div class="ttdeci">int launch() noexcept</div><div class="ttdef"><b>Определения</b> Application.cpp:40</div></div>
+<div class="ttc" id="aclass_application_html_a83239514f14a4dd267dcec3782506e7d"><div class="ttname"><a href="class_application.html#a83239514f14a4dd267dcec3782506e7d">Application::m_window</a></div><div class="ttdeci">StateWindow m_window</div><div class="ttdef"><b>Определения</b> Application.h:20</div></div>
+<div class="ttc" id="aclass_application_html_a8e5754c10d08db54f37e78246cc92583"><div class="ttname"><a href="class_application.html#a8e5754c10d08db54f37e78246cc92583">Application::m_current_project_json</a></div><div class="ttdeci">QJsonObject m_current_project_json</div><div class="ttdef"><b>Определения</b> Application.h:36</div></div>
+<div class="ttc" id="aclass_application_html_aa01457a7147c0519d7ac54938f8cc589"><div class="ttname"><a href="class_application.html#aa01457a7147c0519d7ac54938f8cc589">Application::fem_iteration_error</a></div><div class="ttdeci">double fem_iteration_error</div><div class="ttdoc">Максимальное значение невязки при расчёте FEM.</div><div class="ttdef"><b>Определения</b> Application.h:27</div></div>
+<div class="ttc" id="aclass_application_html_aa4469222812e2519dc951cfdbe7ff8d8"><div class="ttname"><a href="class_application.html#aa4469222812e2519dc951cfdbe7ff8d8">Application::m_project_job</a></div><div class="ttdeci">fem::ProjectJob m_project_job</div><div class="ttdoc">Джоба с которой работаем</div><div class="ttdef"><b>Определения</b> Application.h:37</div></div>
+<div class="ttc" id="aclass_application_html_ab3fbea9723053433cb487b5d574b8d42"><div class="ttname"><a href="class_application.html#ab3fbea9723053433cb487b5d574b8d42">Application::total_time</a></div><div class="ttdeci">double total_time</div><div class="ttdoc">общее время моделирования</div><div class="ttdef"><b>Определения</b> Application.h:23</div></div>
+<div class="ttc" id="aclass_application_html_ab4602f3ac03398e44d0b317507fdc647"><div class="ttname"><a href="class_application.html#ab4602f3ac03398e44d0b317507fdc647">Application::m_mu</a></div><div class="ttdeci">double m_mu</div><div class="ttdoc">По умолчанию стоит прилипание (0 - скольжение, 1 - прилипание).</div><div class="ttdef"><b>Определения</b> Application.h:31</div></div>
+<div class="ttc" id="aclass_application_html_abb484dd95aa84a3431eaee84ea974d29"><div class="ttname"><a href="class_application.html#abb484dd95aa84a3431eaee84ea974d29">Application::delta_time_initial</a></div><div class="ttdeci">double delta_time_initial</div><div class="ttdoc">изначальный шаг моделирования</div><div class="ttdef"><b>Определения</b> Application.h:24</div></div>
+<div class="ttc" id="aclass_application_html_ad303d29224cd2a9e038beb27e68d1549"><div class="ttname"><a href="class_application.html#ad303d29224cd2a9e038beb27e68d1549">Application::m_render_data</a></div><div class="ttdeci">RenderData m_render_data</div><div class="ttdef"><b>Определения</b> Application.h:35</div></div>
+<div class="ttc" id="aclass_application_html_ad5fa47de6fa00bd7c245369ae3e0531c"><div class="ttname"><a href="class_application.html#ad5fa47de6fa00bd7c245369ae3e0531c">Application::project_file_res</a></div><div class="ttdeci">QString project_file_res</div><div class="ttdoc">файл, куда сохраняется весь проект (формат .res)</div><div class="ttdef"><b>Определения</b> Application.h:22</div></div>
+<div class="ttc" id="aclass_application_html_ad96fe0366fcba5afffd160a51447cf97"><div class="ttname"><a href="class_application.html#ad96fe0366fcba5afffd160a51447cf97">Application::m_initializer</a></div><div class="ttdeci">struct Application::QTInitializer m_initializer</div></div>
+<div class="ttc" id="aclass_application_html_adc8feb46efce736153019434daa0ddbf"><div class="ttname"><a href="class_application.html#adc8feb46efce736153019434daa0ddbf">Application::m_time_pressure_table</a></div><div class="ttdeci">std::map&lt; double, double &gt; m_time_pressure_table</div><div class="ttdoc">таблица время-давление (если есть)</div><div class="ttdef"><b>Определения</b> Application.h:32</div></div>
+<div class="ttc" id="aclass_application_html_ae649c13677fbb69a904e3e3554ff4625"><div class="ttname"><a href="class_application.html#ae649c13677fbb69a904e3e3554ff4625">Application::fem_remeshing_step</a></div><div class="ttdeci">int fem_remeshing_step</div><div class="ttdoc">Количество шагов до перестроения сетки (перестроение не происходит при значении равным 0).</div><div class="ttdef"><b>Определения</b> Application.h:29</div></div>
+<div class="ttc" id="aclass_state_window_html"><div class="ttname"><a href="class_state_window.html">StateWindow</a></div><div class="ttdef"><b>Определения</b> StateWindow.h:10</div></div>
+<div class="ttc" id="aclassfem_1_1_project_job_html"><div class="ttname"><a href="classfem_1_1_project_job.html">fem::ProjectJob</a></div><div class="ttdef"><b>Определения</b> ProjectJob.h:13</div></div>
+<div class="ttc" id="astruct_application_1_1_q_t_initializer_html_a221a3151a74c79cb4ae9dc85b218e69a"><div class="ttname"><a href="struct_application_1_1_q_t_initializer.html#a221a3151a74c79cb4ae9dc85b218e69a">Application::QTInitializer::QTInitializer</a></div><div class="ttdeci">QTInitializer()</div><div class="ttdef"><b>Определения</b> Application.cpp:9</div></div>
+<div class="ttc" id="astruct_i_state_widget_html"><div class="ttname"><a href="struct_i_state_widget.html">IStateWidget</a></div><div class="ttdef"><b>Определения</b> StateWindow.h:5</div></div>
+<div class="ttc" id="astruct_render_data_html"><div class="ttname"><a href="struct_render_data.html">RenderData</a></div><div class="ttdoc">Класс для обработки данных для отображения.</div><div class="ttdef"><b>Определения</b> RenderData.h:18</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

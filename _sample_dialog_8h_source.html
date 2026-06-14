@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл source/States/Project/SampleDialog.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li><li class="navelem"><a href="dir_8143414a7e3ff4698a2d74bbd8fe3a8a.html">States</a></li><li class="navelem"><a href="dir_b66d2433d983510c887ebff0cf5ef132.html">Project</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">SampleDialog.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_sample_dialog_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QDialog&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QMap&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QString&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QComboBox&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QDoubleSpinBox&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QStackedWidget&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_sample_editor_dialog.html">   10</a></span><span class="keyword">class </span><a class="code hl_function" href="class_sample_editor_dialog.html#a2ab9bab703ec9293f76b71f8600ef19b">SampleEditorDialog</a> : <span class="keyword">public</span> QDialog {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    Q_OBJECT</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_sample_editor_dialog.html#a2ab9bab703ec9293f76b71f8600ef19b">SampleEditorDialog</a>(<span class="keyword">const</span> QString&amp; current_path = <span class="stringliteral">&quot;&quot;</span>, QWidget* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_sample_editor_dialog.html#afca931b2ad568d0a1938882a5a72a123">   14</a></span>    QString <a class="code hl_function" href="class_sample_editor_dialog.html#afca931b2ad568d0a1938882a5a72a123">get_sample_path</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_sample_editor_dialog.html#af78fc44dfadc4aba32da63183d99b165">m_sample_path</a>; }</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_sample_editor_dialog.html#a9965347f6c2c6b62d97970588bf097ab">load_from_file</a>(<span class="keyword">const</span> QString&amp; path);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_sample_editor_dialog.html#af2135e21138e75c9308b32ebed01871f">save_file</a>();</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_sample_editor_dialog.html#af78fc44dfadc4aba32da63183d99b165">   19</a></span>    QString <a class="code hl_variable" href="class_sample_editor_dialog.html#af78fc44dfadc4aba32da63183d99b165">m_sample_path</a> = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_sample_editor_dialog.html#a1a689cea8e9ff8b72923e2918b538d73">   20</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sample_editor_dialog.html#a1a689cea8e9ff8b72923e2918b538d73">m_width_sample</a> = 10;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_sample_editor_dialog.html#a134711dd5fabeb8b678ecd6f388eacf9">   21</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sample_editor_dialog.html#a134711dd5fabeb8b678ecd6f388eacf9">m_height_sample</a> = 1;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_sample_editor_dialog.html#a7214cb077e7e0ce474b887057e433852">   22</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_sample_editor_dialog.html#a7214cb077e7e0ce474b887057e433852">m_mesh_edge_length</a> = 1.0;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+</div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_a134711dd5fabeb8b678ecd6f388eacf9"><div class="ttname"><a href="class_sample_editor_dialog.html#a134711dd5fabeb8b678ecd6f388eacf9">SampleEditorDialog::m_height_sample</a></div><div class="ttdeci">double m_height_sample</div><div class="ttdef"><b>Определения</b> SampleDialog.h:21</div></div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_a1a689cea8e9ff8b72923e2918b538d73"><div class="ttname"><a href="class_sample_editor_dialog.html#a1a689cea8e9ff8b72923e2918b538d73">SampleEditorDialog::m_width_sample</a></div><div class="ttdeci">double m_width_sample</div><div class="ttdef"><b>Определения</b> SampleDialog.h:20</div></div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_a2ab9bab703ec9293f76b71f8600ef19b"><div class="ttname"><a href="class_sample_editor_dialog.html#a2ab9bab703ec9293f76b71f8600ef19b">SampleEditorDialog::SampleEditorDialog</a></div><div class="ttdeci">SampleEditorDialog(const QString &amp;current_path=&quot;&quot;, QWidget *parent=nullptr)</div><div class="ttdef"><b>Определения</b> SampleDialog.cpp:13</div></div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_a7214cb077e7e0ce474b887057e433852"><div class="ttname"><a href="class_sample_editor_dialog.html#a7214cb077e7e0ce474b887057e433852">SampleEditorDialog::m_mesh_edge_length</a></div><div class="ttdeci">double m_mesh_edge_length</div><div class="ttdef"><b>Определения</b> SampleDialog.h:22</div></div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_a9965347f6c2c6b62d97970588bf097ab"><div class="ttname"><a href="class_sample_editor_dialog.html#a9965347f6c2c6b62d97970588bf097ab">SampleEditorDialog::load_from_file</a></div><div class="ttdeci">void load_from_file(const QString &amp;path)</div><div class="ttdef"><b>Определения</b> SampleDialog.cpp:45</div></div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_af2135e21138e75c9308b32ebed01871f"><div class="ttname"><a href="class_sample_editor_dialog.html#af2135e21138e75c9308b32ebed01871f">SampleEditorDialog::save_file</a></div><div class="ttdeci">void save_file()</div><div class="ttdef"><b>Определения</b> SampleDialog.cpp:78</div></div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_af78fc44dfadc4aba32da63183d99b165"><div class="ttname"><a href="class_sample_editor_dialog.html#af78fc44dfadc4aba32da63183d99b165">SampleEditorDialog::m_sample_path</a></div><div class="ttdeci">QString m_sample_path</div><div class="ttdef"><b>Определения</b> SampleDialog.h:19</div></div>
+<div class="ttc" id="aclass_sample_editor_dialog_html_afca931b2ad568d0a1938882a5a72a123"><div class="ttname"><a href="class_sample_editor_dialog.html#afca931b2ad568d0a1938882a5a72a123">SampleEditorDialog::get_sample_path</a></div><div class="ttdeci">QString get_sample_path() const</div><div class="ttdef"><b>Определения</b> SampleDialog.h:14</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

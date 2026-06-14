@@ -1,0 +1,154 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Solver/IHeatConductionSolver.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>fem</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>Solver</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">IHeatConductionSolver.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="a00266.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. </span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * Copyright (c) FemHseTeam</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Source code available at: https://git.miem.hse.ru/1566/fem */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;<a class="code" href="a00263.html">Solver/ISolver.h</a>&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;<a class="code" href="a00368.html">Material/IHeatConductivityMaterial.h</a>&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="a01078.html">   15</a></span><span class="keyword">class </span><a class="code hl_class" href="a01078.html">IHeatConductionSolver</a> : <span class="keyword">public</span> ISolver {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">using </span>ISolver::ISolver;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="a01078.html#a13d746f4d3d419e7e65bd4fd2db06b56">   18</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01078.html#a13d746f4d3d419e7e65bd4fd2db06b56">set_material</a>(<span class="keyword">const</span> <a class="code hl_struct" href="a00990.html">IHeatConductivityMaterial</a>&amp; material)<span class="keyword"> override </span>{ m_ptr_material = &amp;material; }</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01078.html#a43fcdaa60fb80f1d57eafbe8fa33a890">set_solver_task</a>(<span class="keyword">const</span> nlohmann::json&amp; task_json) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01078.html#ae2e0954859b9e07851647aaa0d0dc182">prepare_to_compute_solver_category</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    std::optional&lt;uint32_t&gt; <a class="code hl_function" href="a01078.html#ac7974b0487fc244b632a50584329c702">get_fem_solution_id_shift</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* component_id) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    std::optional&lt;uint32_t&gt; <a class="code hl_function" href="a01078.html#a33ba7e37ed8fe322806312e96cc8abf8">get_fem_rhs_id_shift</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* component_id) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">virtual</span> <span class="keywordtype">double</span> compute_boundary_fem_rhs_value(uint32_t node_id, <span class="keywordtype">double</span> boundary_fem_rhs_value) = 0;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01078.html#a5fe3cb7cb88c83adf8dfaee42778749c">save_solution</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    std::map&lt;uint32_t, double&gt; m_inner_heat_source;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keyword">const</span> <a class="code hl_struct" href="a00990.html">IHeatConductivityMaterial</a>* m_ptr_material = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>};</div>
+</div>
+<div class="ttc" id="aa00263_html"><div class="ttname"><a href="a00263.html">ISolver.h</a></div></div>
+<div class="ttc" id="aa00368_html"><div class="ttname"><a href="a00368.html">IHeatConductivityMaterial.h</a></div></div>
+<div class="ttc" id="aa00990_html"><div class="ttname"><a href="a00990.html">IHeatConductivityMaterial</a></div><div class="ttdoc">Температурные свойства материала</div><div class="ttdef"><b>Определения</b> IHeatConductivityMaterial.h:13</div></div>
+<div class="ttc" id="aa01078_html"><div class="ttname"><a href="a01078.html">IHeatConductionSolver</a></div><div class="ttdoc">Абстрактный класс для солверов для расчета распределения температур.</div><div class="ttdef"><b>Определения</b> IHeatConductionSolver.h:15</div></div>
+<div class="ttc" id="aa01078_html_a13d746f4d3d419e7e65bd4fd2db06b56"><div class="ttname"><a href="a01078.html#a13d746f4d3d419e7e65bd4fd2db06b56">IHeatConductionSolver::set_material</a></div><div class="ttdeci">void set_material(const IHeatConductivityMaterial &amp;material) override</div><div class="ttdoc">Hook: заменить, если подходит.</div><div class="ttdef"><b>Определения</b> IHeatConductionSolver.h:18</div></div>
+<div class="ttc" id="aa01078_html_a33ba7e37ed8fe322806312e96cc8abf8"><div class="ttname"><a href="a01078.html#a33ba7e37ed8fe322806312e96cc8abf8">IHeatConductionSolver::get_fem_rhs_id_shift</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; get_fem_rhs_id_shift(const char *component_id) override</div><div class="ttdoc">Возвращает размер смещения индекса в векторе правой части m_fem_rhs, под которым находятся данные о к...</div><div class="ttdef"><b>Определения</b> IHeatConductionSolver.cpp:69</div></div>
+<div class="ttc" id="aa01078_html_a43fcdaa60fb80f1d57eafbe8fa33a890"><div class="ttname"><a href="a01078.html#a43fcdaa60fb80f1d57eafbe8fa33a890">IHeatConductionSolver::set_solver_task</a></div><div class="ttdeci">void set_solver_task(const nlohmann::json &amp;task_json) override</div><div class="ttdoc">Устанавливает задание.</div><div class="ttdef"><b>Определения</b> IHeatConductionSolver.cpp:13</div></div>
+<div class="ttc" id="aa01078_html_a5fe3cb7cb88c83adf8dfaee42778749c"><div class="ttname"><a href="a01078.html#a5fe3cb7cb88c83adf8dfaee42778749c">IHeatConductionSolver::save_solution</a></div><div class="ttdeci">void save_solution() override</div><div class="ttdoc">Сохраняет из m_fem_solution температуру T в узлы образца.</div><div class="ttdef"><b>Определения</b> IHeatConductionSolver.cpp:20</div></div>
+<div class="ttc" id="aa01078_html_ac7974b0487fc244b632a50584329c702"><div class="ttname"><a href="a01078.html#ac7974b0487fc244b632a50584329c702">IHeatConductionSolver::get_fem_solution_id_shift</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; get_fem_solution_id_shift(const char *component_id) override</div><div class="ttdoc">Возвращает размер смещения индекса в решении m_fem_solution, под которым находятся данные о компонент...</div><div class="ttdef"><b>Определения</b> IHeatConductionSolver.cpp:62</div></div>
+<div class="ttc" id="aa01078_html_ae2e0954859b9e07851647aaa0d0dc182"><div class="ttname"><a href="a01078.html#ae2e0954859b9e07851647aaa0d0dc182">IHeatConductionSolver::prepare_to_compute_solver_category</a></div><div class="ttdeci">void prepare_to_compute_solver_category() override</div><div class="ttdoc">Тут важно вызывать метод resize_fem_arrays(...) и установить ассоциацию с материалом material-&gt;link(*...</div><div class="ttdef"><b>Определения</b> IHeatConductionSolver.cpp:29</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,474 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс MeshSettingsWidget</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="class_mesh_settings_widget-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс MeshSettingsWidget</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Подвиджет настроек меша: заголовок (иконка + название), кнопка переключения режима отображения (рёбра / грани / рёбра+грани) и слайдер прозрачности.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_mesh_settings_widget_8h_source.html">MeshSettingsWidget.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:MeshSettingsWidget:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_mesh_settings_widget.png" alt=""/>
+ </div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a398b36726c2a541a23de5352a80fc6c7" id="r_a398b36726c2a541a23de5352a80fc6c7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a398b36726c2a541a23de5352a80fc6c7">display_mode_changed</a> (<a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> mode)</td></tr>
+<tr class="memdesc:a398b36726c2a541a23de5352a80fc6c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об изменении режима отображения меша.  <br /></td></tr>
+<tr class="memitem:a110797389225a135edd123f5371a8e6c" id="r_a110797389225a135edd123f5371a8e6c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a110797389225a135edd123f5371a8e6c">opacity_changed</a> (double opacity)</td></tr>
+<tr class="memdesc:a110797389225a135edd123f5371a8e6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об изменении прозрачности.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ac8469190b70fe20a2f28c066853ecf99" id="r_ac8469190b70fe20a2f28c066853ecf99"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac8469190b70fe20a2f28c066853ecf99">MeshSettingsWidget</a> (QWidget *parent, const QString &amp;icon_path, const QString &amp;title, const QString &amp;opacity_icon_path, double initial_opacity=1.0)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:abc570d6a9e09fb5a412593b9d707ae11" id="r_abc570d6a9e09fb5a412593b9d707ae11"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abc570d6a9e09fb5a412593b9d707ae11">cycle_display_mode</a> ()</td></tr>
+<tr class="memdesc:abc570d6a9e09fb5a412593b9d707ae11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переключает режим отображения по циклу: рёбра → грани → рёбра+грани → рёбра → ...  <br /></td></tr>
+<tr class="memitem:a47c77e02448d7da71408f2af7cb64b24" id="r_a47c77e02448d7da71408f2af7cb64b24"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a47c77e02448d7da71408f2af7cb64b24">update_mode_button_icon</a> ()</td></tr>
+<tr class="memdesc:a47c77e02448d7da71408f2af7cb64b24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет иконку кнопки режима в соответствии с текущим m_mode.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a9cbd948ce5eedf20e4cefe6638c35074" id="r_a9cbd948ce5eedf20e4cefe6638c35074"><td class="memItemLeft"><a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9cbd948ce5eedf20e4cefe6638c35074">m_mode</a> = <a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></td></tr>
+<tr class="memdesc:a9cbd948ce5eedf20e4cefe6638c35074"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущий режим отображения.  <br /></td></tr>
+<tr class="memitem:aff99cc82b58796f2082ea92981324724" id="r_aff99cc82b58796f2082ea92981324724"><td class="memItemLeft">QPushButton *&#160;</td><td class="memItemRight"><a class="el" href="#aff99cc82b58796f2082ea92981324724">m_mode_button</a> = nullptr</td></tr>
+<tr class="memdesc:aff99cc82b58796f2082ea92981324724"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка циклического переключения режима.  <br /></td></tr>
+<tr class="memitem:aa3f55aa1b8de607b5e280676f21955b1" id="r_aa3f55aa1b8de607b5e280676f21955b1"><td class="memItemLeft">QSlider *&#160;</td><td class="memItemRight"><a class="el" href="#aa3f55aa1b8de607b5e280676f21955b1">m_opacity_slider</a> = nullptr</td></tr>
+<tr class="memdesc:aa3f55aa1b8de607b5e280676f21955b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слайдер прозрачности.  <br /></td></tr>
+<tr class="memitem:ae65254f53971b6a38ca7081bca0355cd" id="r_ae65254f53971b6a38ca7081bca0355cd"><td class="memItemLeft">QIcon&#160;</td><td class="memItemRight"><a class="el" href="#ae65254f53971b6a38ca7081bca0355cd">m_icon_edges</a></td></tr>
+<tr class="memdesc:ae65254f53971b6a38ca7081bca0355cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Иконка режима «только рёбра».  <br /></td></tr>
+<tr class="memitem:a38c539ed861a72b90666e93a58de3806" id="r_a38c539ed861a72b90666e93a58de3806"><td class="memItemLeft">QIcon&#160;</td><td class="memItemRight"><a class="el" href="#a38c539ed861a72b90666e93a58de3806">m_icon_surface</a></td></tr>
+<tr class="memdesc:a38c539ed861a72b90666e93a58de3806"><td class="mdescLeft">&#160;</td><td class="mdescRight">Иконка режима «только грани».  <br /></td></tr>
+<tr class="memitem:a4660c5fb0adc96e8462e1e120377ab03" id="r_a4660c5fb0adc96e8462e1e120377ab03"><td class="memItemLeft">QIcon&#160;</td><td class="memItemRight"><a class="el" href="#a4660c5fb0adc96e8462e1e120377ab03">m_icon_both</a></td></tr>
+<tr class="memdesc:a4660c5fb0adc96e8462e1e120377ab03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Иконка режима «рёбра + грани».  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Подвиджет настроек меша: заголовок (иконка + название), кнопка переключения режима отображения (рёбра / грани / рёбра+грани) и слайдер прозрачности. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="ac8469190b70fe20a2f28c066853ecf99" name="ac8469190b70fe20a2f28c066853ecf99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8469190b70fe20a2f28c066853ecf99">&#9670;&#160;</a></span>MeshSettingsWidget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">MeshSettingsWidget::MeshSettingsWidget </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>icon_path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>opacity_icon_path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>initial_opacity</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1.0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="abc570d6a9e09fb5a412593b9d707ae11" name="abc570d6a9e09fb5a412593b9d707ae11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc570d6a9e09fb5a412593b9d707ae11">&#9670;&#160;</a></span>cycle_display_mode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MeshSettingsWidget::cycle_display_mode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Переключает режим отображения по циклу: рёбра → грани → рёбра+грани → рёбра → ... </p>
+
+</div>
+</div>
+<a id="a398b36726c2a541a23de5352a80fc6c7" name="a398b36726c2a541a23de5352a80fc6c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a398b36726c2a541a23de5352a80fc6c7">&#9670;&#160;</a></span>display_mode_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MeshSettingsWidget::display_mode_changed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a></td>          <td class="paramname"><span class="paramname"><em>mode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сигнал об изменении режима отображения меша. </p>
+
+</div>
+</div>
+<a id="a110797389225a135edd123f5371a8e6c" name="a110797389225a135edd123f5371a8e6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a110797389225a135edd123f5371a8e6c">&#9670;&#160;</a></span>opacity_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MeshSettingsWidget::opacity_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>opacity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сигнал об изменении прозрачности. </p>
+
+</div>
+</div>
+<a id="a47c77e02448d7da71408f2af7cb64b24" name="a47c77e02448d7da71408f2af7cb64b24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47c77e02448d7da71408f2af7cb64b24">&#9670;&#160;</a></span>update_mode_button_icon()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MeshSettingsWidget::update_mode_button_icon </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обновляет иконку кнопки режима в соответствии с текущим m_mode. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a4660c5fb0adc96e8462e1e120377ab03" name="a4660c5fb0adc96e8462e1e120377ab03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4660c5fb0adc96e8462e1e120377ab03">&#9670;&#160;</a></span>m_icon_both</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QIcon MeshSettingsWidget::m_icon_both</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Иконка режима «рёбра + грани». </p>
+
+</div>
+</div>
+<a id="ae65254f53971b6a38ca7081bca0355cd" name="ae65254f53971b6a38ca7081bca0355cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae65254f53971b6a38ca7081bca0355cd">&#9670;&#160;</a></span>m_icon_edges</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QIcon MeshSettingsWidget::m_icon_edges</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Иконка режима «только рёбра». </p>
+
+</div>
+</div>
+<a id="a38c539ed861a72b90666e93a58de3806" name="a38c539ed861a72b90666e93a58de3806"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38c539ed861a72b90666e93a58de3806">&#9670;&#160;</a></span>m_icon_surface</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QIcon MeshSettingsWidget::m_icon_surface</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Иконка режима «только грани». </p>
+
+</div>
+</div>
+<a id="a9cbd948ce5eedf20e4cefe6638c35074" name="a9cbd948ce5eedf20e4cefe6638c35074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cbd948ce5eedf20e4cefe6638c35074">&#9670;&#160;</a></span>m_mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> MeshSettingsWidget::m_mode = <a class="el" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Текущий режим отображения. </p>
+
+</div>
+</div>
+<a id="aff99cc82b58796f2082ea92981324724" name="aff99cc82b58796f2082ea92981324724"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff99cc82b58796f2082ea92981324724">&#9670;&#160;</a></span>m_mode_button</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPushButton* MeshSettingsWidget::m_mode_button = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Кнопка циклического переключения режима. </p>
+
+</div>
+</div>
+<a id="aa3f55aa1b8de607b5e280676f21955b1" name="aa3f55aa1b8de607b5e280676f21955b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3f55aa1b8de607b5e280676f21955b1">&#9670;&#160;</a></span>m_opacity_slider</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QSlider* MeshSettingsWidget::m_opacity_slider = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слайдер прозрачности. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/source/ColorBar/<a class="el" href="_mesh_settings_widget_8h_source.html">MeshSettingsWidget.h</a></li>
+<li>render-data/source/ColorBar/<a class="el" href="_mesh_settings_widget_8cpp.html">MeshSettingsWidget.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

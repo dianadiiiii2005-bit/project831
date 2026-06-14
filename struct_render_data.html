@@ -1,0 +1,356 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура RenderData</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Открытые типы</a> &#124;
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="#pub-static-attribs">Статические открытые данные</a> &#124;
+<a href="struct_render_data-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура RenderData</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для обработки данных для отображения.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_render_data_8h_source.html">RenderData.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Открытые типы</h2></td></tr>
+<tr class="memitem:a90c6c944cdcd6d0debd098632ca3db30" id="r_a90c6c944cdcd6d0debd098632ca3db30"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30">FieldType</a> { <a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30a6d9ecee29a747ad3cadd25f5f1ddf1ae">NODES</a>
+, <a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30afab2ddce7b71dbcfe85fa01ee2680a17">ELEMENTS</a>
+ }</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a72744fae206b2f291b3673b2cfab9ae7" id="r_a72744fae206b2f291b3673b2cfab9ae7"><td class="memItemLeft">std::shared_mutex&#160;</td><td class="memItemRight"><a class="el" href="#a72744fae206b2f291b3673b2cfab9ae7">mutex</a></td></tr>
+<tr class="memdesc:a72744fae206b2f291b3673b2cfab9ae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Мьютекс для потокобезопасного чтения/записи данных.  <br /></td></tr>
+<tr class="memitem:a4bce4989bb36993e6dc0daa01328213d" id="r_a4bce4989bb36993e6dc0daa01328213d"><td class="memItemLeft">std::set&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4bce4989bb36993e6dc0daa01328213d">available_fields</a></td></tr>
+<tr class="memdesc:a4bce4989bb36993e6dc0daa01328213d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перечень доступных полей.  <br /></td></tr>
+<tr class="memitem:aec7fb409019bc5b2a2e6275d48234647" id="r_aec7fb409019bc5b2a2e6275d48234647"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#aec7fb409019bc5b2a2e6275d48234647">x_field_id</a></td></tr>
+<tr class="memitem:a9f9bc3213e5ffb0ca6cd914c82e1d753" id="r_a9f9bc3213e5ffb0ca6cd914c82e1d753"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a9f9bc3213e5ffb0ca6cd914c82e1d753">y_field_id</a></td></tr>
+<tr class="memitem:a1a99734b2afa3050f24487d4d22f8c79" id="r_a1a99734b2afa3050f24487d4d22f8c79"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a1a99734b2afa3050f24487d4d22f8c79">z_field_id</a></td></tr>
+<tr class="memdesc:a1a99734b2afa3050f24487d4d22f8c79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Название полей для данных по осям X, Y, Z (выбраны из перечня available_fields).  <br /></td></tr>
+<tr class="memitem:ad6ac50d71193de466a700d641004c4db" id="r_ad6ac50d71193de466a700d641004c4db"><td class="memItemLeft">enum <a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30">RenderData::FieldType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad6ac50d71193de466a700d641004c4db">current_field_type</a> = <a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30afab2ddce7b71dbcfe85fa01ee2680a17">ELEMENTS</a></td></tr>
+<tr class="memdesc:ad6ac50d71193de466a700d641004c4db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип поля для отображения (хранится в узлах NODES или элементах ELEMENTS).  <br /></td></tr>
+<tr class="memitem:a2f9231d7697e9f0fb604307a324c6ed0" id="r_a2f9231d7697e9f0fb604307a324c6ed0"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a2f9231d7697e9f0fb604307a324c6ed0">current_field_id</a></td></tr>
+<tr class="memdesc:a2f9231d7697e9f0fb604307a324c6ed0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Имя поля для отображения (выбраны из перечня available_fields).  <br /></td></tr>
+<tr class="memitem:adb4c56301456ade23c4c9b9fe2508506" id="r_adb4c56301456ade23c4c9b9fe2508506"><td class="memItemLeft">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkUnstructuredGrid &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adb4c56301456ade23c4c9b9fe2508506">samples</a></td></tr>
+<tr class="memdesc:adb4c56301456ade23c4c9b9fe2508506"><td class="mdescLeft">&#160;</td><td class="mdescRight">vtkUnstructuredGrid всех образцов для отображения в сцене.  <br /></td></tr>
+<tr class="memitem:a90a0bbb7962bf50579bf65be1d21dc5b" id="r_a90a0bbb7962bf50579bf65be1d21dc5b"><td class="memItemLeft">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkPolyData &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a90a0bbb7962bf50579bf65be1d21dc5b">instruments</a></td></tr>
+<tr class="memdesc:a90a0bbb7962bf50579bf65be1d21dc5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">vtkPolyData всех инструментов для отображения в сцене.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Статические открытые данные</h2></td></tr>
+<tr class="memitem:a8932a6ae19251f01006359a346768cb0" id="r_a8932a6ae19251f01006359a346768cb0"><td class="memItemLeft">static const QString&#160;</td><td class="memItemRight"><a class="el" href="#a8932a6ae19251f01006359a346768cb0">nan</a> = &quot;&lt;nan&gt;&quot;</td></tr>
+<tr class="memdesc:a8932a6ae19251f01006359a346768cb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обозначение полей в случае, когда они пустые т.е. QString{}.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для обработки данных для отображения. </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a90c6c944cdcd6d0debd098632ca3db30" name="a90c6c944cdcd6d0debd098632ca3db30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90c6c944cdcd6d0debd098632ca3db30">&#9670;&#160;</a></span>FieldType</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30">RenderData::FieldType</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a90c6c944cdcd6d0debd098632ca3db30a6d9ecee29a747ad3cadd25f5f1ddf1ae" name="a90c6c944cdcd6d0debd098632ca3db30a6d9ecee29a747ad3cadd25f5f1ddf1ae"></a>NODES&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a90c6c944cdcd6d0debd098632ca3db30afab2ddce7b71dbcfe85fa01ee2680a17" name="a90c6c944cdcd6d0debd098632ca3db30afab2ddce7b71dbcfe85fa01ee2680a17"></a>ELEMENTS&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a4bce4989bb36993e6dc0daa01328213d" name="a4bce4989bb36993e6dc0daa01328213d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bce4989bb36993e6dc0daa01328213d">&#9670;&#160;</a></span>available_fields</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::set&lt;QString&gt; RenderData::available_fields</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Перечень доступных полей. </p>
+
+</div>
+</div>
+<a id="a2f9231d7697e9f0fb604307a324c6ed0" name="a2f9231d7697e9f0fb604307a324c6ed0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f9231d7697e9f0fb604307a324c6ed0">&#9670;&#160;</a></span>current_field_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderData::current_field_id</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Имя поля для отображения (выбраны из перечня available_fields). </p>
+
+</div>
+</div>
+<a id="ad6ac50d71193de466a700d641004c4db" name="ad6ac50d71193de466a700d641004c4db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6ac50d71193de466a700d641004c4db">&#9670;&#160;</a></span>current_field_type</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30">RenderData::FieldType</a> RenderData::current_field_type = <a class="el" href="#a90c6c944cdcd6d0debd098632ca3db30afab2ddce7b71dbcfe85fa01ee2680a17">ELEMENTS</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Тип поля для отображения (хранится в узлах NODES или элементах ELEMENTS). </p>
+
+</div>
+</div>
+<a id="a90a0bbb7962bf50579bf65be1d21dc5b" name="a90a0bbb7962bf50579bf65be1d21dc5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90a0bbb7962bf50579bf65be1d21dc5b">&#9670;&#160;</a></span>instruments</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkPolyData&gt; &gt; RenderData::instruments</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>vtkPolyData всех инструментов для отображения в сцене. </p>
+
+</div>
+</div>
+<a id="a72744fae206b2f291b3673b2cfab9ae7" name="a72744fae206b2f291b3673b2cfab9ae7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72744fae206b2f291b3673b2cfab9ae7">&#9670;&#160;</a></span>mutex</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_mutex RenderData::mutex</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Мьютекс для потокобезопасного чтения/записи данных. </p>
+
+</div>
+</div>
+<a id="a8932a6ae19251f01006359a346768cb0" name="a8932a6ae19251f01006359a346768cb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8932a6ae19251f01006359a346768cb0">&#9670;&#160;</a></span>nan</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const QString RenderData::nan = &quot;&lt;nan&gt;&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обозначение полей в случае, когда они пустые т.е. QString{}. </p>
+
+</div>
+</div>
+<a id="adb4c56301456ade23c4c9b9fe2508506" name="adb4c56301456ade23c4c9b9fe2508506"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb4c56301456ade23c4c9b9fe2508506">&#9670;&#160;</a></span>samples</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkUnstructuredGrid&gt; &gt; RenderData::samples</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>vtkUnstructuredGrid всех образцов для отображения в сцене. </p>
+
+</div>
+</div>
+<a id="aec7fb409019bc5b2a2e6275d48234647" name="aec7fb409019bc5b2a2e6275d48234647"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec7fb409019bc5b2a2e6275d48234647">&#9670;&#160;</a></span>x_field_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderData::x_field_id</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9f9bc3213e5ffb0ca6cd914c82e1d753" name="a9f9bc3213e5ffb0ca6cd914c82e1d753"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f9bc3213e5ffb0ca6cd914c82e1d753">&#9670;&#160;</a></span>y_field_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderData::y_field_id</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1a99734b2afa3050f24487d4d22f8c79" name="a1a99734b2afa3050f24487d4d22f8c79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a99734b2afa3050f24487d4d22f8c79">&#9670;&#160;</a></span>z_field_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString RenderData::z_field_id</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Название полей для данных по осям X, Y, Z (выбраны из перечня available_fields). </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>render-data/include/render-data/<a class="el" href="_render_data_8h_source.html">RenderData.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

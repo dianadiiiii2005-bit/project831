@@ -1,0 +1,263 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл render-data/qt-widgets/include/qt-widgets/InputBoxWidget.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_51bd072470ea8469d193a55688955595.html">qt-widgets</a></li><li class="navelem"><a href="dir_d0ed7854976e4b2e1bf2d5b5faec11fb.html">include</a></li><li class="navelem"><a href="dir_c4d0e4a07e439db906750dbed0c36e69.html">qt-widgets</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">InputBoxWidget.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_input_box_widget_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;qtwidgets_export.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QWidget&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QLineEdit&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QSpinBox&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QColor&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;QPushButton&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;QLayout&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;functional&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_input_box_string_widget.html">   14</a></span><span class="keyword">class </span>QTWIDGETS_EXPORT <a class="code hl_function" href="class_input_box_string_widget.html#a06269d850161fd466ff5ba6b6232a9e0">InputBoxStringWidget</a> : <span class="keyword">public</span> QLineEdit {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    Q_OBJECT</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_function" href="class_input_box_string_widget.html#a06269d850161fd466ff5ba6b6232a9e0">InputBoxStringWidget</a>(QString&amp; value, std::function&lt;<span class="keywordtype">bool</span>(QString)&gt; checker = [](QString) { <span class="keywordflow">return</span> <span class="keyword">true</span>; });</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_input_box_string_widget.html#a9b6066a5f0140dce2d2134da7f16e37e">   18</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_input_box_string_widget.html#a9b6066a5f0140dce2d2134da7f16e37e">lock</a>() { setReadOnly(<span class="keyword">true</span>); setFocusPolicy(Qt::NoFocus); }</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_input_box_string_widget.html#aa0860980c8292d478a42b7c68d8004e9">   19</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_input_box_string_widget.html#aa0860980c8292d478a42b7c68d8004e9">unlock</a>() { setReadOnly(<span class="keyword">false</span>); setFocusPolicy(Qt::StrongFocus); }</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_input_box_string_widget.html#a4105890c48e0e60a065dc0c685975fb1">   21</a></span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_input_box_string_widget.html#a4105890c48e0e60a065dc0c685975fb1">update</a>() { setText(<a class="code hl_variable" href="class_input_box_string_widget.html#a73a6798a6dda6d027cbd54fed25c4e9b">m_value</a>); }</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>signals:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_input_box_string_widget.html#a4ec3357a566a4820b8bcceea0d25dd8a">   23</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_input_box_string_widget.html#a4ec3357a566a4820b8bcceea0d25dd8a">value_changed</a>();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_input_box_string_widget.html#ab09ff216dacbd135afca18917bea436d">try_change_value</a>(<span class="keyword">const</span> QString&amp; text);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="class_input_box_string_widget.html#a73a6798a6dda6d027cbd54fed25c4e9b">   27</a></span>    QString&amp; <a class="code hl_variable" href="class_input_box_string_widget.html#a73a6798a6dda6d027cbd54fed25c4e9b">m_value</a>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_input_box_string_widget.html#ad4a6017135eb3e23b5a3c91c8ac64dfe">   28</a></span>    std::function&lt;bool(QString)&gt; <a class="code hl_variable" href="class_input_box_string_widget.html#ad4a6017135eb3e23b5a3c91c8ac64dfe">m_checker</a>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>};</div>
+</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="foldopen" id="foldopen00031" data-start="{" data-end="};">
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_input_box_double_widget.html">   31</a></span><span class="keyword">class </span>QTWIDGETS_EXPORT <a class="code hl_function" href="class_input_box_double_widget.html#a0b5a5ecd3b23fbd3c724ab2c33f3d609">InputBoxDoubleWidget</a> : <span class="keyword">public</span> QLineEdit {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    Q_OBJECT</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_function" href="class_input_box_double_widget.html#a0b5a5ecd3b23fbd3c724ab2c33f3d609">InputBoxDoubleWidget</a>(<span class="keywordtype">double</span>&amp; value, std::function&lt;<span class="keywordtype">bool</span>(<span class="keywordtype">double</span>)&gt; checker = [](<span class="keywordtype">double</span>) { <span class="keywordflow">return</span> <span class="keyword">true</span>; });</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_input_box_double_widget.html#a58c701e27bb1f3c8c3e2a80a6eb8e009">   35</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_input_box_double_widget.html#a58c701e27bb1f3c8c3e2a80a6eb8e009">lock</a>() { setReadOnly(<span class="keyword">true</span>); setFocusPolicy(Qt::NoFocus); }</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_input_box_double_widget.html#a1f12aa9376dcd0afc022f4cd71e8e146">   36</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_input_box_double_widget.html#a1f12aa9376dcd0afc022f4cd71e8e146">unlock</a>() { setReadOnly(<span class="keyword">false</span>); setFocusPolicy(Qt::StrongFocus); }</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="class_input_box_double_widget.html#aa193d8ab2c5e1cc1372a9ded75c5e97e">   38</a></span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_input_box_double_widget.html#aa193d8ab2c5e1cc1372a9ded75c5e97e">update</a>() { setText(QString::number(<a class="code hl_variable" href="class_input_box_double_widget.html#afb0a495b0a5de939a240fc81b9eac2d5">m_value</a>)); }</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>signals:</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="class_input_box_double_widget.html#abd57800b07ff57d9d42fd11755dca29a">   40</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_input_box_double_widget.html#abd57800b07ff57d9d42fd11755dca29a">value_changed</a>();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_input_box_double_widget.html#ad4e69b1c29514c2c3c6da1dbe62e4160">try_change_value</a>(<span class="keyword">const</span> QString&amp; text);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="class_input_box_double_widget.html#afb0a495b0a5de939a240fc81b9eac2d5">   44</a></span>    <span class="keywordtype">double</span>&amp; <a class="code hl_variable" href="class_input_box_double_widget.html#afb0a495b0a5de939a240fc81b9eac2d5">m_value</a>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="class_input_box_double_widget.html#ad8f80ff0933014511011f5a5d4a55d2d">   45</a></span>    std::function&lt;bool(<span class="keywordtype">double</span>)&gt; <a class="code hl_variable" href="class_input_box_double_widget.html#ad8f80ff0933014511011f5a5d4a55d2d">m_checker</a>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>};</div>
+</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="};">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="class_input_box_int_widget.html">   48</a></span><span class="keyword">class </span>QTWIDGETS_EXPORT <a class="code hl_function" href="class_input_box_int_widget.html#a2e87bd308948f2670f74640511313ded">InputBoxIntWidget</a> : <span class="keyword">public</span> QSpinBox {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    Q_OBJECT</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_function" href="class_input_box_int_widget.html#a2e87bd308948f2670f74640511313ded">InputBoxIntWidget</a>(<span class="keywordtype">int</span>&amp; value);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="class_input_box_int_widget.html#a09712b89f1b49cbc8b38c2fe48b91f54">   53</a></span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_input_box_int_widget.html#a09712b89f1b49cbc8b38c2fe48b91f54">update</a>(){ setValue(<a class="code hl_variable" href="class_input_box_int_widget.html#ac4455af0b64249a33790f8a55bf640f3">m_value</a>); }</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="class_input_box_int_widget.html#ac4455af0b64249a33790f8a55bf640f3">   55</a></span>    <span class="keywordtype">int</span>&amp; <a class="code hl_variable" href="class_input_box_int_widget.html#ac4455af0b64249a33790f8a55bf640f3">m_value</a>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>};</div>
+</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="foldopen" id="foldopen00058" data-start="{" data-end="};">
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="class_input_box_color_widget.html">   58</a></span><span class="keyword">class </span>QTWIDGETS_EXPORT <a class="code hl_function" href="class_input_box_color_widget.html#a8e82e0ce969c96a8aab940ae3b1ddb7d">InputBoxColorWidget</a>: <span class="keyword">public</span> QPushButton {</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    Q_OBJECT</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <a class="code hl_function" href="class_input_box_color_widget.html#a8e82e0ce969c96a8aab940ae3b1ddb7d">InputBoxColorWidget</a>(QColor&amp; color);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="class_input_box_color_widget.html#a9c261f8a424f5cedcab90b08ce89dba2">   63</a></span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_input_box_color_widget.html#a9c261f8a424f5cedcab90b08ce89dba2">update</a>() { setStyleSheet(QString(<span class="stringliteral">&quot;background-color: %1; border: 1px solid #CCCCCC;&quot;</span>).arg(<a class="code hl_variable" href="class_input_box_color_widget.html#a9b3a93331a02f844ce9c130fbfa79c11">m_color</a>.name())); }</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>signals:</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="class_input_box_color_widget.html#a63507564bfa8d3279b92f45fb0ff4c79">   65</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_input_box_color_widget.html#a63507564bfa8d3279b92f45fb0ff4c79">change_color</a>();</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="class_input_box_color_widget.html#a9b3a93331a02f844ce9c130fbfa79c11">   67</a></span>    QColor&amp; <a class="code hl_variable" href="class_input_box_color_widget.html#a9b3a93331a02f844ce9c130fbfa79c11">m_color</a>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>};</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="foldopen" id="foldopen00070" data-start="{" data-end="};">
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="class_input_box_directory_widget.html">   70</a></span><span class="keyword">class </span>QTWIDGETS_EXPORT <a class="code hl_function" href="class_input_box_directory_widget.html#adfac30085fd7059354a2a1f3fcb47513">InputBoxDirectoryWidget</a> : <span class="keyword">public</span> QWidget {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    Q_OBJECT</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <a class="code hl_function" href="class_input_box_directory_widget.html#adfac30085fd7059354a2a1f3fcb47513">InputBoxDirectoryWidget</a>(QString&amp; directory);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="class_input_box_directory_widget.html#a8d7f20997680cb274f2a50e0a50dea17">   75</a></span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_input_box_directory_widget.html#a8d7f20997680cb274f2a50e0a50dea17">update</a>() { <a class="code hl_variable" href="class_input_box_directory_widget.html#a30731a7e8af95fe77ef5bbc60baaf385">m_edit</a>-&gt;setText(<a class="code hl_variable" href="class_input_box_directory_widget.html#ac1340f7fae36d03c229220077a126d8b">m_directory</a>); }</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>signals:</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="class_input_box_directory_widget.html#afe051540d6f6ba0ed1372d68368878e0">   77</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_input_box_directory_widget.html#afe051540d6f6ba0ed1372d68368878e0">change_directory</a>();</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="class_input_box_directory_widget.html#ac1340f7fae36d03c229220077a126d8b">   79</a></span>    QString&amp; <a class="code hl_variable" href="class_input_box_directory_widget.html#ac1340f7fae36d03c229220077a126d8b">m_directory</a>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="class_input_box_directory_widget.html#a30731a7e8af95fe77ef5bbc60baaf385">   80</a></span>    QLineEdit* <a class="code hl_variable" href="class_input_box_directory_widget.html#a30731a7e8af95fe77ef5bbc60baaf385">m_edit</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>};</div>
+</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="foldopen" id="foldopen00083" data-start="{" data-end="};">
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="class_input_box_file_widget.html">   83</a></span><span class="keyword">class </span>QTWIDGETS_EXPORT <a class="code hl_function" href="class_input_box_file_widget.html#a0fcc308fbc5672bf6b201c1dc255f20d">InputBoxFileWidget</a> : <span class="keyword">public</span> QWidget {</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    Q_OBJECT</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    <a class="code hl_function" href="class_input_box_file_widget.html#a0fcc308fbc5672bf6b201c1dc255f20d">InputBoxFileWidget</a>(QString&amp; file_path);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="class_input_box_file_widget.html#adb477c0c8775eb09925c29d4ed455688">   88</a></span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_input_box_file_widget.html#adb477c0c8775eb09925c29d4ed455688">update</a>() { <a class="code hl_variable" href="class_input_box_file_widget.html#a8f14dc243c5b2bb25f723cda1a3bd49d">m_edit</a>-&gt;setText(<a class="code hl_variable" href="class_input_box_file_widget.html#a1b7e352ab3e8d64a0805ac9e285e55c3">m_file_path</a>); }</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>signals:</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="class_input_box_file_widget.html#a9b3aa0cd315da040bbc277e6dec03e35">   90</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_input_box_file_widget.html#a9b3aa0cd315da040bbc277e6dec03e35">change_file_path</a>();</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="class_input_box_file_widget.html#a1b7e352ab3e8d64a0805ac9e285e55c3">   92</a></span>    QString&amp; <a class="code hl_variable" href="class_input_box_file_widget.html#a1b7e352ab3e8d64a0805ac9e285e55c3">m_file_path</a>;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="class_input_box_file_widget.html#a8f14dc243c5b2bb25f723cda1a3bd49d">   93</a></span>    QLineEdit* <a class="code hl_variable" href="class_input_box_file_widget.html#a8f14dc243c5b2bb25f723cda1a3bd49d">m_edit</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>};</div>
+</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="foldopen" id="foldopen00096" data-start="{" data-end="};">
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="struct_toggle_button.html">   96</a></span><span class="keyword">struct </span>QTWIDGETS_EXPORT <a class="code hl_function" href="struct_toggle_button.html#a79af0b304112c81f79419b269caf3648">ToggleButton</a> : <span class="keyword">public</span> QPushButton {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    Q_OBJECT</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <a class="code hl_function" href="struct_toggle_button.html#a79af0b304112c81f79419b269caf3648">ToggleButton</a>(<span class="keyword">const</span> QString&amp; icon_on, <span class="keyword">const</span> QString&amp; icon_off);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>};</div>
+</div>
+<div class="ttc" id="aclass_input_box_color_widget_html_a63507564bfa8d3279b92f45fb0ff4c79"><div class="ttname"><a href="class_input_box_color_widget.html#a63507564bfa8d3279b92f45fb0ff4c79">InputBoxColorWidget::change_color</a></div><div class="ttdeci">void change_color()</div></div>
+<div class="ttc" id="aclass_input_box_color_widget_html_a8e82e0ce969c96a8aab940ae3b1ddb7d"><div class="ttname"><a href="class_input_box_color_widget.html#a8e82e0ce969c96a8aab940ae3b1ddb7d">InputBoxColorWidget::InputBoxColorWidget</a></div><div class="ttdeci">InputBoxColorWidget(QColor &amp;color)</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:46</div></div>
+<div class="ttc" id="aclass_input_box_color_widget_html_a9b3a93331a02f844ce9c130fbfa79c11"><div class="ttname"><a href="class_input_box_color_widget.html#a9b3a93331a02f844ce9c130fbfa79c11">InputBoxColorWidget::m_color</a></div><div class="ttdeci">QColor &amp; m_color</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:67</div></div>
+<div class="ttc" id="aclass_input_box_color_widget_html_a9c261f8a424f5cedcab90b08ce89dba2"><div class="ttname"><a href="class_input_box_color_widget.html#a9c261f8a424f5cedcab90b08ce89dba2">InputBoxColorWidget::update</a></div><div class="ttdeci">void update()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:63</div></div>
+<div class="ttc" id="aclass_input_box_directory_widget_html_a30731a7e8af95fe77ef5bbc60baaf385"><div class="ttname"><a href="class_input_box_directory_widget.html#a30731a7e8af95fe77ef5bbc60baaf385">InputBoxDirectoryWidget::m_edit</a></div><div class="ttdeci">QLineEdit * m_edit</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:80</div></div>
+<div class="ttc" id="aclass_input_box_directory_widget_html_a8d7f20997680cb274f2a50e0a50dea17"><div class="ttname"><a href="class_input_box_directory_widget.html#a8d7f20997680cb274f2a50e0a50dea17">InputBoxDirectoryWidget::update</a></div><div class="ttdeci">void update()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:75</div></div>
+<div class="ttc" id="aclass_input_box_directory_widget_html_ac1340f7fae36d03c229220077a126d8b"><div class="ttname"><a href="class_input_box_directory_widget.html#ac1340f7fae36d03c229220077a126d8b">InputBoxDirectoryWidget::m_directory</a></div><div class="ttdeci">QString &amp; m_directory</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:79</div></div>
+<div class="ttc" id="aclass_input_box_directory_widget_html_adfac30085fd7059354a2a1f3fcb47513"><div class="ttname"><a href="class_input_box_directory_widget.html#adfac30085fd7059354a2a1f3fcb47513">InputBoxDirectoryWidget::InputBoxDirectoryWidget</a></div><div class="ttdeci">InputBoxDirectoryWidget(QString &amp;directory)</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:57</div></div>
+<div class="ttc" id="aclass_input_box_directory_widget_html_afe051540d6f6ba0ed1372d68368878e0"><div class="ttname"><a href="class_input_box_directory_widget.html#afe051540d6f6ba0ed1372d68368878e0">InputBoxDirectoryWidget::change_directory</a></div><div class="ttdeci">void change_directory()</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_a0b5a5ecd3b23fbd3c724ab2c33f3d609"><div class="ttname"><a href="class_input_box_double_widget.html#a0b5a5ecd3b23fbd3c724ab2c33f3d609">InputBoxDoubleWidget::InputBoxDoubleWidget</a></div><div class="ttdeci">InputBoxDoubleWidget(double &amp;value, std::function&lt; bool(double)&gt; checker=[](double) { return true;})</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:23</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_a1f12aa9376dcd0afc022f4cd71e8e146"><div class="ttname"><a href="class_input_box_double_widget.html#a1f12aa9376dcd0afc022f4cd71e8e146">InputBoxDoubleWidget::unlock</a></div><div class="ttdeci">void unlock()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:36</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_a58c701e27bb1f3c8c3e2a80a6eb8e009"><div class="ttname"><a href="class_input_box_double_widget.html#a58c701e27bb1f3c8c3e2a80a6eb8e009">InputBoxDoubleWidget::lock</a></div><div class="ttdeci">void lock()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:35</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_aa193d8ab2c5e1cc1372a9ded75c5e97e"><div class="ttname"><a href="class_input_box_double_widget.html#aa193d8ab2c5e1cc1372a9ded75c5e97e">InputBoxDoubleWidget::update</a></div><div class="ttdeci">void update()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:38</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_abd57800b07ff57d9d42fd11755dca29a"><div class="ttname"><a href="class_input_box_double_widget.html#abd57800b07ff57d9d42fd11755dca29a">InputBoxDoubleWidget::value_changed</a></div><div class="ttdeci">void value_changed()</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_ad4e69b1c29514c2c3c6da1dbe62e4160"><div class="ttname"><a href="class_input_box_double_widget.html#ad4e69b1c29514c2c3c6da1dbe62e4160">InputBoxDoubleWidget::try_change_value</a></div><div class="ttdeci">void try_change_value(const QString &amp;text)</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:31</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_ad8f80ff0933014511011f5a5d4a55d2d"><div class="ttname"><a href="class_input_box_double_widget.html#ad8f80ff0933014511011f5a5d4a55d2d">InputBoxDoubleWidget::m_checker</a></div><div class="ttdeci">std::function&lt; bool(double)&gt; m_checker</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:45</div></div>
+<div class="ttc" id="aclass_input_box_double_widget_html_afb0a495b0a5de939a240fc81b9eac2d5"><div class="ttname"><a href="class_input_box_double_widget.html#afb0a495b0a5de939a240fc81b9eac2d5">InputBoxDoubleWidget::m_value</a></div><div class="ttdeci">double &amp; m_value</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:44</div></div>
+<div class="ttc" id="aclass_input_box_file_widget_html_a0fcc308fbc5672bf6b201c1dc255f20d"><div class="ttname"><a href="class_input_box_file_widget.html#a0fcc308fbc5672bf6b201c1dc255f20d">InputBoxFileWidget::InputBoxFileWidget</a></div><div class="ttdeci">InputBoxFileWidget(QString &amp;file_path)</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:87</div></div>
+<div class="ttc" id="aclass_input_box_file_widget_html_a1b7e352ab3e8d64a0805ac9e285e55c3"><div class="ttname"><a href="class_input_box_file_widget.html#a1b7e352ab3e8d64a0805ac9e285e55c3">InputBoxFileWidget::m_file_path</a></div><div class="ttdeci">QString &amp; m_file_path</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:92</div></div>
+<div class="ttc" id="aclass_input_box_file_widget_html_a8f14dc243c5b2bb25f723cda1a3bd49d"><div class="ttname"><a href="class_input_box_file_widget.html#a8f14dc243c5b2bb25f723cda1a3bd49d">InputBoxFileWidget::m_edit</a></div><div class="ttdeci">QLineEdit * m_edit</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:93</div></div>
+<div class="ttc" id="aclass_input_box_file_widget_html_a9b3aa0cd315da040bbc277e6dec03e35"><div class="ttname"><a href="class_input_box_file_widget.html#a9b3aa0cd315da040bbc277e6dec03e35">InputBoxFileWidget::change_file_path</a></div><div class="ttdeci">void change_file_path()</div></div>
+<div class="ttc" id="aclass_input_box_file_widget_html_adb477c0c8775eb09925c29d4ed455688"><div class="ttname"><a href="class_input_box_file_widget.html#adb477c0c8775eb09925c29d4ed455688">InputBoxFileWidget::update</a></div><div class="ttdeci">void update()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:88</div></div>
+<div class="ttc" id="aclass_input_box_int_widget_html_a09712b89f1b49cbc8b38c2fe48b91f54"><div class="ttname"><a href="class_input_box_int_widget.html#a09712b89f1b49cbc8b38c2fe48b91f54">InputBoxIntWidget::update</a></div><div class="ttdeci">void update()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:53</div></div>
+<div class="ttc" id="aclass_input_box_int_widget_html_a2e87bd308948f2670f74640511313ded"><div class="ttname"><a href="class_input_box_int_widget.html#a2e87bd308948f2670f74640511313ded">InputBoxIntWidget::InputBoxIntWidget</a></div><div class="ttdeci">InputBoxIntWidget(int &amp;value)</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:40</div></div>
+<div class="ttc" id="aclass_input_box_int_widget_html_ac4455af0b64249a33790f8a55bf640f3"><div class="ttname"><a href="class_input_box_int_widget.html#ac4455af0b64249a33790f8a55bf640f3">InputBoxIntWidget::m_value</a></div><div class="ttdeci">int &amp; m_value</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:55</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_a06269d850161fd466ff5ba6b6232a9e0"><div class="ttname"><a href="class_input_box_string_widget.html#a06269d850161fd466ff5ba6b6232a9e0">InputBoxStringWidget::InputBoxStringWidget</a></div><div class="ttdeci">InputBoxStringWidget(QString &amp;value, std::function&lt; bool(QString)&gt; checker=[](QString) { return true;})</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:9</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_a4105890c48e0e60a065dc0c685975fb1"><div class="ttname"><a href="class_input_box_string_widget.html#a4105890c48e0e60a065dc0c685975fb1">InputBoxStringWidget::update</a></div><div class="ttdeci">void update()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:21</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_a4ec3357a566a4820b8bcceea0d25dd8a"><div class="ttname"><a href="class_input_box_string_widget.html#a4ec3357a566a4820b8bcceea0d25dd8a">InputBoxStringWidget::value_changed</a></div><div class="ttdeci">void value_changed()</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_a73a6798a6dda6d027cbd54fed25c4e9b"><div class="ttname"><a href="class_input_box_string_widget.html#a73a6798a6dda6d027cbd54fed25c4e9b">InputBoxStringWidget::m_value</a></div><div class="ttdeci">QString &amp; m_value</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:27</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_a9b6066a5f0140dce2d2134da7f16e37e"><div class="ttname"><a href="class_input_box_string_widget.html#a9b6066a5f0140dce2d2134da7f16e37e">InputBoxStringWidget::lock</a></div><div class="ttdeci">void lock()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:18</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_aa0860980c8292d478a42b7c68d8004e9"><div class="ttname"><a href="class_input_box_string_widget.html#aa0860980c8292d478a42b7c68d8004e9">InputBoxStringWidget::unlock</a></div><div class="ttdeci">void unlock()</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:19</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_ab09ff216dacbd135afca18917bea436d"><div class="ttname"><a href="class_input_box_string_widget.html#ab09ff216dacbd135afca18917bea436d">InputBoxStringWidget::try_change_value</a></div><div class="ttdeci">void try_change_value(const QString &amp;text)</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:16</div></div>
+<div class="ttc" id="aclass_input_box_string_widget_html_ad4a6017135eb3e23b5a3c91c8ac64dfe"><div class="ttname"><a href="class_input_box_string_widget.html#ad4a6017135eb3e23b5a3c91c8ac64dfe">InputBoxStringWidget::m_checker</a></div><div class="ttdeci">std::function&lt; bool(QString)&gt; m_checker</div><div class="ttdef"><b>Определения</b> InputBoxWidget.h:28</div></div>
+<div class="ttc" id="astruct_toggle_button_html_a79af0b304112c81f79419b269caf3648"><div class="ttname"><a href="struct_toggle_button.html#a79af0b304112c81f79419b269caf3648">ToggleButton::ToggleButton</a></div><div class="ttdeci">ToggleButton(const QString &amp;icon_on, const QString &amp;icon_off)</div><div class="ttdef"><b>Определения</b> InputBoxWidget.cpp:117</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

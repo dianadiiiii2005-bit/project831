@@ -1,0 +1,163 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/source/Files/Project/Controllers/Step/Multiplicative.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>Files</b></li><li class="navelem"><b>Project</b></li><li class="navelem"><b>Controllers</b></li><li class="navelem"><b>Step</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">Multiplicative.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;core_wrapper/Project/Controllers/IStepController.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;limits&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span>fem::project {</div>
+<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="a01302.html">    9</a></span>    <span class="keyword">class </span><a class="code hl_class" href="a01302.html">StepControllerMultiplicative</a> : <span class="keyword">public</span> <a class="code hl_struct" href="a01202.html">IStepController</a> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>        <span class="keyword">using </span>IStepController::IStepController;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="a01302.html#ada2ea4b9da40f21233546cddb8270059">load</a>(json_t&amp;&amp; data) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        json_t <a class="code hl_function" href="a01302.html#a162b45fe9e6326b5c6253e1d6c5a4571">get_json</a>() <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="a01302.html#ab7d4513b923333d7cca976149bdcc6b9">next</a>(<span class="keywordtype">double</span> step_duration) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="a01302.html#a8e91fa70486494efaae94e8926b6677a">reset</a>(<span class="keywordtype">double</span> total_time = 0.0, <span class="keywordtype">size_t</span> step = 0) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <span class="keywordtype">double</span> <a class="code hl_function" href="a01302.html#a8770b2f10325f202ccacb4e045c3d3c9">get_step_duration</a>() <span class="keyword">const override</span>; </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="a01302.html#a6939a95c07303b5db9da581531dc5349">   17</a></span>        <span class="keywordtype">double</span> <a class="code hl_function" href="a01302.html#a6939a95c07303b5db9da581531dc5349">get_total_time</a>()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="a01302.html#a99a74bc5990a9e007a5b587a2a98b01f">m_total_time</a>; }</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="a01302.html#a6316c1c4626d748cd997ad549c1be587">   18</a></span>        <span class="keywordtype">size_t</span> <a class="code hl_function" href="a01302.html#a6316c1c4626d748cd997ad549c1be587">get_step</a>()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="a01302.html#a5be7a5fefb2c880915fc71f5213487b6">m_step</a>; }</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        std::unique_ptr&lt;IStepController&gt; clone()<span class="keyword"> const override </span>{</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>            <span class="keywordflow">return</span> std::make_unique&lt;StepControllerMultiplicative&gt;(*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        }</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="a01302.html#a5be7a5fefb2c880915fc71f5213487b6">   23</a></span>        uint32_t <a class="code hl_variable" href="a01302.html#a5be7a5fefb2c880915fc71f5213487b6">m_step</a> = 0; </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="a01302.html#a99a74bc5990a9e007a5b587a2a98b01f">   24</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="a01302.html#a99a74bc5990a9e007a5b587a2a98b01f">m_total_time</a> = 0.0; </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="a01302.html#ae9f4c3cfdcb2342094251c0b4e28e99a">   25</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="a01302.html#ae9f4c3cfdcb2342094251c0b4e28e99a">m_delta_time_initial</a> = 0.0; </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="a01302.html#a36e7fe5890f976f43b4b397179cb4d3b">   26</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="a01302.html#a36e7fe5890f976f43b4b397179cb4d3b">m_delta_time_current</a> = 0.0; </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="a01302.html#ae911dba02084fd80036d7e0017eaf52f">   27</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="a01302.html#ae911dba02084fd80036d7e0017eaf52f">m_delta_time_min</a> = -std::numeric_limits&lt;double&gt;::max(); </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="a01302.html#a109e30009b0f6d3a8b399cbcea37440b">   28</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="a01302.html#a109e30009b0f6d3a8b399cbcea37440b">m_delta_time_max</a> = std::numeric_limits&lt;double&gt;::max(); </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="a01302.html#afd8ff918dff7410a3c38622444d6595e">   29</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="a01302.html#afd8ff918dff7410a3c38622444d6595e">m_factor</a> = 1.0; </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    };</div>
+</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+<div class="ttc" id="aa01202_html"><div class="ttname"><a href="a01202.html">fem::project::IStepController</a></div><div class="ttdoc">Определяет длину шага моделирования, номер шага и полное время моделирования.</div><div class="ttdef"><b>Определения</b> IStepController.h:14</div></div>
+<div class="ttc" id="aa01302_html"><div class="ttname"><a href="a01302.html">fem::project::StepControllerMultiplicative</a></div><div class="ttdoc">Контроллер с &quot;постоянной&quot; длительностью шага инструмента.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:9</div></div>
+<div class="ttc" id="aa01302_html_a109e30009b0f6d3a8b399cbcea37440b"><div class="ttname"><a href="a01302.html#a109e30009b0f6d3a8b399cbcea37440b">fem::project::StepControllerMultiplicative::m_delta_time_max</a></div><div class="ttdeci">double m_delta_time_max</div><div class="ttdoc">Опциональная верхняя граница длительности шага моделирования.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:28</div></div>
+<div class="ttc" id="aa01302_html_a162b45fe9e6326b5c6253e1d6c5a4571"><div class="ttname"><a href="a01302.html#a162b45fe9e6326b5c6253e1d6c5a4571">fem::project::StepControllerMultiplicative::get_json</a></div><div class="ttdeci">json_t get_json() const override</div><div class="ttdoc">Возвращает представление контроллера в json формате.</div><div class="ttdef"><b>Определения</b> Multiplicative.cpp:16</div></div>
+<div class="ttc" id="aa01302_html_a36e7fe5890f976f43b4b397179cb4d3b"><div class="ttname"><a href="a01302.html#a36e7fe5890f976f43b4b397179cb4d3b">fem::project::StepControllerMultiplicative::m_delta_time_current</a></div><div class="ttdeci">double m_delta_time_current</div><div class="ttdoc">Текущая длительность шага моделирования.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:26</div></div>
+<div class="ttc" id="aa01302_html_a5be7a5fefb2c880915fc71f5213487b6"><div class="ttname"><a href="a01302.html#a5be7a5fefb2c880915fc71f5213487b6">fem::project::StepControllerMultiplicative::m_step</a></div><div class="ttdeci">uint32_t m_step</div><div class="ttdoc">Сколько прошло шагов моделирования.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:23</div></div>
+<div class="ttc" id="aa01302_html_a6316c1c4626d748cd997ad549c1be587"><div class="ttname"><a href="a01302.html#a6316c1c4626d748cd997ad549c1be587">fem::project::StepControllerMultiplicative::get_step</a></div><div class="ttdeci">size_t get_step() const override</div><div class="ttdoc">Текущий шаг моделирования.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:18</div></div>
+<div class="ttc" id="aa01302_html_a6939a95c07303b5db9da581531dc5349"><div class="ttname"><a href="a01302.html#a6939a95c07303b5db9da581531dc5349">fem::project::StepControllerMultiplicative::get_total_time</a></div><div class="ttdeci">double get_total_time() const override</div><div class="ttdoc">Время с начала моделирования.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:17</div></div>
+<div class="ttc" id="aa01302_html_a8770b2f10325f202ccacb4e045c3d3c9"><div class="ttname"><a href="a01302.html#a8770b2f10325f202ccacb4e045c3d3c9">fem::project::StepControllerMultiplicative::get_step_duration</a></div><div class="ttdeci">double get_step_duration() const override</div><div class="ttdoc">Первые init_steps шагов время шага мельчится, а далее выходит на m_delta_time.</div><div class="ttdef"><b>Определения</b> Multiplicative.cpp:50</div></div>
+<div class="ttc" id="aa01302_html_a8e91fa70486494efaae94e8926b6677a"><div class="ttname"><a href="a01302.html#a8e91fa70486494efaae94e8926b6677a">fem::project::StepControllerMultiplicative::reset</a></div><div class="ttdeci">void reset(double total_time=0.0, size_t step=0) override</div><div class="ttdoc">Hook: сброс контроллера в состояние соответствующее заданному времени и шагу.</div><div class="ttdef"><b>Определения</b> Multiplicative.cpp:39</div></div>
+<div class="ttc" id="aa01302_html_a99a74bc5990a9e007a5b587a2a98b01f"><div class="ttname"><a href="a01302.html#a99a74bc5990a9e007a5b587a2a98b01f">fem::project::StepControllerMultiplicative::m_total_time</a></div><div class="ttdeci">double m_total_time</div><div class="ttdoc">Сколько времени моделирования прошло к этому шагу.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:24</div></div>
+<div class="ttc" id="aa01302_html_ab7d4513b923333d7cca976149bdcc6b9"><div class="ttname"><a href="a01302.html#ab7d4513b923333d7cca976149bdcc6b9">fem::project::StepControllerMultiplicative::next</a></div><div class="ttdeci">void next(double step_duration) override</div><div class="ttdoc">Hook: вызывается на каждом шаге моделирования, переключающий состояния контроллера.</div><div class="ttdef"><b>Определения</b> Multiplicative.cpp:28</div></div>
+<div class="ttc" id="aa01302_html_ada2ea4b9da40f21233546cddb8270059"><div class="ttname"><a href="a01302.html#ada2ea4b9da40f21233546cddb8270059">fem::project::StepControllerMultiplicative::load</a></div><div class="ttdeci">void load(json_t &amp;&amp;data) override</div><div class="ttdoc">Загружает состояние контроллера из json представления.</div><div class="ttdef"><b>Определения</b> Multiplicative.cpp:6</div></div>
+<div class="ttc" id="aa01302_html_ae911dba02084fd80036d7e0017eaf52f"><div class="ttname"><a href="a01302.html#ae911dba02084fd80036d7e0017eaf52f">fem::project::StepControllerMultiplicative::m_delta_time_min</a></div><div class="ttdeci">double m_delta_time_min</div><div class="ttdoc">Опциональная нижняя граница длительности шага моделирования.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:27</div></div>
+<div class="ttc" id="aa01302_html_ae9f4c3cfdcb2342094251c0b4e28e99a"><div class="ttname"><a href="a01302.html#ae9f4c3cfdcb2342094251c0b4e28e99a">fem::project::StepControllerMultiplicative::m_delta_time_initial</a></div><div class="ttdeci">double m_delta_time_initial</div><div class="ttdoc">Исходная длительность шага моделирования.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:25</div></div>
+<div class="ttc" id="aa01302_html_afd8ff918dff7410a3c38622444d6595e"><div class="ttname"><a href="a01302.html#afd8ff918dff7410a3c38622444d6595e">fem::project::StepControllerMultiplicative::m_factor</a></div><div class="ttdeci">double m_factor</div><div class="ttdoc">Коэффициент изменения шага, т.е. 1.0 - не меняется, &gt; 1.0 увеличивается, &lt; 1.0 уменьшается.</div><div class="ttdef"><b>Определения</b> Multiplicative.h:29</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

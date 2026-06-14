@@ -1,0 +1,195 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/include/core_wrapper/IController.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_1612bb547362108de5c4412d9a1b7e4e.html">include</a></li><li class="navelem"><a href="dir_5c81fac524cfe80b95a31cddbf4b4034.html">core_wrapper</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">IController.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_i_controller_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;CoreWrapper_export.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;<a class="code" href="_i_job_8h.html">core_wrapper/Jobs/IJob.h</a>&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;<a class="code" href="_workflow_8h.html">core_wrapper/Workflow.h</a>&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;thread&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="}">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="namespacefem.html">   10</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefem.html">fem</a> {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="keyword">class </span><a class="code hl_class" href="classfem_1_1_workflow_manager.html">WorkflowManager</a>;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span></div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="};">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html">   21</a></span>    <span class="keyword">class </span>COREWRAPPER_EXPORT <a class="code hl_function" href="classfem_1_1_i_controller.html#a4436256ffbcfa7c2d2501188aba12bb7">IController</a> {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#a4436256ffbcfa7c2d2501188aba12bb7">   23</a></span>        <a class="code hl_function" href="classfem_1_1_i_controller.html#a4436256ffbcfa7c2d2501188aba12bb7">IController</a>(<a class="code hl_class" href="classfem_1_1_workflow_manager.html">WorkflowManager</a>&amp; workflow_manager) : <a class="code hl_variable" href="classfem_1_1_i_controller.html#aa195509855b2d629a876c516b647d906">m_workflow_manager</a>(workflow_manager) {}</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#a840ac5a3fb6adeca3de87127cd60467c">   24</a></span>        <a class="code hl_function" href="classfem_1_1_i_controller.html#a840ac5a3fb6adeca3de87127cd60467c">IController</a>(<span class="keyword">const</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#a4436256ffbcfa7c2d2501188aba12bb7">IController</a>&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#af2c18120646fa83548a8a6a7946d57a5">   25</a></span>        <a class="code hl_function" href="classfem_1_1_i_controller.html#a4436256ffbcfa7c2d2501188aba12bb7">IController</a>&amp; <a class="code hl_function" href="classfem_1_1_i_controller.html#af2c18120646fa83548a8a6a7946d57a5">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#a4436256ffbcfa7c2d2501188aba12bb7">IController</a>&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#ade18d99a28c6615fba6ff16e47ece58a">   26</a></span>        <span class="keyword">virtual</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#ade18d99a28c6615fba6ff16e47ece58a">~IController</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#af57a9d500663d565950795f272b4283b">   29</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#af57a9d500663d565950795f272b4283b">start_main_loop_asynch</a>() { <a class="code hl_variable" href="classfem_1_1_i_controller.html#ac0a4677ae84c590bdb6819b1be5cce13">m_job_main_loop</a>.add_command(<a class="code hl_enumvalue" href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752a41dc7c9e385c4d2b6c1f7836973951bf">ICommand::QueuePriority::INTERMEDIATE</a>, [<span class="keyword">this</span>]() { <a class="code hl_function" href="classfem_1_1_i_controller.html#a6bf74f4dcd2907a603fb0931fa04090c">launch_main_loop</a>(); }); }</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#af62372a0386992b431d099a9bfb31145">   31</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#af62372a0386992b431d099a9bfb31145">start_main_loop_synch</a>() { <a class="code hl_function" href="classfem_1_1_i_controller.html#a6bf74f4dcd2907a603fb0931fa04090c">launch_main_loop</a>(); }</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="keywordtype">bool</span> is_interruption_requested() const noexcept; </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordtype">void</span> interrupt_and_wait();                       </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    public:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">void</span> request_workflow_create(const std::<span class="keywordtype">string</span>&amp; name);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordtype">void</span> request_workflow_delete(const std::<span class="keywordtype">string</span>&amp; name);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keywordtype">void</span> request_workflow_delete_all();</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keywordtype">void</span> request_exit();</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    public:</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        std::shared_ptr&lt;<a class="code hl_class" href="classfem_1_1_condition.html">Condition</a>&gt; receive_echo(const std::<span class="keywordtype">string</span>&amp; message);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        std::shared_ptr&lt;<a class="code hl_class" href="classfem_1_1_condition.html">Condition</a>&gt; receive_workflow_created(const std::<span class="keywordtype">string</span>&amp; name, <a class="code hl_struct" href="structfem_1_1_workflow.html">Workflow</a>* ptr_workflow);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        std::shared_ptr&lt;<a class="code hl_class" href="classfem_1_1_condition.html">Condition</a>&gt; receive_workflow_deleted(const std::<span class="keywordtype">string</span>&amp; name);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        std::shared_ptr&lt;<a class="code hl_class" href="classfem_1_1_condition.html">Condition</a>&gt; receive_workflow_deleted_all();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    protected:</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#adb6a88945f34f7bb76f717b0c5ce63c5">   45</a></span>        virtual <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#adb6a88945f34f7bb76f717b0c5ce63c5">handle_echo</a>(const std::<span class="keywordtype">string</span>&amp; message) = 0;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#a00c9ce6e3bea245e1891850a057e6d5d">   46</a></span>        virtual <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#a00c9ce6e3bea245e1891850a057e6d5d">handle_workflow_created</a>(const std::<span class="keywordtype">string</span>&amp; name, <a class="code hl_struct" href="structfem_1_1_workflow.html">Workflow</a>* ptr_workflow) = 0;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#ad83e5a582b219bf533e0737a0714010c">   47</a></span>        virtual <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#ad83e5a582b219bf533e0737a0714010c">handle_workflow_deleted</a>(const std::<span class="keywordtype">string</span>&amp; name) = 0;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#ab900e14054316d09553df5a946502c11">   48</a></span>        virtual <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#ab900e14054316d09553df5a946502c11">handle_workflow_deleted_all</a>() = 0;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    protected:</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#ae121efd338ba98e042402f78a2f3cf10">   50</a></span>        virtual <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#ae121efd338ba98e042402f78a2f3cf10">main_loop</a>() = 0;           </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#a931aa9830360df4d05b0de0f624e3786">   51</a></span>        virtual <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#a931aa9830360df4d05b0de0f624e3786">interrupt_main_loop</a>() = 0; </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    private:</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_controller.html#a6bf74f4dcd2907a603fb0931fa04090c">launch_main_loop</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    protected:</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#aa195509855b2d629a876c516b647d906">   55</a></span>        <a class="code hl_class" href="classfem_1_1_workflow_manager.html">WorkflowManager</a>&amp; <a class="code hl_variable" href="classfem_1_1_i_controller.html#aa195509855b2d629a876c516b647d906">m_workflow_manager</a>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#a743571fa704f49f5a6fcb0b1f1d0309e">   56</a></span>        <a class="code hl_class" href="classfem_1_1_i_job.html">IJob</a> <a class="code hl_variable" href="classfem_1_1_i_controller.html#a743571fa704f49f5a6fcb0b1f1d0309e">m_job_commands</a>; </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    private:</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#ab8fef8df593787d458286a5519b4f075">   58</a></span>        std::atomic&lt;<span class="keywordtype">bool</span>&gt; <a class="code hl_variable" href="classfem_1_1_i_controller.html#ab8fef8df593787d458286a5519b4f075">m_main_loop_launched</a> = false;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classfem_1_1_i_controller.html#ac0a4677ae84c590bdb6819b1be5cce13">   59</a></span>        <a class="code hl_class" href="classfem_1_1_i_job.html">IJob</a> <a class="code hl_variable" href="classfem_1_1_i_controller.html#ac0a4677ae84c590bdb6819b1be5cce13">m_job_main_loop</a>; </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    };</div>
+</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+</div>
+<div class="ttc" id="a_i_job_8h_html"><div class="ttname"><a href="_i_job_8h.html">IJob.h</a></div></div>
+<div class="ttc" id="a_workflow_8h_html"><div class="ttname"><a href="_workflow_8h.html">Workflow.h</a></div></div>
+<div class="ttc" id="aclassfem_1_1_condition_html"><div class="ttname"><a href="classfem_1_1_condition.html">fem::Condition</a></div><div class="ttdef"><b>Определения</b> Command.h:14</div></div>
+<div class="ttc" id="aclassfem_1_1_i_command_html_a1f87f6b0556dfa4ceb4a9e254bc14752a41dc7c9e385c4d2b6c1f7836973951bf"><div class="ttname"><a href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752a41dc7c9e385c4d2b6c1f7836973951bf">fem::ICommand::QueuePriority::INTERMEDIATE</a></div><div class="ttdeci">@ INTERMEDIATE</div><div class="ttdef"><b>Определения</b> Command.h:44</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_a00c9ce6e3bea245e1891850a057e6d5d"><div class="ttname"><a href="classfem_1_1_i_controller.html#a00c9ce6e3bea245e1891850a057e6d5d">fem::IController::handle_workflow_created</a></div><div class="ttdeci">virtual void handle_workflow_created(const std::string &amp;name, Workflow *ptr_workflow)=0</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_a4436256ffbcfa7c2d2501188aba12bb7"><div class="ttname"><a href="classfem_1_1_i_controller.html#a4436256ffbcfa7c2d2501188aba12bb7">fem::IController::IController</a></div><div class="ttdeci">IController(WorkflowManager &amp;workflow_manager)</div><div class="ttdef"><b>Определения</b> IController.h:23</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_a6bf74f4dcd2907a603fb0931fa04090c"><div class="ttname"><a href="classfem_1_1_i_controller.html#a6bf74f4dcd2907a603fb0931fa04090c">fem::IController::launch_main_loop</a></div><div class="ttdeci">void launch_main_loop()</div><div class="ttdef"><b>Определения</b> IController.cpp:16</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_a743571fa704f49f5a6fcb0b1f1d0309e"><div class="ttname"><a href="classfem_1_1_i_controller.html#a743571fa704f49f5a6fcb0b1f1d0309e">fem::IController::m_job_commands</a></div><div class="ttdeci">IJob m_job_commands</div><div class="ttdoc">Поток, обрабатывающий процедуры от пользователя (update, echo и т.д.).</div><div class="ttdef"><b>Определения</b> IController.h:56</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_a840ac5a3fb6adeca3de87127cd60467c"><div class="ttname"><a href="classfem_1_1_i_controller.html#a840ac5a3fb6adeca3de87127cd60467c">fem::IController::IController</a></div><div class="ttdeci">IController(const IController &amp;)=delete</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_a931aa9830360df4d05b0de0f624e3786"><div class="ttname"><a href="classfem_1_1_i_controller.html#a931aa9830360df4d05b0de0f624e3786">fem::IController::interrupt_main_loop</a></div><div class="ttdeci">virtual void interrupt_main_loop()=0</div><div class="ttdoc">Остановка основного цикла.</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_aa195509855b2d629a876c516b647d906"><div class="ttname"><a href="classfem_1_1_i_controller.html#aa195509855b2d629a876c516b647d906">fem::IController::m_workflow_manager</a></div><div class="ttdeci">WorkflowManager &amp; m_workflow_manager</div><div class="ttdef"><b>Определения</b> IController.h:55</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_ab8fef8df593787d458286a5519b4f075"><div class="ttname"><a href="classfem_1_1_i_controller.html#ab8fef8df593787d458286a5519b4f075">fem::IController::m_main_loop_launched</a></div><div class="ttdeci">std::atomic&lt; bool &gt; m_main_loop_launched</div><div class="ttdef"><b>Определения</b> IController.h:58</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_ab900e14054316d09553df5a946502c11"><div class="ttname"><a href="classfem_1_1_i_controller.html#ab900e14054316d09553df5a946502c11">fem::IController::handle_workflow_deleted_all</a></div><div class="ttdeci">virtual void handle_workflow_deleted_all()=0</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_ac0a4677ae84c590bdb6819b1be5cce13"><div class="ttname"><a href="classfem_1_1_i_controller.html#ac0a4677ae84c590bdb6819b1be5cce13">fem::IController::m_job_main_loop</a></div><div class="ttdeci">IJob m_job_main_loop</div><div class="ttdoc">Поток, обрабатывающий главный цикл событий текущего контрола при asynch запуске (может не использоват...</div><div class="ttdef"><b>Определения</b> IController.h:59</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_ad83e5a582b219bf533e0737a0714010c"><div class="ttname"><a href="classfem_1_1_i_controller.html#ad83e5a582b219bf533e0737a0714010c">fem::IController::handle_workflow_deleted</a></div><div class="ttdeci">virtual void handle_workflow_deleted(const std::string &amp;name)=0</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_adb6a88945f34f7bb76f717b0c5ce63c5"><div class="ttname"><a href="classfem_1_1_i_controller.html#adb6a88945f34f7bb76f717b0c5ce63c5">fem::IController::handle_echo</a></div><div class="ttdeci">virtual void handle_echo(const std::string &amp;message)=0</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_ade18d99a28c6615fba6ff16e47ece58a"><div class="ttname"><a href="classfem_1_1_i_controller.html#ade18d99a28c6615fba6ff16e47ece58a">fem::IController::~IController</a></div><div class="ttdeci">virtual ~IController()=default</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_ae121efd338ba98e042402f78a2f3cf10"><div class="ttname"><a href="classfem_1_1_i_controller.html#ae121efd338ba98e042402f78a2f3cf10">fem::IController::main_loop</a></div><div class="ttdeci">virtual void main_loop()=0</div><div class="ttdoc">Основной цикл контроллера, который будет выполняться в отдельном потоке.</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_af2c18120646fa83548a8a6a7946d57a5"><div class="ttname"><a href="classfem_1_1_i_controller.html#af2c18120646fa83548a8a6a7946d57a5">fem::IController::operator=</a></div><div class="ttdeci">IController &amp; operator=(const IController &amp;)=delete</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_af57a9d500663d565950795f272b4283b"><div class="ttname"><a href="classfem_1_1_i_controller.html#af57a9d500663d565950795f272b4283b">fem::IController::start_main_loop_asynch</a></div><div class="ttdeci">void start_main_loop_asynch()</div><div class="ttdoc">Запуск главного цикла контроллера асинхронно в собственном потоке.</div><div class="ttdef"><b>Определения</b> IController.h:29</div></div>
+<div class="ttc" id="aclassfem_1_1_i_controller_html_af62372a0386992b431d099a9bfb31145"><div class="ttname"><a href="classfem_1_1_i_controller.html#af62372a0386992b431d099a9bfb31145">fem::IController::start_main_loop_synch</a></div><div class="ttdeci">void start_main_loop_synch()</div><div class="ttdoc">Запуск главного цикла контроллера последовательно в вызываемом потоке.</div><div class="ttdef"><b>Определения</b> IController.h:31</div></div>
+<div class="ttc" id="aclassfem_1_1_i_job_html"><div class="ttname"><a href="classfem_1_1_i_job.html">fem::IJob</a></div><div class="ttdef"><b>Определения</b> IJob.h:16</div></div>
+<div class="ttc" id="aclassfem_1_1_workflow_manager_html"><div class="ttname"><a href="classfem_1_1_workflow_manager.html">fem::WorkflowManager</a></div><div class="ttdoc">Класс, содержащий контроллеры и рабочие пространства и управляющий взаимодействиями между ними....</div><div class="ttdef"><b>Определения</b> WorkflowManager.h:20</div></div>
+<div class="ttc" id="anamespacefem_html"><div class="ttname"><a href="namespacefem.html">fem</a></div><div class="ttdoc">TODO docs.</div><div class="ttdef"><b>Определения</b> IController.h:10</div></div>
+<div class="ttc" id="astructfem_1_1_workflow_html"><div class="ttname"><a href="structfem_1_1_workflow.html">fem::Workflow</a></div><div class="ttdef"><b>Определения</b> Workflow.h:10</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

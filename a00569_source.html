@@ -1,0 +1,257 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/source/Files/Recordings/RecordingsLoader.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>Files</b></li><li class="navelem"><b>Recordings</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">RecordingsLoader.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;RecordingsHeaders.h&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;core_wrapper/Primitives/IFemGetters.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;unordered_map&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;fstream&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;filesystem&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;nlohmann/json.hpp&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">using </span>json_t = nlohmann::json;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">namespace </span>fem {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keyword">struct </span>Sample {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        uint32_t nodes_number = 0;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        uint32_t elements_number = 0;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        uint32_t nodes_in_element_number = 0;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        std::map&lt;std::string, std::vector&lt;double&gt;&gt; nodes_data;    </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        std::map&lt;std::string, std::vector&lt;double&gt;&gt; elements_data; </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        std::vector&lt;uint32_t&gt; nodes_ids_in_elements;              </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    };</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">struct </span>Instrument {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        uint32_t nodes_number = 0;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        std::map&lt;std::string, std::vector&lt;double&gt;&gt; nodes_data; </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        std::vector&lt;Face&gt; faces;                               </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        std::vector&lt;HalfEdge&gt; edges;                           </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    };</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="};">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="a01326.html">   35</a></span>    <span class="keyword">class </span>RecordingsLoader : <span class="keyword">public</span> IFemGetters {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        RecordingsLoader(<span class="keyword">const</span> RecordingsLoader&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        RecordingsLoader&amp; operator =(<span class="keyword">const</span> RecordingsLoader&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <span class="keyword">static</span> RecordingsLoader&amp; Instance() {</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>            <span class="keyword">thread_local</span> RecordingsLoader instance;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>            <span class="keywordflow">return</span> instance;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        }</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        RecordingsLoader() { <a class="code hl_variable" href="a01326.html#aeb988b2100d06837d42a84e4f403d774">m_fin</a>.exceptions(<a class="code hl_variable" href="a01326.html#aeb988b2100d06837d42a84e4f403d774">m_fin</a>.exceptions() | std::ios::eofbit); };</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        ~RecordingsLoader() { <span class="keywordflow">if</span> (<a class="code hl_variable" href="a01326.html#a091b1e24f732d0ef76fd0814c665ed28">m_is_in_session</a>) <a class="code hl_function" href="a01326.html#a194f4c21b2822135f1fe7f6dd9247c1c">end_session</a>(); };</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keyword">public</span>: <span class="comment">// Интерфейс для управления ResultsLoader</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="a01326.html#a885efaa2ba6d45b492df1f161f4f0a39">start_session</a>(<span class="keyword">const</span> std::filesystem::path&amp; file_path);     </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="a01326.html#a7f7e26b5f7f3619d0761cfbdd168c4dc">   49</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a01326.html#a7f7e26b5f7f3619d0761cfbdd168c4dc">is_in_session</a>() const noexcept { <span class="keywordflow">return</span> <a class="code hl_variable" href="a01326.html#a091b1e24f732d0ef76fd0814c665ed28">m_is_in_session</a>; } </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="a01326.html#a194f4c21b2822135f1fe7f6dd9247c1c">end_session</a>();                                             </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a01326.html#afcd1d3d2d64f4138dcb3510e3974d390">next_snapshot</a>(<span class="keywordtype">size_t</span> steps = 1);                           </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordtype">bool</span> random_snapshot(<span class="keywordtype">size_t</span> snapshot_i);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a01326.html#a28dce240dad66f6630860f0c921f7063">prev_snapshot</a>(<span class="keywordtype">size_t</span> steps = 1); </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a01326.html#aa82394b69b1dd18df932ace99c2973d6">first_snapshot</a>();                </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a01326.html#a0bb63d30c4b31851c965bcb3f7ba15d5">last_snapshot</a>();                 </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordtype">void</span> load_snapshot_to_FEM(<span class="keywordtype">size_t</span> snapshot_i);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        <span class="keywordtype">void</span> count_total_snapshots();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordtype">size_t</span> update_total_snapshots();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keyword">const</span> std::filesystem::path&amp; get_session_file() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordtype">size_t</span> get_current_snapshot()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="a01326.html#acbe4e50e2990e3d3c15f27dda76af6d1">m_current_snapshot</a>; }</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keyword">const</span> std::vector&lt;std::pair&lt;size_t, size_t&gt;&gt;&amp; get_snapshot_intervals()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="a01326.html#ad6fd5742423409ce822c4c2df59ea9f8">m_snapshot_intervals</a>; }</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordtype">size_t</span> get_total_snapshots_count() const noexcept { <span class="keywordflow">return</span> <a class="code hl_variable" href="a01326.html#a12b259d29d84b537add53afcd16d07a1">m_number_snapshots</a>; }</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keyword">public</span>: <span class="comment">// Интерфейс для загрузки данных, хранимых в ресурсах (аналогичный FEM_API)</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        uint32_t get_mesher_ids(<span class="keywordtype">char</span>* mesher_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        uint32_t get_mesher_id(<span class="keywordtype">char</span>* mesher_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        uint32_t get_solver_ids(<span class="keywordtype">char</span>* solver_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        uint32_t get_solver_id(<span class="keywordtype">char</span>* solver_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordtype">size_t</span> get_step() const noexcept override;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordtype">double</span> get_total_time() const noexcept override;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keywordtype">double</span> get_step_duration() const noexcept override;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        uint32_t get_sample_ids(<span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        uint32_t get_sample_nodes_data_ids(const <span class="keywordtype">char</span>* sample_id, <span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        uint32_t get_sample_elements_data_ids(const <span class="keywordtype">char</span>* sample_id, <span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        uint32_t get_sample_nodes_number(const <span class="keywordtype">char</span>* sample_id) const noexcept override;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        uint32_t get_sample_elements_number(const <span class="keywordtype">char</span>* sample_id) const noexcept override;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        uint32_t get_sample_nodes_in_element_number(const <span class="keywordtype">char</span>* sample_id) const noexcept override;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordtype">bool</span> get_sample_nodes_ids_in_elements(const <span class="keywordtype">char</span>* sample_id, uint32_t* ptr_indices) const noexcept override;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        <span class="keywordtype">bool</span> get_sample_nodes_data(const <span class="keywordtype">char</span>* sample_id, const <span class="keywordtype">char</span>* field_id, <span class="keywordtype">double</span>* data) const noexcept override;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        <span class="keywordtype">bool</span> get_sample_elements_data(const <span class="keywordtype">char</span>* sample_id, const <span class="keywordtype">char</span>* field_id, <span class="keywordtype">double</span>* data) const noexcept override;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        uint32_t get_instrument_ids(<span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        uint32_t get_instrument_nodes_data_ids(const <span class="keywordtype">char</span>* instrument_id, <span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        uint32_t get_instrument_nodes_number(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        uint32_t get_instrument_faces_number(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        uint32_t get_instrument_edges_number(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        <span class="keywordtype">bool</span> get_instrument_nodes_data(const <span class="keywordtype">char</span>* instrument_id, const <span class="keywordtype">char</span>* field_id, <span class="keywordtype">double</span>* data) const noexcept override;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        <span class="keywordtype">bool</span> get_instrument_faces(const <span class="keywordtype">char</span>* instrument_id, Face* faces_data) const noexcept override;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>        <span class="keywordtype">bool</span> get_instrument_edges(const <span class="keywordtype">char</span>* instrument_id, HalfEdge* edges_data) const noexcept override;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>        <span class="keywordtype">double</span> get_instrument_force(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        json_t <a class="code hl_function" href="a01326.html#a66fed93f0695aa100eadeb07a6876af7">get_settings_json</a>() const; </div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="a01326.html#a7bba85c64cb5f641d340ead8803bcade">load_snapshot</a>(<span class="keywordtype">size_t</span> snapshot_i);     </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    private:</div>
+<div class="foldopen" id="foldopen00093" data-start="{" data-end="};">
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62">   93</a></span>        enum class <a class="code hl_enumeration" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62">STATUS</a> {</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb">   94</a></span>            <a class="code hl_enumvalue" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb">EMPTY</a>,    </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62ab638272ceeff54912f043465e9a28c9b">   95</a></span>            <a class="code hl_enumvalue" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62ab638272ceeff54912f043465e9a28c9b">LOADED</a>,   </div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62aee1eea8e5a469fc7a3fb99cc78182982">   96</a></span>            <a class="code hl_enumvalue" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62aee1eea8e5a469fc7a3fb99cc78182982">PROCESSED</a> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>        };</div>
+</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        <span class="keywordtype">void</span> clear_current_data() noexcept;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a01326.html#a9eed28a2a4a70ef7af1a005cb67e2be4">try_update_last_snapshot</a>() const; </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a01326.html#a3d1cd2fdae31b7e446db02d01093de9e">load_to_FEM</a>() const noexcept;     </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    private:</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="a01326.html#aeb988b2100d06837d42a84e4f403d774">  103</a></span>        mutable std::ifstream <a class="code hl_variable" href="a01326.html#aeb988b2100d06837d42a84e4f403d774">m_fin</a>;                                         </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="a01326.html#a335ea3db19bff11f045f2c96770a830b">  104</a></span>        mutable <a class="code hl_enumeration" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62">STATUS</a> <a class="code hl_variable" href="a01326.html#a335ea3db19bff11f045f2c96770a830b">m_status</a> = <a class="code hl_enumeration" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62">STATUS</a>::<a class="code hl_enumvalue" href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb">EMPTY</a>;                             </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="a01326.html#ad6fd5742423409ce822c4c2df59ea9f8">  105</a></span>        mutable std::vector&lt;std::pair&lt;<span class="keywordtype">size_t</span>, <span class="keywordtype">size_t</span>&gt;&gt; <a class="code hl_variable" href="a01326.html#ad6fd5742423409ce822c4c2df59ea9f8">m_snapshot_intervals</a>; </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="a01326.html#a091b1e24f732d0ef76fd0814c665ed28">  106</a></span>        <span class="keywordtype">bool</span> <a class="code hl_variable" href="a01326.html#a091b1e24f732d0ef76fd0814c665ed28">m_is_in_session</a> = false;                                        </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="a01326.html#acbe4e50e2990e3d3c15f27dda76af6d1">  107</a></span>        <span class="keywordtype">size_t</span> <a class="code hl_variable" href="a01326.html#acbe4e50e2990e3d3c15f27dda76af6d1">m_current_snapshot</a> = 0;                                       </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="a01326.html#ad9c6ec9977bcfb9cf301f4eb18909b4e">  108</a></span>        uint32_t <a class="code hl_variable" href="a01326.html#ad9c6ec9977bcfb9cf301f4eb18909b4e">m_settings_payload_size</a> = 0;                                </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="a01326.html#a12b259d29d84b537add53afcd16d07a1">  109</a></span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="a01326.html#a12b259d29d84b537add53afcd16d07a1">m_number_snapshots</a> = 0;                                          </div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    private: <span class="comment">// Загружаемые поля из файла:</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="a01326.html#a1fb46bc9f8854cbfbb79120b76e96103">  111</a></span>        <a class="code hl_struct" href="a01314.html">RecordingsSnapshotHeader</a> <a class="code hl_variable" href="a01326.html#a1fb46bc9f8854cbfbb79120b76e96103">m_snapshot_header</a>;                </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="a01326.html#ae752d65b62d0471bfe74a935ee49d826">  112</a></span>        std::unordered_map&lt;std::<span class="keywordtype">string</span>, Sample&gt; <a class="code hl_variable" href="a01326.html#ae752d65b62d0471bfe74a935ee49d826">m_samples</a>;         </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="a01326.html#a25a32aa2cec4b494d170e9d6b6f276af">  113</a></span>        std::unordered_map&lt;std::<span class="keywordtype">string</span>, Instrument&gt; <a class="code hl_variable" href="a01326.html#a25a32aa2cec4b494d170e9d6b6f276af">m_instruments</a>; </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno"><a class="line" href="a01326.html#a8d896dd652e7c908fa3e47f9da0c58c4">  114</a></span>        std::filesystem::path <a class="code hl_variable" href="a01326.html#a8d896dd652e7c908fa3e47f9da0c58c4">m_session_file</a>;                       </div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    };</div>
+</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>}</div>
+<div class="ttc" id="aa01314_html"><div class="ttname"><a href="a01314.html">fem::RecordingsSnapshotHeader</a></div><div class="ttdoc">Заголовок каждого snapshot из файла с записью результатов.</div><div class="ttdef"><b>Определения</b> RecordingsHeaders.h:9</div></div>
+<div class="ttc" id="aa01326_html_a091b1e24f732d0ef76fd0814c665ed28"><div class="ttname"><a href="a01326.html#a091b1e24f732d0ef76fd0814c665ed28">fem::RecordingsLoader::m_is_in_session</a></div><div class="ttdeci">bool m_is_in_session</div><div class="ttdoc">Отслеживает состояние сессии (внутри или вне).</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:106</div></div>
+<div class="ttc" id="aa01326_html_a0bb63d30c4b31851c965bcb3f7ba15d5"><div class="ttname"><a href="a01326.html#a0bb63d30c4b31851c965bcb3f7ba15d5">fem::RecordingsLoader::last_snapshot</a></div><div class="ttdeci">bool last_snapshot()</div><div class="ttdoc">Переключиться на последний возможный snapshot.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:510</div></div>
+<div class="ttc" id="aa01326_html_a12b259d29d84b537add53afcd16d07a1"><div class="ttname"><a href="a01326.html#a12b259d29d84b537add53afcd16d07a1">fem::RecordingsLoader::m_number_snapshots</a></div><div class="ttdeci">int m_number_snapshots</div><div class="ttdoc">Общее число snapshots.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:109</div></div>
+<div class="ttc" id="aa01326_html_a194f4c21b2822135f1fe7f6dd9247c1c"><div class="ttname"><a href="a01326.html#a194f4c21b2822135f1fe7f6dd9247c1c">fem::RecordingsLoader::end_session</a></div><div class="ttdeci">void end_session()</div><div class="ttdoc">Конец сессии чтений из файла.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:76</div></div>
+<div class="ttc" id="aa01326_html_a1dc6e4fc56f86173ae2f23fcf1080c62"><div class="ttname"><a href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62">fem::RecordingsLoader::STATUS</a></div><div class="ttdeci">STATUS</div><div class="ttdoc">Набор возможных состояний загрузчика.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:93</div></div>
+<div class="ttc" id="aa01326_html_a1dc6e4fc56f86173ae2f23fcf1080c62ab638272ceeff54912f043465e9a28c9b"><div class="ttname"><a href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62ab638272ceeff54912f043465e9a28c9b">fem::RecordingsLoader::STATUS::LOADED</a></div><div class="ttdeci">@ LOADED</div><div class="ttdoc">Snapshot считан, но не загружен в FEM.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:95</div></div>
+<div class="ttc" id="aa01326_html_a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb"><div class="ttname"><a href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb">fem::RecordingsLoader::STATUS::EMPTY</a></div><div class="ttdeci">@ EMPTY</div><div class="ttdoc">Ни один snapshot не считан (такое может быть, только если мы не в сессии или при загрузке файл оказал...</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:94</div></div>
+<div class="ttc" id="aa01326_html_a1dc6e4fc56f86173ae2f23fcf1080c62aee1eea8e5a469fc7a3fb99cc78182982"><div class="ttname"><a href="a01326.html#a1dc6e4fc56f86173ae2f23fcf1080c62aee1eea8e5a469fc7a3fb99cc78182982">fem::RecordingsLoader::STATUS::PROCESSED</a></div><div class="ttdeci">@ PROCESSED</div><div class="ttdoc">Snapshot считан и загружен в FEM (такое может случиться, если запросили поля, которых нет непосредств...</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:96</div></div>
+<div class="ttc" id="aa01326_html_a1fb46bc9f8854cbfbb79120b76e96103"><div class="ttname"><a href="a01326.html#a1fb46bc9f8854cbfbb79120b76e96103">fem::RecordingsLoader::m_snapshot_header</a></div><div class="ttdeci">RecordingsSnapshotHeader m_snapshot_header</div><div class="ttdoc">Считанный заголовок текущего snapshot&#39;a.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:111</div></div>
+<div class="ttc" id="aa01326_html_a25a32aa2cec4b494d170e9d6b6f276af"><div class="ttname"><a href="a01326.html#a25a32aa2cec4b494d170e9d6b6f276af">fem::RecordingsLoader::m_instruments</a></div><div class="ttdeci">std::unordered_map&lt; std::string, Instrument &gt; m_instruments</div><div class="ttdoc">Считанные данные об инструментах</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:113</div></div>
+<div class="ttc" id="aa01326_html_a28dce240dad66f6630860f0c921f7063"><div class="ttname"><a href="a01326.html#a28dce240dad66f6630860f0c921f7063">fem::RecordingsLoader::prev_snapshot</a></div><div class="ttdeci">bool prev_snapshot(size_t steps=1)</div><div class="ttdoc">Переключиться на предыдущий snapshot.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:479</div></div>
+<div class="ttc" id="aa01326_html_a335ea3db19bff11f045f2c96770a830b"><div class="ttname"><a href="a01326.html#a335ea3db19bff11f045f2c96770a830b">fem::RecordingsLoader::m_status</a></div><div class="ttdeci">STATUS m_status</div><div class="ttdoc">Текущее состояние Loader&#39;а.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:104</div></div>
+<div class="ttc" id="aa01326_html_a3d1cd2fdae31b7e446db02d01093de9e"><div class="ttname"><a href="a01326.html#a3d1cd2fdae31b7e446db02d01093de9e">fem::RecordingsLoader::load_to_FEM</a></div><div class="ttdeci">bool load_to_FEM() const noexcept</div><div class="ttdoc">Загрузка snapshot&#39;а в FEM, чтобы была возможность получить интерпретацию в узлах сетки (также можно з...</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:9</div></div>
+<div class="ttc" id="aa01326_html_a66fed93f0695aa100eadeb07a6876af7"><div class="ttname"><a href="a01326.html#a66fed93f0695aa100eadeb07a6876af7">fem::RecordingsLoader::get_settings_json</a></div><div class="ttdeci">json_t get_settings_json() const</div><div class="ttdoc">Возвращает json с информацией о solver_id, mesher_id, process_manager, materials.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:427</div></div>
+<div class="ttc" id="aa01326_html_a7bba85c64cb5f641d340ead8803bcade"><div class="ttname"><a href="a01326.html#a7bba85c64cb5f641d340ead8803bcade">fem::RecordingsLoader::load_snapshot</a></div><div class="ttdeci">void load_snapshot(size_t snapshot_i)</div><div class="ttdoc">Загружает snapshot (без проверки валидности аргумента и самого snapshot).</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:86</div></div>
+<div class="ttc" id="aa01326_html_a7f7e26b5f7f3619d0761cfbdd168c4dc"><div class="ttname"><a href="a01326.html#a7f7e26b5f7f3619d0761cfbdd168c4dc">fem::RecordingsLoader::is_in_session</a></div><div class="ttdeci">bool is_in_session() const noexcept</div><div class="ttdoc">Проверка, начата ли сессия чтений из файла.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:49</div></div>
+<div class="ttc" id="aa01326_html_a885efaa2ba6d45b492df1f161f4f0a39"><div class="ttname"><a href="a01326.html#a885efaa2ba6d45b492df1f161f4f0a39">fem::RecordingsLoader::start_session</a></div><div class="ttdeci">void start_session(const std::filesystem::path &amp;file_path)</div><div class="ttdoc">Начало сессии чтений из файла.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:47</div></div>
+<div class="ttc" id="aa01326_html_a8d896dd652e7c908fa3e47f9da0c58c4"><div class="ttname"><a href="a01326.html#a8d896dd652e7c908fa3e47f9da0c58c4">fem::RecordingsLoader::m_session_file</a></div><div class="ttdeci">std::filesystem::path m_session_file</div><div class="ttdoc">Файл, c которым начата сессия.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:114</div></div>
+<div class="ttc" id="aa01326_html_a9eed28a2a4a70ef7af1a005cb67e2be4"><div class="ttname"><a href="a01326.html#a9eed28a2a4a70ef7af1a005cb67e2be4">fem::RecordingsLoader::try_update_last_snapshot</a></div><div class="ttdeci">bool try_update_last_snapshot() const</div><div class="ttdoc">Пропускает snapshot безопасно: если он некорректный, вернёт каретку в положение до смещения.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:438</div></div>
+<div class="ttc" id="aa01326_html_aa82394b69b1dd18df932ace99c2973d6"><div class="ttname"><a href="a01326.html#aa82394b69b1dd18df932ace99c2973d6">fem::RecordingsLoader::first_snapshot</a></div><div class="ttdeci">bool first_snapshot()</div><div class="ttdoc">Переключиться на самый первый snapshot.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:496</div></div>
+<div class="ttc" id="aa01326_html_acbe4e50e2990e3d3c15f27dda76af6d1"><div class="ttname"><a href="a01326.html#acbe4e50e2990e3d3c15f27dda76af6d1">fem::RecordingsLoader::m_current_snapshot</a></div><div class="ttdeci">size_t m_current_snapshot</div><div class="ttdoc">Номер текущего загруженного snapshot.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:107</div></div>
+<div class="ttc" id="aa01326_html_ad6fd5742423409ce822c4c2df59ea9f8"><div class="ttname"><a href="a01326.html#ad6fd5742423409ce822c4c2df59ea9f8">fem::RecordingsLoader::m_snapshot_intervals</a></div><div class="ttdeci">std::vector&lt; std::pair&lt; size_t, size_t &gt; &gt; m_snapshot_intervals</div><div class="ttdoc">Пары: начало и конец снэпшотов.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:105</div></div>
+<div class="ttc" id="aa01326_html_ad9c6ec9977bcfb9cf301f4eb18909b4e"><div class="ttname"><a href="a01326.html#ad9c6ec9977bcfb9cf301f4eb18909b4e">fem::RecordingsLoader::m_settings_payload_size</a></div><div class="ttdeci">uint32_t m_settings_payload_size</div><div class="ttdoc">Кол-во байт settings идущих сразу после данных об их размере и до начала snapshot (т....</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:108</div></div>
+<div class="ttc" id="aa01326_html_ae752d65b62d0471bfe74a935ee49d826"><div class="ttname"><a href="a01326.html#ae752d65b62d0471bfe74a935ee49d826">fem::RecordingsLoader::m_samples</a></div><div class="ttdeci">std::unordered_map&lt; std::string, Sample &gt; m_samples</div><div class="ttdoc">Считанные данные об образцах</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:112</div></div>
+<div class="ttc" id="aa01326_html_aeb988b2100d06837d42a84e4f403d774"><div class="ttname"><a href="a01326.html#aeb988b2100d06837d42a84e4f403d774">fem::RecordingsLoader::m_fin</a></div><div class="ttdeci">std::ifstream m_fin</div><div class="ttdoc">Перед тем как что-то сделать, нужно выставить каретку на позицию из m_snapshot_intervals.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.h:103</div></div>
+<div class="ttc" id="aa01326_html_afcd1d3d2d64f4138dcb3510e3974d390"><div class="ttname"><a href="a01326.html#afcd1d3d2d64f4138dcb3510e3974d390">fem::RecordingsLoader::next_snapshot</a></div><div class="ttdeci">bool next_snapshot(size_t steps=1)</div><div class="ttdoc">Переключиться на следующий snapshot.</div><div class="ttdef"><b>Определения</b> RecordingsLoader.cpp:458</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

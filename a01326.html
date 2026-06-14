@@ -1,0 +1,257 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::RecordingsLoader</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>fem</b></li><li class="navelem"><a href="a01326.html">RecordingsLoader</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-types">Закрытые типы</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a01323.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::RecordingsLoader</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Загрузчик бинарных файлов результатов.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00569_source.html">RecordingsLoader.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a885efaa2ba6d45b492df1f161f4f0a39" id="r_a885efaa2ba6d45b492df1f161f4f0a39"><td class="memItemLeft"><a id="a885efaa2ba6d45b492df1f161f4f0a39" name="a885efaa2ba6d45b492df1f161f4f0a39"></a>
+void&#160;</td><td class="memItemRight"><b>start_session</b> (const std::filesystem::path &amp;file_path)</td></tr>
+<tr class="memdesc:a885efaa2ba6d45b492df1f161f4f0a39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Начало сессии чтений из файла. <br /></td></tr>
+<tr class="memitem:a7f7e26b5f7f3619d0761cfbdd168c4dc" id="r_a7f7e26b5f7f3619d0761cfbdd168c4dc"><td class="memItemLeft"><a id="a7f7e26b5f7f3619d0761cfbdd168c4dc" name="a7f7e26b5f7f3619d0761cfbdd168c4dc"></a>
+bool&#160;</td><td class="memItemRight"><b>is_in_session</b> () const noexcept</td></tr>
+<tr class="memdesc:a7f7e26b5f7f3619d0761cfbdd168c4dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка, начата ли сессия чтений из файла. <br /></td></tr>
+<tr class="memitem:a194f4c21b2822135f1fe7f6dd9247c1c" id="r_a194f4c21b2822135f1fe7f6dd9247c1c"><td class="memItemLeft"><a id="a194f4c21b2822135f1fe7f6dd9247c1c" name="a194f4c21b2822135f1fe7f6dd9247c1c"></a>
+void&#160;</td><td class="memItemRight"><b>end_session</b> ()</td></tr>
+<tr class="memdesc:a194f4c21b2822135f1fe7f6dd9247c1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конец сессии чтений из файла. <br /></td></tr>
+<tr class="memitem:afcd1d3d2d64f4138dcb3510e3974d390" id="r_afcd1d3d2d64f4138dcb3510e3974d390"><td class="memItemLeft"><a id="afcd1d3d2d64f4138dcb3510e3974d390" name="afcd1d3d2d64f4138dcb3510e3974d390"></a>
+bool&#160;</td><td class="memItemRight"><b>next_snapshot</b> (size_t steps=1)</td></tr>
+<tr class="memdesc:afcd1d3d2d64f4138dcb3510e3974d390"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переключиться на следующий snapshot. <br /></td></tr>
+<tr class="memitem:a28dce240dad66f6630860f0c921f7063" id="r_a28dce240dad66f6630860f0c921f7063"><td class="memItemLeft"><a id="a28dce240dad66f6630860f0c921f7063" name="a28dce240dad66f6630860f0c921f7063"></a>
+bool&#160;</td><td class="memItemRight"><b>prev_snapshot</b> (size_t steps=1)</td></tr>
+<tr class="memdesc:a28dce240dad66f6630860f0c921f7063"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переключиться на предыдущий snapshot. <br /></td></tr>
+<tr class="memitem:aa82394b69b1dd18df932ace99c2973d6" id="r_aa82394b69b1dd18df932ace99c2973d6"><td class="memItemLeft"><a id="aa82394b69b1dd18df932ace99c2973d6" name="aa82394b69b1dd18df932ace99c2973d6"></a>
+bool&#160;</td><td class="memItemRight"><b>first_snapshot</b> ()</td></tr>
+<tr class="memdesc:aa82394b69b1dd18df932ace99c2973d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переключиться на самый первый snapshot. <br /></td></tr>
+<tr class="memitem:a0bb63d30c4b31851c965bcb3f7ba15d5" id="r_a0bb63d30c4b31851c965bcb3f7ba15d5"><td class="memItemLeft"><a id="a0bb63d30c4b31851c965bcb3f7ba15d5" name="a0bb63d30c4b31851c965bcb3f7ba15d5"></a>
+bool&#160;</td><td class="memItemRight"><b>last_snapshot</b> ()</td></tr>
+<tr class="memdesc:a0bb63d30c4b31851c965bcb3f7ba15d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переключиться на последний возможный snapshot. <br /></td></tr>
+<tr class="memitem:a66fed93f0695aa100eadeb07a6876af7" id="r_a66fed93f0695aa100eadeb07a6876af7"><td class="memItemLeft"><a id="a66fed93f0695aa100eadeb07a6876af7" name="a66fed93f0695aa100eadeb07a6876af7"></a>
+json_t&#160;</td><td class="memItemRight"><b>get_settings_json</b> () const</td></tr>
+<tr class="memdesc:a66fed93f0695aa100eadeb07a6876af7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает json с информацией о solver_id, mesher_id, process_manager, materials. <br /></td></tr>
+<tr class="memitem:a7bba85c64cb5f641d340ead8803bcade" id="r_a7bba85c64cb5f641d340ead8803bcade"><td class="memItemLeft"><a id="a7bba85c64cb5f641d340ead8803bcade" name="a7bba85c64cb5f641d340ead8803bcade"></a>
+void&#160;</td><td class="memItemRight"><b>load_snapshot</b> (size_t snapshot_i)</td></tr>
+<tr class="memdesc:a7bba85c64cb5f641d340ead8803bcade"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает snapshot (без проверки валидности аргумента и самого snapshot). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
+Закрытые типы</h2></td></tr>
+<tr class="memitem:a1dc6e4fc56f86173ae2f23fcf1080c62" id="r_a1dc6e4fc56f86173ae2f23fcf1080c62"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a1dc6e4fc56f86173ae2f23fcf1080c62">STATUS</a> { <a class="el" href="#a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb">EMPTY</a>
+, <a class="el" href="#a1dc6e4fc56f86173ae2f23fcf1080c62ab638272ceeff54912f043465e9a28c9b">LOADED</a>
+, <a class="el" href="#a1dc6e4fc56f86173ae2f23fcf1080c62aee1eea8e5a469fc7a3fb99cc78182982">PROCESSED</a>
+ }</td></tr>
+<tr class="memdesc:a1dc6e4fc56f86173ae2f23fcf1080c62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Набор возможных состояний загрузчика.  <a href="#a1dc6e4fc56f86173ae2f23fcf1080c62">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a9eed28a2a4a70ef7af1a005cb67e2be4" id="r_a9eed28a2a4a70ef7af1a005cb67e2be4"><td class="memItemLeft"><a id="a9eed28a2a4a70ef7af1a005cb67e2be4" name="a9eed28a2a4a70ef7af1a005cb67e2be4"></a>
+bool&#160;</td><td class="memItemRight"><b>try_update_last_snapshot</b> () const</td></tr>
+<tr class="memdesc:a9eed28a2a4a70ef7af1a005cb67e2be4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пропускает snapshot безопасно: если он некорректный, вернёт каретку в положение до смещения. <br /></td></tr>
+<tr class="memitem:a3d1cd2fdae31b7e446db02d01093de9e" id="r_a3d1cd2fdae31b7e446db02d01093de9e"><td class="memItemLeft"><a id="a3d1cd2fdae31b7e446db02d01093de9e" name="a3d1cd2fdae31b7e446db02d01093de9e"></a>
+bool&#160;</td><td class="memItemRight"><b>load_to_FEM</b> () const noexcept</td></tr>
+<tr class="memdesc:a3d1cd2fdae31b7e446db02d01093de9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загрузка snapshot'а в FEM, чтобы была возможность получить интерпретацию в узлах сетки (также можно запросить загрузку инструмента). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:aeb988b2100d06837d42a84e4f403d774" id="r_aeb988b2100d06837d42a84e4f403d774"><td class="memItemLeft"><a id="aeb988b2100d06837d42a84e4f403d774" name="aeb988b2100d06837d42a84e4f403d774"></a>
+std::ifstream&#160;</td><td class="memItemRight"><b>m_fin</b></td></tr>
+<tr class="memdesc:aeb988b2100d06837d42a84e4f403d774"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перед тем как что-то сделать, нужно выставить каретку на позицию из m_snapshot_intervals. <br /></td></tr>
+<tr class="memitem:a335ea3db19bff11f045f2c96770a830b" id="r_a335ea3db19bff11f045f2c96770a830b"><td class="memItemLeft"><a id="a335ea3db19bff11f045f2c96770a830b" name="a335ea3db19bff11f045f2c96770a830b"></a>
+<a class="el" href="#a1dc6e4fc56f86173ae2f23fcf1080c62">STATUS</a>&#160;</td><td class="memItemRight"><b>m_status</b> = <a class="el" href="#a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb">STATUS::EMPTY</a></td></tr>
+<tr class="memdesc:a335ea3db19bff11f045f2c96770a830b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущее состояние Loader'а. <br /></td></tr>
+<tr class="memitem:ad6fd5742423409ce822c4c2df59ea9f8" id="r_ad6fd5742423409ce822c4c2df59ea9f8"><td class="memItemLeft"><a id="ad6fd5742423409ce822c4c2df59ea9f8" name="ad6fd5742423409ce822c4c2df59ea9f8"></a>
+std::vector&lt; std::pair&lt; size_t, size_t &gt; &gt;&#160;</td><td class="memItemRight"><b>m_snapshot_intervals</b></td></tr>
+<tr class="memdesc:ad6fd5742423409ce822c4c2df59ea9f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пары: начало и конец снэпшотов. <br /></td></tr>
+<tr class="memitem:a091b1e24f732d0ef76fd0814c665ed28" id="r_a091b1e24f732d0ef76fd0814c665ed28"><td class="memItemLeft"><a id="a091b1e24f732d0ef76fd0814c665ed28" name="a091b1e24f732d0ef76fd0814c665ed28"></a>
+bool&#160;</td><td class="memItemRight"><b>m_is_in_session</b> = false</td></tr>
+<tr class="memdesc:a091b1e24f732d0ef76fd0814c665ed28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отслеживает состояние сессии (внутри или вне). <br /></td></tr>
+<tr class="memitem:acbe4e50e2990e3d3c15f27dda76af6d1" id="r_acbe4e50e2990e3d3c15f27dda76af6d1"><td class="memItemLeft"><a id="acbe4e50e2990e3d3c15f27dda76af6d1" name="acbe4e50e2990e3d3c15f27dda76af6d1"></a>
+size_t&#160;</td><td class="memItemRight"><b>m_current_snapshot</b> = 0</td></tr>
+<tr class="memdesc:acbe4e50e2990e3d3c15f27dda76af6d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Номер текущего загруженного snapshot. <br /></td></tr>
+<tr class="memitem:ad9c6ec9977bcfb9cf301f4eb18909b4e" id="r_ad9c6ec9977bcfb9cf301f4eb18909b4e"><td class="memItemLeft"><a id="ad9c6ec9977bcfb9cf301f4eb18909b4e" name="ad9c6ec9977bcfb9cf301f4eb18909b4e"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>m_settings_payload_size</b> = 0</td></tr>
+<tr class="memdesc:ad9c6ec9977bcfb9cf301f4eb18909b4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кол-во байт settings идущих сразу после данных об их размере и до начала snapshot (т.е. блок настроек). <br /></td></tr>
+<tr class="memitem:a12b259d29d84b537add53afcd16d07a1" id="r_a12b259d29d84b537add53afcd16d07a1"><td class="memItemLeft"><a id="a12b259d29d84b537add53afcd16d07a1" name="a12b259d29d84b537add53afcd16d07a1"></a>
+int&#160;</td><td class="memItemRight"><b>m_number_snapshots</b> = 0</td></tr>
+<tr class="memdesc:a12b259d29d84b537add53afcd16d07a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Общее число snapshots. <br /></td></tr>
+<tr class="memitem:a1fb46bc9f8854cbfbb79120b76e96103" id="r_a1fb46bc9f8854cbfbb79120b76e96103"><td class="memItemLeft"><a id="a1fb46bc9f8854cbfbb79120b76e96103" name="a1fb46bc9f8854cbfbb79120b76e96103"></a>
+<a class="el" href="a01314.html">RecordingsSnapshotHeader</a>&#160;</td><td class="memItemRight"><b>m_snapshot_header</b></td></tr>
+<tr class="memdesc:a1fb46bc9f8854cbfbb79120b76e96103"><td class="mdescLeft">&#160;</td><td class="mdescRight">Считанный заголовок текущего snapshot'a. <br /></td></tr>
+<tr class="memitem:ae752d65b62d0471bfe74a935ee49d826" id="r_ae752d65b62d0471bfe74a935ee49d826"><td class="memItemLeft"><a id="ae752d65b62d0471bfe74a935ee49d826" name="ae752d65b62d0471bfe74a935ee49d826"></a>
+std::unordered_map&lt; std::string, <a class="el" href="a01050.html">Sample</a> &gt;&#160;</td><td class="memItemRight"><b>m_samples</b></td></tr>
+<tr class="memdesc:ae752d65b62d0471bfe74a935ee49d826"><td class="mdescLeft">&#160;</td><td class="mdescRight">Считанные данные об образцах <br /></td></tr>
+<tr class="memitem:a25a32aa2cec4b494d170e9d6b6f276af" id="r_a25a32aa2cec4b494d170e9d6b6f276af"><td class="memItemLeft"><a id="a25a32aa2cec4b494d170e9d6b6f276af" name="a25a32aa2cec4b494d170e9d6b6f276af"></a>
+std::unordered_map&lt; std::string, <a class="el" href="a00974.html">Instrument</a> &gt;&#160;</td><td class="memItemRight"><b>m_instruments</b></td></tr>
+<tr class="memdesc:a25a32aa2cec4b494d170e9d6b6f276af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Считанные данные об инструментах <br /></td></tr>
+<tr class="memitem:a8d896dd652e7c908fa3e47f9da0c58c4" id="r_a8d896dd652e7c908fa3e47f9da0c58c4"><td class="memItemLeft"><a id="a8d896dd652e7c908fa3e47f9da0c58c4" name="a8d896dd652e7c908fa3e47f9da0c58c4"></a>
+std::filesystem::path&#160;</td><td class="memItemRight"><b>m_session_file</b></td></tr>
+<tr class="memdesc:a8d896dd652e7c908fa3e47f9da0c58c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Файл, c которым начата сессия. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Загрузчик бинарных файлов результатов. </p>
+<p>Отвечает за работу с файлом результата моделирования, который был сгенерирован ранее с помощью <a class="el" href="a01330.html" title="Сохранение файлов с результатами.">RecordingsSaver</a> класса. </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a1dc6e4fc56f86173ae2f23fcf1080c62" name="a1dc6e4fc56f86173ae2f23fcf1080c62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1dc6e4fc56f86173ae2f23fcf1080c62">&#9670;&#160;</a></span>STATUS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a1dc6e4fc56f86173ae2f23fcf1080c62">fem::RecordingsLoader::STATUS</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Набор возможных состояний загрузчика. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb" name="a1dc6e4fc56f86173ae2f23fcf1080c62aba2b45bdc11e2a4a6e86aab2ac693cbb"></a>EMPTY&#160;</td><td class="fielddoc"><p>Ни один snapshot не считан (такое может быть, только если мы не в сессии или при загрузке файл оказался пустым). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a1dc6e4fc56f86173ae2f23fcf1080c62ab638272ceeff54912f043465e9a28c9b" name="a1dc6e4fc56f86173ae2f23fcf1080c62ab638272ceeff54912f043465e9a28c9b"></a>LOADED&#160;</td><td class="fielddoc"><p>Snapshot считан, но не загружен в FEM. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a1dc6e4fc56f86173ae2f23fcf1080c62aee1eea8e5a469fc7a3fb99cc78182982" name="a1dc6e4fc56f86173ae2f23fcf1080c62aee1eea8e5a469fc7a3fb99cc78182982"></a>PROCESSED&#160;</td><td class="fielddoc"><p>Snapshot считан и загружен в FEM (такое может случиться, если запросили поля, которых нет непосредственно в файле). </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/source/Files/Recordings/<a class="el" href="a00569_source.html">RecordingsLoader.h</a></li>
+<li>core-wrapper/source/Files/Recordings/<b>RecordingsLoader.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

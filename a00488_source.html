@@ -1,0 +1,192 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/include/core_wrapper/Primitives/IFemObservable.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>core_wrapper</b></li><li class="navelem"><b>Primitives</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">IFemObservable.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;CoreWrapper_export.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;core_wrapper/Primitives/IFemGetters.h&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;mutex&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span>fem {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <span class="keyword">class </span>IFemObserver;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">class </span>COREWRAPPER_EXPORT IFemObservable : <span class="keyword">public</span> IFemGetters {</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keyword">public</span>: <span class="comment">// Управление обозревателями.</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keywordtype">bool</span> has_observers();                  </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <span class="keywordtype">void</span> notify_fem_data_changed() <span class="keyword">const</span>;  </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        <span class="keywordtype">void</span> notify_job_data_changed() <span class="keyword">const</span>;  </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <span class="keywordtype">void</span> notify_job_state_changed() <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        <span class="keyword">friend</span> <span class="keyword">class </span>IFemObserver;                    <span class="comment">// Только он сможет вызвать методы по добавлению/удалению себя:</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        <span class="keywordtype">bool</span> add_observer(IFemObserver* observer);    </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keywordtype">bool</span> delete_observer(IFemObserver* observer); </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keyword">public</span>:                                           <span class="comment">// Взаимодействие с параметрами моделирования</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        uint32_t <a class="code hl_function" href="a00215.html#a7f34a5bac146adf78f5f6817011009a9">get_mesher_ids</a>(<span class="keywordtype">char</span>* mesher_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        uint32_t <a class="code hl_function" href="a00215.html#a144c982b5d65976343cb6e8e8f2d8be8">get_mesher_id</a>(<span class="keywordtype">char</span>* mesher_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        uint32_t <a class="code hl_function" href="a00215.html#a18900c2f2c899861752812e19d9f8cb8">get_solver_ids</a>(<span class="keywordtype">char</span>* solver_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        uint32_t <a class="code hl_function" href="a00215.html#aa528e5d5f22410c2b0357a16a1d0e668">get_solver_id</a>(<span class="keywordtype">char</span>* solver_id) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keywordtype">double</span> <a class="code hl_function" href="a00215.html#a3a83806251274106125e638517169e0e">get_step_duration</a>() const noexcept override;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    public: <span class="comment">// Взаимодействие с образцами fem</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        uint32_t <a class="code hl_function" href="a00215.html#ac35bee2c7f6c236b887dfd51ad3bf67a">get_sample_ids</a>(<span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        uint32_t <a class="code hl_function" href="a00215.html#acee002825f707630919f1d8b90d63b68">get_sample_nodes_data_ids</a>(const <span class="keywordtype">char</span>* sample_id, <span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        uint32_t <a class="code hl_function" href="a00215.html#a95955cb82b53f182af71d30e7c8d135a">get_sample_elements_data_ids</a>(const <span class="keywordtype">char</span>* sample_id, <span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        uint32_t <a class="code hl_function" href="a00215.html#a50201c878ebf7214d7a7ccde0f68c791">get_sample_nodes_number</a>(const <span class="keywordtype">char</span>* sample_id) const noexcept override;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        uint32_t <a class="code hl_function" href="a00215.html#a38fffb0291a76a55ed1cfd2de3a16f60">get_sample_elements_number</a>(const <span class="keywordtype">char</span>* sample_id) const noexcept override;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        uint32_t <a class="code hl_function" href="a00215.html#a04ba9dcb592db989026ad75cecf2fb4d">get_sample_nodes_in_element_number</a>(const <span class="keywordtype">char</span>* sample_id) const noexcept override;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a00215.html#a4fa4fb385b79ff647c372bfeccf4e146">get_sample_nodes_ids_in_elements</a>(const <span class="keywordtype">char</span>* sample_id, uint32_t* ptr_indices) const noexcept override;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a00215.html#acca4c9486caae9422dfc15ab290ecaa8">get_sample_nodes_data</a>(const <span class="keywordtype">char</span>* sample_id, const <span class="keywordtype">char</span>* field_id, <span class="keywordtype">double</span>* data) const noexcept override;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a00215.html#ad5a196a6bb68b3c4f98943248a19158f">get_sample_elements_data</a>(const <span class="keywordtype">char</span>* sample_id, const <span class="keywordtype">char</span>* field_id, <span class="keywordtype">double</span>* data) const noexcept override;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    public: <span class="comment">// Взаимодействие с инструментами fem</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        uint32_t <a class="code hl_function" href="a00215.html#af56dc8ec4d94172507e2f9b624f1678a">get_instrument_ids</a>(<span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        uint32_t <a class="code hl_function" href="a00215.html#a1159b8f186bb6c5a3a32a9113f1d2fef">get_instrument_nodes_data_ids</a>(const <span class="keywordtype">char</span>* instrument_id, <span class="keywordtype">char</span>* str_json) const noexcept override;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        uint32_t <a class="code hl_function" href="a00215.html#a0e030c01ce0332b2dbb9bcadcfaafe8d">get_instrument_nodes_number</a>(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        uint32_t <a class="code hl_function" href="a00215.html#a3f17bb47477acd78459671b28a8ade4d">get_instrument_faces_number</a>(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        uint32_t <a class="code hl_function" href="a00215.html#ac1516ffeeb53566af9ae4de05c079717">get_instrument_edges_number</a>(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a00215.html#afbf14af3fb9942afcc31eccf494d5da8">get_instrument_nodes_data</a>(const <span class="keywordtype">char</span>* instrument_id, const <span class="keywordtype">char</span>* field_id, <span class="keywordtype">double</span>* data) const noexcept override;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a00215.html#a09803bccd5d422f8d33d251142d2e969">get_instrument_faces</a>(const <span class="keywordtype">char</span>* instrument_id, Face* faces_data) const noexcept override;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="a00215.html#a78fb4438548dd7326a261e62698455e4">get_instrument_edges</a>(const <span class="keywordtype">char</span>* instrument_id, HalfEdge* edges_data) const noexcept override;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">double</span> <a class="code hl_function" href="a00215.html#a326d63fc5effd58a4a01c97ffe82d133">get_instrument_force</a>(const <span class="keywordtype">char</span>* instrument_id) const noexcept override;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    protected:</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        std::vector&lt;IFemObserver*&gt; m_observers;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    private:</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        mutable std::mutex m_observers_mutex;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    };</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
+<div class="ttc" id="aa00215_html_a04ba9dcb592db989026ad75cecf2fb4d"><div class="ttname"><a href="a00215.html#a04ba9dcb592db989026ad75cecf2fb4d">get_sample_nodes_in_element_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_sample_nodes_in_element_number(const char *sample_id)</div><div class="ttdoc">Предоставляет информацию о числе узлов в элементе образца.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:76</div></div>
+<div class="ttc" id="aa00215_html_a09803bccd5d422f8d33d251142d2e969"><div class="ttname"><a href="a00215.html#a09803bccd5d422f8d33d251142d2e969">get_instrument_faces</a></div><div class="ttdeci">bool FEM_EXPORT get_instrument_faces(const char *instrument_id, Face *faces_data)</div><div class="ttdoc">Предоставляет доступ к данным о треугольниках инструмента.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:128</div></div>
+<div class="ttc" id="aa00215_html_a0e030c01ce0332b2dbb9bcadcfaafe8d"><div class="ttname"><a href="a00215.html#a0e030c01ce0332b2dbb9bcadcfaafe8d">get_instrument_nodes_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_instrument_nodes_number(const char *instrument_id)</div><div class="ttdoc">Предоставляет информацию о числе узлов в инструменте.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:112</div></div>
+<div class="ttc" id="aa00215_html_a1159b8f186bb6c5a3a32a9113f1d2fef"><div class="ttname"><a href="a00215.html#a1159b8f186bb6c5a3a32a9113f1d2fef">get_instrument_nodes_data_ids</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_instrument_nodes_data_ids(const char *instrument_id, char *str_json)</div><div class="ttdoc">Предоставляет имена всех полей в узлах инструмента.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:240</div></div>
+<div class="ttc" id="aa00215_html_a144c982b5d65976343cb6e8e8f2d8be8"><div class="ttname"><a href="a00215.html#a144c982b5d65976343cb6e8e8f2d8be8">get_mesher_id</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_mesher_id(char *mesher_id)</div><div class="ttdoc">Предоставляет имя текущего установленного Mesher.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:252</div></div>
+<div class="ttc" id="aa00215_html_a18900c2f2c899861752812e19d9f8cb8"><div class="ttname"><a href="a00215.html#a18900c2f2c899861752812e19d9f8cb8">get_solver_ids</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_solver_ids(char *solver_ids)</div><div class="ttdoc">Предоставляет имена всех Solver&#39;ов.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:248</div></div>
+<div class="ttc" id="aa00215_html_a326d63fc5effd58a4a01c97ffe82d133"><div class="ttname"><a href="a00215.html#a326d63fc5effd58a4a01c97ffe82d133">get_instrument_force</a></div><div class="ttdeci">double FEM_EXPORT get_instrument_force(const char *instrument_id)</div><div class="ttdoc">Предоставляет значение силы, с которой образец действует на инструмент.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:172</div></div>
+<div class="ttc" id="aa00215_html_a38fffb0291a76a55ed1cfd2de3a16f60"><div class="ttname"><a href="a00215.html#a38fffb0291a76a55ed1cfd2de3a16f60">get_sample_elements_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_sample_elements_number(const char *sample_id)</div><div class="ttdoc">Предоставляет информацию о числе элементов в образце.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:72</div></div>
+<div class="ttc" id="aa00215_html_a3a83806251274106125e638517169e0e"><div class="ttname"><a href="a00215.html#a3a83806251274106125e638517169e0e">get_step_duration</a></div><div class="ttdeci">double FEM_EXPORT get_step_duration()</div><div class="ttdoc">Возвращает итоговое время шага, установленное Solver при compute_solution.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:152</div></div>
+<div class="ttc" id="aa00215_html_a3f17bb47477acd78459671b28a8ade4d"><div class="ttname"><a href="a00215.html#a3f17bb47477acd78459671b28a8ade4d">get_instrument_faces_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_instrument_faces_number(const char *instrument_id)</div><div class="ttdoc">Предоставляет информацию о числе треугольников в инструменте.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:116</div></div>
+<div class="ttc" id="aa00215_html_a4fa4fb385b79ff647c372bfeccf4e146"><div class="ttname"><a href="a00215.html#a4fa4fb385b79ff647c372bfeccf4e146">get_sample_nodes_ids_in_elements</a></div><div class="ttdeci">bool FEM_EXPORT get_sample_nodes_ids_in_elements(const char *sample_id, uint32_t *ptr_indices)</div><div class="ttdoc">Предоставляет доступ к сетке образца.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:84</div></div>
+<div class="ttc" id="aa00215_html_a50201c878ebf7214d7a7ccde0f68c791"><div class="ttname"><a href="a00215.html#a50201c878ebf7214d7a7ccde0f68c791">get_sample_nodes_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_sample_nodes_number(const char *sample_id)</div><div class="ttdoc">Предоставляет информацию о числе узлов в образце.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:68</div></div>
+<div class="ttc" id="aa00215_html_a78fb4438548dd7326a261e62698455e4"><div class="ttname"><a href="a00215.html#a78fb4438548dd7326a261e62698455e4">get_instrument_edges</a></div><div class="ttdeci">bool FEM_EXPORT get_instrument_edges(const char *instrument_id, HalfEdge *edges_data)</div><div class="ttdoc">Предоставляет доступ к данным о полурёбрах инструмента.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:132</div></div>
+<div class="ttc" id="aa00215_html_a7f34a5bac146adf78f5f6817011009a9"><div class="ttname"><a href="a00215.html#a7f34a5bac146adf78f5f6817011009a9">get_mesher_ids</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_mesher_ids(char *mesher_ids)</div><div class="ttdoc">Предоставляет имена всех Mesher&#39;ов.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:256</div></div>
+<div class="ttc" id="aa00215_html_a95955cb82b53f182af71d30e7c8d135a"><div class="ttname"><a href="a00215.html#a95955cb82b53f182af71d30e7c8d135a">get_sample_elements_data_ids</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_sample_elements_data_ids(const char *sample_id, char *str_json)</div><div class="ttdoc">Предоставляет имена всех полей в элементах образца.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:108</div></div>
+<div class="ttc" id="aa00215_html_aa528e5d5f22410c2b0357a16a1d0e668"><div class="ttname"><a href="a00215.html#aa528e5d5f22410c2b0357a16a1d0e668">get_solver_id</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_solver_id(char *solver_id)</div><div class="ttdoc">Предоставляет имя текущего установленного Solver.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:244</div></div>
+<div class="ttc" id="aa00215_html_ac1516ffeeb53566af9ae4de05c079717"><div class="ttname"><a href="a00215.html#ac1516ffeeb53566af9ae4de05c079717">get_instrument_edges_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_instrument_edges_number(const char *instrument_id)</div><div class="ttdoc">Предоставляет информацию о числе полурёбер в инструменте.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:120</div></div>
+<div class="ttc" id="aa00215_html_ac35bee2c7f6c236b887dfd51ad3bf67a"><div class="ttname"><a href="a00215.html#ac35bee2c7f6c236b887dfd51ad3bf67a">get_sample_ids</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_sample_ids(char *str_json)</div><div class="ttdoc">Предоставляет имена всех образцов.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:100</div></div>
+<div class="ttc" id="aa00215_html_acca4c9486caae9422dfc15ab290ecaa8"><div class="ttname"><a href="a00215.html#acca4c9486caae9422dfc15ab290ecaa8">get_sample_nodes_data</a></div><div class="ttdeci">bool FEM_EXPORT get_sample_nodes_data(const char *sample_id, const char *field_id, double *data)</div><div class="ttdoc">Предоставляет доступ к полю образца в интерпретации узлов.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:88</div></div>
+<div class="ttc" id="aa00215_html_acee002825f707630919f1d8b90d63b68"><div class="ttname"><a href="a00215.html#acee002825f707630919f1d8b90d63b68">get_sample_nodes_data_ids</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_sample_nodes_data_ids(const char *sample_id, char *str_json)</div><div class="ttdoc">Предоставляет имена всех полей, значения которых хранятся в узлах образца.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:104</div></div>
+<div class="ttc" id="aa00215_html_ad5a196a6bb68b3c4f98943248a19158f"><div class="ttname"><a href="a00215.html#ad5a196a6bb68b3c4f98943248a19158f">get_sample_elements_data</a></div><div class="ttdeci">bool FEM_EXPORT get_sample_elements_data(const char *sample_id, const char *field_id, double *data)</div><div class="ttdoc">Предоставляет доступ к полю образца в интерпретации элементов.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:92</div></div>
+<div class="ttc" id="aa00215_html_af56dc8ec4d94172507e2f9b624f1678a"><div class="ttname"><a href="a00215.html#af56dc8ec4d94172507e2f9b624f1678a">get_instrument_ids</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_instrument_ids(char *str_json)</div><div class="ttdoc">Предоставляет имена всех инструментов.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:260</div></div>
+<div class="ttc" id="aa00215_html_afbf14af3fb9942afcc31eccf494d5da8"><div class="ttname"><a href="a00215.html#afbf14af3fb9942afcc31eccf494d5da8">get_instrument_nodes_data</a></div><div class="ttdeci">bool FEM_EXPORT get_instrument_nodes_data(const char *instrument_id, const char *field_id, double *data)</div><div class="ttdoc">Предоставляет доступ к полю инструмента в узлах.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:124</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

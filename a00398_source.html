@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Material/HeatConductivity/HeatConductorConstMaterial.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>fem</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>Material</b></li><li class="navelem"><b>HeatConductivity</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">HeatConductorConstMaterial.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="a00398.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. </span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * Copyright (c) FemHseTeam</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Source code available at: https://git.miem.hse.ru/1566/fem */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="a00368.html">Material/IHeatConductivityMaterial.h</a>&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="a00986.html">   13</a></span><span class="keyword">class </span><a class="code hl_class" href="a00986.html">HeatConductorConstMaterial</a> : <span class="keyword">public</span> <a class="code hl_struct" href="a00990.html">IHeatConductivityMaterial</a> {</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keyword">using </span>IHeatConductivityMaterial::IHeatConductivityMaterial;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00986.html#a226a99c0267519a0f771539a00bc04ec">load</a>(json_t&amp;&amp; data) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    json_t <a class="code hl_function" href="a00986.html#a56990da0f227f68ae5bd2592470817cb">get_json</a>() <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="a00986.html#aa9253f8d92c789d40aad1b18ae8bca10">   18</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="a00986.html#aa9253f8d92c789d40aad1b18ae8bca10">heat_conductivity</a>()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> m_heat_conductivity; }</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="a00986.html#a4ffea6b708fab63484d3cf927c32190d">   19</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="a00986.html#a4ffea6b708fab63484d3cf927c32190d">specific_heat_capacity</a>()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> m_specific_heat_capacity; };</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="a00986.html#a56190c59d636f21199125cc41c6f0de2">   20</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="a00986.html#a56190c59d636f21199125cc41c6f0de2">density</a>()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> m_density; }</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">double</span> m_heat_conductivity = 0.0;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordtype">double</span> m_specific_heat_capacity = 0.0;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordtype">double</span> m_density = 0.0;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>};</div>
+</div>
+<div class="ttc" id="aa00368_html"><div class="ttname"><a href="a00368.html">IHeatConductivityMaterial.h</a></div></div>
+<div class="ttc" id="aa00986_html"><div class="ttname"><a href="a00986.html">HeatConductorConstMaterial</a></div><div class="ttdoc">HeatConductorConstMaterial модель теплопроводящего материала, сохраняющего свои свойства в не зависим...</div><div class="ttdef"><b>Определения</b> HeatConductorConstMaterial.h:13</div></div>
+<div class="ttc" id="aa00986_html_a226a99c0267519a0f771539a00bc04ec"><div class="ttname"><a href="a00986.html#a226a99c0267519a0f771539a00bc04ec">HeatConductorConstMaterial::load</a></div><div class="ttdeci">void load(json_t &amp;&amp;data) override</div><div class="ttdoc">Устанавливает ресурсы материала, исходя из json файла.</div><div class="ttdef"><b>Определения</b> HeatConductorConstMaterial.cpp:9</div></div>
+<div class="ttc" id="aa00986_html_a4ffea6b708fab63484d3cf927c32190d"><div class="ttname"><a href="a00986.html#a4ffea6b708fab63484d3cf927c32190d">HeatConductorConstMaterial::specific_heat_capacity</a></div><div class="ttdeci">double specific_heat_capacity() const override</div><div class="ttdef"><b>Определения</b> HeatConductorConstMaterial.h:19</div></div>
+<div class="ttc" id="aa00986_html_a56190c59d636f21199125cc41c6f0de2"><div class="ttname"><a href="a00986.html#a56190c59d636f21199125cc41c6f0de2">HeatConductorConstMaterial::density</a></div><div class="ttdeci">double density() const override</div><div class="ttdef"><b>Определения</b> HeatConductorConstMaterial.h:20</div></div>
+<div class="ttc" id="aa00986_html_a56990da0f227f68ae5bd2592470817cb"><div class="ttname"><a href="a00986.html#a56990da0f227f68ae5bd2592470817cb">HeatConductorConstMaterial::get_json</a></div><div class="ttdeci">json_t get_json() const override</div><div class="ttdoc">Получить JSON-представление материала.</div><div class="ttdef"><b>Определения</b> HeatConductorConstMaterial.cpp:14</div></div>
+<div class="ttc" id="aa00986_html_aa9253f8d92c789d40aad1b18ae8bca10"><div class="ttname"><a href="a00986.html#aa9253f8d92c789d40aad1b18ae8bca10">HeatConductorConstMaterial::heat_conductivity</a></div><div class="ttdeci">double heat_conductivity() const override</div><div class="ttdef"><b>Определения</b> HeatConductorConstMaterial.h:18</div></div>
+<div class="ttc" id="aa00990_html"><div class="ttname"><a href="a00990.html">IHeatConductivityMaterial</a></div><div class="ttdoc">Температурные свойства материала</div><div class="ttdef"><b>Определения</b> IHeatConductivityMaterial.h:13</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

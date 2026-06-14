@@ -1,0 +1,168 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс SliderSpinBox</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a00819.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс SliderSpinBox</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Элемент управления для задачи значений на отрезке содержащий иконку, надпись, поле, где можно задать с клавиатуры или стрелочками, и слайдер.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00167_source.html">SliderSpinBox.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a429ca80c07016b11adbe6b2f8a021fb1" id="r_a429ca80c07016b11adbe6b2f8a021fb1"><td class="memItemLeft"><a id="a429ca80c07016b11adbe6b2f8a021fb1" name="a429ca80c07016b11adbe6b2f8a021fb1"></a>
+void&#160;</td><td class="memItemRight"><b>value_changed</b> (double v)</td></tr>
+<tr class="memdesc:a429ca80c07016b11adbe6b2f8a021fb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об изменении значения, задаваемого с помощью этого элемента управления. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:aec979f4e538ae5856605a3f168e4d206" id="r_aec979f4e538ae5856605a3f168e4d206"><td class="memItemLeft"><a id="aec979f4e538ae5856605a3f168e4d206" name="aec979f4e538ae5856605a3f168e4d206"></a>
+double&#160;</td><td class="memItemRight"><b>value</b> () const</td></tr>
+<tr class="memdesc:aec979f4e538ae5856605a3f168e4d206"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение значение в SpinBox. <br /></td></tr>
+<tr class="memitem:af5b1653842d977f921ae0f74e570eef4" id="r_af5b1653842d977f921ae0f74e570eef4"><td class="memItemLeft"><a id="af5b1653842d977f921ae0f74e570eef4" name="af5b1653842d977f921ae0f74e570eef4"></a>
+void&#160;</td><td class="memItemRight"><b>set_value</b> (double value)</td></tr>
+<tr class="memdesc:af5b1653842d977f921ae0f74e570eef4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установка значения через SpinBox с обычной синхронизацией и сигналами. <br /></td></tr>
+<tr class="memitem:abf1bd4960c3de02bcdae9de7fcbad6ed" id="r_abf1bd4960c3de02bcdae9de7fcbad6ed"><td class="memItemLeft"><a id="abf1bd4960c3de02bcdae9de7fcbad6ed" name="abf1bd4960c3de02bcdae9de7fcbad6ed"></a>
+void&#160;</td><td class="memItemRight"><b>reset</b> ()</td></tr>
+<tr class="memdesc:abf1bd4960c3de02bcdae9de7fcbad6ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сброс значения к значению по умолчанию. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:af26ac4b65a7c006a6d0f0da16454271a" id="r_af26ac4b65a7c006a6d0f0da16454271a"><td class="memItemLeft"><a id="af26ac4b65a7c006a6d0f0da16454271a" name="af26ac4b65a7c006a6d0f0da16454271a"></a>
+QDoubleSpinBox *&#160;</td><td class="memItemRight"><b>m_spin_box</b></td></tr>
+<tr class="memdesc:af26ac4b65a7c006a6d0f0da16454271a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поле задания значения вручную. <br /></td></tr>
+<tr class="memitem:a677a697344c3f2fbd21ae354454a73cf" id="r_a677a697344c3f2fbd21ae354454a73cf"><td class="memItemLeft"><a id="a677a697344c3f2fbd21ae354454a73cf" name="a677a697344c3f2fbd21ae354454a73cf"></a>
+QSlider *&#160;</td><td class="memItemRight"><b>m_slider</b></td></tr>
+<tr class="memdesc:a677a697344c3f2fbd21ae354454a73cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слайдер. <br /></td></tr>
+<tr class="memitem:a68adaa0ede70efc55b9c0a6e59b64a57" id="r_a68adaa0ede70efc55b9c0a6e59b64a57"><td class="memItemLeft"><a id="a68adaa0ede70efc55b9c0a6e59b64a57" name="a68adaa0ede70efc55b9c0a6e59b64a57"></a>
+QPushButton *&#160;</td><td class="memItemRight"><b>m_reset_button</b></td></tr>
+<tr class="memdesc:a68adaa0ede70efc55b9c0a6e59b64a57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка сброса к значению по умолчанию. <br /></td></tr>
+<tr class="memitem:ac097f62866d964da436d9e029a1be0cc" id="r_ac097f62866d964da436d9e029a1be0cc"><td class="memItemLeft"><a id="ac097f62866d964da436d9e029a1be0cc" name="ac097f62866d964da436d9e029a1be0cc"></a>
+double&#160;</td><td class="memItemRight"><b>m_default_value</b></td></tr>
+<tr class="memdesc:ac097f62866d964da436d9e029a1be0cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Значение по умолчанию. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Элемент управления для задачи значений на отрезке содержащий иконку, надпись, поле, где можно задать с клавиатуры или стрелочками, и слайдер. </p>
+</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/qt-widgets/include/qt-widgets/<a class="el" href="a00167_source.html">SliderSpinBox.h</a></li>
+<li>render-data/qt-widgets/source/<b>SliderSpinBox.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

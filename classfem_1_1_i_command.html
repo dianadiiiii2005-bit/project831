@@ -1,0 +1,462 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::ICommand</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_i_command.html">ICommand</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Открытые типы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-attribs">Защищенные данные</a> &#124;
+<a href="classfem_1_1_i_command-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::ICommand<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_command_8h_source.html">Command.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:fem::ICommand:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="classfem_1_1_i_command.png" usemap="#fem_3A_3AICommand_map" alt=""/>
+  <map id="fem_3A_3AICommand_map" name="fem_3A_3AICommand_map">
+<area href="classfem_1_1_command.html" title="Вызываемый объект команды. Объекты этого класса получаются в результате последней стадии интерпретаци..." alt="fem::Command&lt; Callback, ArgsT &gt;" shape="rect" coords="0,56,209,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Открытые типы</h2></td></tr>
+<tr class="memitem:a1f87f6b0556dfa4ceb4a9e254bc14752" id="r_a1f87f6b0556dfa4ceb4a9e254bc14752"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a> { <a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752a39403cd282d944abcd4f14996cb71bcb">SEQUENTIAL</a>
+, <a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752a41dc7c9e385c4d2b6c1f7836973951bf">INTERMEDIATE</a>
+ }</td></tr>
+<tr class="memitem:a1930610d63a45c983f2755259e1b6709" id="r_a1930610d63a45c983f2755259e1b6709"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a1930610d63a45c983f2755259e1b6709">ExecutionType</a> { <a class="el" href="#a1930610d63a45c983f2755259e1b6709a04d77525ac06bb7f113ae919853b0d00">ASYNCHRONOUS</a>
+, <a class="el" href="#a1930610d63a45c983f2755259e1b6709a6003168ea156fdffb3b212d5568e16cf">SYNCHRONOUS</a>
+ }</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:aefea6f13416742ef20a63c1c8eb1fdf3" id="r_aefea6f13416742ef20a63c1c8eb1fdf3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a> (<a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a> priority)</td></tr>
+<tr class="memitem:a851e345c97b5af9203579f29c7098db7" id="r_a851e345c97b5af9203579f29c7098db7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a851e345c97b5af9203579f29c7098db7">ICommand</a> (ICommand &amp;&amp;obj)=default</td></tr>
+<tr class="memitem:a8521df8857baa37f146237297ad252e8" id="r_a8521df8857baa37f146237297ad252e8"><td class="memItemLeft"><a class="el" href="#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a8521df8857baa37f146237297ad252e8">operator=</a> (<a class="el" href="#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a> &amp;&amp;obj)=default</td></tr>
+<tr class="memitem:a8f0f1424b358c9beebae4ecd6b7b0898" id="r_a8f0f1424b358c9beebae4ecd6b7b0898"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8f0f1424b358c9beebae4ecd6b7b0898">get_condition</a> () const</td></tr>
+<tr class="memitem:ac2717fa518127e4e68ee8dbe292ef1d0" id="r_ac2717fa518127e4e68ee8dbe292ef1d0"><td class="memItemLeft"><a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac2717fa518127e4e68ee8dbe292ef1d0">priority</a> () const</td></tr>
+<tr class="memitem:aee0c15560bea10edf24baba2c39709d4" id="r_aee0c15560bea10edf24baba2c39709d4"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#aee0c15560bea10edf24baba2c39709d4">execute</a> ()=0</td></tr>
+<tr class="memitem:a038a7066714ce7bca8f7aca72658f17f" id="r_a038a7066714ce7bca8f7aca72658f17f"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a038a7066714ce7bca8f7aca72658f17f">~ICommand</a> ()=default</td></tr>
+<tr class="memitem:af42f574f771e92794bfba1359935588e" id="r_af42f574f771e92794bfba1359935588e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af42f574f771e92794bfba1359935588e">set_wait_in_queue</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:aa68303ac94ce44fd97d6c098d5860ab3" id="r_aa68303ac94ce44fd97d6c098d5860ab3"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa68303ac94ce44fd97d6c098d5860ab3">m_condition</a></td></tr>
+<tr class="memitem:ad01871eff4d4950d9b6a0921d46e0b9c" id="r_ad01871eff4d4950d9b6a0921d46e0b9c"><td class="memItemLeft"><a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad01871eff4d4950d9b6a0921d46e0b9c">m_priority</a></td></tr>
+</table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a1930610d63a45c983f2755259e1b6709" name="a1930610d63a45c983f2755259e1b6709"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1930610d63a45c983f2755259e1b6709">&#9670;&#160;</a></span>ExecutionType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a1930610d63a45c983f2755259e1b6709">fem::ICommand::ExecutionType</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a1930610d63a45c983f2755259e1b6709a04d77525ac06bb7f113ae919853b0d00" name="a1930610d63a45c983f2755259e1b6709a04d77525ac06bb7f113ae919853b0d00"></a>ASYNCHRONOUS&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a1930610d63a45c983f2755259e1b6709a6003168ea156fdffb3b212d5568e16cf" name="a1930610d63a45c983f2755259e1b6709a6003168ea156fdffb3b212d5568e16cf"></a>SYNCHRONOUS&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a1f87f6b0556dfa4ceb4a9e254bc14752" name="a1f87f6b0556dfa4ceb4a9e254bc14752"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f87f6b0556dfa4ceb4a9e254bc14752">&#9670;&#160;</a></span>QueuePriority</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">fem::ICommand::QueuePriority</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a1f87f6b0556dfa4ceb4a9e254bc14752a39403cd282d944abcd4f14996cb71bcb" name="a1f87f6b0556dfa4ceb4a9e254bc14752a39403cd282d944abcd4f14996cb71bcb"></a>SEQUENTIAL&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a1f87f6b0556dfa4ceb4a9e254bc14752a41dc7c9e385c4d2b6c1f7836973951bf" name="a1f87f6b0556dfa4ceb4a9e254bc14752a41dc7c9e385c4d2b6c1f7836973951bf"></a>INTERMEDIATE&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="aefea6f13416742ef20a63c1c8eb1fdf3" name="aefea6f13416742ef20a63c1c8eb1fdf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefea6f13416742ef20a63c1c8eb1fdf3">&#9670;&#160;</a></span>ICommand() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::ICommand::ICommand </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a></td>          <td class="paramname"><span class="paramname"><em>priority</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a851e345c97b5af9203579f29c7098db7" name="a851e345c97b5af9203579f29c7098db7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a851e345c97b5af9203579f29c7098db7">&#9670;&#160;</a></span>ICommand() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::ICommand::ICommand </td>
+          <td>(</td>
+          <td class="paramtype">ICommand &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a038a7066714ce7bca8f7aca72658f17f" name="a038a7066714ce7bca8f7aca72658f17f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a038a7066714ce7bca8f7aca72658f17f">&#9670;&#160;</a></span>~ICommand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual fem::ICommand::~ICommand </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="aee0c15560bea10edf24baba2c39709d4" name="aee0c15560bea10edf24baba2c39709d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee0c15560bea10edf24baba2c39709d4">&#9670;&#160;</a></span>execute()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::ICommand::execute </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещается в <a class="el" href="classfem_1_1_command.html#ab0526343770e91302e1d2efe7fdd8a2e">fem::Command&lt; Callback, ArgsT &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a8f0f1424b358c9beebae4ecd6b7b0898" name="a8f0f1424b358c9beebae4ecd6b7b0898"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f0f1424b358c9beebae4ecd6b7b0898">&#9670;&#160;</a></span>get_condition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">Condition</a> &gt; fem::ICommand::get_condition </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8521df8857baa37f146237297ad252e8" name="a8521df8857baa37f146237297ad252e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8521df8857baa37f146237297ad252e8">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a> &amp; fem::ICommand::operator= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#aefea6f13416742ef20a63c1c8eb1fdf3">ICommand</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac2717fa518127e4e68ee8dbe292ef1d0" name="ac2717fa518127e4e68ee8dbe292ef1d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2717fa518127e4e68ee8dbe292ef1d0">&#9670;&#160;</a></span>priority()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a> fem::ICommand::priority </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af42f574f771e92794bfba1359935588e" name="af42f574f771e92794bfba1359935588e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af42f574f771e92794bfba1359935588e">&#9670;&#160;</a></span>set_wait_in_queue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::ICommand::set_wait_in_queue </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="aa68303ac94ce44fd97d6c098d5860ab3" name="aa68303ac94ce44fd97d6c098d5860ab3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa68303ac94ce44fd97d6c098d5860ab3">&#9670;&#160;</a></span>m_condition</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt;<a class="el" href="classfem_1_1_condition.html">Condition</a>&gt; fem::ICommand::m_condition</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad01871eff4d4950d9b6a0921d46e0b9c" name="ad01871eff4d4950d9b6a0921d46e0b9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad01871eff4d4950d9b6a0921d46e0b9c">&#9670;&#160;</a></span>m_priority</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a1f87f6b0556dfa4ceb4a9e254bc14752">QueuePriority</a> fem::ICommand::m_priority</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/include/core_wrapper/Primitives/<a class="el" href="_command_8h_source.html">Command.h</a></li>
+<li>core-wrapper/source/Primitives/<a class="el" href="_command_8cpp.html">Command.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура IViscoplasticityMaterial</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="a00995.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура IViscoplasticityMaterial<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Абстракция вязко-пластичных свойств материала.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00392_source.html">IViscoplasticityMaterial.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:IViscoplasticityMaterial:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a00998.png" usemap="#IViscoplasticityMaterial_map" alt=""/>
+  <map id="IViscoplasticityMaterial_map" name="IViscoplasticityMaterial_map">
+<area href="a00994.html" title="Абстракция свойств материала, которой пользуются при моделировании." alt="IMaterial" shape="rect" coords="182,0,354,24"/>
+<area href="a01002.html" title="ArrheniusType модель материала (гиперболический синус)." alt="ArrheniusTypeMaterial" shape="rect" coords="0,112,172,136"/>
+<area href="a01006.html" title="Класс уравнения backofen&#39;а - самый распространенный способ задать свойства металлов." alt="BackofenMaterial" shape="rect" coords="182,112,354,136"/>
+<area href="a01010.html" title="Класс уравнения backofen&#39;а - самый распространенный способ задать свойства металлов." alt="BackofenPolynomialMaterial" shape="rect" coords="364,112,536,136"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ad8e97dcaaadd8f6d4483a3ce21927e79" id="r_ad8e97dcaaadd8f6d4483a3ce21927e79"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#ad8e97dcaaadd8f6d4483a3ce21927e79">stress</a> (double strain, double strain_rate, double T) const =0</td></tr>
+<tr class="memdesc:ad8e97dcaaadd8f6d4483a3ce21927e79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расчет напряжения.  <br /></td></tr>
+<tr class="memitem:a08d312c0b8e94e8f6133858d385dd380" id="r_a08d312c0b8e94e8f6133858d385dd380"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#a08d312c0b8e94e8f6133858d385dd380">mu</a> (double strain, double strain_rate, double T) const =0</td></tr>
+<tr class="memdesc:a08d312c0b8e94e8f6133858d385dd380"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расчет н кажущегося коэффициента вязкости.  <br /></td></tr>
+<tr class="inherit_header pub_methods_a00994"><td colspan="2">Открытые члены унаследованные от <a class="el" href="a00994.html">IMaterial</a></td></tr>
+<tr class="memitem:a1fc1bb54ad0bd4560ccd50cf3adc4b27 pub_methods_a00994" id="r_a1fc1bb54ad0bd4560ccd50cf3adc4b27"><td class="memItemLeft">
+virtual void&#160;</td><td class="memItemRight"><b>load</b> (json_t &amp;&amp;data)=0</td></tr>
+<tr class="memdesc:a1fc1bb54ad0bd4560ccd50cf3adc4b27 pub_methods_a00994"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает ресурсы материала, исходя из json файла. <br /></td></tr>
+<tr class="memitem:a917a1a5126f6c351a80a78793e3fa0be pub_methods_a00994" id="r_a917a1a5126f6c351a80a78793e3fa0be"><td class="memItemLeft">
+virtual json_t&#160;</td><td class="memItemRight"><b>get_json</b> () const =0</td></tr>
+<tr class="memdesc:a917a1a5126f6c351a80a78793e3fa0be pub_methods_a00994"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить JSON-представление материала. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Абстракция вязко-пластичных свойств материала. </p>
+<p>Напряжения зависят от: <br  />
+1) деформаций (поэтому пластичные);<br  />
+2) скоростей деформации (поэтому вязкие);<br  />
+3) температур. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a08d312c0b8e94e8f6133858d385dd380" name="a08d312c0b8e94e8f6133858d385dd380"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08d312c0b8e94e8f6133858d385dd380">&#9670;&#160;</a></span>mu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double IViscoplasticityMaterial::mu </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain_rate</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>T</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Расчет н кажущегося коэффициента вязкости. </p>
+<p>Используется формула: ( напряжение / (интенсивность_скорости_деформации * 3) ). </p>
+
+<p>Замещается в <a class="el" href="a01002.html#a83b9ba8397ed3ca3add78a84dfab8f01">ArrheniusTypeMaterial</a>, <a class="el" href="a01006.html#ad84c7b2df116f4fb348e4890b6b57485">BackofenMaterial</a> и <a class="el" href="a01010.html#a74eb03dd75c9be2052ade2de78bb6de1">BackofenPolynomialMaterial</a>.</p>
+
+</div>
+</div>
+<a id="ad8e97dcaaadd8f6d4483a3ce21927e79" name="ad8e97dcaaadd8f6d4483a3ce21927e79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8e97dcaaadd8f6d4483a3ce21927e79">&#9670;&#160;</a></span>stress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double IViscoplasticityMaterial::stress </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain_rate</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>T</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Расчет напряжения. </p>
+<p>Используется формула: (K * интенсивность_скорости_деформации ^ m). </p>
+
+<p>Замещается в <a class="el" href="a01002.html#aa04dfc3695dcc130bf47eee1585c5e5f">ArrheniusTypeMaterial</a>, <a class="el" href="a01006.html#a7aeef093da1913b14cdc9de99204b197">BackofenMaterial</a> и <a class="el" href="a01010.html#ac0f70f511057513c0fdee1c207b283e7">BackofenPolynomialMaterial</a>.</p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>core-wrapper/fem/source/Material/<a class="el" href="a00392_source.html">IViscoplasticityMaterial.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

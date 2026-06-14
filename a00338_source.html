@@ -1,0 +1,147 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Mesher/3D/TetrahedralMesher.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>fem</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>Mesher</b></li><li class="navelem"><b>3D</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">TetrahedralMesher.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. </span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * Copyright (c) FemHseTeam</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Source code available at: https://git.miem.hse.ru/1566/fem */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;Mesher/IMesher.h&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="a01030.html">   12</a></span><span class="keyword">class </span><a class="code hl_class" href="a01030.html">TetrahedralMesher</a> : <span class="keyword">public</span> IMesher {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">using </span>IMesher::IMesher;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_struct" href="a01050.html">Sample</a> <a class="code hl_function" href="a01030.html#a90c7baa8d42f28a2920537d93cce0c74">create_sample_by_bound</a>(json_t&amp;&amp; json) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <a class="code hl_struct" href="a00974.html">Instrument</a> <a class="code hl_function" href="a01030.html#a11d856967606f17cac2eb9fd4be9caea">create_instrument_by_bound</a>(json_t&amp;&amp; json) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01030.html#ab02a4877b03d1e94fce47db222ba2fae">compute_bounds</a>(<a class="code hl_struct" href="a01050.html">Sample</a>&amp; sample) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01030.html#af0b470b39b2769418a3ddc79a0d7d39d">compute_normals</a>(<a class="code hl_struct" href="a01050.html">Sample</a>&amp; sample) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordtype">void</span> compute_geometric_fields(<a class="code hl_struct" href="a01050.html">Sample</a>&amp; sample) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01030.html#afb29460e3adc50ae660e264b458e3c3c">remesh</a>(<a class="code hl_struct" href="a01050.html">Sample</a>&amp; sample, <span class="keywordtype">double</span> mesh_edge_length_param) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">double</span> compute_element_volume(<a class="code hl_struct" href="a01050.html">Sample</a>&amp; sample, <span class="keyword">const</span> uint32_t element_index);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+</div>
+<div class="ttc" id="aa00974_html"><div class="ttname"><a href="a00974.html">Instrument</a></div><div class="ttdoc">Структура, представляющая инструмент.</div><div class="ttdef"><b>Определения</b> Instrument.h:27</div></div>
+<div class="ttc" id="aa01030_html"><div class="ttname"><a href="a01030.html">TetrahedralMesher</a></div><div class="ttdoc">Базовый класс для мешера, основанного на тетраэдральных элементах (в элементе четыре узла с полями XY...</div><div class="ttdef"><b>Определения</b> TetrahedralMesher.h:12</div></div>
+<div class="ttc" id="aa01030_html_a11d856967606f17cac2eb9fd4be9caea"><div class="ttname"><a href="a01030.html#a11d856967606f17cac2eb9fd4be9caea">TetrahedralMesher::create_instrument_by_bound</a></div><div class="ttdeci">Instrument create_instrument_by_bound(json_t &amp;&amp;json) override</div><div class="ttdef"><b>Определения</b> TetrahedralMesher.cpp:15</div></div>
+<div class="ttc" id="aa01030_html_a90c7baa8d42f28a2920537d93cce0c74"><div class="ttname"><a href="a01030.html#a90c7baa8d42f28a2920537d93cce0c74">TetrahedralMesher::create_sample_by_bound</a></div><div class="ttdeci">Sample create_sample_by_bound(json_t &amp;&amp;json) override</div><div class="ttdef"><b>Определения</b> TetrahedralMesher.cpp:11</div></div>
+<div class="ttc" id="aa01030_html_ab02a4877b03d1e94fce47db222ba2fae"><div class="ttname"><a href="a01030.html#ab02a4877b03d1e94fce47db222ba2fae">TetrahedralMesher::compute_bounds</a></div><div class="ttdeci">void compute_bounds(Sample &amp;sample) override</div><div class="ttdef"><b>Определения</b> TetrahedralMesher.cpp:19</div></div>
+<div class="ttc" id="aa01030_html_af0b470b39b2769418a3ddc79a0d7d39d"><div class="ttname"><a href="a01030.html#af0b470b39b2769418a3ddc79a0d7d39d">TetrahedralMesher::compute_normals</a></div><div class="ttdeci">void compute_normals(Sample &amp;sample) override</div><div class="ttdef"><b>Определения</b> TetrahedralMesher.cpp:23</div></div>
+<div class="ttc" id="aa01030_html_afb29460e3adc50ae660e264b458e3c3c"><div class="ttname"><a href="a01030.html#afb29460e3adc50ae660e264b458e3c3c">TetrahedralMesher::remesh</a></div><div class="ttdeci">void remesh(Sample &amp;sample, double mesh_edge_length_param) override</div><div class="ttdef"><b>Определения</b> TetrahedralMesher.cpp:36</div></div>
+<div class="ttc" id="aa01050_html"><div class="ttname"><a href="a01050.html">Sample</a></div><div class="ttdoc">Структура, объединяющая внутренние данные образца.</div><div class="ttdef"><b>Определения</b> Sample.h:44</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс GradientBarWidget</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-types">Закрытые типы</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="#pri-static-attribs">Закрытые статические данные</a> &#124;
+<a href="a00843.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс GradientBarWidget</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Вспомогательный виджет для отрисовки вертикальной градиентной полосы с маркерами.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00104_source.html">GradientBarWidget.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a1ad0937734e1c521bf3f6c5858534290" id="r_a1ad0937734e1c521bf3f6c5858534290"><td class="memItemLeft"><a id="a1ad0937734e1c521bf3f6c5858534290" name="a1ad0937734e1c521bf3f6c5858534290"></a>
+void&#160;</td><td class="memItemRight"><b>range_changed</b> (double min_t, double max_t)</td></tr>
+<tr class="memdesc:a1ad0937734e1c521bf3f6c5858534290"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об изменении диапазона при перетаскивании маркеров. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a77a55e17166aa2926995ea9edbd3c270" id="r_a77a55e17166aa2926995ea9edbd3c270"><td class="memItemLeft"><a id="a77a55e17166aa2926995ea9edbd3c270" name="a77a55e17166aa2926995ea9edbd3c270"></a>
+void&#160;</td><td class="memItemRight"><b>set_gradient_colors</b> (const QVector&lt; QColor &gt; &amp;colors)</td></tr>
+<tr class="memdesc:a77a55e17166aa2926995ea9edbd3c270"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает цвета градиента. <br /></td></tr>
+<tr class="memitem:a2f202734c28c2725bfbc65ac982768db" id="r_a2f202734c28c2725bfbc65ac982768db"><td class="memItemLeft"><a id="a2f202734c28c2725bfbc65ac982768db" name="a2f202734c28c2725bfbc65ac982768db"></a>
+void&#160;</td><td class="memItemRight"><b>set_range</b> (double min_t, double max_t)</td></tr>
+<tr class="memdesc:a2f202734c28c2725bfbc65ac982768db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает позиции маркеров [0, 1]. <br /></td></tr>
+<tr class="memitem:aaf1cc5e993221ac740cba656af35135e" id="r_aaf1cc5e993221ac740cba656af35135e"><td class="memItemLeft"><a id="aaf1cc5e993221ac740cba656af35135e" name="aaf1cc5e993221ac740cba656af35135e"></a>
+void&#160;</td><td class="memItemRight"><b>set_actual_data_range</b> (double actual_min_t, double actual_max_t)</td></tr>
+<tr class="memdesc:aaf1cc5e993221ac740cba656af35135e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает диапазон реальных данных [0, 1] для затемнения неиспользуемой части. <br /></td></tr>
+<tr class="memitem:a3c9c33d38701c258d9a9c70d56003246" id="r_a3c9c33d38701c258d9a9c70d56003246"><td class="memItemLeft"><a id="a3c9c33d38701c258d9a9c70d56003246" name="a3c9c33d38701c258d9a9c70d56003246"></a>
+double&#160;</td><td class="memItemRight"><b>get_min_t</b> () const</td></tr>
+<tr class="memdesc:a3c9c33d38701c258d9a9c70d56003246"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает позицию min-маркера [0, 1]. <br /></td></tr>
+<tr class="memitem:a539b81ce818ec29189cad9dd7c30c753" id="r_a539b81ce818ec29189cad9dd7c30c753"><td class="memItemLeft"><a id="a539b81ce818ec29189cad9dd7c30c753" name="a539b81ce818ec29189cad9dd7c30c753"></a>
+double&#160;</td><td class="memItemRight"><b>get_max_t</b> () const</td></tr>
+<tr class="memdesc:a539b81ce818ec29189cad9dd7c30c753"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает позицию max-маркера [0, 1]. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
+Закрытые типы</h2></td></tr>
+<tr class="memitem:a8efda65d9bbc036d27afbc35832fb5d1" id="r_a8efda65d9bbc036d27afbc35832fb5d1"><td class="memItemLeft"><a id="a8efda65d9bbc036d27afbc35832fb5d1" name="a8efda65d9bbc036d27afbc35832fb5d1"></a>enum class &#160;</td><td class="memItemRight"><a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1">Handle</a> </td></tr>
+<tr class="memdesc:a8efda65d9bbc036d27afbc35832fb5d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перечисление для отслеживания активного маркера при перетаскивании. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:ac59c282c4b051b161d4e42967263533e" id="r_ac59c282c4b051b161d4e42967263533e"><td class="memItemLeft"><a id="ac59c282c4b051b161d4e42967263533e" name="ac59c282c4b051b161d4e42967263533e"></a>
+void&#160;</td><td class="memItemRight"><b>paintEvent</b> (QPaintEvent *) override</td></tr>
+<tr class="memdesc:ac59c282c4b051b161d4e42967263533e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отрисовка градиента, затемнённых областей и маркеров. <br /></td></tr>
+<tr class="memitem:acadc5f0d7ee938a0a3eb8cc2456c60a2" id="r_acadc5f0d7ee938a0a3eb8cc2456c60a2"><td class="memItemLeft"><a id="acadc5f0d7ee938a0a3eb8cc2456c60a2" name="acadc5f0d7ee938a0a3eb8cc2456c60a2"></a>
+void&#160;</td><td class="memItemRight"><b>mousePressEvent</b> (QMouseEvent *e) override</td></tr>
+<tr class="memdesc:acadc5f0d7ee938a0a3eb8cc2456c60a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Начало перетаскивания маркера. <br /></td></tr>
+<tr class="memitem:a473af5b59e8825e26f2f672926159ac8" id="r_a473af5b59e8825e26f2f672926159ac8"><td class="memItemLeft"><a id="a473af5b59e8825e26f2f672926159ac8" name="a473af5b59e8825e26f2f672926159ac8"></a>
+void&#160;</td><td class="memItemRight"><b>mouseReleaseEvent</b> (QMouseEvent *) override</td></tr>
+<tr class="memdesc:a473af5b59e8825e26f2f672926159ac8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Завершение перетаскивания. <br /></td></tr>
+<tr class="memitem:afdc4f701f6e7d03b6c228b8190eeaee1" id="r_afdc4f701f6e7d03b6c228b8190eeaee1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afdc4f701f6e7d03b6c228b8190eeaee1">mouseMoveEvent</a> (QMouseEvent *e) override</td></tr>
+<tr class="memitem:a896bbb696eb11d582f72ab5d1aa44ac8" id="r_a896bbb696eb11d582f72ab5d1aa44ac8"><td class="memItemLeft"><a id="a896bbb696eb11d582f72ab5d1aa44ac8" name="a896bbb696eb11d582f72ab5d1aa44ac8"></a>
+void&#160;</td><td class="memItemRight"><b>draw_handle</b> (QPainter &amp;p, double t, int bar_x, int bar_width, int bar_top, int bar_height)</td></tr>
+<tr class="memdesc:a896bbb696eb11d582f72ab5d1aa44ac8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отрисовывает маркер (треугольные стрелки слева и справа + горизонтальная линия). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a7acf104364d987c437a081e6411ff659" id="r_a7acf104364d987c437a081e6411ff659"><td class="memItemLeft"><a id="a7acf104364d987c437a081e6411ff659" name="a7acf104364d987c437a081e6411ff659"></a>
+QVector&lt; QColor &gt;&#160;</td><td class="memItemRight"><b>m_colors</b></td></tr>
+<tr class="memdesc:a7acf104364d987c437a081e6411ff659"><td class="mdescLeft">&#160;</td><td class="mdescRight">Цвета градиента. <br /></td></tr>
+<tr class="memitem:a7e0d5cf2e7c738b2a44a35e8e84781b9" id="r_a7e0d5cf2e7c738b2a44a35e8e84781b9"><td class="memItemLeft"><a id="a7e0d5cf2e7c738b2a44a35e8e84781b9" name="a7e0d5cf2e7c738b2a44a35e8e84781b9"></a>
+double&#160;</td><td class="memItemRight"><b>m_min_t</b> = 0.0</td></tr>
+<tr class="memdesc:a7e0d5cf2e7c738b2a44a35e8e84781b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция минимального маркера [0, 1]. <br /></td></tr>
+<tr class="memitem:acf63084b66e97648ebf6081c5876824d" id="r_acf63084b66e97648ebf6081c5876824d"><td class="memItemLeft"><a id="acf63084b66e97648ebf6081c5876824d" name="acf63084b66e97648ebf6081c5876824d"></a>
+double&#160;</td><td class="memItemRight"><b>m_max_t</b> = 1.0</td></tr>
+<tr class="memdesc:acf63084b66e97648ebf6081c5876824d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция максимального маркера [0, 1]. <br /></td></tr>
+<tr class="memitem:ab5867382c91bc974ed48bffa652033c9" id="r_ab5867382c91bc974ed48bffa652033c9"><td class="memItemLeft"><a id="ab5867382c91bc974ed48bffa652033c9" name="ab5867382c91bc974ed48bffa652033c9"></a>
+double&#160;</td><td class="memItemRight"><b>m_actual_min_t</b> = 0.0</td></tr>
+<tr class="memdesc:ab5867382c91bc974ed48bffa652033c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция нижнего предела реальных данных [0, 1]. <br /></td></tr>
+<tr class="memitem:a22d77711257c4c89b9e71355c2153d73" id="r_a22d77711257c4c89b9e71355c2153d73"><td class="memItemLeft"><a id="a22d77711257c4c89b9e71355c2153d73" name="a22d77711257c4c89b9e71355c2153d73"></a>
+double&#160;</td><td class="memItemRight"><b>m_actual_max_t</b> = 1.0</td></tr>
+<tr class="memdesc:a22d77711257c4c89b9e71355c2153d73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция верхнего предела реальных данных [0, 1]. <br /></td></tr>
+<tr class="memitem:ae88eb74efb1e681294ea588c70f7a955" id="r_ae88eb74efb1e681294ea588c70f7a955"><td class="memItemLeft"><a id="ae88eb74efb1e681294ea588c70f7a955" name="ae88eb74efb1e681294ea588c70f7a955"></a>
+<a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1">Handle</a>&#160;</td><td class="memItemRight"><b>m_active_handle</b> = Handle::None</td></tr>
+<tr class="memdesc:ae88eb74efb1e681294ea588c70f7a955"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущий перетаскиваемый маркер. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:a43e890f51c697e47b0ec0fd4eca48ff3" id="r_a43e890f51c697e47b0ec0fd4eca48ff3"><td class="memItemLeft"><a id="a43e890f51c697e47b0ec0fd4eca48ff3" name="a43e890f51c697e47b0ec0fd4eca48ff3"></a>
+static constexpr int&#160;</td><td class="memItemRight"><b>m_bar_margin</b> = 15</td></tr>
+<tr class="memdesc:a43e890f51c697e47b0ec0fd4eca48ff3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Горизонтальный отступ полосы от краёв виджета. <br /></td></tr>
+<tr class="memitem:aef7a55830c803558f33ba32d877a31da" id="r_aef7a55830c803558f33ba32d877a31da"><td class="memItemLeft"><a id="aef7a55830c803558f33ba32d877a31da" name="aef7a55830c803558f33ba32d877a31da"></a>
+static constexpr int&#160;</td><td class="memItemRight"><b>m_bar_top_margin</b> = 5</td></tr>
+<tr class="memdesc:aef7a55830c803558f33ba32d877a31da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отступ сверху. <br /></td></tr>
+<tr class="memitem:ad2b52aea7f198757eb44f25a7a56e6d8" id="r_ad2b52aea7f198757eb44f25a7a56e6d8"><td class="memItemLeft"><a id="ad2b52aea7f198757eb44f25a7a56e6d8" name="ad2b52aea7f198757eb44f25a7a56e6d8"></a>
+static constexpr int&#160;</td><td class="memItemRight"><b>m_bar_bottom_margin</b> = 5</td></tr>
+<tr class="memdesc:ad2b52aea7f198757eb44f25a7a56e6d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отступ снизу. <br /></td></tr>
+<tr class="memitem:a323d37fed004393ac0372f5807773c30" id="r_a323d37fed004393ac0372f5807773c30"><td class="memItemLeft"><a id="a323d37fed004393ac0372f5807773c30" name="a323d37fed004393ac0372f5807773c30"></a>
+static constexpr int&#160;</td><td class="memItemRight"><b>m_handle_threshold</b> = 12</td></tr>
+<tr class="memdesc:a323d37fed004393ac0372f5807773c30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Порог расстояния для захвата маркера (в пикселях). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Вспомогательный виджет для отрисовки вертикальной градиентной полосы с маркерами. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="afdc4f701f6e7d03b6c228b8190eeaee1" name="afdc4f701f6e7d03b6c228b8190eeaee1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdc4f701f6e7d03b6c228b8190eeaee1">&#9670;&#160;</a></span>mouseMoveEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::mouseMoveEvent </td>
+          <td>(</td>
+          <td class="paramtype">QMouseEvent *</td>          <td class="paramname"><span class="paramname"><em>e</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Обработка перетаскивания и наведения курсора. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/source/ColorBar/<a class="el" href="a00104_source.html">GradientBarWidget.h</a></li>
+<li>render-data/source/ColorBar/<b>GradientBarWidget.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

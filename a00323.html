@@ -1,0 +1,492 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Файл core-wrapper/fem/source/Common/Procedure.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_36dddecfd2529b3b361010178ae806f0.html">Common</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл Procedure.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;<a class="el" href="a00320_source.html">Common/Procedure.h</a>&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ad5b5c8e49da70548c5c0989b4478e1b3" id="r_ad5b5c8e49da70548c5c0989b4478e1b3"><td class="memItemLeft"><a class="el" href="a00950.html">PositionOperator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad5b5c8e49da70548c5c0989b4478e1b3">compute_operator</a> (const <a class="el" href="a00942.html">Triangle2D</a> &amp;tr)</td></tr>
+<tr class="memitem:aeba36133c4c735b92fe26b21ebdcec19" id="r_aeba36133c4c735b92fe26b21ebdcec19"><td class="memItemLeft"><a class="el" href="a00954.html">PositionOperatorTetrahedron</a>&#160;</td><td class="memItemRight"><a class="el" href="#aeba36133c4c735b92fe26b21ebdcec19">compute_operator</a> (const <a class="el" href="a00946.html">Tetrahedron</a> &amp;th)</td></tr>
+<tr class="memitem:ab31254962021dda415f839403af936b6" id="r_ab31254962021dda415f839403af936b6"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab31254962021dda415f839403af936b6">module_deviator</a> (double xx, double xy, double xz, double yy, double yz, double zz)</td></tr>
+<tr class="memdesc:ab31254962021dda415f839403af936b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расчёт модуля девиатора.  <br /></td></tr>
+<tr class="memitem:a40c3fe150d5df94891ed68576f78917d" id="r_a40c3fe150d5df94891ed68576f78917d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a40c3fe150d5df94891ed68576f78917d">compute_polynomial</a> (const std::vector&lt; double &gt; &amp;coeffs, double x)</td></tr>
+<tr class="memdesc:a40c3fe150d5df94891ed68576f78917d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет значение полинома в заданной точке.  <br /></td></tr>
+<tr class="memitem:acf334ebe525e58e72a8422af661ad498" id="r_acf334ebe525e58e72a8422af661ad498"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#acf334ebe525e58e72a8422af661ad498">compute_area</a> (const double xi, const double yi, const double zi, const double xj, const double yj, const double zj, const double xk, const double yk, const double zk) noexcept</td></tr>
+<tr class="memdesc:acf334ebe525e58e72a8422af661ad498"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление площади треугольника в 3D по координатам его вершин:  <br /></td></tr>
+<tr class="memitem:a16191fc62f3d7084aa4769083b2e245c" id="r_a16191fc62f3d7084aa4769083b2e245c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a16191fc62f3d7084aa4769083b2e245c">try_apply_instrument_field</a> (<a class="el" href="a00962.html">Instrument</a> &amp;instrument, const std::string &amp;field_apply, const std::string &amp;field_solution, double step_duration)</td></tr>
+<tr class="memitem:aff337eb91f715059d090dad5cb464eff" id="r_aff337eb91f715059d090dad5cb464eff"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aff337eb91f715059d090dad5cb464eff">try_apply_nodes_field</a> (<a class="el" href="a01038.html">Sample</a> &amp;sample, const std::string &amp;field_apply, const std::string &amp;field_solution, double step_duration)</td></tr>
+<tr class="memitem:aa170dee6dcfc157a158d7fe549f03c5f" id="r_aa170dee6dcfc157a158d7fe549f03c5f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa170dee6dcfc157a158d7fe549f03c5f">try_apply_elements_field</a> (<a class="el" href="a01038.html">Sample</a> &amp;sample, const std::string &amp;field_apply, const std::string &amp;field_solution, double step_duration)</td></tr>
+<tr class="memitem:a0295955bab900f830f9ec055da1bb1de" id="r_a0295955bab900f830f9ec055da1bb1de"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0295955bab900f830f9ec055da1bb1de">try_smooth_elements_field</a> (<a class="el" href="a01038.html">Sample</a> &amp;sample, const std::string &amp;field_id, const std::string &amp;metrics_id)</td></tr>
+<tr class="memdesc:a0295955bab900f830f9ec055da1bb1de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сглаживание значение поля во всех элементах с помощью взвешенивания по объёму значений поля в соседних элементах.  <br /></td></tr>
+<tr class="memitem:a8b38e54515300120672069bd75e3cc92" id="r_a8b38e54515300120672069bd75e3cc92"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8b38e54515300120672069bd75e3cc92">try_normalize_elements_field</a> (const <a class="el" href="a01038.html">Sample</a> &amp;sample_old, <a class="el" href="a01038.html">Sample</a> &amp;sample_new, const std::string &amp;field_id, const std::string &amp;metrics_id)</td></tr>
+<tr class="memitem:af8480c1b9188b5848784eb2e2c8d6e3c" id="r_af8480c1b9188b5848784eb2e2c8d6e3c"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#af8480c1b9188b5848784eb2e2c8d6e3c">maximum_indices_differences</a> (const <a class="el" href="a01038.html">Sample</a> &amp;sample)</td></tr>
+<tr class="memdesc:af8480c1b9188b5848784eb2e2c8d6e3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">устанавливает ширину ленты матрицы жесткости.  <br /></td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="acf334ebe525e58e72a8422af661ad498" name="acf334ebe525e58e72a8422af661ad498"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf334ebe525e58e72a8422af661ad498">&#9670;&#160;</a></span>compute_area()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double compute_area </td>
+          <td>(</td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>xi</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>yi</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>zi</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>xj</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>yj</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>zj</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>xk</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>yk</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double</td>          <td class="paramname"><span class="paramname"><em>zk</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление площади треугольника в 3D по координатам его вершин: </p>
+
+</div>
+</div>
+<a id="aeba36133c4c735b92fe26b21ebdcec19" name="aeba36133c4c735b92fe26b21ebdcec19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeba36133c4c735b92fe26b21ebdcec19">&#9670;&#160;</a></span>compute_operator() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00954.html">PositionOperatorTetrahedron</a> compute_operator </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a00946.html">Tetrahedron</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>th</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad5b5c8e49da70548c5c0989b4478e1b3" name="ad5b5c8e49da70548c5c0989b4478e1b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5b5c8e49da70548c5c0989b4478e1b3">&#9670;&#160;</a></span>compute_operator() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00950.html">PositionOperator</a> compute_operator </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a00942.html">Triangle2D</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>tr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a40c3fe150d5df94891ed68576f78917d" name="a40c3fe150d5df94891ed68576f78917d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40c3fe150d5df94891ed68576f78917d">&#9670;&#160;</a></span>compute_polynomial()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double compute_polynomial </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>coeffs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычисляет значение полинома в заданной точке. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">coeffs</td><td>Коэффициенты полинома. Коэффициент при старшей степени x идет в начале, то есть coeffs[3] * x^3 + coeffs[2] * x^2 + coeffs[1] * x + coeffs[0] </td></tr>
+    <tr><td class="paramname">x</td><td>Точка, в которой нужно вычислить полином. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af8480c1b9188b5848784eb2e2c8d6e3c" name="af8480c1b9188b5848784eb2e2c8d6e3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8480c1b9188b5848784eb2e2c8d6e3c">&#9670;&#160;</a></span>maximum_indices_differences()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t maximum_indices_differences </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a01038.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>устанавливает ширину ленты матрицы жесткости. </p>
+<p>Вызывается внутри resize_fem_arrays. </p>
+
+</div>
+</div>
+<a id="ab31254962021dda415f839403af936b6" name="ab31254962021dda415f839403af936b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab31254962021dda415f839403af936b6">&#9670;&#160;</a></span>module_deviator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double module_deviator </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>xx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>xy</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>xz</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>yy</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>yz</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>zz</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Расчёт модуля девиатора. </p>
+<p>Участвует в вычислении интенсивности деформаций и интенсивности напряжений. </p>
+
+</div>
+</div>
+<a id="aa170dee6dcfc157a158d7fe549f03c5f" name="aa170dee6dcfc157a158d7fe549f03c5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa170dee6dcfc157a158d7fe549f03c5f">&#9670;&#160;</a></span>try_apply_elements_field()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool try_apply_elements_field </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01038.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_apply</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_solution</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>step_duration</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a16191fc62f3d7084aa4769083b2e245c" name="a16191fc62f3d7084aa4769083b2e245c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16191fc62f3d7084aa4769083b2e245c">&#9670;&#160;</a></span>try_apply_instrument_field()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool try_apply_instrument_field </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a00962.html">Instrument</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>instrument</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_apply</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_solution</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>step_duration</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aff337eb91f715059d090dad5cb464eff" name="aff337eb91f715059d090dad5cb464eff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff337eb91f715059d090dad5cb464eff">&#9670;&#160;</a></span>try_apply_nodes_field()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool try_apply_nodes_field </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01038.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_apply</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_solution</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>step_duration</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8b38e54515300120672069bd75e3cc92" name="a8b38e54515300120672069bd75e3cc92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b38e54515300120672069bd75e3cc92">&#9670;&#160;</a></span>try_normalize_elements_field()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool try_normalize_elements_field </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a01038.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_old</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="a01038.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_new</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>metrics_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0295955bab900f830f9ec055da1bb1de" name="a0295955bab900f830f9ec055da1bb1de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0295955bab900f830f9ec055da1bb1de">&#9670;&#160;</a></span>try_smooth_elements_field()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool try_smooth_elements_field </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01038.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>metrics_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сглаживание значение поля во всех элементах с помощью взвешенивания по объёму значений поля в соседних элементах. </p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

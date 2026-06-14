@@ -1,0 +1,282 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура Instrument::HalfEdge</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="struct_instrument.html">Instrument</a></li><li class="navelem"><a href="struct_instrument_1_1_half_edge.html">HalfEdge</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="struct_instrument_1_1_half_edge-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура Instrument::HalfEdge</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_instrument_8h_source.html">Instrument.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ae3c78c15d57bf7c8ea663b687110b35a" id="r_ae3c78c15d57bf7c8ea663b687110b35a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae3c78c15d57bf7c8ea663b687110b35a">is_border</a> () const noexcept</td></tr>
+<tr class="memdesc:ae3c78c15d57bf7c8ea663b687110b35a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка на границу инструмента.  <br /></td></tr>
+<tr class="memitem:a1c01634965852e2034b64766995dbfce" id="r_a1c01634965852e2034b64766995dbfce"><td class="memItemLeft"><a class="el" href="struct_face.html">Face</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1c01634965852e2034b64766995dbfce">neightbour</a> () const noexcept</td></tr>
+<tr class="memdesc:a1c01634965852e2034b64766995dbfce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттер на соседний треугольник, смежный текущему через конкретное ребро.  <br /></td></tr>
+<tr class="memitem:ad3d65c39c8f688e1d8e609518d289f19" id="r_ad3d65c39c8f688e1d8e609518d289f19"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad3d65c39c8f688e1d8e609518d289f19">next_node_id</a> () const noexcept</td></tr>
+<tr class="memdesc:ad3d65c39c8f688e1d8e609518d289f19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Геттер на индекс вершины, в которую входит ребро.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:ad9332dbd401e0cba7b4551634c36de79" id="r_ad9332dbd401e0cba7b4551634c36de79"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad9332dbd401e0cba7b4551634c36de79">node_id</a> = std::numeric_limits&lt;uint32_t&gt;::max()</td></tr>
+<tr class="memdesc:ad9332dbd401e0cba7b4551634c36de79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Индекс опорной вершины из которой выходит ребро из массива nodes класса <a class="el" href="struct_instrument.html" title="Структура, представляющая инструмент.">Instrument</a>.  <br /></td></tr>
+<tr class="memitem:aed56b43d5be4991cbdc13aee1a4e8508" id="r_aed56b43d5be4991cbdc13aee1a4e8508"><td class="memItemLeft"><a class="el" href="struct_half_edge.html">HalfEdge</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aed56b43d5be4991cbdc13aee1a4e8508">twin</a> = nullptr</td></tr>
+<tr class="memdesc:aed56b43d5be4991cbdc13aee1a4e8508"><td class="mdescLeft">&#160;</td><td class="mdescRight">Противонаправленное ребро, которое смежно текущему (при наличии, иначе это граница).  <br /></td></tr>
+<tr class="memitem:a1a274ca9b9ca2d32ea33fe802da4b668" id="r_a1a274ca9b9ca2d32ea33fe802da4b668"><td class="memItemLeft"><a class="el" href="struct_face.html">Face</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1a274ca9b9ca2d32ea33fe802da4b668">parent</a> = nullptr</td></tr>
+<tr class="memdesc:a1a274ca9b9ca2d32ea33fe802da4b668"><td class="mdescLeft">&#160;</td><td class="mdescRight">Треугольник, которому пренадлежит данное полуребро.  <br /></td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ae3c78c15d57bf7c8ea663b687110b35a" name="ae3c78c15d57bf7c8ea663b687110b35a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3c78c15d57bf7c8ea663b687110b35a">&#9670;&#160;</a></span>is_border()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Instrument::HalfEdge::is_border </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверка на границу инструмента. </p>
+
+</div>
+</div>
+<a id="a1c01634965852e2034b64766995dbfce" name="a1c01634965852e2034b64766995dbfce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c01634965852e2034b64766995dbfce">&#9670;&#160;</a></span>neightbour()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_instrument_1_1_face.html">Instrument::Face</a> * Instrument::HalfEdge::neightbour </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Геттер на соседний треугольник, смежный текущему через конкретное ребро. </p>
+
+</div>
+</div>
+<a id="ad3d65c39c8f688e1d8e609518d289f19" name="ad3d65c39c8f688e1d8e609518d289f19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3d65c39c8f688e1d8e609518d289f19">&#9670;&#160;</a></span>next_node_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Instrument::HalfEdge::next_node_id </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Геттер на индекс вершины, в которую входит ребро. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="ad9332dbd401e0cba7b4551634c36de79" name="ad9332dbd401e0cba7b4551634c36de79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9332dbd401e0cba7b4551634c36de79">&#9670;&#160;</a></span>node_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Instrument::HalfEdge::node_id = std::numeric_limits&lt;uint32_t&gt;::max()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Индекс опорной вершины из которой выходит ребро из массива nodes класса <a class="el" href="struct_instrument.html" title="Структура, представляющая инструмент.">Instrument</a>. </p>
+
+</div>
+</div>
+<a id="a1a274ca9b9ca2d32ea33fe802da4b668" name="a1a274ca9b9ca2d32ea33fe802da4b668"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a274ca9b9ca2d32ea33fe802da4b668">&#9670;&#160;</a></span>parent</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_face.html">Face</a>* Instrument::HalfEdge::parent = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Треугольник, которому пренадлежит данное полуребро. </p>
+
+</div>
+</div>
+<a id="aed56b43d5be4991cbdc13aee1a4e8508" name="aed56b43d5be4991cbdc13aee1a4e8508"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed56b43d5be4991cbdc13aee1a4e8508">&#9670;&#160;</a></span>twin</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_half_edge.html">HalfEdge</a>* Instrument::HalfEdge::twin = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Противонаправленное ребро, которое смежно текущему (при наличии, иначе это граница). </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структур находятся в файлах:<ul>
+<li>core-wrapper/fem/source/<a class="el" href="_instrument_8h_source.html">Instrument.h</a></li>
+<li>core-wrapper/fem/source/<a class="el" href="source_2_instrument_8cpp.html">Instrument.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

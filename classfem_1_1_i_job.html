@@ -1,0 +1,668 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::IJob</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_i_job.html">IJob</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-methods">Защищенные члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classfem_1_1_i_job-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::IJob</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_i_job_8h_source.html">IJob.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:fem::IJob:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="classfem_1_1_i_job.png" usemap="#fem_3A_3AIJob_map" alt=""/>
+  <map id="fem_3A_3AIJob_map" name="fem_3A_3AIJob_map">
+<area href="classfem_1_1_i_fem_job.html" alt="fem::IFemJob" shape="rect" coords="127,56,244,80"/>
+<area href="classfem_1_1_editor_job.html" alt="fem::EditorJob" shape="rect" coords="0,112,117,136"/>
+<area href="classfem_1_1_project_job.html" alt="fem::ProjectJob" shape="rect" coords="127,112,244,136"/>
+<area href="classfem_1_1_recording_job.html" title="Job для отображения результатов моделирования." alt="fem::RecordingJob" shape="rect" coords="254,112,371,136"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a313148b27ceba4eaf3b78294e2eb1bbf" id="r_a313148b27ceba4eaf3b78294e2eb1bbf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a313148b27ceba4eaf3b78294e2eb1bbf">IJob</a> ()</td></tr>
+<tr class="memitem:a754daf15bdb1a1fb9f2e7213487a6b5f" id="r_a754daf15bdb1a1fb9f2e7213487a6b5f"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a754daf15bdb1a1fb9f2e7213487a6b5f">~IJob</a> ()</td></tr>
+<tr class="memitem:aeca6ca7b5ac0742ee04af4a2edc8133e" id="r_aeca6ca7b5ac0742ee04af4a2edc8133e"><td class="memTemplParams" colspan="2">template&lt;typename Callback, typename... ArgsT&gt; </td></tr>
+<tr class="memitem:aeca6ca7b5ac0742ee04af4a2edc8133e template"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aeca6ca7b5ac0742ee04af4a2edc8133e">add_command</a> (<a class="el" href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752">ICommand::QueuePriority</a> priority, Callback callback, ArgsT &amp;&amp;... args)</td></tr>
+<tr class="memitem:aa9ca405726850ae208ccd39b2028426f" id="r_aa9ca405726850ae208ccd39b2028426f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa9ca405726850ae208ccd39b2028426f">interrupt_and_wait</a> ()</td></tr>
+<tr class="memdesc:aa9ca405726850ae208ccd39b2028426f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прервать и дождаться выполнения последней команды.  <br /></td></tr>
+<tr class="memitem:a1b8c2a6e9a7f54681cdb393dc7abbadb" id="r_a1b8c2a6e9a7f54681cdb393dc7abbadb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1b8c2a6e9a7f54681cdb393dc7abbadb">request_interruption</a> ()</td></tr>
+<tr class="memdesc:a1b8c2a6e9a7f54681cdb393dc7abbadb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запросить прерывание (продолжит выполнять последнюю команду).  <br /></td></tr>
+<tr class="memitem:afad4c89e40df974a9811831e16161820" id="r_afad4c89e40df974a9811831e16161820"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afad4c89e40df974a9811831e16161820">is_interruption_requested</a> () const noexcept</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:ace615bf61863cd9c0f2c4702379c7d22" id="r_ace615bf61863cd9c0f2c4702379c7d22"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ace615bf61863cd9c0f2c4702379c7d22">execute_deque</a> (bool ignore_asynch, bool sleep)</td></tr>
+<tr class="memitem:aec7c444e4c75499e3faef40d118bbbbb" id="r_aec7c444e4c75499e3faef40d118bbbbb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aec7c444e4c75499e3faef40d118bbbbb">run_async</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a5f3cb15746b3cfd058de828a749e0001" id="r_a5f3cb15746b3cfd058de828a749e0001"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5f3cb15746b3cfd058de828a749e0001">add_command</a> (std::unique_ptr&lt; <a class="el" href="classfem_1_1_i_command.html">ICommand</a> &gt; &amp;&amp;command)</td></tr>
+<tr class="memitem:af95c53f4848cc8dbcb19d73b0447735a" id="r_af95c53f4848cc8dbcb19d73b0447735a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af95c53f4848cc8dbcb19d73b0447735a">launch</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a87f21931398f197351b2cce8c3de05e6" id="r_a87f21931398f197351b2cce8c3de05e6"><td class="memItemLeft">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a87f21931398f197351b2cce8c3de05e6">m_interruption_requested</a> = false</td></tr>
+<tr class="memdesc:a87f21931398f197351b2cce8c3de05e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Флаг взводится, когда нужно как можно скорее "убить" поток.  <br /></td></tr>
+<tr class="memitem:a88e18ce58e8017f20196d87c06af79b0" id="r_a88e18ce58e8017f20196d87c06af79b0"><td class="memItemLeft">std::priority_queue&lt; std::unique_ptr&lt; <a class="el" href="classfem_1_1_i_command.html">ICommand</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a88e18ce58e8017f20196d87c06af79b0">m_queue</a></td></tr>
+<tr class="memitem:a46d86de93eb6e5ca3c92f518bc0badf8" id="r_a46d86de93eb6e5ca3c92f518bc0badf8"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="classfem_1_1_i_command.html">ICommand</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a46d86de93eb6e5ca3c92f518bc0badf8">m_async_command</a> = nullptr</td></tr>
+<tr class="memdesc:a46d86de93eb6e5ca3c92f518bc0badf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">По дефолту создаётся пустая команда т.е. is_empty == true.  <br /></td></tr>
+<tr class="memitem:ab7f4c452445e0b93c957dbf17b0f8d42" id="r_ab7f4c452445e0b93c957dbf17b0f8d42"><td class="memItemLeft">std::timed_mutex&#160;</td><td class="memItemRight"><a class="el" href="#ab7f4c452445e0b93c957dbf17b0f8d42">m_mutex_add_command</a></td></tr>
+<tr class="memdesc:ab7f4c452445e0b93c957dbf17b0f8d42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Если очередь пустая, обязывает выполнять первую добавленную команду.  <br /></td></tr>
+<tr class="memitem:a5bfa867260af0778b46b509908a465fd" id="r_a5bfa867260af0778b46b509908a465fd"><td class="memItemLeft">std::mutex&#160;</td><td class="memItemRight"><a class="el" href="#a5bfa867260af0778b46b509908a465fd">m_mutex_execute_synch</a></td></tr>
+<tr class="memdesc:a5bfa867260af0778b46b509908a465fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрещает выходить из kill пока выполняется какая-либо синхронная команда.  <br /></td></tr>
+<tr class="memitem:aa942ad1a3872617c10f5aa4c6a4e8f9b" id="r_aa942ad1a3872617c10f5aa4c6a4e8f9b"><td class="memItemLeft">std::mutex&#160;</td><td class="memItemRight"><a class="el" href="#aa942ad1a3872617c10f5aa4c6a4e8f9b">m_mutex_execute_asynch</a></td></tr>
+<tr class="memdesc:aa942ad1a3872617c10f5aa4c6a4e8f9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрещает выходить из kill пока выполняется какая-либо асинхронная команда.  <br /></td></tr>
+<tr class="memitem:a02a026169cfc13edf39f28f135674fc0" id="r_a02a026169cfc13edf39f28f135674fc0"><td class="memItemLeft">std::condition_variable_any&#160;</td><td class="memItemRight"><a class="el" href="#a02a026169cfc13edf39f28f135674fc0">m_cond_var</a></td></tr>
+<tr class="memitem:aeb76b571035e05d17805ba16291fb26e" id="r_aeb76b571035e05d17805ba16291fb26e"><td class="memItemLeft"><a class="el" href="classfem_1_1_my_barrier.html">MyBarrier</a>&#160;</td><td class="memItemRight"><a class="el" href="#aeb76b571035e05d17805ba16291fb26e">m_barrier</a></td></tr>
+<tr class="memitem:a6e9f823515d6816c55c25a1ea19927ad" id="r_a6e9f823515d6816c55c25a1ea19927ad"><td class="memItemLeft">std::thread&#160;</td><td class="memItemRight"><a class="el" href="#a6e9f823515d6816c55c25a1ea19927ad">m_thread</a></td></tr>
+<tr class="memdesc:a6e9f823515d6816c55c25a1ea19927ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поток, в котором выполняется эта <a class="el" href="classfem_1_1_i_job.html">IJob</a>.  <br /></td></tr>
+<tr class="memitem:a1c80a0b46474b58bd6d90ad701cc724f" id="r_a1c80a0b46474b58bd6d90ad701cc724f"><td class="memItemLeft">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1c80a0b46474b58bd6d90ad701cc724f">m_is_waiting</a> = false</td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a313148b27ceba4eaf3b78294e2eb1bbf" name="a313148b27ceba4eaf3b78294e2eb1bbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a313148b27ceba4eaf3b78294e2eb1bbf">&#9670;&#160;</a></span>IJob()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::IJob::IJob </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a754daf15bdb1a1fb9f2e7213487a6b5f" name="a754daf15bdb1a1fb9f2e7213487a6b5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a754daf15bdb1a1fb9f2e7213487a6b5f">&#9670;&#160;</a></span>~IJob()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::IJob::~IJob </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="aeca6ca7b5ac0742ee04af4a2edc8133e" name="aeca6ca7b5ac0742ee04af4a2edc8133e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeca6ca7b5ac0742ee04af4a2edc8133e">&#9670;&#160;</a></span>add_command() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Callback, typename... ArgsT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">Condition</a> &gt; fem::IJob::add_command </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classfem_1_1_i_command.html#a1f87f6b0556dfa4ceb4a9e254bc14752">ICommand::QueuePriority</a></td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Callback</td>          <td class="paramname"><span class="paramname"><em>callback</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ArgsT &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5f3cb15746b3cfd058de828a749e0001" name="a5f3cb15746b3cfd058de828a749e0001"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f3cb15746b3cfd058de828a749e0001">&#9670;&#160;</a></span>add_command() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="classfem_1_1_condition.html">fem::Condition</a> &gt; fem::IJob::add_command </td>
+          <td>(</td>
+          <td class="paramtype">std::unique_ptr&lt; <a class="el" href="classfem_1_1_i_command.html">ICommand</a> &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>command</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ace615bf61863cd9c0f2c4702379c7d22" name="ace615bf61863cd9c0f2c4702379c7d22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace615bf61863cd9c0f2c4702379c7d22">&#9670;&#160;</a></span>execute_deque()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IJob::execute_deque </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>ignore_asynch</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>sleep</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa9ca405726850ae208ccd39b2028426f" name="aa9ca405726850ae208ccd39b2028426f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9ca405726850ae208ccd39b2028426f">&#9670;&#160;</a></span>interrupt_and_wait()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IJob::interrupt_and_wait </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Прервать и дождаться выполнения последней команды. </p>
+
+</div>
+</div>
+<a id="afad4c89e40df974a9811831e16161820" name="afad4c89e40df974a9811831e16161820"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afad4c89e40df974a9811831e16161820">&#9670;&#160;</a></span>is_interruption_requested()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool fem::IJob::is_interruption_requested </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af95c53f4848cc8dbcb19d73b0447735a" name="af95c53f4848cc8dbcb19d73b0447735a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af95c53f4848cc8dbcb19d73b0447735a">&#9670;&#160;</a></span>launch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IJob::launch </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1b8c2a6e9a7f54681cdb393dc7abbadb" name="a1b8c2a6e9a7f54681cdb393dc7abbadb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b8c2a6e9a7f54681cdb393dc7abbadb">&#9670;&#160;</a></span>request_interruption()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IJob::request_interruption </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Запросить прерывание (продолжит выполнять последнюю команду). </p>
+
+</div>
+</div>
+<a id="aec7c444e4c75499e3faef40d118bbbbb" name="aec7c444e4c75499e3faef40d118bbbbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec7c444e4c75499e3faef40d118bbbbb">&#9670;&#160;</a></span>run_async()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IJob::run_async </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a46d86de93eb6e5ca3c92f518bc0badf8" name="a46d86de93eb6e5ca3c92f518bc0badf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46d86de93eb6e5ca3c92f518bc0badf8">&#9670;&#160;</a></span>m_async_command</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="classfem_1_1_i_command.html">ICommand</a>&gt; fem::IJob::m_async_command = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>По дефолту создаётся пустая команда т.е. is_empty == true. </p>
+
+</div>
+</div>
+<a id="aeb76b571035e05d17805ba16291fb26e" name="aeb76b571035e05d17805ba16291fb26e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb76b571035e05d17805ba16291fb26e">&#9670;&#160;</a></span>m_barrier</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classfem_1_1_my_barrier.html">MyBarrier</a> fem::IJob::m_barrier</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a02a026169cfc13edf39f28f135674fc0" name="a02a026169cfc13edf39f28f135674fc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02a026169cfc13edf39f28f135674fc0">&#9670;&#160;</a></span>m_cond_var</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::condition_variable_any fem::IJob::m_cond_var</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a87f21931398f197351b2cce8c3de05e6" name="a87f21931398f197351b2cce8c3de05e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87f21931398f197351b2cce8c3de05e6">&#9670;&#160;</a></span>m_interruption_requested</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;bool&gt; fem::IJob::m_interruption_requested = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Флаг взводится, когда нужно как можно скорее "убить" поток. </p>
+
+</div>
+</div>
+<a id="a1c80a0b46474b58bd6d90ad701cc724f" name="a1c80a0b46474b58bd6d90ad701cc724f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c80a0b46474b58bd6d90ad701cc724f">&#9670;&#160;</a></span>m_is_waiting</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;bool&gt; fem::IJob::m_is_waiting = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab7f4c452445e0b93c957dbf17b0f8d42" name="ab7f4c452445e0b93c957dbf17b0f8d42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7f4c452445e0b93c957dbf17b0f8d42">&#9670;&#160;</a></span>m_mutex_add_command</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::timed_mutex fem::IJob::m_mutex_add_command</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Если очередь пустая, обязывает выполнять первую добавленную команду. </p>
+
+</div>
+</div>
+<a id="aa942ad1a3872617c10f5aa4c6a4e8f9b" name="aa942ad1a3872617c10f5aa4c6a4e8f9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa942ad1a3872617c10f5aa4c6a4e8f9b">&#9670;&#160;</a></span>m_mutex_execute_asynch</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::mutex fem::IJob::m_mutex_execute_asynch</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрещает выходить из kill пока выполняется какая-либо асинхронная команда. </p>
+
+</div>
+</div>
+<a id="a5bfa867260af0778b46b509908a465fd" name="a5bfa867260af0778b46b509908a465fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bfa867260af0778b46b509908a465fd">&#9670;&#160;</a></span>m_mutex_execute_synch</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::mutex fem::IJob::m_mutex_execute_synch</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрещает выходить из kill пока выполняется какая-либо синхронная команда. </p>
+
+</div>
+</div>
+<a id="a88e18ce58e8017f20196d87c06af79b0" name="a88e18ce58e8017f20196d87c06af79b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88e18ce58e8017f20196d87c06af79b0">&#9670;&#160;</a></span>m_queue</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::priority_queue&lt;std::unique_ptr&lt;<a class="el" href="classfem_1_1_i_command.html">ICommand</a>&gt; &gt; fem::IJob::m_queue</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6e9f823515d6816c55c25a1ea19927ad" name="a6e9f823515d6816c55c25a1ea19927ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e9f823515d6816c55c25a1ea19927ad">&#9670;&#160;</a></span>m_thread</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::thread fem::IJob::m_thread</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Поток, в котором выполняется эта <a class="el" href="classfem_1_1_i_job.html">IJob</a>. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/include/core_wrapper/Jobs/<a class="el" href="_i_job_8h_source.html">IJob.h</a></li>
+<li>core-wrapper/source/Jobs/<a class="el" href="_i_job_8cpp.html">IJob.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

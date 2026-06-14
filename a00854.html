@@ -1,0 +1,169 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс HueRangeControl</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-slots">Закрытые слоты</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a00851.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс HueRangeControl</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Виджет для настройки диапазона оттенков (Hue) через спинбоксы и круг.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00143_source.html">HueRangeControl.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a6c08f2c2933801578ce60527f3f35e0e" id="r_a6c08f2c2933801578ce60527f3f35e0e"><td class="memItemLeft"><a id="a6c08f2c2933801578ce60527f3f35e0e" name="a6c08f2c2933801578ce60527f3f35e0e"></a>
+void&#160;</td><td class="memItemRight"><b>hue_range_changed</b> (double min_hue, double max_hue, bool clockwise)</td></tr>
+<tr class="memdesc:a6c08f2c2933801578ce60527f3f35e0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнализирует об изменении диапазона оттенков. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a859d6fbab88b8a2be6a8274cf9928575" id="r_a859d6fbab88b8a2be6a8274cf9928575"><td class="memItemLeft"><a id="a859d6fbab88b8a2be6a8274cf9928575" name="a859d6fbab88b8a2be6a8274cf9928575"></a>
+void&#160;</td><td class="memItemRight"><b>reset</b> ()</td></tr>
+<tr class="memdesc:a859d6fbab88b8a2be6a8274cf9928575"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод вызываемые при формировании интерфейса, после установки всех коммуникаций. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
+Закрытые слоты</h2></td></tr>
+<tr class="memitem:a4e5bb11318d8f3dde6d2240afd5a3035" id="r_a4e5bb11318d8f3dde6d2240afd5a3035"><td class="memItemLeft"><a id="a4e5bb11318d8f3dde6d2240afd5a3035" name="a4e5bb11318d8f3dde6d2240afd5a3035"></a>
+void&#160;</td><td class="memItemRight"><b>circle_changed</b> (double min_hue, double max_hue, bool clockwise)</td></tr>
+<tr class="memdesc:a4e5bb11318d8f3dde6d2240afd5a3035"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот, вызываемый при изменении круга. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ae5c23b707c8196b3c484c8da0500e193" id="r_ae5c23b707c8196b3c484c8da0500e193"><td class="memItemLeft"><a id="ae5c23b707c8196b3c484c8da0500e193" name="ae5c23b707c8196b3c484c8da0500e193"></a>
+QDoubleSpinBox *&#160;</td><td class="memItemRight"><b>m_min_spin</b> = nullptr</td></tr>
+<tr class="memdesc:ae5c23b707c8196b3c484c8da0500e193"><td class="mdescLeft">&#160;</td><td class="mdescRight">Спинбокс для минимального оттенка. <br /></td></tr>
+<tr class="memitem:ad9db6e7243d5690b40c482fce593ee47" id="r_ad9db6e7243d5690b40c482fce593ee47"><td class="memItemLeft"><a id="ad9db6e7243d5690b40c482fce593ee47" name="ad9db6e7243d5690b40c482fce593ee47"></a>
+QDoubleSpinBox *&#160;</td><td class="memItemRight"><b>m_max_spin</b> = nullptr</td></tr>
+<tr class="memdesc:ad9db6e7243d5690b40c482fce593ee47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Спинбокс для максимального оттенка. <br /></td></tr>
+<tr class="memitem:a6a1b895feb994502d354c6f172311214" id="r_a6a1b895feb994502d354c6f172311214"><td class="memItemLeft"><a id="a6a1b895feb994502d354c6f172311214" name="a6a1b895feb994502d354c6f172311214"></a>
+<a class="el" href="a00834.html">ToggleIconButton</a> *&#160;</td><td class="memItemRight"><b>m_clockwise_button</b> = nullptr</td></tr>
+<tr class="memdesc:a6a1b895feb994502d354c6f172311214"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переключатель по/против часовой стрелки цвета в круге. <br /></td></tr>
+<tr class="memitem:a4582b1408f31879312f910d3c0eed092" id="r_a4582b1408f31879312f910d3c0eed092"><td class="memItemLeft"><a id="a4582b1408f31879312f910d3c0eed092" name="a4582b1408f31879312f910d3c0eed092"></a>
+<a class="el" href="a00850.html">HueCircleWidget</a> *&#160;</td><td class="memItemRight"><b>m_circle</b> = nullptr</td></tr>
+<tr class="memdesc:a4582b1408f31879312f910d3c0eed092"><td class="mdescLeft">&#160;</td><td class="mdescRight">Круг для выбора диапазона оттенков. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Виджет для настройки диапазона оттенков (Hue) через спинбоксы и круг. </p>
+</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/source/ColorBar/<a class="el" href="a00143_source.html">HueRangeControl.h</a></li>
+<li>render-data/source/ColorBar/<b>HueRangeControl.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

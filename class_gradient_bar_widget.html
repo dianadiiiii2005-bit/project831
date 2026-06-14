@@ -1,0 +1,815 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс GradientBarWidget</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-types">Закрытые типы</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="#pri-static-attribs">Закрытые статические данные</a> &#124;
+<a href="class_gradient_bar_widget-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс GradientBarWidget</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Вспомогательный виджет для отрисовки вертикальной градиентной полосы с маркерами.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_gradient_bar_widget_8h_source.html">GradientBarWidget.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:GradientBarWidget:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_gradient_bar_widget.png" alt=""/>
+ </div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a1ad0937734e1c521bf3f6c5858534290" id="r_a1ad0937734e1c521bf3f6c5858534290"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1ad0937734e1c521bf3f6c5858534290">range_changed</a> (double min_t, double max_t)</td></tr>
+<tr class="memdesc:a1ad0937734e1c521bf3f6c5858534290"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал об изменении диапазона при перетаскивании маркеров.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ab226a5ba747f0272eb8e3739bd6c8d44" id="r_ab226a5ba747f0272eb8e3739bd6c8d44"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab226a5ba747f0272eb8e3739bd6c8d44">GradientBarWidget</a> (QWidget *parent=nullptr)</td></tr>
+<tr class="memitem:a77a55e17166aa2926995ea9edbd3c270" id="r_a77a55e17166aa2926995ea9edbd3c270"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a77a55e17166aa2926995ea9edbd3c270">set_gradient_colors</a> (const QVector&lt; QColor &gt; &amp;colors)</td></tr>
+<tr class="memdesc:a77a55e17166aa2926995ea9edbd3c270"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает цвета градиента.  <br /></td></tr>
+<tr class="memitem:a2f202734c28c2725bfbc65ac982768db" id="r_a2f202734c28c2725bfbc65ac982768db"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2f202734c28c2725bfbc65ac982768db">set_range</a> (double min_t, double max_t)</td></tr>
+<tr class="memdesc:a2f202734c28c2725bfbc65ac982768db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает позиции маркеров [0, 1].  <br /></td></tr>
+<tr class="memitem:aaf1cc5e993221ac740cba656af35135e" id="r_aaf1cc5e993221ac740cba656af35135e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf1cc5e993221ac740cba656af35135e">set_actual_data_range</a> (double actual_min_t, double actual_max_t)</td></tr>
+<tr class="memdesc:aaf1cc5e993221ac740cba656af35135e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает диапазон реальных данных [0, 1] для затемнения неиспользуемой части.  <br /></td></tr>
+<tr class="memitem:a3c9c33d38701c258d9a9c70d56003246" id="r_a3c9c33d38701c258d9a9c70d56003246"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a3c9c33d38701c258d9a9c70d56003246">get_min_t</a> () const</td></tr>
+<tr class="memdesc:a3c9c33d38701c258d9a9c70d56003246"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает позицию min-маркера [0, 1].  <br /></td></tr>
+<tr class="memitem:a539b81ce818ec29189cad9dd7c30c753" id="r_a539b81ce818ec29189cad9dd7c30c753"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a539b81ce818ec29189cad9dd7c30c753">get_max_t</a> () const</td></tr>
+<tr class="memdesc:a539b81ce818ec29189cad9dd7c30c753"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает позицию max-маркера [0, 1].  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
+Закрытые типы</h2></td></tr>
+<tr class="memitem:a8efda65d9bbc036d27afbc35832fb5d1" id="r_a8efda65d9bbc036d27afbc35832fb5d1"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1">Handle</a> { <a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1a6adf97f83acf6453d4a6a4b1070f3754">None</a>
+, <a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1a78d811e98514cd165dda532286610fd2">Min</a>
+, <a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1a6a061313d22e51e0f25b7cd4dc065233">Max</a>
+ }</td></tr>
+<tr class="memdesc:a8efda65d9bbc036d27afbc35832fb5d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перечисление для отслеживания активного маркера при перетаскивании.  <a href="#a8efda65d9bbc036d27afbc35832fb5d1">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:ac59c282c4b051b161d4e42967263533e" id="r_ac59c282c4b051b161d4e42967263533e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac59c282c4b051b161d4e42967263533e">paintEvent</a> (QPaintEvent *) override</td></tr>
+<tr class="memdesc:ac59c282c4b051b161d4e42967263533e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отрисовка градиента, затемнённых областей и маркеров.  <br /></td></tr>
+<tr class="memitem:acadc5f0d7ee938a0a3eb8cc2456c60a2" id="r_acadc5f0d7ee938a0a3eb8cc2456c60a2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acadc5f0d7ee938a0a3eb8cc2456c60a2">mousePressEvent</a> (QMouseEvent *e) override</td></tr>
+<tr class="memdesc:acadc5f0d7ee938a0a3eb8cc2456c60a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Начало перетаскивания маркера.  <br /></td></tr>
+<tr class="memitem:a473af5b59e8825e26f2f672926159ac8" id="r_a473af5b59e8825e26f2f672926159ac8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a473af5b59e8825e26f2f672926159ac8">mouseReleaseEvent</a> (QMouseEvent *) override</td></tr>
+<tr class="memdesc:a473af5b59e8825e26f2f672926159ac8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Завершение перетаскивания.  <br /></td></tr>
+<tr class="memitem:afdc4f701f6e7d03b6c228b8190eeaee1" id="r_afdc4f701f6e7d03b6c228b8190eeaee1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afdc4f701f6e7d03b6c228b8190eeaee1">mouseMoveEvent</a> (QMouseEvent *e) override</td></tr>
+<tr class="memitem:a896bbb696eb11d582f72ab5d1aa44ac8" id="r_a896bbb696eb11d582f72ab5d1aa44ac8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a896bbb696eb11d582f72ab5d1aa44ac8">draw_handle</a> (QPainter &amp;p, double t, int bar_x, int bar_width, int bar_top, int bar_height)</td></tr>
+<tr class="memdesc:a896bbb696eb11d582f72ab5d1aa44ac8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отрисовывает маркер (треугольные стрелки слева и справа + горизонтальная линия).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a7acf104364d987c437a081e6411ff659" id="r_a7acf104364d987c437a081e6411ff659"><td class="memItemLeft">QVector&lt; QColor &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7acf104364d987c437a081e6411ff659">m_colors</a></td></tr>
+<tr class="memdesc:a7acf104364d987c437a081e6411ff659"><td class="mdescLeft">&#160;</td><td class="mdescRight">Цвета градиента.  <br /></td></tr>
+<tr class="memitem:a7e0d5cf2e7c738b2a44a35e8e84781b9" id="r_a7e0d5cf2e7c738b2a44a35e8e84781b9"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a7e0d5cf2e7c738b2a44a35e8e84781b9">m_min_t</a> = 0.0</td></tr>
+<tr class="memdesc:a7e0d5cf2e7c738b2a44a35e8e84781b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция минимального маркера [0, 1].  <br /></td></tr>
+<tr class="memitem:acf63084b66e97648ebf6081c5876824d" id="r_acf63084b66e97648ebf6081c5876824d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#acf63084b66e97648ebf6081c5876824d">m_max_t</a> = 1.0</td></tr>
+<tr class="memdesc:acf63084b66e97648ebf6081c5876824d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция максимального маркера [0, 1].  <br /></td></tr>
+<tr class="memitem:ab5867382c91bc974ed48bffa652033c9" id="r_ab5867382c91bc974ed48bffa652033c9"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab5867382c91bc974ed48bffa652033c9">m_actual_min_t</a> = 0.0</td></tr>
+<tr class="memdesc:ab5867382c91bc974ed48bffa652033c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция нижнего предела реальных данных [0, 1].  <br /></td></tr>
+<tr class="memitem:a22d77711257c4c89b9e71355c2153d73" id="r_a22d77711257c4c89b9e71355c2153d73"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a22d77711257c4c89b9e71355c2153d73">m_actual_max_t</a> = 1.0</td></tr>
+<tr class="memdesc:a22d77711257c4c89b9e71355c2153d73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позиция верхнего предела реальных данных [0, 1].  <br /></td></tr>
+<tr class="memitem:ae88eb74efb1e681294ea588c70f7a955" id="r_ae88eb74efb1e681294ea588c70f7a955"><td class="memItemLeft"><a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1">Handle</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae88eb74efb1e681294ea588c70f7a955">m_active_handle</a> = <a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1a6adf97f83acf6453d4a6a4b1070f3754">Handle::None</a></td></tr>
+<tr class="memdesc:ae88eb74efb1e681294ea588c70f7a955"><td class="mdescLeft">&#160;</td><td class="mdescRight">Текущий перетаскиваемый маркер.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:a43e890f51c697e47b0ec0fd4eca48ff3" id="r_a43e890f51c697e47b0ec0fd4eca48ff3"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a43e890f51c697e47b0ec0fd4eca48ff3">m_bar_margin</a> = 15</td></tr>
+<tr class="memdesc:a43e890f51c697e47b0ec0fd4eca48ff3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Горизонтальный отступ полосы от краёв виджета.  <br /></td></tr>
+<tr class="memitem:aef7a55830c803558f33ba32d877a31da" id="r_aef7a55830c803558f33ba32d877a31da"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#aef7a55830c803558f33ba32d877a31da">m_bar_top_margin</a> = 5</td></tr>
+<tr class="memdesc:aef7a55830c803558f33ba32d877a31da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отступ сверху.  <br /></td></tr>
+<tr class="memitem:ad2b52aea7f198757eb44f25a7a56e6d8" id="r_ad2b52aea7f198757eb44f25a7a56e6d8"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ad2b52aea7f198757eb44f25a7a56e6d8">m_bar_bottom_margin</a> = 5</td></tr>
+<tr class="memdesc:ad2b52aea7f198757eb44f25a7a56e6d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отступ снизу.  <br /></td></tr>
+<tr class="memitem:a323d37fed004393ac0372f5807773c30" id="r_a323d37fed004393ac0372f5807773c30"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a323d37fed004393ac0372f5807773c30">m_handle_threshold</a> = 12</td></tr>
+<tr class="memdesc:a323d37fed004393ac0372f5807773c30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Порог расстояния для захвата маркера (в пикселях).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Вспомогательный виджет для отрисовки вертикальной градиентной полосы с маркерами. </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a8efda65d9bbc036d27afbc35832fb5d1" name="a8efda65d9bbc036d27afbc35832fb5d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8efda65d9bbc036d27afbc35832fb5d1">&#9670;&#160;</a></span>Handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1">GradientBarWidget::Handle</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перечисление для отслеживания активного маркера при перетаскивании. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a8efda65d9bbc036d27afbc35832fb5d1a6adf97f83acf6453d4a6a4b1070f3754" name="a8efda65d9bbc036d27afbc35832fb5d1a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a8efda65d9bbc036d27afbc35832fb5d1a78d811e98514cd165dda532286610fd2" name="a8efda65d9bbc036d27afbc35832fb5d1a78d811e98514cd165dda532286610fd2"></a>Min&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a8efda65d9bbc036d27afbc35832fb5d1a6a061313d22e51e0f25b7cd4dc065233" name="a8efda65d9bbc036d27afbc35832fb5d1a6a061313d22e51e0f25b7cd4dc065233"></a>Max&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="ab226a5ba747f0272eb8e3739bd6c8d44" name="ab226a5ba747f0272eb8e3739bd6c8d44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab226a5ba747f0272eb8e3739bd6c8d44">&#9670;&#160;</a></span>GradientBarWidget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GradientBarWidget::GradientBarWidget </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a896bbb696eb11d582f72ab5d1aa44ac8" name="a896bbb696eb11d582f72ab5d1aa44ac8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a896bbb696eb11d582f72ab5d1aa44ac8">&#9670;&#160;</a></span>draw_handle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::draw_handle </td>
+          <td>(</td>
+          <td class="paramtype">QPainter &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bar_x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bar_width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bar_top</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bar_height</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Отрисовывает маркер (треугольные стрелки слева и справа + горизонтальная линия). </p>
+
+</div>
+</div>
+<a id="a539b81ce818ec29189cad9dd7c30c753" name="a539b81ce818ec29189cad9dd7c30c753"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a539b81ce818ec29189cad9dd7c30c753">&#9670;&#160;</a></span>get_max_t()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double GradientBarWidget::get_max_t </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает позицию max-маркера [0, 1]. </p>
+
+</div>
+</div>
+<a id="a3c9c33d38701c258d9a9c70d56003246" name="a3c9c33d38701c258d9a9c70d56003246"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c9c33d38701c258d9a9c70d56003246">&#9670;&#160;</a></span>get_min_t()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double GradientBarWidget::get_min_t </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает позицию min-маркера [0, 1]. </p>
+
+</div>
+</div>
+<a id="afdc4f701f6e7d03b6c228b8190eeaee1" name="afdc4f701f6e7d03b6c228b8190eeaee1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdc4f701f6e7d03b6c228b8190eeaee1">&#9670;&#160;</a></span>mouseMoveEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::mouseMoveEvent </td>
+          <td>(</td>
+          <td class="paramtype">QMouseEvent *</td>          <td class="paramname"><span class="paramname"><em>e</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Обработка перетаскивания и наведения курсора. </p>
+
+</div>
+</div>
+<a id="acadc5f0d7ee938a0a3eb8cc2456c60a2" name="acadc5f0d7ee938a0a3eb8cc2456c60a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acadc5f0d7ee938a0a3eb8cc2456c60a2">&#9670;&#160;</a></span>mousePressEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::mousePressEvent </td>
+          <td>(</td>
+          <td class="paramtype">QMouseEvent *</td>          <td class="paramname"><span class="paramname"><em>e</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Начало перетаскивания маркера. </p>
+
+</div>
+</div>
+<a id="a473af5b59e8825e26f2f672926159ac8" name="a473af5b59e8825e26f2f672926159ac8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a473af5b59e8825e26f2f672926159ac8">&#9670;&#160;</a></span>mouseReleaseEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::mouseReleaseEvent </td>
+          <td>(</td>
+          <td class="paramtype">QMouseEvent *</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Завершение перетаскивания. </p>
+
+</div>
+</div>
+<a id="ac59c282c4b051b161d4e42967263533e" name="ac59c282c4b051b161d4e42967263533e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac59c282c4b051b161d4e42967263533e">&#9670;&#160;</a></span>paintEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::paintEvent </td>
+          <td>(</td>
+          <td class="paramtype">QPaintEvent *</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Отрисовка градиента, затемнённых областей и маркеров. </p>
+
+</div>
+</div>
+<a id="a1ad0937734e1c521bf3f6c5858534290" name="a1ad0937734e1c521bf3f6c5858534290"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ad0937734e1c521bf3f6c5858534290">&#9670;&#160;</a></span>range_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::range_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min_t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max_t</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сигнал об изменении диапазона при перетаскивании маркеров. </p>
+
+</div>
+</div>
+<a id="aaf1cc5e993221ac740cba656af35135e" name="aaf1cc5e993221ac740cba656af35135e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf1cc5e993221ac740cba656af35135e">&#9670;&#160;</a></span>set_actual_data_range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::set_actual_data_range </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>actual_min_t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>actual_max_t</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает диапазон реальных данных [0, 1] для затемнения неиспользуемой части. </p>
+
+</div>
+</div>
+<a id="a77a55e17166aa2926995ea9edbd3c270" name="a77a55e17166aa2926995ea9edbd3c270"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77a55e17166aa2926995ea9edbd3c270">&#9670;&#160;</a></span>set_gradient_colors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::set_gradient_colors </td>
+          <td>(</td>
+          <td class="paramtype">const QVector&lt; QColor &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>colors</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает цвета градиента. </p>
+
+</div>
+</div>
+<a id="a2f202734c28c2725bfbc65ac982768db" name="a2f202734c28c2725bfbc65ac982768db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f202734c28c2725bfbc65ac982768db">&#9670;&#160;</a></span>set_range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GradientBarWidget::set_range </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min_t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max_t</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает позиции маркеров [0, 1]. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="ae88eb74efb1e681294ea588c70f7a955" name="ae88eb74efb1e681294ea588c70f7a955"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae88eb74efb1e681294ea588c70f7a955">&#9670;&#160;</a></span>m_active_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1">Handle</a> GradientBarWidget::m_active_handle = <a class="el" href="#a8efda65d9bbc036d27afbc35832fb5d1a6adf97f83acf6453d4a6a4b1070f3754">Handle::None</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Текущий перетаскиваемый маркер. </p>
+
+</div>
+</div>
+<a id="a22d77711257c4c89b9e71355c2153d73" name="a22d77711257c4c89b9e71355c2153d73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22d77711257c4c89b9e71355c2153d73">&#9670;&#160;</a></span>m_actual_max_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double GradientBarWidget::m_actual_max_t = 1.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позиция верхнего предела реальных данных [0, 1]. </p>
+
+</div>
+</div>
+<a id="ab5867382c91bc974ed48bffa652033c9" name="ab5867382c91bc974ed48bffa652033c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5867382c91bc974ed48bffa652033c9">&#9670;&#160;</a></span>m_actual_min_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double GradientBarWidget::m_actual_min_t = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позиция нижнего предела реальных данных [0, 1]. </p>
+
+</div>
+</div>
+<a id="ad2b52aea7f198757eb44f25a7a56e6d8" name="ad2b52aea7f198757eb44f25a7a56e6d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2b52aea7f198757eb44f25a7a56e6d8">&#9670;&#160;</a></span>m_bar_bottom_margin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GradientBarWidget::m_bar_bottom_margin = 5</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Отступ снизу. </p>
+
+</div>
+</div>
+<a id="a43e890f51c697e47b0ec0fd4eca48ff3" name="a43e890f51c697e47b0ec0fd4eca48ff3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43e890f51c697e47b0ec0fd4eca48ff3">&#9670;&#160;</a></span>m_bar_margin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GradientBarWidget::m_bar_margin = 15</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Горизонтальный отступ полосы от краёв виджета. </p>
+
+</div>
+</div>
+<a id="aef7a55830c803558f33ba32d877a31da" name="aef7a55830c803558f33ba32d877a31da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef7a55830c803558f33ba32d877a31da">&#9670;&#160;</a></span>m_bar_top_margin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GradientBarWidget::m_bar_top_margin = 5</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Отступ сверху. </p>
+
+</div>
+</div>
+<a id="a7acf104364d987c437a081e6411ff659" name="a7acf104364d987c437a081e6411ff659"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7acf104364d987c437a081e6411ff659">&#9670;&#160;</a></span>m_colors</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QVector&lt;QColor&gt; GradientBarWidget::m_colors</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Цвета градиента. </p>
+
+</div>
+</div>
+<a id="a323d37fed004393ac0372f5807773c30" name="a323d37fed004393ac0372f5807773c30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a323d37fed004393ac0372f5807773c30">&#9670;&#160;</a></span>m_handle_threshold</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GradientBarWidget::m_handle_threshold = 12</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Порог расстояния для захвата маркера (в пикселях). </p>
+
+</div>
+</div>
+<a id="acf63084b66e97648ebf6081c5876824d" name="acf63084b66e97648ebf6081c5876824d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf63084b66e97648ebf6081c5876824d">&#9670;&#160;</a></span>m_max_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double GradientBarWidget::m_max_t = 1.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позиция максимального маркера [0, 1]. </p>
+
+</div>
+</div>
+<a id="a7e0d5cf2e7c738b2a44a35e8e84781b9" name="a7e0d5cf2e7c738b2a44a35e8e84781b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e0d5cf2e7c738b2a44a35e8e84781b9">&#9670;&#160;</a></span>m_min_t</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double GradientBarWidget::m_min_t = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позиция минимального маркера [0, 1]. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/source/ColorBar/<a class="el" href="_gradient_bar_widget_8h_source.html">GradientBarWidget.h</a></li>
+<li>render-data/source/ColorBar/<a class="el" href="_gradient_bar_widget_8cpp.html">GradientBarWidget.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

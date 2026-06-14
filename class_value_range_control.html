@@ -1,0 +1,979 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс ValueRangeControl</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-slots">Открытые слоты</a> &#124;
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-slots">Закрытые слоты</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="class_value_range_control-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс ValueRangeControl</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Виджет для настройки диапазона значений, отображаемых в цвете.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_value_range_control_8h_source.html">ValueRangeControl.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:ValueRangeControl:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_value_range_control.png" alt=""/>
+ </div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-slots" class="groupheader"><a id="pub-slots" name="pub-slots"></a>
+Открытые слоты</h2></td></tr>
+<tr class="memitem:acb2d07c0f5bd8c6165d77eac1a43c7e7" id="r_acb2d07c0f5bd8c6165d77eac1a43c7e7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acb2d07c0f5bd8c6165d77eac1a43c7e7">update_colors_number</a> (int number)</td></tr>
+<tr class="memdesc:acb2d07c0f5bd8c6165d77eac1a43c7e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает количество цветов, используемых в градиенте.  <br /></td></tr>
+<tr class="memitem:acd330c5357505c5ef630744e6274e781" id="r_acd330c5357505c5ef630744e6274e781"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acd330c5357505c5ef630744e6274e781">update_hue_range</a> (double hue_min, double hue_max, bool ccw)</td></tr>
+<tr class="memdesc:acd330c5357505c5ef630744e6274e781"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает диапазон оттенков для отображения градиента.  <br /></td></tr>
+<tr class="memitem:a52cf11349a408628873d16570a4563e2" id="r_a52cf11349a408628873d16570a4563e2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a52cf11349a408628873d16570a4563e2">update_value_range_limits</a> (double min, double max)</td></tr>
+<tr class="memdesc:a52cf11349a408628873d16570a4563e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает полный диапазон скалярных значений.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:aeefcd99aab1e188053be98f28441efbd" id="r_aeefcd99aab1e188053be98f28441efbd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aeefcd99aab1e188053be98f28441efbd">value_range_colored_changed</a> (double min_value, double max_value)</td></tr>
+<tr class="memdesc:aeefcd99aab1e188053be98f28441efbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнализирует об изменении диапазона значений.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:acc0e44c694fee4503abed51205156a66" id="r_acc0e44c694fee4503abed51205156a66"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acc0e44c694fee4503abed51205156a66">ValueRangeControl</a> (QWidget *parent=nullptr)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
+Закрытые слоты</h2></td></tr>
+<tr class="memitem:afebd8476905da974a6f31c5cb15ca9d6" id="r_afebd8476905da974a6f31c5cb15ca9d6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afebd8476905da974a6f31c5cb15ca9d6">colored_min_value_changed</a> (double colored_min)</td></tr>
+<tr class="memdesc:afebd8476905da974a6f31c5cb15ca9d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для изменения минимального значения через спинбокс.  <br /></td></tr>
+<tr class="memitem:a371be73426908d14a447b032465c3f64" id="r_a371be73426908d14a447b032465c3f64"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a371be73426908d14a447b032465c3f64">colored_max_value_changed</a> (double colored_max)</td></tr>
+<tr class="memdesc:a371be73426908d14a447b032465c3f64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для изменения максимального значения через спинбокс.  <br /></td></tr>
+<tr class="memitem:ad3075d9e75f23a3156515ef0d262bb2e" id="r_ad3075d9e75f23a3156515ef0d262bb2e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad3075d9e75f23a3156515ef0d262bb2e">on_gradient_bar_changed</a> (double min_t, double max_t)</td></tr>
+<tr class="memdesc:ad3075d9e75f23a3156515ef0d262bb2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для изменения диапазона через маркеры на полосе.  <br /></td></tr>
+<tr class="memitem:a78db32ad2ae2ca8b8a200826aa14106b" id="r_a78db32ad2ae2ca8b8a200826aa14106b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a78db32ad2ae2ca8b8a200826aa14106b">reset</a> ()</td></tr>
+<tr class="memdesc:a78db32ad2ae2ca8b8a200826aa14106b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сбрасывает диапазон цветных значений к значениям полного диапазона.  <br /></td></tr>
+<tr class="memitem:a1ac25c34537742a84017462495a4ee7e" id="r_a1ac25c34537742a84017462495a4ee7e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1ac25c34537742a84017462495a4ee7e">on_fix_min_toggled</a> (bool checked)</td></tr>
+<tr class="memdesc:a1ac25c34537742a84017462495a4ee7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для переключения фиксации минимального значения.  <br /></td></tr>
+<tr class="memitem:a0492b403c9f88cf81dc6a430107d9cda" id="r_a0492b403c9f88cf81dc6a430107d9cda"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0492b403c9f88cf81dc6a430107d9cda">on_fix_max_toggled</a> (bool checked)</td></tr>
+<tr class="memdesc:a0492b403c9f88cf81dc6a430107d9cda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для переключения фиксации максимального значения.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a2370ece887b51bc83cbaaa323a3b6810" id="r_a2370ece887b51bc83cbaaa323a3b6810"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2370ece887b51bc83cbaaa323a3b6810">update_gradient</a> ()</td></tr>
+<tr class="memdesc:a2370ece887b51bc83cbaaa323a3b6810"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет градиент на цветной полосе.  <br /></td></tr>
+<tr class="memitem:a6a4fb659e2a78895249d47e1cd8e1243" id="r_a6a4fb659e2a78895249d47e1cd8e1243"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6a4fb659e2a78895249d47e1cd8e1243">update_spinbox_ranges</a> ()</td></tr>
+<tr class="memdesc:a6a4fb659e2a78895249d47e1cd8e1243"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обновляет допустимые диапазоны спинбоксов с учётом режима фиксации.  <br /></td></tr>
+<tr class="memitem:a4536662aa2622b3ae31ed267a0f91741" id="r_a4536662aa2622b3ae31ed267a0f91741"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4536662aa2622b3ae31ed267a0f91741">sync_bar_positions</a> ()</td></tr>
+<tr class="memdesc:a4536662aa2622b3ae31ed267a0f91741"><td class="mdescLeft">&#160;</td><td class="mdescRight">Синхронизирует позиции маркеров и затемнение реальных данных на градиентной полосе.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a902aa900523e10b41a0f258b4d0a84b6" id="r_a902aa900523e10b41a0f258b4d0a84b6"><td class="memItemLeft">QDoubleSpinBox *&#160;</td><td class="memItemRight"><a class="el" href="#a902aa900523e10b41a0f258b4d0a84b6">m_min_spin</a> = nullptr</td></tr>
+<tr class="memdesc:a902aa900523e10b41a0f258b4d0a84b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Спинбокс для минимального значения.  <br /></td></tr>
+<tr class="memitem:a27ad1388c52706e3d49c53af8660048e" id="r_a27ad1388c52706e3d49c53af8660048e"><td class="memItemLeft">QDoubleSpinBox *&#160;</td><td class="memItemRight"><a class="el" href="#a27ad1388c52706e3d49c53af8660048e">m_max_spin</a> = nullptr</td></tr>
+<tr class="memdesc:a27ad1388c52706e3d49c53af8660048e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Спинбокс для максимального значения.  <br /></td></tr>
+<tr class="memitem:adac6d7d74f3d8d43894ea51a3043d2d6" id="r_adac6d7d74f3d8d43894ea51a3043d2d6"><td class="memItemLeft"><a class="el" href="class_gradient_bar_widget.html">GradientBarWidget</a> *&#160;</td><td class="memItemRight"><a class="el" href="#adac6d7d74f3d8d43894ea51a3043d2d6">m_gradient_bar</a> = nullptr</td></tr>
+<tr class="memdesc:adac6d7d74f3d8d43894ea51a3043d2d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виджет с цветным градиентом и маркерами.  <br /></td></tr>
+<tr class="memitem:acdb5673649131a8a8b487cd06eb453f9" id="r_acdb5673649131a8a8b487cd06eb453f9"><td class="memItemLeft"><a class="el" href="struct_toggle_icon_button.html">ToggleIconButton</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acdb5673649131a8a8b487cd06eb453f9">m_fix_min_button</a> = nullptr</td></tr>
+<tr class="memdesc:acdb5673649131a8a8b487cd06eb453f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка фиксации минимального значения.  <br /></td></tr>
+<tr class="memitem:a2303cc3c29b3b1659bca1b0434baa116" id="r_a2303cc3c29b3b1659bca1b0434baa116"><td class="memItemLeft"><a class="el" href="struct_toggle_icon_button.html">ToggleIconButton</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a2303cc3c29b3b1659bca1b0434baa116">m_fix_max_button</a> = nullptr</td></tr>
+<tr class="memdesc:a2303cc3c29b3b1659bca1b0434baa116"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка фиксации максимального значения.  <br /></td></tr>
+<tr class="memitem:ac60c1083f3e733c3dc61c354ae22c0c4" id="r_ac60c1083f3e733c3dc61c354ae22c0c4"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac60c1083f3e733c3dc61c354ae22c0c4">m_value_range_limit_min</a> = 0.0</td></tr>
+<tr class="memdesc:ac60c1083f3e733c3dc61c354ae22c0c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Минимально возможное значение в данных.  <br /></td></tr>
+<tr class="memitem:ac3fecad003dc599603be0e902c950f6c" id="r_ac3fecad003dc599603be0e902c950f6c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac3fecad003dc599603be0e902c950f6c">m_value_range_limit_max</a> = 1.0</td></tr>
+<tr class="memdesc:ac3fecad003dc599603be0e902c950f6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимально возможное значение в данных.  <br /></td></tr>
+<tr class="memitem:a7efa4ffa7afa8728f649534a3f6f3daf" id="r_a7efa4ffa7afa8728f649534a3f6f3daf"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a7efa4ffa7afa8728f649534a3f6f3daf">m_value_range_colored_min</a> = 0.0</td></tr>
+<tr class="memdesc:a7efa4ffa7afa8728f649534a3f6f3daf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Минимальное значение в окрашиваемых данных.  <br /></td></tr>
+<tr class="memitem:a136a22e6360267f9148b2a96091217df" id="r_a136a22e6360267f9148b2a96091217df"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a136a22e6360267f9148b2a96091217df">m_value_range_colored_max</a> = 1.0</td></tr>
+<tr class="memdesc:a136a22e6360267f9148b2a96091217df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальное значение в окрашиваемых данных.  <br /></td></tr>
+<tr class="memitem:a631d3b3a91d7995cf0720cc27ece0040" id="r_a631d3b3a91d7995cf0720cc27ece0040"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a631d3b3a91d7995cf0720cc27ece0040">m_hue_min</a> = 0.0</td></tr>
+<tr class="memdesc:a631d3b3a91d7995cf0720cc27ece0040"><td class="mdescLeft">&#160;</td><td class="mdescRight">Минимальный оттенок.  <br /></td></tr>
+<tr class="memitem:a5a30d9ac31284d211161f64565fc3a12" id="r_a5a30d9ac31284d211161f64565fc3a12"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a5a30d9ac31284d211161f64565fc3a12">m_hue_max</a> = 240.0 / 360.0</td></tr>
+<tr class="memdesc:a5a30d9ac31284d211161f64565fc3a12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальный оттенок.  <br /></td></tr>
+<tr class="memitem:aaef9e4eb6507e4b083c944e5ced89a81" id="r_aaef9e4eb6507e4b083c944e5ced89a81"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaef9e4eb6507e4b083c944e5ced89a81">m_clockwise</a> = true</td></tr>
+<tr class="memdesc:aaef9e4eb6507e4b083c944e5ced89a81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Направление обхода цветового круга.  <br /></td></tr>
+<tr class="memitem:a0abb66aa6021ad1fc662b77e7b2c1e2b" id="r_a0abb66aa6021ad1fc662b77e7b2c1e2b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0abb66aa6021ad1fc662b77e7b2c1e2b">m_num_of_colors</a> = 256</td></tr>
+<tr class="memdesc:a0abb66aa6021ad1fc662b77e7b2c1e2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество цветов в палитре градиента.  <br /></td></tr>
+<tr class="memitem:aa278e3822b5b8d44b51b1c570db460ac" id="r_aa278e3822b5b8d44b51b1c570db460ac"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa278e3822b5b8d44b51b1c570db460ac">m_min_fixed</a> = false</td></tr>
+<tr class="memdesc:aa278e3822b5b8d44b51b1c570db460ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Флаг фиксации минимального значения.  <br /></td></tr>
+<tr class="memitem:a415621b15f02fd5f9d8c8004c526c195" id="r_a415621b15f02fd5f9d8c8004c526c195"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a415621b15f02fd5f9d8c8004c526c195">m_max_fixed</a> = false</td></tr>
+<tr class="memdesc:a415621b15f02fd5f9d8c8004c526c195"><td class="mdescLeft">&#160;</td><td class="mdescRight">Флаг фиксации максимального значения.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Виджет для настройки диапазона значений, отображаемых в цвете. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="acc0e44c694fee4503abed51205156a66" name="acc0e44c694fee4503abed51205156a66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc0e44c694fee4503abed51205156a66">&#9670;&#160;</a></span>ValueRangeControl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ValueRangeControl::ValueRangeControl </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a371be73426908d14a447b032465c3f64" name="a371be73426908d14a447b032465c3f64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a371be73426908d14a447b032465c3f64">&#9670;&#160;</a></span>colored_max_value_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::colored_max_value_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>colored_max</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для изменения максимального значения через спинбокс. </p>
+
+</div>
+</div>
+<a id="afebd8476905da974a6f31c5cb15ca9d6" name="afebd8476905da974a6f31c5cb15ca9d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afebd8476905da974a6f31c5cb15ca9d6">&#9670;&#160;</a></span>colored_min_value_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::colored_min_value_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>colored_min</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для изменения минимального значения через спинбокс. </p>
+
+</div>
+</div>
+<a id="a0492b403c9f88cf81dc6a430107d9cda" name="a0492b403c9f88cf81dc6a430107d9cda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0492b403c9f88cf81dc6a430107d9cda">&#9670;&#160;</a></span>on_fix_max_toggled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::on_fix_max_toggled </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>checked</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для переключения фиксации максимального значения. </p>
+
+</div>
+</div>
+<a id="a1ac25c34537742a84017462495a4ee7e" name="a1ac25c34537742a84017462495a4ee7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ac25c34537742a84017462495a4ee7e">&#9670;&#160;</a></span>on_fix_min_toggled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::on_fix_min_toggled </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>checked</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для переключения фиксации минимального значения. </p>
+
+</div>
+</div>
+<a id="ad3075d9e75f23a3156515ef0d262bb2e" name="ad3075d9e75f23a3156515ef0d262bb2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3075d9e75f23a3156515ef0d262bb2e">&#9670;&#160;</a></span>on_gradient_bar_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::on_gradient_bar_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min_t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max_t</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для изменения диапазона через маркеры на полосе. </p>
+
+</div>
+</div>
+<a id="a78db32ad2ae2ca8b8a200826aa14106b" name="a78db32ad2ae2ca8b8a200826aa14106b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78db32ad2ae2ca8b8a200826aa14106b">&#9670;&#160;</a></span>reset</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сбрасывает диапазон цветных значений к значениям полного диапазона. </p>
+
+</div>
+</div>
+<a id="a4536662aa2622b3ae31ed267a0f91741" name="a4536662aa2622b3ae31ed267a0f91741"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4536662aa2622b3ae31ed267a0f91741">&#9670;&#160;</a></span>sync_bar_positions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::sync_bar_positions </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Синхронизирует позиции маркеров и затемнение реальных данных на градиентной полосе. </p>
+
+</div>
+</div>
+<a id="acb2d07c0f5bd8c6165d77eac1a43c7e7" name="acb2d07c0f5bd8c6165d77eac1a43c7e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb2d07c0f5bd8c6165d77eac1a43c7e7">&#9670;&#160;</a></span>update_colors_number</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::update_colors_number </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>number</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Устанавливает количество цветов, используемых в градиенте. </p>
+
+</div>
+</div>
+<a id="a2370ece887b51bc83cbaaa323a3b6810" name="a2370ece887b51bc83cbaaa323a3b6810"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2370ece887b51bc83cbaaa323a3b6810">&#9670;&#160;</a></span>update_gradient()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::update_gradient </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обновляет градиент на цветной полосе. </p>
+
+</div>
+</div>
+<a id="acd330c5357505c5ef630744e6274e781" name="acd330c5357505c5ef630744e6274e781"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd330c5357505c5ef630744e6274e781">&#9670;&#160;</a></span>update_hue_range</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::update_hue_range </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>hue_min</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>hue_max</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>ccw</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Устанавливает диапазон оттенков для отображения градиента. </p>
+
+</div>
+</div>
+<a id="a6a4fb659e2a78895249d47e1cd8e1243" name="a6a4fb659e2a78895249d47e1cd8e1243"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a4fb659e2a78895249d47e1cd8e1243">&#9670;&#160;</a></span>update_spinbox_ranges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::update_spinbox_ranges </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обновляет допустимые диапазоны спинбоксов с учётом режима фиксации. </p>
+
+</div>
+</div>
+<a id="a52cf11349a408628873d16570a4563e2" name="a52cf11349a408628873d16570a4563e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52cf11349a408628873d16570a4563e2">&#9670;&#160;</a></span>update_value_range_limits</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::update_value_range_limits </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Устанавливает полный диапазон скалярных значений. </p>
+
+</div>
+</div>
+<a id="aeefcd99aab1e188053be98f28441efbd" name="aeefcd99aab1e188053be98f28441efbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeefcd99aab1e188053be98f28441efbd">&#9670;&#160;</a></span>value_range_colored_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ValueRangeControl::value_range_colored_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min_value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max_value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сигнализирует об изменении диапазона значений. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="aaef9e4eb6507e4b083c944e5ced89a81" name="aaef9e4eb6507e4b083c944e5ced89a81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaef9e4eb6507e4b083c944e5ced89a81">&#9670;&#160;</a></span>m_clockwise</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ValueRangeControl::m_clockwise = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Направление обхода цветового круга. </p>
+
+</div>
+</div>
+<a id="a2303cc3c29b3b1659bca1b0434baa116" name="a2303cc3c29b3b1659bca1b0434baa116"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2303cc3c29b3b1659bca1b0434baa116">&#9670;&#160;</a></span>m_fix_max_button</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_toggle_icon_button.html">ToggleIconButton</a>* ValueRangeControl::m_fix_max_button = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Кнопка фиксации максимального значения. </p>
+
+</div>
+</div>
+<a id="acdb5673649131a8a8b487cd06eb453f9" name="acdb5673649131a8a8b487cd06eb453f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdb5673649131a8a8b487cd06eb453f9">&#9670;&#160;</a></span>m_fix_min_button</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_toggle_icon_button.html">ToggleIconButton</a>* ValueRangeControl::m_fix_min_button = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Кнопка фиксации минимального значения. </p>
+
+</div>
+</div>
+<a id="adac6d7d74f3d8d43894ea51a3043d2d6" name="adac6d7d74f3d8d43894ea51a3043d2d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adac6d7d74f3d8d43894ea51a3043d2d6">&#9670;&#160;</a></span>m_gradient_bar</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_gradient_bar_widget.html">GradientBarWidget</a>* ValueRangeControl::m_gradient_bar = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виджет с цветным градиентом и маркерами. </p>
+
+</div>
+</div>
+<a id="a5a30d9ac31284d211161f64565fc3a12" name="a5a30d9ac31284d211161f64565fc3a12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a30d9ac31284d211161f64565fc3a12">&#9670;&#160;</a></span>m_hue_max</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ValueRangeControl::m_hue_max = 240.0 / 360.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Максимальный оттенок. </p>
+
+</div>
+</div>
+<a id="a631d3b3a91d7995cf0720cc27ece0040" name="a631d3b3a91d7995cf0720cc27ece0040"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a631d3b3a91d7995cf0720cc27ece0040">&#9670;&#160;</a></span>m_hue_min</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ValueRangeControl::m_hue_min = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Минимальный оттенок. </p>
+
+</div>
+</div>
+<a id="a415621b15f02fd5f9d8c8004c526c195" name="a415621b15f02fd5f9d8c8004c526c195"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a415621b15f02fd5f9d8c8004c526c195">&#9670;&#160;</a></span>m_max_fixed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ValueRangeControl::m_max_fixed = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Флаг фиксации максимального значения. </p>
+
+</div>
+</div>
+<a id="a27ad1388c52706e3d49c53af8660048e" name="a27ad1388c52706e3d49c53af8660048e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27ad1388c52706e3d49c53af8660048e">&#9670;&#160;</a></span>m_max_spin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QDoubleSpinBox* ValueRangeControl::m_max_spin = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Спинбокс для максимального значения. </p>
+
+</div>
+</div>
+<a id="aa278e3822b5b8d44b51b1c570db460ac" name="aa278e3822b5b8d44b51b1c570db460ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa278e3822b5b8d44b51b1c570db460ac">&#9670;&#160;</a></span>m_min_fixed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ValueRangeControl::m_min_fixed = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Флаг фиксации минимального значения. </p>
+
+</div>
+</div>
+<a id="a902aa900523e10b41a0f258b4d0a84b6" name="a902aa900523e10b41a0f258b4d0a84b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a902aa900523e10b41a0f258b4d0a84b6">&#9670;&#160;</a></span>m_min_spin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QDoubleSpinBox* ValueRangeControl::m_min_spin = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Спинбокс для минимального значения. </p>
+
+</div>
+</div>
+<a id="a0abb66aa6021ad1fc662b77e7b2c1e2b" name="a0abb66aa6021ad1fc662b77e7b2c1e2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0abb66aa6021ad1fc662b77e7b2c1e2b">&#9670;&#160;</a></span>m_num_of_colors</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ValueRangeControl::m_num_of_colors = 256</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Количество цветов в палитре градиента. </p>
+
+</div>
+</div>
+<a id="a136a22e6360267f9148b2a96091217df" name="a136a22e6360267f9148b2a96091217df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a136a22e6360267f9148b2a96091217df">&#9670;&#160;</a></span>m_value_range_colored_max</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ValueRangeControl::m_value_range_colored_max = 1.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Максимальное значение в окрашиваемых данных. </p>
+
+</div>
+</div>
+<a id="a7efa4ffa7afa8728f649534a3f6f3daf" name="a7efa4ffa7afa8728f649534a3f6f3daf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7efa4ffa7afa8728f649534a3f6f3daf">&#9670;&#160;</a></span>m_value_range_colored_min</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ValueRangeControl::m_value_range_colored_min = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Минимальное значение в окрашиваемых данных. </p>
+
+</div>
+</div>
+<a id="ac3fecad003dc599603be0e902c950f6c" name="ac3fecad003dc599603be0e902c950f6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3fecad003dc599603be0e902c950f6c">&#9670;&#160;</a></span>m_value_range_limit_max</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ValueRangeControl::m_value_range_limit_max = 1.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Максимально возможное значение в данных. </p>
+
+</div>
+</div>
+<a id="ac60c1083f3e733c3dc61c354ae22c0c4" name="ac60c1083f3e733c3dc61c354ae22c0c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac60c1083f3e733c3dc61c354ae22c0c4">&#9670;&#160;</a></span>m_value_range_limit_min</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ValueRangeControl::m_value_range_limit_min = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Минимально возможное значение в данных. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/source/ColorBar/<a class="el" href="_value_range_control_8h_source.html">ValueRangeControl.h</a></li>
+<li>render-data/source/ColorBar/<a class="el" href="_value_range_control_8cpp.html">ValueRangeControl.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

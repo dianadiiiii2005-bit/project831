@@ -1,0 +1,506 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::Condition</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="namespacefem.html">fem</a></li><li class="navelem"><a href="classfem_1_1_condition.html">Condition</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Открытые типы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-attribs">Защищенные данные</a> &#124;
+<a href="classfem_1_1_condition-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::Condition</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_command_8h_source.html">Command.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Открытые типы</h2></td></tr>
+<tr class="memitem:a4e94951e7381496f387d736dbc5d8ff3" id="r_a4e94951e7381496f387d736dbc5d8ff3"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a> : size_t { <a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3af0d9e10417deacee308b91a46ddc1746">DEPRECATED</a>
+, <a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3aeb8ed8d3da65138f7baa1c810f413645">WAIT_IN_QUEUE</a>
+, <a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3a65e53f0d00733750044f3a002608329c">EXECUTION</a>
+, <a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3a3de44296982e58199afc513a715b12ba">COMPLETE</a>
+ }</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ac57aa7c36efee07919402b8d179c8963" id="r_ac57aa7c36efee07919402b8d179c8963"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac57aa7c36efee07919402b8d179c8963">Condition</a> (<a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a> state)</td></tr>
+<tr class="memitem:a584e6370bf92c72dbb25ab8a7b3238fb" id="r_a584e6370bf92c72dbb25ab8a7b3238fb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a584e6370bf92c72dbb25ab8a7b3238fb">Condition</a> (const Condition &amp;other)=delete</td></tr>
+<tr class="memitem:a5bee72e92c9d09f92552eddfe4f952c5" id="r_a5bee72e92c9d09f92552eddfe4f952c5"><td class="memItemLeft"><a class="el" href="#ac57aa7c36efee07919402b8d179c8963">Condition</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a5bee72e92c9d09f92552eddfe4f952c5">operator=</a> (const <a class="el" href="#ac57aa7c36efee07919402b8d179c8963">Condition</a> &amp;other)=delete</td></tr>
+<tr class="memitem:a7f4e9fd32011a779dd577430d7783a84" id="r_a7f4e9fd32011a779dd577430d7783a84"><td class="memItemLeft"><a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7f4e9fd32011a779dd577430d7783a84">get_state</a> () const</td></tr>
+<tr class="memitem:a5c84be44c45c27fd5cfe74a278a2752a" id="r_a5c84be44c45c27fd5cfe74a278a2752a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5c84be44c45c27fd5cfe74a278a2752a">is_deprecated</a> () const</td></tr>
+<tr class="memitem:afd5d19e9f569ecac47b981915b9b3a38" id="r_afd5d19e9f569ecac47b981915b9b3a38"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afd5d19e9f569ecac47b981915b9b3a38">is_wait_in_queue</a> () const</td></tr>
+<tr class="memitem:ab137c071e2d8c65000534dee7d5a4e96" id="r_ab137c071e2d8c65000534dee7d5a4e96"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab137c071e2d8c65000534dee7d5a4e96">is_execution</a> () const</td></tr>
+<tr class="memitem:a347ad68640e9eb4d7cd1368f3be3f68e" id="r_a347ad68640e9eb4d7cd1368f3be3f68e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a347ad68640e9eb4d7cd1368f3be3f68e">is_complete</a> () const</td></tr>
+<tr class="memitem:a9b415beff636416abf74d218d78694dc" id="r_a9b415beff636416abf74d218d78694dc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9b415beff636416abf74d218d78694dc">wait</a> ()</td></tr>
+<tr class="memitem:a40a456229cad620584f9e8b0b254279e" id="r_a40a456229cad620584f9e8b0b254279e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a40a456229cad620584f9e8b0b254279e">set_state</a> (<a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a> state)</td></tr>
+<tr class="memitem:a4a32c5a2de50f047e9aa0a68f487fbf5" id="r_a4a32c5a2de50f047e9aa0a68f487fbf5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4a32c5a2de50f047e9aa0a68f487fbf5">complete</a> ()</td></tr>
+<tr class="memitem:aa7e24adc62f36fa9d376b016d1bbc27b" id="r_aa7e24adc62f36fa9d376b016d1bbc27b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa7e24adc62f36fa9d376b016d1bbc27b">deprecate</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:a664f3885cdd16cb46b2d7670d8fc5730" id="r_a664f3885cdd16cb46b2d7670d8fc5730"><td class="memItemLeft">std::atomic&lt; <a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a664f3885cdd16cb46b2d7670d8fc5730">m_state</a></td></tr>
+<tr class="memitem:a9608c7a5fa418cc03ec78dfa6e25aa60" id="r_a9608c7a5fa418cc03ec78dfa6e25aa60"><td class="memItemLeft">std::condition_variable&#160;</td><td class="memItemRight"><a class="el" href="#a9608c7a5fa418cc03ec78dfa6e25aa60">m_cond_var</a></td></tr>
+</table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a4e94951e7381496f387d736dbc5d8ff3" name="a4e94951e7381496f387d736dbc5d8ff3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e94951e7381496f387d736dbc5d8ff3">&#9670;&#160;</a></span>STATE</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">fem::Condition::STATE</a> : size_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a4e94951e7381496f387d736dbc5d8ff3af0d9e10417deacee308b91a46ddc1746" name="a4e94951e7381496f387d736dbc5d8ff3af0d9e10417deacee308b91a46ddc1746"></a>DEPRECATED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4e94951e7381496f387d736dbc5d8ff3aeb8ed8d3da65138f7baa1c810f413645" name="a4e94951e7381496f387d736dbc5d8ff3aeb8ed8d3da65138f7baa1c810f413645"></a>WAIT_IN_QUEUE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4e94951e7381496f387d736dbc5d8ff3a65e53f0d00733750044f3a002608329c" name="a4e94951e7381496f387d736dbc5d8ff3a65e53f0d00733750044f3a002608329c"></a>EXECUTION&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4e94951e7381496f387d736dbc5d8ff3a3de44296982e58199afc513a715b12ba" name="a4e94951e7381496f387d736dbc5d8ff3a3de44296982e58199afc513a715b12ba"></a>COMPLETE&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="ac57aa7c36efee07919402b8d179c8963" name="ac57aa7c36efee07919402b8d179c8963"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac57aa7c36efee07919402b8d179c8963">&#9670;&#160;</a></span>Condition() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::Condition::Condition </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a></td>          <td class="paramname"><span class="paramname"><em>state</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a584e6370bf92c72dbb25ab8a7b3238fb" name="a584e6370bf92c72dbb25ab8a7b3238fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a584e6370bf92c72dbb25ab8a7b3238fb">&#9670;&#160;</a></span>Condition() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::Condition::Condition </td>
+          <td>(</td>
+          <td class="paramtype">const Condition &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a4a32c5a2de50f047e9aa0a68f487fbf5" name="a4a32c5a2de50f047e9aa0a68f487fbf5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a32c5a2de50f047e9aa0a68f487fbf5">&#9670;&#160;</a></span>complete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::Condition::complete </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa7e24adc62f36fa9d376b016d1bbc27b" name="aa7e24adc62f36fa9d376b016d1bbc27b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7e24adc62f36fa9d376b016d1bbc27b">&#9670;&#160;</a></span>deprecate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::Condition::deprecate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7f4e9fd32011a779dd577430d7783a84" name="a7f4e9fd32011a779dd577430d7783a84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f4e9fd32011a779dd577430d7783a84">&#9670;&#160;</a></span>get_state()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a> fem::Condition::get_state </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a347ad68640e9eb4d7cd1368f3be3f68e" name="a347ad68640e9eb4d7cd1368f3be3f68e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a347ad68640e9eb4d7cd1368f3be3f68e">&#9670;&#160;</a></span>is_complete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool fem::Condition::is_complete </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5c84be44c45c27fd5cfe74a278a2752a" name="a5c84be44c45c27fd5cfe74a278a2752a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c84be44c45c27fd5cfe74a278a2752a">&#9670;&#160;</a></span>is_deprecated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool fem::Condition::is_deprecated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab137c071e2d8c65000534dee7d5a4e96" name="ab137c071e2d8c65000534dee7d5a4e96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab137c071e2d8c65000534dee7d5a4e96">&#9670;&#160;</a></span>is_execution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool fem::Condition::is_execution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afd5d19e9f569ecac47b981915b9b3a38" name="afd5d19e9f569ecac47b981915b9b3a38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd5d19e9f569ecac47b981915b9b3a38">&#9670;&#160;</a></span>is_wait_in_queue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool fem::Condition::is_wait_in_queue </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5bee72e92c9d09f92552eddfe4f952c5" name="a5bee72e92c9d09f92552eddfe4f952c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bee72e92c9d09f92552eddfe4f952c5">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ac57aa7c36efee07919402b8d179c8963">Condition</a> &amp; fem::Condition::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac57aa7c36efee07919402b8d179c8963">Condition</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a40a456229cad620584f9e8b0b254279e" name="a40a456229cad620584f9e8b0b254279e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40a456229cad620584f9e8b0b254279e">&#9670;&#160;</a></span>set_state()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::Condition::set_state </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a></td>          <td class="paramname"><span class="paramname"><em>state</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9b415beff636416abf74d218d78694dc" name="a9b415beff636416abf74d218d78694dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b415beff636416abf74d218d78694dc">&#9670;&#160;</a></span>wait()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::Condition::wait </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a9608c7a5fa418cc03ec78dfa6e25aa60" name="a9608c7a5fa418cc03ec78dfa6e25aa60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9608c7a5fa418cc03ec78dfa6e25aa60">&#9670;&#160;</a></span>m_cond_var</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::condition_variable fem::Condition::m_cond_var</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a664f3885cdd16cb46b2d7670d8fc5730" name="a664f3885cdd16cb46b2d7670d8fc5730"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a664f3885cdd16cb46b2d7670d8fc5730">&#9670;&#160;</a></span>m_state</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;<a class="el" href="#a4e94951e7381496f387d736dbc5d8ff3">STATE</a>&gt; fem::Condition::m_state</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/include/core_wrapper/Primitives/<a class="el" href="_command_8h_source.html">Command.h</a></li>
+<li>core-wrapper/source/Primitives/<a class="el" href="_command_8cpp.html">Command.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

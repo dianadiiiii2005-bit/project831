@@ -1,0 +1,200 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Файл core-wrapper/source/Files/Loader.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>Files</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Функции</a> &#124;
+<a href="#var-members">Переменные</a>  </div>
+  <div class="headertitle"><div class="title">Файл Loader.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Содержит общие функции для загрузки и сохранения сущностей, необходимых для моделирования, представимых в виде json-файлов.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;core_wrapper/Project/ProcessManager.h&gt;</code><br />
+<code>#include &lt;core_wrapper/IOHelpers.h&gt;</code><br />
+<code>#include &lt;base_factory/FactoryChain.h&gt;</code><br />
+<code>#include &lt;filesystem&gt;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+</div>
+<p><a href="a00668_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ae4186f6a93d87d1315873bbce8c88919" id="r_ae4186f6a93d87d1315873bbce8c88919"><td class="memItemLeft"><a id="ae4186f6a93d87d1315873bbce8c88919" name="ae4186f6a93d87d1315873bbce8c88919"></a>
+void&#160;</td><td class="memItemRight"><b>fem::json_to_file</b> (const json_t &amp;json, const std::filesystem::path &amp;path_file)</td></tr>
+<tr class="memdesc:ae4186f6a93d87d1315873bbce8c88919"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переводит json в файл. <br /></td></tr>
+<tr class="memitem:a742627ea3aa2f42445637540dba61cd5" id="r_a742627ea3aa2f42445637540dba61cd5"><td class="memItemLeft"><a id="a742627ea3aa2f42445637540dba61cd5" name="a742627ea3aa2f42445637540dba61cd5"></a>
+void&#160;</td><td class="memItemRight"><b>fem::string_to_file</b> (const std::string &amp;json, const std::filesystem::path &amp;path_file)</td></tr>
+<tr class="memdesc:a742627ea3aa2f42445637540dba61cd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переводит json в файл. <br /></td></tr>
+<tr class="memitem:a0c74f48e35539074e413ec17ad34e2ff" id="r_a0c74f48e35539074e413ec17ad34e2ff"><td class="memItemLeft"><a id="a0c74f48e35539074e413ec17ad34e2ff" name="a0c74f48e35539074e413ec17ad34e2ff"></a>
+json_t&#160;</td><td class="memItemRight"><b>fem::file_to_json</b> (const std::filesystem::path &amp;path_file)</td></tr>
+<tr class="memdesc:a0c74f48e35539074e413ec17ad34e2ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Чтение json из файла. <br /></td></tr>
+<tr class="memitem:ab8c51480c148c190232fb48f455ead19" id="r_ab8c51480c148c190232fb48f455ead19"><td class="memItemLeft"><a id="ab8c51480c148c190232fb48f455ead19" name="ab8c51480c148c190232fb48f455ead19"></a>
+std::string&#160;</td><td class="memItemRight"><b>fem::file_to_string</b> (const std::filesystem::path &amp;path_file)</td></tr>
+<tr class="memdesc:ab8c51480c148c190232fb48f455ead19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Чтение string из файла. <br /></td></tr>
+<tr class="memitem:a79cd02ca07ebacc6383f14a71fe38ba5" id="r_a79cd02ca07ebacc6383f14a71fe38ba5"><td class="memTemplParams" colspan="2"><a id="a79cd02ca07ebacc6383f14a71fe38ba5" name="a79cd02ca07ebacc6383f14a71fe38ba5"></a>
+template&lt;typename IItem&gt; </td></tr>
+<tr class="memitem:a79cd02ca07ebacc6383f14a71fe38ba5 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><b>fem::item_to_file</b> (const IItem &amp;item, const std::filesystem::path &amp;path_file)</td></tr>
+<tr class="memdesc:a79cd02ca07ebacc6383f14a71fe38ba5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохранение json-представления объекта в файл. <br /></td></tr>
+<tr class="memitem:a869fc40693e4f68df80d8b27d852daa6" id="r_a869fc40693e4f68df80d8b27d852daa6"><td class="memTemplParams" colspan="2">template&lt;typename <a class="el" href="a00886.html">Factory</a>&gt; </td></tr>
+<tr class="memitem:a869fc40693e4f68df80d8b27d852daa6 template"><td class="memItemLeft">std::unique_ptr&lt; typename Factory::item_type &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a869fc40693e4f68df80d8b27d852daa6">fem::file_to_item</a> (const std::filesystem::path &amp;path_file)</td></tr>
+<tr class="memdesc:a869fc40693e4f68df80d8b27d852daa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загрузка продукта из файла.  <br /></td></tr>
+<tr class="memitem:a364b4aa30f28360865ca7755021d5bec" id="r_a364b4aa30f28360865ca7755021d5bec"><td class="memTemplParams" colspan="2"><a id="a364b4aa30f28360865ca7755021d5bec" name="a364b4aa30f28360865ca7755021d5bec"></a>
+template&lt;class IdsGetter, class ItemGetter, class SuccessHandler = decltype(empty_handler), class FailHandler = decltype(empty_handler)&gt; </td></tr>
+<tr class="memitem:a364b4aa30f28360865ca7755021d5bec template"><td class="memItemLeft">json_t&#160;</td><td class="memItemRight"><b>fem::fem_items_to_json</b> (IdsGetter ids_getter, ItemGetter item_getter, SuccessHandler success_handler=<a class="el" href="#a4ba7ca7213f2871ab17a3e1ee496551e">empty_handler</a>, FailHandler fail_handler=<a class="el" href="#a4ba7ca7213f2871ab17a3e1ee496551e">empty_handler</a>)</td></tr>
+<tr class="memdesc:a364b4aa30f28360865ca7755021d5bec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Формирует json с информацией о samples, materials или instruments в зависимости от принятых в аргументы Getters. <br /></td></tr>
+<tr class="memitem:a199940a8f96295ac9c4e6d46c4387f53" id="r_a199940a8f96295ac9c4e6d46c4387f53"><td class="memItemLeft"><a id="a199940a8f96295ac9c4e6d46c4387f53" name="a199940a8f96295ac9c4e6d46c4387f53"></a>
+std::string&#160;</td><td class="memItemRight"><b>fem::solver_id_to_string</b> () noexcept</td></tr>
+<tr class="memdesc:a199940a8f96295ac9c4e6d46c4387f53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает строку с solver id. <br /></td></tr>
+<tr class="memitem:a6f2d4e8dbd6d89aadd5b35f76e59244e" id="r_a6f2d4e8dbd6d89aadd5b35f76e59244e"><td class="memItemLeft"><a id="a6f2d4e8dbd6d89aadd5b35f76e59244e" name="a6f2d4e8dbd6d89aadd5b35f76e59244e"></a>
+std::string&#160;</td><td class="memItemRight"><b>fem::mesher_id_to_string</b> () noexcept</td></tr>
+<tr class="memdesc:a6f2d4e8dbd6d89aadd5b35f76e59244e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает строку с mesher id. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Переменные</h2></td></tr>
+<tr class="memitem:a4ba7ca7213f2871ab17a3e1ee496551e" id="r_a4ba7ca7213f2871ab17a3e1ee496551e"><td class="memItemLeft"><a id="a4ba7ca7213f2871ab17a3e1ee496551e" name="a4ba7ca7213f2871ab17a3e1ee496551e"></a>
+auto&#160;</td><td class="memItemRight"><b>fem::empty_handler</b> = [](const std::string&amp; item_name){}</td></tr>
+<tr class="memdesc:a4ba7ca7213f2871ab17a3e1ee496551e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пустой обработчик, ничего не делает <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Содержит общие функции для загрузки и сохранения сущностей, необходимых для моделирования, представимых в виде json-файлов. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="a869fc40693e4f68df80d8b27d852daa6" name="a869fc40693e4f68df80d8b27d852daa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a869fc40693e4f68df80d8b27d852daa6">&#9670;&#160;</a></span>file_to_item()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename <a class="el" href="a00886.html">Factory</a>&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt; typename Factory::item_type &gt; fem::file_to_item </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>path_file</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Загрузка продукта из файла. </p>
+<p>Парсит json и делегируем функции json_to_item. </p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

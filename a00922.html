@@ -1,0 +1,316 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс mesh2d::Element</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="a00693.html">mesh2d</a></li><li class="navelem"><a href="a00922.html">Element</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="a00919.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс mesh2d::Element</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="a00473_source.html">Mesh.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ae82050bb69cf83f37e7b561f91033ddd" id="r_ae82050bb69cf83f37e7b561f91033ddd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae82050bb69cf83f37e7b561f91033ddd">Element</a> ()</td></tr>
+<tr class="memitem:a49416b32ac8c7471715b57b1dcb754b4" id="r_a49416b32ac8c7471715b57b1dcb754b4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a49416b32ac8c7471715b57b1dcb754b4">have_inside</a> (double x, double y, const std::vector&lt; <a class="el" href="a00930.html">Node</a> &gt; &amp;pts) const</td></tr>
+<tr class="memdesc:a49416b32ac8c7471715b57b1dcb754b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, лежит ли точка с координатами x,y внутри элемента.  <br /></td></tr>
+<tr class="memitem:aa6c89efe365ebc7c66cd7a74643a2e3d" id="r_aa6c89efe365ebc7c66cd7a74643a2e3d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa6c89efe365ebc7c66cd7a74643a2e3d">GetPi</a> () const</td></tr>
+<tr class="memitem:abf75ae60a27393f523e32d6e2d31bd3b" id="r_abf75ae60a27393f523e32d6e2d31bd3b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#abf75ae60a27393f523e32d6e2d31bd3b">GetPj</a> () const</td></tr>
+<tr class="memitem:aec4f2717dae765e3b6d02cf12733b243" id="r_aec4f2717dae765e3b6d02cf12733b243"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aec4f2717dae765e3b6d02cf12733b243">GetPk</a> () const</td></tr>
+<tr class="memitem:a06e55397ee626dda8242951e2394cf9a" id="r_a06e55397ee626dda8242951e2394cf9a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a06e55397ee626dda8242951e2394cf9a">have_point</a> (int index)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a12f9a6548de3bd69068acb6d1cfbb9fb" id="r_a12f9a6548de3bd69068acb6d1cfbb9fb"><td class="memItemLeft">std::array&lt; int, 3 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a12f9a6548de3bd69068acb6d1cfbb9fb">info</a> {}</td></tr>
+<tr class="memitem:a71d77e6f3dde9de5a9ff8dcc43d7b63e" id="r_a71d77e6f3dde9de5a9ff8dcc43d7b63e"><td class="memItemLeft">std::array&lt; int, 3 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a71d77e6f3dde9de5a9ff8dcc43d7b63e">m_Points</a> {}</td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="ae82050bb69cf83f37e7b561f91033ddd" name="ae82050bb69cf83f37e7b561f91033ddd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae82050bb69cf83f37e7b561f91033ddd">&#9670;&#160;</a></span>Element()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">mesh2d::Element::Element </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="aa6c89efe365ebc7c66cd7a74643a2e3d" name="aa6c89efe365ebc7c66cd7a74643a2e3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6c89efe365ebc7c66cd7a74643a2e3d">&#9670;&#160;</a></span>GetPi()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int mesh2d::Element::GetPi </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abf75ae60a27393f523e32d6e2d31bd3b" name="abf75ae60a27393f523e32d6e2d31bd3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf75ae60a27393f523e32d6e2d31bd3b">&#9670;&#160;</a></span>GetPj()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int mesh2d::Element::GetPj </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aec4f2717dae765e3b6d02cf12733b243" name="aec4f2717dae765e3b6d02cf12733b243"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec4f2717dae765e3b6d02cf12733b243">&#9670;&#160;</a></span>GetPk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int mesh2d::Element::GetPk </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a49416b32ac8c7471715b57b1dcb754b4" name="a49416b32ac8c7471715b57b1dcb754b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49416b32ac8c7471715b57b1dcb754b4">&#9670;&#160;</a></span>have_inside()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Element::have_inside </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="a00930.html">Node</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pts</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет, лежит ли точка с координатами x,y внутри элемента. </p>
+
+</div>
+</div>
+<a id="a06e55397ee626dda8242951e2394cf9a" name="a06e55397ee626dda8242951e2394cf9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06e55397ee626dda8242951e2394cf9a">&#9670;&#160;</a></span>have_point()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Element::have_point </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a12f9a6548de3bd69068acb6d1cfbb9fb" name="a12f9a6548de3bd69068acb6d1cfbb9fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12f9a6548de3bd69068acb6d1cfbb9fb">&#9670;&#160;</a></span>info</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;int, 3&gt; mesh2d::Element::info {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a71d77e6f3dde9de5a9ff8dcc43d7b63e" name="a71d77e6f3dde9de5a9ff8dcc43d7b63e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71d77e6f3dde9de5a9ff8dcc43d7b63e">&#9670;&#160;</a></span>m_Points</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;int, 3&gt; mesh2d::Element::m_Points {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/mesh2d/source/<a class="el" href="a00473_source.html">Mesh.h</a></li>
+<li>core-wrapper/fem/mesh2d/source/<a class="el" href="a00458.html">Mesh.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

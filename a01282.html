@@ -1,0 +1,179 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::project::RemeshingControllerChangeable</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>fem</b></li><li class="navelem"><b>project</b></li><li class="navelem"><a href="a01282.html">RemeshingControllerChangeable</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a01279.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::project::RemeshingControllerChangeable</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Контроллер перестроения сетки.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00632_source.html">Changeable.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:fem::project::RemeshingControllerChangeable:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a01282.png" usemap="#fem_3A_3Aproject_3A_3ARemeshingControllerChangeable_map" alt=""/>
+  <map id="fem_3A_3Aproject_3A_3ARemeshingControllerChangeable_map" name="fem_3A_3Aproject_3A_3ARemeshingControllerChangeable_map">
+<area href="a01190.html" title="Базовый класс контроллера перестроения сетки." alt="fem::project::IRemeshingController" shape="rect" coords="139,56,407,80"/>
+<area href="a01214.html" title="Общий интерфейсный класс для всех контроллеров." alt="fem::project::IController" shape="rect" coords="0,0,268,24"/>
+<area href="a01222.html" title="Держатель сервисов." alt="fem::project::ServicesHandler" shape="rect" coords="278,0,546,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a762a602c2030653fa319244d3248346c" id="r_a762a602c2030653fa319244d3248346c"><td class="memItemLeft"><a id="a762a602c2030653fa319244d3248346c" name="a762a602c2030653fa319244d3248346c"></a>
+void&#160;</td><td class="memItemRight"><b>load</b> (json_t &amp;&amp;data) override</td></tr>
+<tr class="memdesc:a762a602c2030653fa319244d3248346c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает состояние контроллера из json представления. <br /></td></tr>
+<tr class="memitem:adbfcae16186e19ed696d558cb7ebfe5d" id="r_adbfcae16186e19ed696d558cb7ebfe5d"><td class="memItemLeft"><a id="adbfcae16186e19ed696d558cb7ebfe5d" name="adbfcae16186e19ed696d558cb7ebfe5d"></a>
+json_t&#160;</td><td class="memItemRight"><b>get_json</b> () const override</td></tr>
+<tr class="memdesc:adbfcae16186e19ed696d558cb7ebfe5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает представление контроллера в json формате. <br /></td></tr>
+<tr class="memitem:a12a33f07dd010f6c82b38723a227d79e" id="r_a12a33f07dd010f6c82b38723a227d79e"><td class="memItemLeft"><a id="a12a33f07dd010f6c82b38723a227d79e" name="a12a33f07dd010f6c82b38723a227d79e"></a>
+bool&#160;</td><td class="memItemRight"><b>is_remesh_time</b> () const override</td></tr>
+<tr class="memdesc:a12a33f07dd010f6c82b38723a227d79e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вернёт true раз в фиксированное количество шагов. <br /></td></tr>
+<tr class="memitem:a3c231463232149f96a8da95b5b48058f" id="r_a3c231463232149f96a8da95b5b48058f"><td class="memItemLeft"><a id="a3c231463232149f96a8da95b5b48058f" name="a3c231463232149f96a8da95b5b48058f"></a>
+double&#160;</td><td class="memItemRight"><b>get_mesh_edge_length</b> () const override</td></tr>
+<tr class="memdesc:a3c231463232149f96a8da95b5b48058f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает среднюю длину ребра сетки. <br /></td></tr>
+<tr class="memitem:a1c674efd891eb9a3cee3da98f51b8d96" id="r_a1c674efd891eb9a3cee3da98f51b8d96"><td class="memItemLeft"><a id="a1c674efd891eb9a3cee3da98f51b8d96" name="a1c674efd891eb9a3cee3da98f51b8d96"></a>
+void&#160;</td><td class="memItemRight"><b>next</b> (double step_duration) override</td></tr>
+<tr class="memdesc:a1c674efd891eb9a3cee3da98f51b8d96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Изменяемая длина ребра. <br /></td></tr>
+<tr class="memitem:a32c67f73047d2f59e5b66c94ec7211dd" id="r_a32c67f73047d2f59e5b66c94ec7211dd"><td class="memItemLeft"><a id="a32c67f73047d2f59e5b66c94ec7211dd" name="a32c67f73047d2f59e5b66c94ec7211dd"></a>
+void&#160;</td><td class="memItemRight"><b>reset</b> (double total_time=0.0, size_t step=0) override</td></tr>
+<tr class="memdesc:a32c67f73047d2f59e5b66c94ec7211dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Меняет среднюю длину ребра по циклу из m_edge_lengths, если время перестроения сетки настало. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a0550d533ac69d9d9495f7920842dea86" id="r_a0550d533ac69d9d9495f7920842dea86"><td class="memItemLeft"><a id="a0550d533ac69d9d9495f7920842dea86" name="a0550d533ac69d9d9495f7920842dea86"></a>
+std::vector&lt; double &gt;&#160;</td><td class="memItemRight"><b>m_edge_lengths</b></td></tr>
+<tr class="memdesc:a0550d533ac69d9d9495f7920842dea86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Массив средних длин ребер сетки. <br /></td></tr>
+<tr class="memitem:a7675954a3d174f16845eafee4754528c" id="r_a7675954a3d174f16845eafee4754528c"><td class="memItemLeft"><a id="a7675954a3d174f16845eafee4754528c" name="a7675954a3d174f16845eafee4754528c"></a>
+uint32_t&#160;</td><td class="memItemRight"><b>m_interval_steps</b> = 0</td></tr>
+<tr class="memdesc:a7675954a3d174f16845eafee4754528c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество шагов между перестроениями сетки. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Контроллер перестроения сетки. </p>
+</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/source/Files/Project/Controllers/Remesh/<a class="el" href="a00632_source.html">Changeable.h</a></li>
+<li>core-wrapper/source/Files/Project/Controllers/Remesh/<b>Changeable.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

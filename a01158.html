@@ -1,0 +1,996 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура fem::IFemGetters</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="a00695.html">fem</a></li><li class="navelem"><a href="a01158.html">IFemGetters</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="a01155.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура fem::IFemGetters<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="a00497_source.html">IFemGetters.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:fem::IFemGetters:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a01158.png" usemap="#fem_3A_3AIFemGetters_map" alt=""/>
+  <map id="fem_3A_3AIFemGetters_map" name="fem_3A_3AIFemGetters_map">
+<area href="a01162.html" alt="fem::IFemObservable" shape="rect" coords="152,56,294,80"/>
+<area href="a01314.html" title="Загрузчик бинарных файлов результатов." alt="fem::RecordingsLoader" shape="rect" coords="304,56,446,80"/>
+<area href="a01118.html" alt="fem::IFemJob" shape="rect" coords="152,112,294,136"/>
+<area href="a01114.html" alt="fem::EditorJob" shape="rect" coords="0,168,142,192"/>
+<area href="a01134.html" alt="fem::ProjectJob" shape="rect" coords="152,168,294,192"/>
+<area href="a01138.html" title="Job для отображения результатов моделирования." alt="fem::RecordingJob" shape="rect" coords="304,168,446,192"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a6130c36726d56196aa7fecbcf14fa3ef" id="r_a6130c36726d56196aa7fecbcf14fa3ef"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a6130c36726d56196aa7fecbcf14fa3ef">~IFemGetters</a> ()=default</td></tr>
+<tr class="memitem:a9c2e1313783037f4b33b443e49448ea3" id="r_a9c2e1313783037f4b33b443e49448ea3"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a9c2e1313783037f4b33b443e49448ea3">get_mesher_ids</a> (char *mesher_id) const noexcept=0</td></tr>
+<tr class="memdesc:a9c2e1313783037f4b33b443e49448ea3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить json список IDs всех возможных перестройщиков сетки.  <br /></td></tr>
+<tr class="memitem:a5ab27ae3be4ecc3760736429f9b76a91" id="r_a5ab27ae3be4ecc3760736429f9b76a91"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5ab27ae3be4ecc3760736429f9b76a91">get_mesher_id</a> (char *mesher_id) const noexcept=0</td></tr>
+<tr class="memdesc:a5ab27ae3be4ecc3760736429f9b76a91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить ID текущего перестройщика сетки.  <br /></td></tr>
+<tr class="memitem:a3111f36a2e61c9eebf05dbe792b743fd" id="r_a3111f36a2e61c9eebf05dbe792b743fd"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a3111f36a2e61c9eebf05dbe792b743fd">get_solver_ids</a> (char *solver_id) const noexcept=0</td></tr>
+<tr class="memdesc:a3111f36a2e61c9eebf05dbe792b743fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить json список IDs всех возможных решателей.  <br /></td></tr>
+<tr class="memitem:a7de61542f26368a8c0be7818d5b8ac73" id="r_a7de61542f26368a8c0be7818d5b8ac73"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a7de61542f26368a8c0be7818d5b8ac73">get_solver_id</a> (char *solver_id) const noexcept=0</td></tr>
+<tr class="memdesc:a7de61542f26368a8c0be7818d5b8ac73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить ID текущего решателя.  <br /></td></tr>
+<tr class="memitem:a7d86de5705db0f7dbd04f5b696f41070" id="r_a7d86de5705db0f7dbd04f5b696f41070"><td class="memItemLeft">virtual size_t&#160;</td><td class="memItemRight"><a class="el" href="#a7d86de5705db0f7dbd04f5b696f41070">get_step</a> () const noexcept=0</td></tr>
+<tr class="memdesc:a7d86de5705db0f7dbd04f5b696f41070"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить номер текущего шага моделирования.  <br /></td></tr>
+<tr class="memitem:addac2f595e8a4596700b710c0f57109a" id="r_addac2f595e8a4596700b710c0f57109a"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#addac2f595e8a4596700b710c0f57109a">get_total_time</a> () const noexcept=0</td></tr>
+<tr class="memdesc:addac2f595e8a4596700b710c0f57109a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить прошедшее время.  <br /></td></tr>
+<tr class="memitem:acc2a75ac61631e5416f76d6b99147df6" id="r_acc2a75ac61631e5416f76d6b99147df6"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#acc2a75ac61631e5416f76d6b99147df6">get_step_duration</a> () const noexcept=0</td></tr>
+<tr class="memdesc:acc2a75ac61631e5416f76d6b99147df6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить длительность текущего шага моделирования.  <br /></td></tr>
+<tr class="memitem:a769886684f46de0ccbef513622c952bc" id="r_a769886684f46de0ccbef513622c952bc"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a769886684f46de0ccbef513622c952bc">get_sample_ids</a> (char *str_json) const noexcept=0</td></tr>
+<tr class="memitem:a0776965e91722a65bbb46d3409f4c0a7" id="r_a0776965e91722a65bbb46d3409f4c0a7"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a0776965e91722a65bbb46d3409f4c0a7">get_sample_nodes_data_ids</a> (const char *sample_id, char *str_json) const noexcept=0</td></tr>
+<tr class="memdesc:a0776965e91722a65bbb46d3409f4c0a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех полей образца, что хранятся в интерпретации узлов.  <br /></td></tr>
+<tr class="memitem:a295cf1b58c0539a18a48b72733bdc465" id="r_a295cf1b58c0539a18a48b72733bdc465"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a295cf1b58c0539a18a48b72733bdc465">get_sample_elements_data_ids</a> (const char *sample_id, char *str_json) const noexcept=0</td></tr>
+<tr class="memdesc:a295cf1b58c0539a18a48b72733bdc465"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех полей образца, что хранятся в интерпретации элементов.  <br /></td></tr>
+<tr class="memitem:a0769b6699ef7591d37a259de23367fa4" id="r_a0769b6699ef7591d37a259de23367fa4"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a0769b6699ef7591d37a259de23367fa4">get_sample_nodes_number</a> (const char *sample_id) const noexcept=0</td></tr>
+<tr class="memdesc:a0769b6699ef7591d37a259de23367fa4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить количество узлов в образце.  <br /></td></tr>
+<tr class="memitem:a8dff1cbb0d1923da480508d04af36d68" id="r_a8dff1cbb0d1923da480508d04af36d68"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a8dff1cbb0d1923da480508d04af36d68">get_sample_elements_number</a> (const char *sample_id) const noexcept=0</td></tr>
+<tr class="memdesc:a8dff1cbb0d1923da480508d04af36d68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить количество элементов в образце.  <br /></td></tr>
+<tr class="memitem:a5dbef6abbee39e3cbc200a870a6d3d29" id="r_a5dbef6abbee39e3cbc200a870a6d3d29"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5dbef6abbee39e3cbc200a870a6d3d29">get_sample_nodes_in_element_number</a> (const char *sample_id) const noexcept=0</td></tr>
+<tr class="memdesc:a5dbef6abbee39e3cbc200a870a6d3d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет получить количество узлов в элементе образца.  <br /></td></tr>
+<tr class="memitem:a827bcbffa44ba1cc7e4299cd404ff4c1" id="r_a827bcbffa44ba1cc7e4299cd404ff4c1"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a827bcbffa44ba1cc7e4299cd404ff4c1">get_sample_nodes_ids_in_elements</a> (const char *sample_id, uint32_t *ptr_indices) const noexcept=0</td></tr>
+<tr class="memdesc:a827bcbffa44ba1cc7e4299cd404ff4c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к наборам индексов узлов в элементах образца.  <br /></td></tr>
+<tr class="memitem:aa1329cf0f13224e494eb0d92a451557c" id="r_aa1329cf0f13224e494eb0d92a451557c"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#aa1329cf0f13224e494eb0d92a451557c">get_sample_nodes_data</a> (const char *sample_id, const char *field_id, double *data) const noexcept=0</td></tr>
+<tr class="memdesc:aa1329cf0f13224e494eb0d92a451557c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полю образца в интерпретации узлов.  <br /></td></tr>
+<tr class="memitem:a6eaa5460e553b5436a98376f538a08de" id="r_a6eaa5460e553b5436a98376f538a08de"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a6eaa5460e553b5436a98376f538a08de">get_sample_elements_data</a> (const char *sample_id, const char *field_id, double *data) const noexcept=0</td></tr>
+<tr class="memdesc:a6eaa5460e553b5436a98376f538a08de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полю образца в интерпретации элементов.  <br /></td></tr>
+<tr class="memitem:aa4893e4c0852e9aea2cb7403b9ea0751" id="r_aa4893e4c0852e9aea2cb7403b9ea0751"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aa4893e4c0852e9aea2cb7403b9ea0751">get_instrument_ids</a> (char *str_json) const noexcept=0</td></tr>
+<tr class="memitem:ac5d7937c9588fae88510a28399c51c36" id="r_ac5d7937c9588fae88510a28399c51c36"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ac5d7937c9588fae88510a28399c51c36">get_instrument_nodes_data_ids</a> (const char *instrument_id, char *str_json) const noexcept=0</td></tr>
+<tr class="memdesc:ac5d7937c9588fae88510a28399c51c36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех полей образца, что хранятся в интерпретации узлов.  <br /></td></tr>
+<tr class="memitem:a7f6c75af781bd13bf64fe2d2e7f94033" id="r_a7f6c75af781bd13bf64fe2d2e7f94033"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a7f6c75af781bd13bf64fe2d2e7f94033">get_instrument_nodes_number</a> (const char *instrument_id) const noexcept=0</td></tr>
+<tr class="memdesc:a7f6c75af781bd13bf64fe2d2e7f94033"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе узлов в инструменте.  <br /></td></tr>
+<tr class="memitem:a5b2aa0a1f4dfc1f395bbfc9ed3e9c955" id="r_a5b2aa0a1f4dfc1f395bbfc9ed3e9c955"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5b2aa0a1f4dfc1f395bbfc9ed3e9c955">get_instrument_faces_number</a> (const char *instrument_id) const noexcept=0</td></tr>
+<tr class="memdesc:a5b2aa0a1f4dfc1f395bbfc9ed3e9c955"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе граней в инструменте.  <br /></td></tr>
+<tr class="memitem:a9c3fe4ce014c19df33b5e478a6152906" id="r_a9c3fe4ce014c19df33b5e478a6152906"><td class="memItemLeft">virtual uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a9c3fe4ce014c19df33b5e478a6152906">get_instrument_edges_number</a> (const char *instrument_id) const noexcept=0</td></tr>
+<tr class="memdesc:a9c3fe4ce014c19df33b5e478a6152906"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе полурёбер в инструменте.  <br /></td></tr>
+<tr class="memitem:afa682f8e4ef70454decc242cbb06d150" id="r_afa682f8e4ef70454decc242cbb06d150"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#afa682f8e4ef70454decc242cbb06d150">get_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, double *data) const noexcept=0</td></tr>
+<tr class="memdesc:afa682f8e4ef70454decc242cbb06d150"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к данным инструмента, хранящихся в его узлах.  <br /></td></tr>
+<tr class="memitem:a99d856b5b4bfb163e6dd37f8c9221ceb" id="r_a99d856b5b4bfb163e6dd37f8c9221ceb"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a99d856b5b4bfb163e6dd37f8c9221ceb">get_instrument_faces</a> (const char *instrument_id, <a class="el" href="a00886.html">Face</a> *faces_data) const noexcept=0</td></tr>
+<tr class="memdesc:a99d856b5b4bfb163e6dd37f8c9221ceb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к граням инструмента.  <br /></td></tr>
+<tr class="memitem:ac4985b43739cf4afa698a6bd63e4984b" id="r_ac4985b43739cf4afa698a6bd63e4984b"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#ac4985b43739cf4afa698a6bd63e4984b">get_instrument_edges</a> (const char *instrument_id, <a class="el" href="a00882.html">HalfEdge</a> *edges_data) const noexcept=0</td></tr>
+<tr class="memdesc:ac4985b43739cf4afa698a6bd63e4984b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полурёбрам инструмента.  <br /></td></tr>
+<tr class="memitem:ab13245ca570b0adbae3e0e0456ba8a3e" id="r_ab13245ca570b0adbae3e0e0456ba8a3e"><td class="memItemLeft">virtual double&#160;</td><td class="memItemRight"><a class="el" href="#ab13245ca570b0adbae3e0e0456ba8a3e">get_instrument_force</a> (const char *instrument_id) const noexcept=0</td></tr>
+<tr class="memdesc:ab13245ca570b0adbae3e0e0456ba8a3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает силу с которой образец воздействует на инструмент.  <br /></td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a6130c36726d56196aa7fecbcf14fa3ef" name="a6130c36726d56196aa7fecbcf14fa3ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6130c36726d56196aa7fecbcf14fa3ef">&#9670;&#160;</a></span>~IFemGetters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual fem::IFemGetters::~IFemGetters </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ac4985b43739cf4afa698a6bd63e4984b" name="ac4985b43739cf4afa698a6bd63e4984b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4985b43739cf4afa698a6bd63e4984b">&#9670;&#160;</a></span>get_instrument_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool fem::IFemGetters::get_instrument_edges </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="a00882.html">HalfEdge</a> *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к полурёбрам инструмента. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a789ac0cc0911bfc886c26451b6d26573">fem::IFemObservable</a>, <a class="el" href="a01138.html#a27fa83b68f3be413f4b1d7c80657feab">fem::RecordingJob</a> и <a class="el" href="a01314.html#ac616f07c3528e780b2f6eacfb90182f0">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a9c3fe4ce014c19df33b5e478a6152906" name="a9c3fe4ce014c19df33b5e478a6152906"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c3fe4ce014c19df33b5e478a6152906">&#9670;&#160;</a></span>get_instrument_edges_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_instrument_edges_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе полурёбер в инструменте. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a75cb6dd918b6e91526c44f85167be244">fem::IFemObservable</a>, <a class="el" href="a01138.html#a78d8a2f67d3c8a44036e14b54f2b947b">fem::RecordingJob</a> и <a class="el" href="a01314.html#a6471210aa055058e68e479d9c6580453">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a99d856b5b4bfb163e6dd37f8c9221ceb" name="a99d856b5b4bfb163e6dd37f8c9221ceb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99d856b5b4bfb163e6dd37f8c9221ceb">&#9670;&#160;</a></span>get_instrument_faces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool fem::IFemGetters::get_instrument_faces </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="a00886.html">Face</a> *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к граням инструмента. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a8bd94c70c1a3ab7dc71a304f4aa77d95">fem::IFemObservable</a>, <a class="el" href="a01138.html#a11a065ece642c2695f2eaeef8a4295e7">fem::RecordingJob</a> и <a class="el" href="a01314.html#a391e2c6cbcbe3713c87ffc5223cc4f4c">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a5b2aa0a1f4dfc1f395bbfc9ed3e9c955" name="a5b2aa0a1f4dfc1f395bbfc9ed3e9c955"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b2aa0a1f4dfc1f395bbfc9ed3e9c955">&#9670;&#160;</a></span>get_instrument_faces_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_instrument_faces_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе граней в инструменте. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a54e7b0e8cc344eaa3eee8ec5ce4acf77">fem::IFemObservable</a>, <a class="el" href="a01138.html#af74d217d2b6c5a594507f4076b3b146b">fem::RecordingJob</a> и <a class="el" href="a01314.html#a8727ebb4ad3eee70f075b86bb7fa48a9">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="ab13245ca570b0adbae3e0e0456ba8a3e" name="ab13245ca570b0adbae3e0e0456ba8a3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab13245ca570b0adbae3e0e0456ba8a3e">&#9670;&#160;</a></span>get_instrument_force()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double fem::IFemGetters::get_instrument_force </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает силу с которой образец воздействует на инструмент. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a4664533b4110d36937d55ee151425de6">fem::IFemObservable</a>, <a class="el" href="a01138.html#af464886869410f98d1374bd880ca9558">fem::RecordingJob</a> и <a class="el" href="a01314.html#a495fc2d98ac02815e541c55999dd1d77">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="aa4893e4c0852e9aea2cb7403b9ea0751" name="aa4893e4c0852e9aea2cb7403b9ea0751"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4893e4c0852e9aea2cb7403b9ea0751">&#9670;&#160;</a></span>get_instrument_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_instrument_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещается в <a class="el" href="a01162.html#acfc75f927d37ad530feb3951bf8ef9ea">fem::IFemObservable</a>, <a class="el" href="a01138.html#a087826d54dafb3d9cf0db4feb8dd85c1">fem::RecordingJob</a> и <a class="el" href="a01314.html#a7e0f05720a9863080b15354bdb826764">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="afa682f8e4ef70454decc242cbb06d150" name="afa682f8e4ef70454decc242cbb06d150"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa682f8e4ef70454decc242cbb06d150">&#9670;&#160;</a></span>get_instrument_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool fem::IFemGetters::get_instrument_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к данным инструмента, хранящихся в его узлах. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#aa653c0d040260650d4657fd363cf55fd">fem::IFemObservable</a>, <a class="el" href="a01138.html#a5fa7da8c40da49be2b9a1d6b04888ec1">fem::RecordingJob</a> и <a class="el" href="a01314.html#a88fe036949ff633198fec6fcd0a35dfb">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="ac5d7937c9588fae88510a28399c51c36" name="ac5d7937c9588fae88510a28399c51c36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5d7937c9588fae88510a28399c51c36">&#9670;&#160;</a></span>get_instrument_nodes_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_instrument_nodes_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех полей образца, что хранятся в интерпретации узлов. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#acaf166ac7b7219bd36d3ca685dccea5e">fem::IFemObservable</a>, <a class="el" href="a01138.html#ac96f598cc4fbf9dd42bade2ad66da876">fem::RecordingJob</a> и <a class="el" href="a01314.html#a5df5c435b20630008f59103eef2368c7">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a7f6c75af781bd13bf64fe2d2e7f94033" name="a7f6c75af781bd13bf64fe2d2e7f94033"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f6c75af781bd13bf64fe2d2e7f94033">&#9670;&#160;</a></span>get_instrument_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_instrument_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе узлов в инструменте. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a4091469e81478e9047f54e2a3047699f">fem::IFemObservable</a>, <a class="el" href="a01138.html#a293e7e47bdf018b80f256c5cde078ec9">fem::RecordingJob</a> и <a class="el" href="a01314.html#a8baa9fa9a24d9f7d239050a7000f077b">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a5ab27ae3be4ecc3760736429f9b76a91" name="a5ab27ae3be4ecc3760736429f9b76a91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ab27ae3be4ecc3760736429f9b76a91">&#9670;&#160;</a></span>get_mesher_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_mesher_id </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>mesher_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить ID текущего перестройщика сетки. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a19eb0feaf742600a6bc7482c8247c5b4">fem::IFemObservable</a> и <a class="el" href="a01314.html#a36800a1378065ab382126cebacd8cc97">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a9c2e1313783037f4b33b443e49448ea3" name="a9c2e1313783037f4b33b443e49448ea3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c2e1313783037f4b33b443e49448ea3">&#9670;&#160;</a></span>get_mesher_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_mesher_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>mesher_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить json список IDs всех возможных перестройщиков сетки. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a14284a424c1074adacacb74c214493a3">fem::IFemObservable</a> и <a class="el" href="a01314.html#a1bfb55ab92f5bcb37386955180bcf230">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a6eaa5460e553b5436a98376f538a08de" name="a6eaa5460e553b5436a98376f538a08de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6eaa5460e553b5436a98376f538a08de">&#9670;&#160;</a></span>get_sample_elements_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool fem::IFemGetters::get_sample_elements_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к полю образца в интерпретации элементов. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a01073ed718e8ffbd8e8b06aa427972b1">fem::IFemObservable</a>, <a class="el" href="a01138.html#aed3d3f643a78b1c97753b1f022ba6c9c">fem::RecordingJob</a> и <a class="el" href="a01314.html#ae7cee176dd3d83988a99eb529aec7e49">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a295cf1b58c0539a18a48b72733bdc465" name="a295cf1b58c0539a18a48b72733bdc465"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a295cf1b58c0539a18a48b72733bdc465">&#9670;&#160;</a></span>get_sample_elements_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_sample_elements_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех полей образца, что хранятся в интерпретации элементов. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a73a91f3fa110ace272a6a9d33ae95dac">fem::IFemObservable</a>, <a class="el" href="a01138.html#abb4768e173cbf9d08f415531b253b104">fem::RecordingJob</a> и <a class="el" href="a01314.html#a6197a269297852d2567d375017206f80">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a8dff1cbb0d1923da480508d04af36d68" name="a8dff1cbb0d1923da480508d04af36d68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dff1cbb0d1923da480508d04af36d68">&#9670;&#160;</a></span>get_sample_elements_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_sample_elements_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить количество элементов в образце. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a0340c04fff2a6a28addd47d0e84b235f">fem::IFemObservable</a>, <a class="el" href="a01138.html#a1f30eb76c933694dcd1213cef0607748">fem::RecordingJob</a> и <a class="el" href="a01314.html#af1fe4b3cd6166521651cd76f8e847605">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a769886684f46de0ccbef513622c952bc" name="a769886684f46de0ccbef513622c952bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a769886684f46de0ccbef513622c952bc">&#9670;&#160;</a></span>get_sample_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_sample_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещается в <a class="el" href="a01162.html#a2ad17d7ee1c2fb164a0f1625bcf23700">fem::IFemObservable</a>, <a class="el" href="a01138.html#a38d4c2d09ca1d8acc3f51260adca5127">fem::RecordingJob</a> и <a class="el" href="a01314.html#a95b61393248d9bdeb3cb9bee3964fefa">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="aa1329cf0f13224e494eb0d92a451557c" name="aa1329cf0f13224e494eb0d92a451557c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1329cf0f13224e494eb0d92a451557c">&#9670;&#160;</a></span>get_sample_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool fem::IFemGetters::get_sample_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к полю образца в интерпретации узлов. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a37a6a465a0871acbcf8df749104745fd">fem::IFemObservable</a>, <a class="el" href="a01138.html#acdc6d295bf58c422da73c8549747b789">fem::RecordingJob</a> и <a class="el" href="a01314.html#ab64e82d8166fdca7ff841398c1aaeca7">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a0776965e91722a65bbb46d3409f4c0a7" name="a0776965e91722a65bbb46d3409f4c0a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0776965e91722a65bbb46d3409f4c0a7">&#9670;&#160;</a></span>get_sample_nodes_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_sample_nodes_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех полей образца, что хранятся в интерпретации узлов. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a900f5ea023670bc5b38d238d3c4d8fa5">fem::IFemObservable</a>, <a class="el" href="a01138.html#a7a92764dc3bdb32f44d06beaa3dec798">fem::RecordingJob</a> и <a class="el" href="a01314.html#a82e0ffa4216ad4d5e80d402743f5b690">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a827bcbffa44ba1cc7e4299cd404ff4c1" name="a827bcbffa44ba1cc7e4299cd404ff4c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a827bcbffa44ba1cc7e4299cd404ff4c1">&#9670;&#160;</a></span>get_sample_nodes_ids_in_elements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool fem::IFemGetters::get_sample_nodes_ids_in_elements </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>ptr_indices</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к наборам индексов узлов в элементах образца. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#ae9e17dc0bee5a63184c80dfd9c506e9b">fem::IFemObservable</a>, <a class="el" href="a01138.html#aa758aa23aca94320686399a5a106002c">fem::RecordingJob</a> и <a class="el" href="a01314.html#a63b5553042fe664387446404a621b0cb">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a5dbef6abbee39e3cbc200a870a6d3d29" name="a5dbef6abbee39e3cbc200a870a6d3d29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dbef6abbee39e3cbc200a870a6d3d29">&#9670;&#160;</a></span>get_sample_nodes_in_element_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_sample_nodes_in_element_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить количество узлов в элементе образца. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#af3f2f0fff3885f9f13ab9064356ff1e6">fem::IFemObservable</a>, <a class="el" href="a01138.html#af439ab4ec8f83b689311efb875e3140a">fem::RecordingJob</a> и <a class="el" href="a01314.html#aa6c1c0ebe3720315048233c05b75bfdc">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a0769b6699ef7591d37a259de23367fa4" name="a0769b6699ef7591d37a259de23367fa4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0769b6699ef7591d37a259de23367fa4">&#9670;&#160;</a></span>get_sample_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_sample_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить количество узлов в образце. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a5f3a6b56cab3e78f65eaeefc5414ebee">fem::IFemObservable</a>, <a class="el" href="a01138.html#a46a6dba6dfdf913f3b9ce6c92b9c55c7">fem::RecordingJob</a> и <a class="el" href="a01314.html#a567f9da4f26ae97474897a18f4bf4183">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a7de61542f26368a8c0be7818d5b8ac73" name="a7de61542f26368a8c0be7818d5b8ac73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7de61542f26368a8c0be7818d5b8ac73">&#9670;&#160;</a></span>get_solver_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_solver_id </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>solver_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить ID текущего решателя. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a55f7f3f2afc4dcd82cde2ef12a75e469">fem::IFemObservable</a> и <a class="el" href="a01314.html#a9902dd4b86bd9960e9a1e96bf0cacf1c">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a3111f36a2e61c9eebf05dbe792b743fd" name="a3111f36a2e61c9eebf05dbe792b743fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3111f36a2e61c9eebf05dbe792b743fd">&#9670;&#160;</a></span>get_solver_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual uint32_t fem::IFemGetters::get_solver_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>solver_id</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить json список IDs всех возможных решателей. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#ad350cd38d047c7a38a8329822575dc85">fem::IFemObservable</a> и <a class="el" href="a01314.html#af7612f6bfe4d471b9f6b5f70c416d382">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="a7d86de5705db0f7dbd04f5b696f41070" name="a7d86de5705db0f7dbd04f5b696f41070"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d86de5705db0f7dbd04f5b696f41070">&#9670;&#160;</a></span>get_step()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual size_t fem::IFemGetters::get_step </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить номер текущего шага моделирования. </p>
+
+<p>Замещается в <a class="el" href="a01114.html#a4767f4f961e775814dcb68d7d457a7a0">fem::EditorJob</a>, <a class="el" href="a01134.html#ab7f9a2b6b6ce22a9e2d1ed1bb420a6bc">fem::ProjectJob</a>, <a class="el" href="a01138.html#ac6ecac32f7796a97a29e767adeeb1f72">fem::RecordingJob</a> и <a class="el" href="a01314.html#a4af2151dbed9325739c3135c7c7dc26e">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="acc2a75ac61631e5416f76d6b99147df6" name="acc2a75ac61631e5416f76d6b99147df6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc2a75ac61631e5416f76d6b99147df6">&#9670;&#160;</a></span>get_step_duration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double fem::IFemGetters::get_step_duration </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить длительность текущего шага моделирования. </p>
+
+<p>Замещается в <a class="el" href="a01162.html#a4c3690edcbe68ae1be85c2c7720b18b0">fem::IFemObservable</a>, <a class="el" href="a01134.html#a458164cade950f1e513cafb5a7287302">fem::ProjectJob</a>, <a class="el" href="a01138.html#a0536369310ec662ba58d68dccae5fefb">fem::RecordingJob</a> и <a class="el" href="a01314.html#a9185cb2bbdde3fcd72f07fe5235b7429">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<a id="addac2f595e8a4596700b710c0f57109a" name="addac2f595e8a4596700b710c0f57109a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addac2f595e8a4596700b710c0f57109a">&#9670;&#160;</a></span>get_total_time()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double fem::IFemGetters::get_total_time </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Позволяет получить прошедшее время. </p>
+
+<p>Замещается в <a class="el" href="a01114.html#ad624822bd6c7efb2ccdb13e46fdf54e0">fem::EditorJob</a>, <a class="el" href="a01134.html#a20ae322c31d099d903a356dae190475b">fem::ProjectJob</a>, <a class="el" href="a01138.html#a1481cda5a5fd11dc1506347fd8e79738">fem::RecordingJob</a> и <a class="el" href="a01314.html#a5207279cf31b6bd22ff92609090efc40">fem::RecordingsLoader</a>.</p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>core-wrapper/include/core_wrapper/Primitives/<a class="el" href="a00497_source.html">IFemGetters.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

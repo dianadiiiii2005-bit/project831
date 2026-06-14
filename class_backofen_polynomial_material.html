@@ -1,0 +1,407 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс BackofenPolynomialMaterial</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-attribs">Защищенные данные</a> &#124;
+<a href="class_backofen_polynomial_material-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс BackofenPolynomialMaterial</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс уравнения backofen'а - самый распространенный способ задать свойства металлов.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_backofen_polynomial_material_8h_source.html">BackofenPolynomialMaterial.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:BackofenPolynomialMaterial:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_backofen_polynomial_material.png" usemap="#BackofenPolynomialMaterial_map" alt=""/>
+  <map id="BackofenPolynomialMaterial_map" name="BackofenPolynomialMaterial_map">
+<area href="struct_i_viscoplasticity_material.html" title="Абстракция вязко-пластичных свойств материала." alt="IViscoplasticityMaterial" shape="rect" coords="0,112,172,136"/>
+<area href="struct_i_material.html" title="Абстракция свойств материала, которой пользуются при моделировании." alt="IMaterial" shape="rect" coords="0,56,172,80"/>
+<area href="class_item_with_i_d.html" alt="ItemWithID" shape="rect" coords="0,0,172,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a2e0b63e385d200c9b979f9d0370fe3ca" id="r_a2e0b63e385d200c9b979f9d0370fe3ca"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2e0b63e385d200c9b979f9d0370fe3ca">load</a> (<a class="el" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> &amp;&amp;data) override</td></tr>
+<tr class="memdesc:a2e0b63e385d200c9b979f9d0370fe3ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает ресурсы материала, исходя из json файла.  <br /></td></tr>
+<tr class="memitem:a7650161a6ebf09e24546094ad4512712" id="r_a7650161a6ebf09e24546094ad4512712"><td class="memItemLeft"><a class="el" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7650161a6ebf09e24546094ad4512712">get_json</a> () const override</td></tr>
+<tr class="memdesc:a7650161a6ebf09e24546094ad4512712"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить JSON-представление материала.  <br /></td></tr>
+<tr class="memitem:ac0f70f511057513c0fdee1c207b283e7" id="r_ac0f70f511057513c0fdee1c207b283e7"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac0f70f511057513c0fdee1c207b283e7">stress</a> (double strain, double strain_rate, double T) const override</td></tr>
+<tr class="memdesc:ac0f70f511057513c0fdee1c207b283e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расчет напряжения.  <br /></td></tr>
+<tr class="memitem:a74eb03dd75c9be2052ade2de78bb6de1" id="r_a74eb03dd75c9be2052ade2de78bb6de1"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a74eb03dd75c9be2052ade2de78bb6de1">mu</a> (double strain, double strain_rate, double T) const override</td></tr>
+<tr class="memdesc:a74eb03dd75c9be2052ade2de78bb6de1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Расчет н кажущегося коэффициента вязкости.  <br /></td></tr>
+<tr class="inherit_header pub_methods_struct_i_viscoplasticity_material"><td colspan="2">Открытые члены унаследованные от <a class="el" href="struct_i_viscoplasticity_material.html">IViscoplasticityMaterial</a></td></tr>
+<tr class="memitem:aaa8c9a133c00a52cb087b917fd998725 pub_methods_struct_i_viscoplasticity_material" id="r_aaa8c9a133c00a52cb087b917fd998725"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="struct_i_viscoplasticity_material.html#aaa8c9a133c00a52cb087b917fd998725">link</a> (<a class="el" href="class_i_solver.html">ISolver</a> &amp;solver) const override</td></tr>
+<tr class="inherit_header pub_methods_struct_i_material"><td colspan="2">Открытые члены унаследованные от <a class="el" href="struct_i_material.html">IMaterial</a></td></tr>
+<tr class="memitem:a43ad960a33ef87b199c1d8b28c364130 pub_methods_struct_i_material" id="r_a43ad960a33ef87b199c1d8b28c364130"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="struct_i_material.html#a43ad960a33ef87b199c1d8b28c364130">~IMaterial</a> ()=default</td></tr>
+<tr class="memitem:ac9993c989488690684554da75a23e7ec pub_methods_struct_i_material" id="r_ac9993c989488690684554da75a23e7ec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="struct_i_material.html#ac9993c989488690684554da75a23e7ec">ItemWithID</a> (const char *id)</td></tr>
+<tr class="inherit_header pub_methods_class_item_with_i_d"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_item_with_i_d.html">ItemWithID</a></td></tr>
+<tr class="memitem:ac9993c989488690684554da75a23e7ec pub_methods_class_item_with_i_d" id="r_ac9993c989488690684554da75a23e7ec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ac9993c989488690684554da75a23e7ec">ItemWithID</a> (const char *id)</td></tr>
+<tr class="memitem:ae8c44ab0a981a5eec0216947e90989be pub_methods_class_item_with_i_d" id="r_ae8c44ab0a981a5eec0216947e90989be"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ae8c44ab0a981a5eec0216947e90989be">get_id</a> () const noexcept</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:a676c327a4531632be2e0d42e3ba3665b" id="r_a676c327a4531632be2e0d42e3ba3665b"><td class="memItemLeft">std::vector&lt; double &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a676c327a4531632be2e0d42e3ba3665b">m_K_coeffs</a></td></tr>
+<tr class="memdesc:a676c327a4531632be2e0d42e3ba3665b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Коэффициент силы.  <br /></td></tr>
+<tr class="memitem:a20f3b9a1cb450faacd82fdf177ec26a3" id="r_a20f3b9a1cb450faacd82fdf177ec26a3"><td class="memItemLeft">std::vector&lt; double &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a20f3b9a1cb450faacd82fdf177ec26a3">m_m_coeffs</a></td></tr>
+<tr class="memdesc:a20f3b9a1cb450faacd82fdf177ec26a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Коэффициент скоростной чувствительности.  <br /></td></tr>
+<tr class="memitem:a35cab97dd2892df38e03d75321546ea2" id="r_a35cab97dd2892df38e03d75321546ea2"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a35cab97dd2892df38e03d75321546ea2">m_strain_stretching_start</a> = 0.0</td></tr>
+<tr class="memitem:ac6aed02e9aa246df65df6aea0700282e" id="r_ac6aed02e9aa246df65df6aea0700282e"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac6aed02e9aa246df65df6aea0700282e">m_strain_stretching_delta</a> = 0.0</td></tr>
+<tr class="inherit_header pro_attribs_class_item_with_i_d"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_item_with_i_d.html">ItemWithID</a></td></tr>
+<tr class="memitem:ae6ce0d2576a69872b3d4897cf76142d9 pro_attribs_class_item_with_i_d" id="r_ae6ce0d2576a69872b3d4897cf76142d9"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ae6ce0d2576a69872b3d4897cf76142d9">m_id</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс уравнения backofen'а - самый распространенный способ задать свойства металлов. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a7650161a6ebf09e24546094ad4512712" name="a7650161a6ebf09e24546094ad4512712"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7650161a6ebf09e24546094ad4512712">&#9670;&#160;</a></span>get_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> BackofenPolynomialMaterial::get_json </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить JSON-представление материала. </p>
+
+<p>Замещает <a class="el" href="struct_i_material.html#a917a1a5126f6c351a80a78793e3fa0be">IMaterial</a>.</p>
+
+</div>
+</div>
+<a id="a2e0b63e385d200c9b979f9d0370fe3ca" name="a2e0b63e385d200c9b979f9d0370fe3ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e0b63e385d200c9b979f9d0370fe3ca">&#9670;&#160;</a></span>load()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BackofenPolynomialMaterial::load </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Устанавливает ресурсы материала, исходя из json файла. </p>
+
+<p>Замещает <a class="el" href="struct_i_material.html#a1fc1bb54ad0bd4560ccd50cf3adc4b27">IMaterial</a>.</p>
+
+</div>
+</div>
+<a id="a74eb03dd75c9be2052ade2de78bb6de1" name="a74eb03dd75c9be2052ade2de78bb6de1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74eb03dd75c9be2052ade2de78bb6de1">&#9670;&#160;</a></span>mu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double BackofenPolynomialMaterial::mu </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain_rate</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>T</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Расчет н кажущегося коэффициента вязкости. </p>
+<p>Используется формула: ( напряжение / (интенсивность_скорости_деформации * 3) ). </p>
+
+<p>Замещает <a class="el" href="struct_i_viscoplasticity_material.html#a08d312c0b8e94e8f6133858d385dd380">IViscoplasticityMaterial</a>.</p>
+
+</div>
+</div>
+<a id="ac0f70f511057513c0fdee1c207b283e7" name="ac0f70f511057513c0fdee1c207b283e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0f70f511057513c0fdee1c207b283e7">&#9670;&#160;</a></span>stress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double BackofenPolynomialMaterial::stress </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>strain_rate</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>T</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Расчет напряжения. </p>
+<p>Используется формула: (K * интенсивность_скорости_деформации ^ m). </p>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000015">Необходимо сделать</a></b></dt><dd>ошибка или return 0? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000016">Необходимо сделать</a></b></dt><dd>ошибка или return 0? </dd></dl>
+
+<p>Замещает <a class="el" href="struct_i_viscoplasticity_material.html#ad8e97dcaaadd8f6d4483a3ce21927e79">IViscoplasticityMaterial</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a676c327a4531632be2e0d42e3ba3665b" name="a676c327a4531632be2e0d42e3ba3665b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a676c327a4531632be2e0d42e3ba3665b">&#9670;&#160;</a></span>m_K_coeffs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;double&gt; BackofenPolynomialMaterial::m_K_coeffs</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Коэффициент силы. </p>
+
+</div>
+</div>
+<a id="a20f3b9a1cb450faacd82fdf177ec26a3" name="a20f3b9a1cb450faacd82fdf177ec26a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20f3b9a1cb450faacd82fdf177ec26a3">&#9670;&#160;</a></span>m_m_coeffs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;double&gt; BackofenPolynomialMaterial::m_m_coeffs</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Коэффициент скоростной чувствительности. </p>
+
+</div>
+</div>
+<a id="ac6aed02e9aa246df65df6aea0700282e" name="ac6aed02e9aa246df65df6aea0700282e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6aed02e9aa246df65df6aea0700282e">&#9670;&#160;</a></span>m_strain_stretching_delta</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double BackofenPolynomialMaterial::m_strain_stretching_delta = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a35cab97dd2892df38e03d75321546ea2" name="a35cab97dd2892df38e03d75321546ea2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35cab97dd2892df38e03d75321546ea2">&#9670;&#160;</a></span>m_strain_stretching_start</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double BackofenPolynomialMaterial::m_strain_stretching_start = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/source/Material/Viscoplasticity/<a class="el" href="_backofen_polynomial_material_8h_source.html">BackofenPolynomialMaterial.h</a></li>
+<li>core-wrapper/fem/source/Material/Viscoplasticity/<a class="el" href="_backofen_polynomial_material_8cpp.html">BackofenPolynomialMaterial.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

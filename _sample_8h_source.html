@@ -1,0 +1,199 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Sample.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">Sample.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_sample_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. </span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * Copyright (c) FemHseTeam</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Source code available at: https://git.miem.hse.ru/1566/fem */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="_i_material_8h.html">Material/IMaterial.h</a>&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;map&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// TODO docs</span></div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_entity_manager.html">   17</a></span><span class="keyword">class </span><a class="code hl_class" href="class_entity_manager.html">EntityManager</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_entity_manager.html#a62169c0eceff40ad9a9be5032fb024be">   19</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="class_entity_manager.html#a62169c0eceff40ad9a9be5032fb024be">const_iterator</a> = std::vector&lt;uint32_t&gt;::const_iterator;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_entity_manager.html#a4778a58485b279e4fc8c9592ea763516">   20</a></span>    <a class="code hl_typedef" href="class_entity_manager.html#a62169c0eceff40ad9a9be5032fb024be">const_iterator</a> <a class="code hl_function" href="class_entity_manager.html#a4778a58485b279e4fc8c9592ea763516">begin</a>(uint32_t entity_index)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a>.cbegin() + entity_index * <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a>; }</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_entity_manager.html#a1503476e0c083687f66142157c76141e">   21</a></span>    <a class="code hl_typedef" href="class_entity_manager.html#a62169c0eceff40ad9a9be5032fb024be">const_iterator</a> <a class="code hl_function" href="class_entity_manager.html#a1503476e0c083687f66142157c76141e">end</a>(uint32_t entity_index)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a>.cbegin() + entity_index * <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a> + <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a>; }</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_entity_manager.html#a1dd9d72ab8d528aa3c248fdb9745b9c3">   22</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_entity_manager.html#a1dd9d72ab8d528aa3c248fdb9745b9c3">set_nodes_ids_in_entities</a>(std::vector&lt;uint32_t&gt;&amp;&amp; nodes_ids_in_elements) { <a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a> = std::move(nodes_ids_in_elements); }</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_entity_manager.html#a337913c745fb55ae4912728ad960d46a">   23</a></span>    <span class="keyword">const</span> std::vector&lt;uint32_t&gt;&amp; <a class="code hl_function" href="class_entity_manager.html#a337913c745fb55ae4912728ad960d46a">get_nodes_ids_in_entities</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a>; }</div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="}">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_entity_manager.html#a81050573e5f346f4a4522b2d39185d48">   24</a></span>    uint32_t <a class="code hl_function" href="class_entity_manager.html#a81050573e5f346f4a4522b2d39185d48">operator()</a>(uint32_t element_index, uint32_t node_index_in_element)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a>[element_index * <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a> + node_index_in_element];</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    }</div>
+</div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="}">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="class_entity_manager.html#ae2f6d583338f853b6bd3215c0f71fcae">   27</a></span>    std::vector&lt;uint32_t&gt; <a class="code hl_function" href="class_entity_manager.html#ae2f6d583338f853b6bd3215c0f71fcae">operator[] </a>(uint32_t element_index)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keywordflow">return</span> {<a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a>.cbegin() + element_index * <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a>,</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>                <a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a>.cbegin() + element_index * <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a> + <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a> };</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    }</div>
+</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">   32</a></span>    uint32_t <a class="code hl_variable" href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">nodes_in_entity_number</a> = 0;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">   34</a></span>    std::vector&lt;uint32_t&gt; <a class="code hl_variable" href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">m_nodes_ids_in_entities</a>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>};</div>
+</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span></div>
+<div class="foldopen" id="foldopen00038" data-start="{" data-end="};">
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="struct_sample.html">   38</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_sample.html">Sample</a> {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="struct_sample.html#a795b1355cf91445a3aec16ee18cdd823">   39</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="struct_sample.html#a795b1355cf91445a3aec16ee18cdd823">mesh_ready</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="struct_sample.html#a811d9470ce44a6b32f83de9c2295fdc6">   41</a></span>    uint32_t <a class="code hl_variable" href="struct_sample.html#a811d9470ce44a6b32f83de9c2295fdc6">nodes_number</a> = 0;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="struct_sample.html#a1cc612999272f8d0de8f44c30e0ee43d">   42</a></span>    std::map&lt;std::string, std::vector&lt;double&gt;&gt; <a class="code hl_variable" href="struct_sample.html#a1cc612999272f8d0de8f44c30e0ee43d">nodes_data</a>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="struct_sample.html#a3a7692f7f8ad191a365590b89e115005">   44</a></span>    uint32_t <a class="code hl_variable" href="struct_sample.html#a3a7692f7f8ad191a365590b89e115005">elements_number</a> = 0;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="struct_sample.html#af3b7f203274b08f3704b7442e3604be2">   45</a></span>    <a class="code hl_class" href="class_entity_manager.html">EntityManager</a> <a class="code hl_variable" href="struct_sample.html#af3b7f203274b08f3704b7442e3604be2">element_manager</a>; </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="struct_sample.html#a0ceb8572de5b46724ab165171e6641fe">   46</a></span>    std::map&lt;std::string, std::vector&lt;double&gt;&gt; <a class="code hl_variable" href="struct_sample.html#a0ceb8572de5b46724ab165171e6641fe">elements_data</a>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="struct_sample.html#a3005a7c6e06fc996f761121a06011430">   48</a></span>    std::vector&lt;uint32_t&gt; <a class="code hl_variable" href="struct_sample.html#a3005a7c6e06fc996f761121a06011430">nodes_bound_ids</a>; </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="struct_sample.html#a6b25823e862083187594bb20c06683d8">   49</a></span>    std::vector&lt;uint32_t&gt; <a class="code hl_variable" href="struct_sample.html#a6b25823e862083187594bb20c06683d8">elements_bound_ids</a>;  </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="struct_sample.html#a331723124642be96a275402483e72c7f">   51</a></span>    <a class="code hl_class" href="class_entity_manager.html">EntityManager</a> <a class="code hl_variable" href="struct_sample.html#a331723124642be96a275402483e72c7f">bound_manager</a>; </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="struct_sample.html#a5112f27686c353af78b158724aed90a6">   52</a></span>    std::map&lt;std::string, std::vector&lt;double&gt;&gt; <a class="code hl_variable" href="struct_sample.html#a5112f27686c353af78b158724aed90a6">bounds_data</a>; </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="struct_sample.html#a5784e52c4ce88b05470cd73b08ab537a">   54</a></span>    std::unique_ptr&lt;IMaterial&gt; <a class="code hl_variable" href="struct_sample.html#a5784e52c4ce88b05470cd73b08ab537a">ptr_material</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>};</div>
+</div>
+<div class="ttc" id="a_i_material_8h_html"><div class="ttname"><a href="_i_material_8h.html">IMaterial.h</a></div></div>
+<div class="ttc" id="aclass_entity_manager_html"><div class="ttname"><a href="class_entity_manager.html">EntityManager</a></div><div class="ttdef"><b>Определения</b> Sample.h:17</div></div>
+<div class="ttc" id="aclass_entity_manager_html_a1503476e0c083687f66142157c76141e"><div class="ttname"><a href="class_entity_manager.html#a1503476e0c083687f66142157c76141e">EntityManager::end</a></div><div class="ttdeci">const_iterator end(uint32_t entity_index) const</div><div class="ttdef"><b>Определения</b> Sample.h:21</div></div>
+<div class="ttc" id="aclass_entity_manager_html_a1dd9d72ab8d528aa3c248fdb9745b9c3"><div class="ttname"><a href="class_entity_manager.html#a1dd9d72ab8d528aa3c248fdb9745b9c3">EntityManager::set_nodes_ids_in_entities</a></div><div class="ttdeci">void set_nodes_ids_in_entities(std::vector&lt; uint32_t &gt; &amp;&amp;nodes_ids_in_elements)</div><div class="ttdef"><b>Определения</b> Sample.h:22</div></div>
+<div class="ttc" id="aclass_entity_manager_html_a337913c745fb55ae4912728ad960d46a"><div class="ttname"><a href="class_entity_manager.html#a337913c745fb55ae4912728ad960d46a">EntityManager::get_nodes_ids_in_entities</a></div><div class="ttdeci">const std::vector&lt; uint32_t &gt; &amp; get_nodes_ids_in_entities() const</div><div class="ttdef"><b>Определения</b> Sample.h:23</div></div>
+<div class="ttc" id="aclass_entity_manager_html_a4778a58485b279e4fc8c9592ea763516"><div class="ttname"><a href="class_entity_manager.html#a4778a58485b279e4fc8c9592ea763516">EntityManager::begin</a></div><div class="ttdeci">const_iterator begin(uint32_t entity_index) const</div><div class="ttdef"><b>Определения</b> Sample.h:20</div></div>
+<div class="ttc" id="aclass_entity_manager_html_a62169c0eceff40ad9a9be5032fb024be"><div class="ttname"><a href="class_entity_manager.html#a62169c0eceff40ad9a9be5032fb024be">EntityManager::const_iterator</a></div><div class="ttdeci">std::vector&lt; uint32_t &gt;::const_iterator const_iterator</div><div class="ttdef"><b>Определения</b> Sample.h:19</div></div>
+<div class="ttc" id="aclass_entity_manager_html_a81050573e5f346f4a4522b2d39185d48"><div class="ttname"><a href="class_entity_manager.html#a81050573e5f346f4a4522b2d39185d48">EntityManager::operator()</a></div><div class="ttdeci">uint32_t operator()(uint32_t element_index, uint32_t node_index_in_element) const</div><div class="ttdef"><b>Определения</b> Sample.h:24</div></div>
+<div class="ttc" id="aclass_entity_manager_html_ad330bb5df4b78f9e654b6415195f5a0b"><div class="ttname"><a href="class_entity_manager.html#ad330bb5df4b78f9e654b6415195f5a0b">EntityManager::nodes_in_entity_number</a></div><div class="ttdeci">uint32_t nodes_in_entity_number</div><div class="ttdef"><b>Определения</b> Sample.h:32</div></div>
+<div class="ttc" id="aclass_entity_manager_html_ae2f6d583338f853b6bd3215c0f71fcae"><div class="ttname"><a href="class_entity_manager.html#ae2f6d583338f853b6bd3215c0f71fcae">EntityManager::operator[]</a></div><div class="ttdeci">std::vector&lt; uint32_t &gt; operator[](uint32_t element_index) const</div><div class="ttdef"><b>Определения</b> Sample.h:27</div></div>
+<div class="ttc" id="aclass_entity_manager_html_afe0a89849d9788d3d1bdf8547dead46c"><div class="ttname"><a href="class_entity_manager.html#afe0a89849d9788d3d1bdf8547dead46c">EntityManager::m_nodes_ids_in_entities</a></div><div class="ttdeci">std::vector&lt; uint32_t &gt; m_nodes_ids_in_entities</div><div class="ttdef"><b>Определения</b> Sample.h:34</div></div>
+<div class="ttc" id="astruct_sample_html"><div class="ttname"><a href="struct_sample.html">Sample</a></div><div class="ttdoc">Структура, объединяющая внутренние данные образца.</div><div class="ttdef"><b>Определения</b> Sample.h:38</div></div>
+<div class="ttc" id="astruct_sample_html_a0ceb8572de5b46724ab165171e6641fe"><div class="ttname"><a href="struct_sample.html#a0ceb8572de5b46724ab165171e6641fe">Sample::elements_data</a></div><div class="ttdeci">std::map&lt; std::string, std::vector&lt; double &gt; &gt; elements_data</div><div class="ttdef"><b>Определения</b> Sample.h:46</div></div>
+<div class="ttc" id="astruct_sample_html_a1cc612999272f8d0de8f44c30e0ee43d"><div class="ttname"><a href="struct_sample.html#a1cc612999272f8d0de8f44c30e0ee43d">Sample::nodes_data</a></div><div class="ttdeci">std::map&lt; std::string, std::vector&lt; double &gt; &gt; nodes_data</div><div class="ttdef"><b>Определения</b> Sample.h:42</div></div>
+<div class="ttc" id="astruct_sample_html_a3005a7c6e06fc996f761121a06011430"><div class="ttname"><a href="struct_sample.html#a3005a7c6e06fc996f761121a06011430">Sample::nodes_bound_ids</a></div><div class="ttdeci">std::vector&lt; uint32_t &gt; nodes_bound_ids</div><div class="ttdoc">Номера граничных узлов из массива nodes_data.</div><div class="ttdef"><b>Определения</b> Sample.h:48</div></div>
+<div class="ttc" id="astruct_sample_html_a331723124642be96a275402483e72c7f"><div class="ttname"><a href="struct_sample.html#a331723124642be96a275402483e72c7f">Sample::bound_manager</a></div><div class="ttdeci">EntityManager bound_manager</div><div class="ttdoc">Граничная сущность может иметь разный набор узлов: отрезок (пара узлов), грань (3+ узлов)....</div><div class="ttdef"><b>Определения</b> Sample.h:51</div></div>
+<div class="ttc" id="astruct_sample_html_a3a7692f7f8ad191a365590b89e115005"><div class="ttname"><a href="struct_sample.html#a3a7692f7f8ad191a365590b89e115005">Sample::elements_number</a></div><div class="ttdeci">uint32_t elements_number</div><div class="ttdef"><b>Определения</b> Sample.h:44</div></div>
+<div class="ttc" id="astruct_sample_html_a5112f27686c353af78b158724aed90a6"><div class="ttname"><a href="struct_sample.html#a5112f27686c353af78b158724aed90a6">Sample::bounds_data</a></div><div class="ttdeci">std::map&lt; std::string, std::vector&lt; double &gt; &gt; bounds_data</div><div class="ttdoc">Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z.</div><div class="ttdef"><b>Определения</b> Sample.h:52</div></div>
+<div class="ttc" id="astruct_sample_html_a5784e52c4ce88b05470cd73b08ab537a"><div class="ttname"><a href="struct_sample.html#a5784e52c4ce88b05470cd73b08ab537a">Sample::ptr_material</a></div><div class="ttdeci">std::unique_ptr&lt; IMaterial &gt; ptr_material</div><div class="ttdef"><b>Определения</b> Sample.h:54</div></div>
+<div class="ttc" id="astruct_sample_html_a6b25823e862083187594bb20c06683d8"><div class="ttname"><a href="struct_sample.html#a6b25823e862083187594bb20c06683d8">Sample::elements_bound_ids</a></div><div class="ttdeci">std::vector&lt; uint32_t &gt; elements_bound_ids</div><div class="ttdoc">Номера граничных элементов из массива elements_data.</div><div class="ttdef"><b>Определения</b> Sample.h:49</div></div>
+<div class="ttc" id="astruct_sample_html_a795b1355cf91445a3aec16ee18cdd823"><div class="ttname"><a href="struct_sample.html#a795b1355cf91445a3aec16ee18cdd823">Sample::mesh_ready</a></div><div class="ttdeci">bool mesh_ready</div><div class="ttdoc">Готова ли геометрическая составляющая инструмента (материал игнорируется).</div><div class="ttdef"><b>Определения</b> Sample.h:39</div></div>
+<div class="ttc" id="astruct_sample_html_a811d9470ce44a6b32f83de9c2295fdc6"><div class="ttname"><a href="struct_sample.html#a811d9470ce44a6b32f83de9c2295fdc6">Sample::nodes_number</a></div><div class="ttdeci">uint32_t nodes_number</div><div class="ttdef"><b>Определения</b> Sample.h:41</div></div>
+<div class="ttc" id="astruct_sample_html_af3b7f203274b08f3704b7442e3604be2"><div class="ttname"><a href="struct_sample.html#af3b7f203274b08f3704b7442e3604be2">Sample::element_manager</a></div><div class="ttdeci">EntityManager element_manager</div><div class="ttdoc">Элементы могут иметь разный набор узлов: треугольник, тетраэдр...</div><div class="ttdef"><b>Определения</b> Sample.h:45</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

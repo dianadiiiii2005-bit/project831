@@ -1,0 +1,162 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура ContourPipeline</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="a00763.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура ContourPipeline</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Пайплайн контурного отображения для одного образца.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00074_source.html">RenderDataViewer.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:aab88f296240382a3d482110daa3e24d4" id="r_aab88f296240382a3d482110daa3e24d4"><td class="memItemLeft"><a id="aab88f296240382a3d482110daa3e24d4" name="aab88f296240382a3d482110daa3e24d4"></a>
+vtkSmartPointer&lt; vtkDataSetSurfaceFilter &gt;&#160;</td><td class="memItemRight"><b>surface_filter</b></td></tr>
+<tr class="memdesc:aab88f296240382a3d482110daa3e24d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Извлечение поверхности из vtkUnstructuredGrid. <br /></td></tr>
+<tr class="memitem:a7082dddc410d17d02db3b8a88d24ea8f" id="r_a7082dddc410d17d02db3b8a88d24ea8f"><td class="memItemLeft"><a id="a7082dddc410d17d02db3b8a88d24ea8f" name="a7082dddc410d17d02db3b8a88d24ea8f"></a>
+vtkSmartPointer&lt; vtkBandedPolyDataContourFilter &gt;&#160;</td><td class="memItemRight"><b>contour_filter</b></td></tr>
+<tr class="memdesc:a7082dddc410d17d02db3b8a88d24ea8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Нарезка поверхности на цветовые полосы по изозначениям. <br /></td></tr>
+<tr class="memitem:af5821ed963eaf3612837a8bab2d53e19" id="r_af5821ed963eaf3612837a8bab2d53e19"><td class="memItemLeft"><a id="af5821ed963eaf3612837a8bab2d53e19" name="af5821ed963eaf3612837a8bab2d53e19"></a>
+vtkSmartPointer&lt; vtkPolyDataMapper &gt;&#160;</td><td class="memItemRight"><b>band_mapper</b></td></tr>
+<tr class="memdesc:af5821ed963eaf3612837a8bab2d53e19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Маппер цветовых полос. <br /></td></tr>
+<tr class="memitem:ac6149a7347c36ed7e6a2c6bb48d2627c" id="r_ac6149a7347c36ed7e6a2c6bb48d2627c"><td class="memItemLeft"><a id="ac6149a7347c36ed7e6a2c6bb48d2627c" name="ac6149a7347c36ed7e6a2c6bb48d2627c"></a>
+vtkSmartPointer&lt; vtkActor &gt;&#160;</td><td class="memItemRight"><b>band_actor</b></td></tr>
+<tr class="memdesc:ac6149a7347c36ed7e6a2c6bb48d2627c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Актор цветовых полос. <br /></td></tr>
+<tr class="memitem:a4a9b8442038c957450312ef769338a54" id="r_a4a9b8442038c957450312ef769338a54"><td class="memItemLeft"><a id="a4a9b8442038c957450312ef769338a54" name="a4a9b8442038c957450312ef769338a54"></a>
+vtkSmartPointer&lt; vtkContourFilter &gt;&#160;</td><td class="memItemRight"><b>iso_filter</b></td></tr>
+<tr class="memdesc:a4a9b8442038c957450312ef769338a54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление изолиний по скалярному полю в узлах. <br /></td></tr>
+<tr class="memitem:a778a0c58f7d8d34e2f3e37d006e26bf9" id="r_a778a0c58f7d8d34e2f3e37d006e26bf9"><td class="memItemLeft"><a id="a778a0c58f7d8d34e2f3e37d006e26bf9" name="a778a0c58f7d8d34e2f3e37d006e26bf9"></a>
+vtkSmartPointer&lt; vtkPolyDataMapper &gt;&#160;</td><td class="memItemRight"><b>contour_lines_mapper</b></td></tr>
+<tr class="memdesc:a778a0c58f7d8d34e2f3e37d006e26bf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Маппер изолиний. <br /></td></tr>
+<tr class="memitem:ada8e1fafc840d180b8ec7cddc37ffc3b" id="r_ada8e1fafc840d180b8ec7cddc37ffc3b"><td class="memItemLeft"><a id="ada8e1fafc840d180b8ec7cddc37ffc3b" name="ada8e1fafc840d180b8ec7cddc37ffc3b"></a>
+vtkSmartPointer&lt; vtkActor &gt;&#160;</td><td class="memItemRight"><b>contour_lines_actor</b></td></tr>
+<tr class="memdesc:ada8e1fafc840d180b8ec7cddc37ffc3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Актор изолиний. <br /></td></tr>
+<tr class="memitem:a0a23db3c40ac1a7ed7203d0248ce1f3f" id="r_a0a23db3c40ac1a7ed7203d0248ce1f3f"><td class="memItemLeft"><a id="a0a23db3c40ac1a7ed7203d0248ce1f3f" name="a0a23db3c40ac1a7ed7203d0248ce1f3f"></a>
+vtkSmartPointer&lt; vtkDataSetMapper &gt;&#160;</td><td class="memItemRight"><b>raw_mesh_mapper</b></td></tr>
+<tr class="memdesc:a0a23db3c40ac1a7ed7203d0248ce1f3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Маппер рёбер оригинального меша поверх контурных полос. <br /></td></tr>
+<tr class="memitem:ac9572ba9d547a386e50e033631d1e096" id="r_ac9572ba9d547a386e50e033631d1e096"><td class="memItemLeft"><a id="ac9572ba9d547a386e50e033631d1e096" name="ac9572ba9d547a386e50e033631d1e096"></a>
+vtkSmartPointer&lt; vtkActor &gt;&#160;</td><td class="memItemRight"><b>raw_mesh_actor</b></td></tr>
+<tr class="memdesc:ac9572ba9d547a386e50e033631d1e096"><td class="mdescLeft">&#160;</td><td class="mdescRight">Актор рёбер оригинального меша. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Пайплайн контурного отображения для одного образца. </p>
+</div><hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>render-data/include/render-data/<a class="el" href="a00074_source.html">RenderDataViewer.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

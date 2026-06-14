@@ -1,0 +1,321 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура fem::project::ISavingController</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="a00695.html">fem</a></li><li class="navelem"><a href="a00697.html">project</a></li><li class="navelem"><a href="a01182.html">ISavingController</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="a01179.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура fem::project::ISavingController<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Базовый класс контроллера перестроения сетки.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00524_source.html">ISavingController.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:fem::project::ISavingController:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a01182.png" usemap="#fem_3A_3Aproject_3A_3AISavingController_map" alt=""/>
+  <map id="fem_3A_3Aproject_3A_3AISavingController_map" name="fem_3A_3Aproject_3A_3AISavingController_map">
+<area href="a01202.html" title="Общий интерфейсный класс для всех контроллеров." alt="fem::project::IController" shape="rect" coords="0,0,220,24"/>
+<area href="a01210.html" title="Держатель сервисов." alt="fem::project::ServicesHandler" shape="rect" coords="230,0,450,24"/>
+<area href="a00878.html" alt="ItemWithID" shape="rect" coords="460,0,680,24"/>
+<area href="a01278.html" title="Контроллер, предоставляющий информацию о файле для сохранения результатов моделирования и о необходим..." alt="fem::project::SavingControllerInterval" shape="rect" coords="230,112,450,136"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a6546cc1dad40d217a99d1d91d58a709e" id="r_a6546cc1dad40d217a99d1d91d58a709e"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a6546cc1dad40d217a99d1d91d58a709e">is_save_time</a> () const =0</td></tr>
+<tr class="memdesc:a6546cc1dad40d217a99d1d91d58a709e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохранить ли результаты на текущем шаге.  <br /></td></tr>
+<tr class="memitem:a9fa1cac6eb5322d599459a58f64a3216" id="r_a9fa1cac6eb5322d599459a58f64a3216"><td class="memItemLeft">virtual const std::filesystem::path &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9fa1cac6eb5322d599459a58f64a3216">get_saving_path_file</a> () const =0</td></tr>
+<tr class="memdesc:a9fa1cac6eb5322d599459a58f64a3216"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает путь к файлу для сохранения результатов моделирования.  <br /></td></tr>
+<tr class="memitem:ad7d95124f06485b8043f65ddf7194894" id="r_ad7d95124f06485b8043f65ddf7194894"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad7d95124f06485b8043f65ddf7194894">set_saving_path_file</a> (const std::filesystem::path &amp;path_file)=0</td></tr>
+<tr class="memdesc:ad7d95124f06485b8043f65ddf7194894"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выставляет путь к файлу для сохранения результатов моделирования.  <br /></td></tr>
+<tr class="memitem:a9c73e9fa4a21b2571ff71ea23528a21d" id="r_a9c73e9fa4a21b2571ff71ea23528a21d"><td class="memItemLeft">virtual std::unique_ptr&lt; <a class="el" href="a01182.html">ISavingController</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9c73e9fa4a21b2571ff71ea23528a21d">clone</a> () const =0</td></tr>
+<tr class="memitem:ac9993c989488690684554da75a23e7ec" id="r_ac9993c989488690684554da75a23e7ec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac9993c989488690684554da75a23e7ec">ItemWithID</a> (const char *id)</td></tr>
+<tr class="inherit_header pub_methods_a01202"><td colspan="2">Открытые члены унаследованные от <a class="el" href="a01202.html">fem::project::IController</a></td></tr>
+<tr class="memitem:aaf447e4a67e08bdb2b6d2d38ca367650 pub_methods_a01202" id="r_aaf447e4a67e08bdb2b6d2d38ca367650"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="a01202.html#aaf447e4a67e08bdb2b6d2d38ca367650">load</a> (<a class="el" href="a00044.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> &amp;&amp;data)=0</td></tr>
+<tr class="memdesc:aaf447e4a67e08bdb2b6d2d38ca367650 pub_methods_a01202"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает состояние контроллера из json представления.  <br /></td></tr>
+<tr class="memitem:a3a0bf0e62c599882f91092a1465e249f pub_methods_a01202" id="r_a3a0bf0e62c599882f91092a1465e249f"><td class="memItemLeft">virtual <a class="el" href="a00044.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&#160;</td><td class="memItemRight"><a class="el" href="a01202.html#a3a0bf0e62c599882f91092a1465e249f">get_json</a> () const =0</td></tr>
+<tr class="memdesc:a3a0bf0e62c599882f91092a1465e249f pub_methods_a01202"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает представление контроллера в json формате.  <br /></td></tr>
+<tr class="memitem:ab95ad2c161e71d3c249609272aa7d15e pub_methods_a01202" id="r_ab95ad2c161e71d3c249609272aa7d15e"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="a01202.html#ab95ad2c161e71d3c249609272aa7d15e">next</a> (double step_duration)</td></tr>
+<tr class="memdesc:ab95ad2c161e71d3c249609272aa7d15e pub_methods_a01202"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hook: вызывается на каждом шаге моделирования, переключающий состояния контроллера.  <br /></td></tr>
+<tr class="memitem:ac52a204ed5ce650e59002c62b669b22d pub_methods_a01202" id="r_ac52a204ed5ce650e59002c62b669b22d"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="a01202.html#ac52a204ed5ce650e59002c62b669b22d">reset</a> (double total_time=0.0, size_t step=0)</td></tr>
+<tr class="memdesc:ac52a204ed5ce650e59002c62b669b22d pub_methods_a01202"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hook: сброс контроллера в состояние соответствующее заданному времени и шагу.  <br /></td></tr>
+<tr class="memitem:aa99e5b6212b1b90cdef1bd44817937b0 pub_methods_a01202" id="r_aa99e5b6212b1b90cdef1bd44817937b0"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="a01202.html#aa99e5b6212b1b90cdef1bd44817937b0">~IController</a> ()=default</td></tr>
+<tr class="inherit_header pub_methods_a01210"><td colspan="2">Открытые члены унаследованные от <a class="el" href="a01210.html">fem::project::ServicesHandler</a></td></tr>
+<tr class="memitem:a48e04b109b89aba77bdb46c88a6008bd pub_methods_a01210" id="r_a48e04b109b89aba77bdb46c88a6008bd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="a01210.html#a48e04b109b89aba77bdb46c88a6008bd">set_services</a> (const <a class="el" href="a01206.html">IControllerCheckerServices</a> *services)</td></tr>
+<tr class="inherit_header pub_methods_a00878"><td colspan="2">Открытые члены унаследованные от <a class="el" href="a00878.html">ItemWithID</a></td></tr>
+<tr class="memitem:ac9993c989488690684554da75a23e7ec pub_methods_a00878" id="r_ac9993c989488690684554da75a23e7ec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="a00878.html#ac9993c989488690684554da75a23e7ec">ItemWithID</a> (const char *id)</td></tr>
+<tr class="memitem:ae8c44ab0a981a5eec0216947e90989be pub_methods_a00878" id="r_ae8c44ab0a981a5eec0216947e90989be"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="a00878.html#ae8c44ab0a981a5eec0216947e90989be">get_id</a> () const noexcept</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Дополнительные унаследованные члены</h2></td></tr>
+<tr class="inherit_header pro_attribs_a01210"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="a01210.html">fem::project::ServicesHandler</a></td></tr>
+<tr class="memitem:a18f4318618f8d600f5081c8b1fbf19df pro_attribs_a01210" id="r_a18f4318618f8d600f5081c8b1fbf19df"><td class="memItemLeft">const <a class="el" href="a01206.html">IControllerCheckerServices</a> *&#160;</td><td class="memItemRight"><a class="el" href="a01210.html#a18f4318618f8d600f5081c8b1fbf19df">m_services</a> = nullptr</td></tr>
+<tr class="inherit_header pro_attribs_a00878"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="a00878.html">ItemWithID</a></td></tr>
+<tr class="memitem:ae6ce0d2576a69872b3d4897cf76142d9 pro_attribs_a00878" id="r_ae6ce0d2576a69872b3d4897cf76142d9"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="a00878.html#ae6ce0d2576a69872b3d4897cf76142d9">m_id</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Базовый класс контроллера перестроения сетки. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a9c73e9fa4a21b2571ff71ea23528a21d" name="a9c73e9fa4a21b2571ff71ea23528a21d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c73e9fa4a21b2571ff71ea23528a21d">&#9670;&#160;</a></span>clone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::unique_ptr&lt; <a class="el" href="a01182.html">ISavingController</a> &gt; fem::project::ISavingController::clone </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещается в <a class="el" href="a01278.html#a287a7bb3dda2e41c9b2ed5c8ae2f14e8">fem::project::SavingControllerInterval</a>.</p>
+
+</div>
+</div>
+<a id="a9fa1cac6eb5322d599459a58f64a3216" name="a9fa1cac6eb5322d599459a58f64a3216"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fa1cac6eb5322d599459a58f64a3216">&#9670;&#160;</a></span>get_saving_path_file()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const std::filesystem::path &amp; fem::project::ISavingController::get_saving_path_file </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает путь к файлу для сохранения результатов моделирования. </p>
+
+<p>Замещается в <a class="el" href="a01278.html#a03d22c025876ea4807f9730c682de8b1">fem::project::SavingControllerInterval</a>.</p>
+
+</div>
+</div>
+<a id="a6546cc1dad40d217a99d1d91d58a709e" name="a6546cc1dad40d217a99d1d91d58a709e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6546cc1dad40d217a99d1d91d58a709e">&#9670;&#160;</a></span>is_save_time()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool fem::project::ISavingController::is_save_time </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сохранить ли результаты на текущем шаге. </p>
+
+<p>Замещается в <a class="el" href="a01278.html#a5883113a71ec909f981555fbb1ae0fa4">fem::project::SavingControllerInterval</a>.</p>
+
+</div>
+</div>
+<a id="ac9993c989488690684554da75a23e7ec" name="ac9993c989488690684554da75a23e7ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9993c989488690684554da75a23e7ec">&#9670;&#160;</a></span>ItemWithID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00878.html#ac9993c989488690684554da75a23e7ec">ItemWithID::ItemWithID</a> </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad7d95124f06485b8043f65ddf7194894" name="ad7d95124f06485b8043f65ddf7194894"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7d95124f06485b8043f65ddf7194894">&#9670;&#160;</a></span>set_saving_path_file()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::project::ISavingController::set_saving_path_file </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>path_file</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Выставляет путь к файлу для сохранения результатов моделирования. </p>
+
+<p>Замещается в <a class="el" href="a01278.html#a136a53c9f9f6cf27a2816bcb75e23eab">fem::project::SavingControllerInterval</a>.</p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>core-wrapper/include/core_wrapper/Project/Controllers/<a class="el" href="a00524_source.html">ISavingController.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

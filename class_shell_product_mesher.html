@@ -1,0 +1,334 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс ShellProductMesher</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-methods">Защищенные члены</a> &#124;
+<a href="#pri-static-methods">Закрытые статические члены</a> &#124;
+<a href="class_shell_product_mesher-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс ShellProductMesher</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Мешер для <a class="el" href="class_viscoplasticity_shell_product_solver.html" title="Класс, для моделирования газовой формовки оболочечных элементов.">ViscoplasticityShellProductSolver</a>.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_shell_product_mesher_8h_source.html">ShellProductMesher.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:ShellProductMesher:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_shell_product_mesher.png" usemap="#ShellProductMesher_map" alt=""/>
+  <map id="ShellProductMesher_map" name="ShellProductMesher_map">
+<area href="class_triangular_mesher.html" title="Базовый класс для мешера, основанного на треугольных элементах (в элементе три узла с полями XY)." alt="TriangularMesher" shape="rect" coords="0,112,127,136"/>
+<area href="struct_i_mesher.html" alt="IMesher" shape="rect" coords="0,56,127,80"/>
+<area href="class_item_with_i_d.html" alt="ItemWithID" shape="rect" coords="0,0,127,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:af24e4e82b082327f50e73931f53a25e1" id="r_af24e4e82b082327f50e73931f53a25e1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af24e4e82b082327f50e73931f53a25e1">compute_geometric_fields</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample) override</td></tr>
+<tr class="memitem:a678489a340b54d4159c0cd28b27d5e14" id="r_a678489a340b54d4159c0cd28b27d5e14"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a678489a340b54d4159c0cd28b27d5e14">remesh</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample, double mesh_edge_length_param) override</td></tr>
+<tr class="inherit_header pub_methods_class_triangular_mesher"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_triangular_mesher.html">TriangularMesher</a></td></tr>
+<tr class="memitem:a723e9bcb94d7a73dcbaec227047ab40f pub_methods_class_triangular_mesher" id="r_a723e9bcb94d7a73dcbaec227047ab40f"><td class="memItemLeft"><a class="el" href="struct_sample.html">Sample</a>&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#a723e9bcb94d7a73dcbaec227047ab40f">create_sample_by_bound</a> (<a class="el" href="struct_i_mesher.html#a539f755e0723eb8ad25bcc645e350205">json_t</a> &amp;&amp;json) override</td></tr>
+<tr class="memitem:a88acc72192af47fe89c82bc864afbe4c pub_methods_class_triangular_mesher" id="r_a88acc72192af47fe89c82bc864afbe4c"><td class="memItemLeft"><a class="el" href="struct_instrument.html">Instrument</a>&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#a88acc72192af47fe89c82bc864afbe4c">create_instrument_by_bound</a> (<a class="el" href="struct_i_mesher.html#a539f755e0723eb8ad25bcc645e350205">json_t</a> &amp;&amp;json) override</td></tr>
+<tr class="memitem:a87545f68fd9228ced44c2a03b8fa420a pub_methods_class_triangular_mesher" id="r_a87545f68fd9228ced44c2a03b8fa420a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#a87545f68fd9228ced44c2a03b8fa420a">compute_bounds</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample) override</td></tr>
+<tr class="memitem:a479966816ea9c4c447957130054ee5c2 pub_methods_class_triangular_mesher" id="r_a479966816ea9c4c447957130054ee5c2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#a479966816ea9c4c447957130054ee5c2">compute_normals</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample) override</td></tr>
+<tr class="memitem:a6175ba2a1953893ea66b97ffd9d8e3bf pub_methods_class_triangular_mesher" id="r_a6175ba2a1953893ea66b97ffd9d8e3bf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#a6175ba2a1953893ea66b97ffd9d8e3bf">compute_geometric_fields</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample) override</td></tr>
+<tr class="memitem:aac997440d2fe7ba43ae3a52fef0e64fc pub_methods_class_triangular_mesher" id="r_aac997440d2fe7ba43ae3a52fef0e64fc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#aac997440d2fe7ba43ae3a52fef0e64fc">remesh</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample, double mesh_edge_length_param) override</td></tr>
+<tr class="inherit_header pub_methods_struct_i_mesher"><td colspan="2">Открытые члены унаследованные от <a class="el" href="struct_i_mesher.html">IMesher</a></td></tr>
+<tr class="memitem:a22351691c3d64cf4bda59a3ea335b91a pub_methods_struct_i_mesher" id="r_a22351691c3d64cf4bda59a3ea335b91a"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="struct_i_mesher.html#a22351691c3d64cf4bda59a3ea335b91a">~IMesher</a> ()=default</td></tr>
+<tr class="memitem:ac9993c989488690684554da75a23e7ec pub_methods_struct_i_mesher" id="r_ac9993c989488690684554da75a23e7ec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="struct_i_mesher.html#ac9993c989488690684554da75a23e7ec">ItemWithID</a> (const char *id)</td></tr>
+<tr class="inherit_header pub_methods_class_item_with_i_d"><td colspan="2">Открытые члены унаследованные от <a class="el" href="class_item_with_i_d.html">ItemWithID</a></td></tr>
+<tr class="memitem:ac9993c989488690684554da75a23e7ec pub_methods_class_item_with_i_d" id="r_ac9993c989488690684554da75a23e7ec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ac9993c989488690684554da75a23e7ec">ItemWithID</a> (const char *id)</td></tr>
+<tr class="memitem:ae8c44ab0a981a5eec0216947e90989be pub_methods_class_item_with_i_d" id="r_ae8c44ab0a981a5eec0216947e90989be"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ae8c44ab0a981a5eec0216947e90989be">get_id</a> () const noexcept</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:a7a8def96f31e43bd4d0714dc43116aa7" id="r_a7a8def96f31e43bd4d0714dc43116aa7"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a7a8def96f31e43bd4d0714dc43116aa7">compute_element_area</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample, const uint32_t element_index) override</td></tr>
+<tr class="memdesc:a7a8def96f31e43bd4d0714dc43116aa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Важно переопределить расчёт площадей так, чтобы учитывались компоненты Z, иначе площади будут рассчитываться в проекции на плоскость XY.  <br /></td></tr>
+<tr class="memitem:aacbc91ebce09bb6cb56a8531a82a91c5" id="r_aacbc91ebce09bb6cb56a8531a82a91c5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aacbc91ebce09bb6cb56a8531a82a91c5">normalize</a> (const <a class="el" href="struct_sample.html">Sample</a> &amp;sample, <a class="el" href="struct_sample.html">Sample</a> &amp;sample_new) override</td></tr>
+<tr class="inherit_header pro_methods_class_triangular_mesher"><td colspan="2">Защищенные члены унаследованные от <a class="el" href="class_triangular_mesher.html">TriangularMesher</a></td></tr>
+<tr class="memitem:a61431c757bd8dc3add7779cfb5e71461 pro_methods_class_triangular_mesher" id="r_a61431c757bd8dc3add7779cfb5e71461"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#a61431c757bd8dc3add7779cfb5e71461">recompute_nodes_fields</a> (const <a class="el" href="struct_sample.html">Sample</a> &amp;sample_old, <a class="el" href="struct_sample.html">Sample</a> &amp;sample_new)</td></tr>
+<tr class="memdesc:a61431c757bd8dc3add7779cfb5e71461 pro_methods_class_triangular_mesher"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пересчитывает поля на основе X и Y.  <br /></td></tr>
+<tr class="memitem:a9ed85639a3207d9f713ce42c120ad1fc pro_methods_class_triangular_mesher" id="r_a9ed85639a3207d9f713ce42c120ad1fc"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_triangular_mesher.html#a9ed85639a3207d9f713ce42c120ad1fc">recompute_elements_fields</a> (const <a class="el" href="struct_sample.html">Sample</a> &amp;sample_old, <a class="el" href="struct_sample.html">Sample</a> &amp;sample_new)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Закрытые статические члены</h2></td></tr>
+<tr class="memitem:a78553777fe22b8dbd7d80c38d2489679" id="r_a78553777fe22b8dbd7d80c38d2489679"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a78553777fe22b8dbd7d80c38d2489679">ValidateFlatMesh</a> (const <a class="el" href="struct_sample.html">Sample</a> &amp;sample)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Дополнительные унаследованные члены</h2></td></tr>
+<tr class="inherit_header pub_types_struct_i_mesher"><td colspan="2">Открытые типы унаследованные от <a class="el" href="struct_i_mesher.html">IMesher</a></td></tr>
+<tr class="memitem:a539f755e0723eb8ad25bcc645e350205 pub_types_struct_i_mesher" id="r_a539f755e0723eb8ad25bcc645e350205"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="struct_i_mesher.html#a539f755e0723eb8ad25bcc645e350205">json_t</a> = nlohmann::json</td></tr>
+<tr class="inherit_header pro_attribs_class_item_with_i_d"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="class_item_with_i_d.html">ItemWithID</a></td></tr>
+<tr class="memitem:ae6ce0d2576a69872b3d4897cf76142d9 pro_attribs_class_item_with_i_d" id="r_ae6ce0d2576a69872b3d4897cf76142d9"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="class_item_with_i_d.html#ae6ce0d2576a69872b3d4897cf76142d9">m_id</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Мешер для <a class="el" href="class_viscoplasticity_shell_product_solver.html" title="Класс, для моделирования газовой формовки оболочечных элементов.">ViscoplasticityShellProductSolver</a>. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a7a8def96f31e43bd4d0714dc43116aa7" name="a7a8def96f31e43bd4d0714dc43116aa7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a8def96f31e43bd4d0714dc43116aa7">&#9670;&#160;</a></span>compute_element_area()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double ShellProductMesher::compute_element_area </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const uint32_t</td>          <td class="paramname"><span class="paramname"><em>element_index</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Важно переопределить расчёт площадей так, чтобы учитывались компоненты Z, иначе площади будут рассчитываться в проекции на плоскость XY. </p>
+
+<p>Переопределяет метод предка <a class="el" href="class_triangular_mesher.html#add9f5bfd28695ed9057dd3a45079d719">TriangularMesher</a>.</p>
+
+</div>
+</div>
+<a id="af24e4e82b082327f50e73931f53a25e1" name="af24e4e82b082327f50e73931f53a25e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af24e4e82b082327f50e73931f53a25e1">&#9670;&#160;</a></span>compute_geometric_fields()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ShellProductMesher::compute_geometric_fields </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещает <a class="el" href="struct_i_mesher.html#a25657e8b6c4deea4d0186b36b65f2e32">IMesher</a>.</p>
+
+</div>
+</div>
+<a id="aacbc91ebce09bb6cb56a8531a82a91c5" name="aacbc91ebce09bb6cb56a8531a82a91c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacbc91ebce09bb6cb56a8531a82a91c5">&#9670;&#160;</a></span>normalize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ShellProductMesher::normalize </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample_new</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Переопределяет метод предка <a class="el" href="class_triangular_mesher.html#ab8cb3b0a6e1da9aa00b7926ff72035b3">TriangularMesher</a>.</p>
+
+</div>
+</div>
+<a id="a678489a340b54d4159c0cd28b27d5e14" name="a678489a340b54d4159c0cd28b27d5e14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a678489a340b54d4159c0cd28b27d5e14">&#9670;&#160;</a></span>remesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ShellProductMesher::remesh </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>mesh_edge_length_param</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000020">Необходимо сделать</a></b></dt><dd>Реализовать перестроение для произвольной сетки. </dd></dl>
+
+<p>Замещает <a class="el" href="struct_i_mesher.html#a5dda7b546aeebf3ace178ebab49c0639">IMesher</a>.</p>
+
+</div>
+</div>
+<a id="a78553777fe22b8dbd7d80c38d2489679" name="a78553777fe22b8dbd7d80c38d2489679"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78553777fe22b8dbd7d80c38d2489679">&#9670;&#160;</a></span>ValidateFlatMesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ShellProductMesher::ValidateFlatMesh </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/source/Mesher/3D/<a class="el" href="_shell_product_mesher_8h_source.html">ShellProductMesher.h</a></li>
+<li>core-wrapper/fem/source/Mesher/3D/<a class="el" href="_shell_product_mesher_8cpp.html">ShellProductMesher.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/include/core_wrapper/Primitives/IFemObserver.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_1612bb547362108de5c4412d9a1b7e4e.html">include</a></li><li class="navelem"><a href="dir_5c81fac524cfe80b95a31cddbf4b4034.html">core_wrapper</a></li><li class="navelem"><a href="dir_da71a232c8b1afdf5ab402096bc0bab4.html">Primitives</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">IFemObserver.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_i_fem_observer_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;CoreWrapper_export.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefem.html">fem</a> {</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>    <span class="keyword">class </span><a class="code hl_class" href="classfem_1_1_i_fem_observable.html">IFemObservable</a>;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="foldopen" id="foldopen00008" data-start="{" data-end="};">
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="classfem_1_1_i_fem_observer.html">    8</a></span>    <span class="keyword">class </span>COREWRAPPER_EXPORT <a class="code hl_class" href="classfem_1_1_i_fem_observer.html">IFemObserver</a> {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_fem_observer.html#ae58a3f5538f7e3d09ecf3c461fc608f0">connect</a>(<a class="code hl_class" href="classfem_1_1_i_fem_observable.html">IFemObservable</a>* observable);</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_fem_observer.html#aedd04ea5bb7e8202ab6d6938a9ad8e96">disconnect</a>();</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="classfem_1_1_i_fem_observer.html#a23f9c57870d8144ecc0ecd034e3c842f">   12</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_fem_observer.html#a23f9c57870d8144ecc0ecd034e3c842f">update_fem_data</a>() = 0;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="classfem_1_1_i_fem_observer.html#a344440315fe6a9cd1ee651ae20cd1ac4">   13</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_fem_observer.html#a344440315fe6a9cd1ee651ae20cd1ac4">update_job_data</a>() = 0;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classfem_1_1_i_fem_observer.html#a843ba8d9127507f97c256e5a995f9116">   14</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classfem_1_1_i_fem_observer.html#a843ba8d9127507f97c256e5a995f9116">update_job_state</a>() = 0;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classfem_1_1_i_fem_observer.html#aeb338a4bb8e5ba27fcd014df573b0466">   15</a></span>        <span class="keyword">virtual</span> <a class="code hl_function" href="classfem_1_1_i_fem_observer.html#aeb338a4bb8e5ba27fcd014df573b0466">~IFemObserver</a>() { <a class="code hl_function" href="classfem_1_1_i_fem_observer.html#aedd04ea5bb7e8202ab6d6938a9ad8e96">disconnect</a>(); }</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classfem_1_1_i_fem_observer.html#aa43492fa41838f462cfcc44ac2030f0d">   17</a></span>        <a class="code hl_class" href="classfem_1_1_i_fem_observable.html">IFemObservable</a>* <a class="code hl_variable" href="classfem_1_1_i_fem_observer.html#aa43492fa41838f462cfcc44ac2030f0d">m_observable</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    };</div>
+</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>}</div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observable_html"><div class="ttname"><a href="classfem_1_1_i_fem_observable.html">fem::IFemObservable</a></div><div class="ttdef"><b>Определения</b> IFemObservable.h:13</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html">fem::IFemObserver</a></div><div class="ttdef"><b>Определения</b> IFemObserver.h:8</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html_a23f9c57870d8144ecc0ecd034e3c842f"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html#a23f9c57870d8144ecc0ecd034e3c842f">fem::IFemObserver::update_fem_data</a></div><div class="ttdeci">virtual void update_fem_data()=0</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html_a344440315fe6a9cd1ee651ae20cd1ac4"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html#a344440315fe6a9cd1ee651ae20cd1ac4">fem::IFemObserver::update_job_data</a></div><div class="ttdeci">virtual void update_job_data()=0</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html_a843ba8d9127507f97c256e5a995f9116"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html#a843ba8d9127507f97c256e5a995f9116">fem::IFemObserver::update_job_state</a></div><div class="ttdeci">virtual void update_job_state()=0</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html_aa43492fa41838f462cfcc44ac2030f0d"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html#aa43492fa41838f462cfcc44ac2030f0d">fem::IFemObserver::m_observable</a></div><div class="ttdeci">IFemObservable * m_observable</div><div class="ttdef"><b>Определения</b> IFemObserver.h:17</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html_ae58a3f5538f7e3d09ecf3c461fc608f0"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html#ae58a3f5538f7e3d09ecf3c461fc608f0">fem::IFemObserver::connect</a></div><div class="ttdeci">void connect(IFemObservable *observable)</div><div class="ttdef"><b>Определения</b> IFemObserver.cpp:13</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html_aeb338a4bb8e5ba27fcd014df573b0466"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html#aeb338a4bb8e5ba27fcd014df573b0466">fem::IFemObserver::~IFemObserver</a></div><div class="ttdeci">virtual ~IFemObserver()</div><div class="ttdef"><b>Определения</b> IFemObserver.h:15</div></div>
+<div class="ttc" id="aclassfem_1_1_i_fem_observer_html_aedd04ea5bb7e8202ab6d6938a9ad8e96"><div class="ttname"><a href="classfem_1_1_i_fem_observer.html#aedd04ea5bb7e8202ab6d6938a9ad8e96">fem::IFemObserver::disconnect</a></div><div class="ttdeci">void disconnect()</div><div class="ttdoc">Разрыв ассоциации на случай, если хранимый в ресурсах IFemObservable умрёт раньше,...</div><div class="ttdef"><b>Определения</b> IFemObserver.cpp:24</div></div>
+<div class="ttc" id="anamespacefem_html"><div class="ttname"><a href="namespacefem.html">fem</a></div><div class="ttdoc">TODO docs.</div><div class="ttdef"><b>Определения</b> IController.h:10</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::IController</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>fem</b></li><li class="navelem"><a href="a01122.html">IController</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-methods">Защищенные члены</a> &#124;
+<a href="#pro-attribs">Защищенные данные</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a01119.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::IController<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс, предоставляющий возможности пользователю взаимодействовать с Workflow из <a class="el" href="a01234.html" title="Класс, содержащий контроллеры и рабочие пространства и управляющий взаимодействиями между ними....">WorkflowManager</a> @detail В данном классе есть два потока: 1) Обязательный поток, служащий для обработки процедур (update, echo и т.д.). 2) Опциональный поток, обрабатывающий главный цикл контроллера только при запросе на его асинхронный запуск. Это востребовано в случае, когда контроллеров в итоговом приложении несколько, и они должны работать параллельно друг другу.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00479_source.html">IController.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:af57a9d500663d565950795f272b4283b" id="r_af57a9d500663d565950795f272b4283b"><td class="memItemLeft"><a id="af57a9d500663d565950795f272b4283b" name="af57a9d500663d565950795f272b4283b"></a>
+void&#160;</td><td class="memItemRight"><b>start_main_loop_asynch</b> ()</td></tr>
+<tr class="memdesc:af57a9d500663d565950795f272b4283b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запуск главного цикла контроллера асинхронно в собственном потоке. <br /></td></tr>
+<tr class="memitem:af62372a0386992b431d099a9bfb31145" id="r_af62372a0386992b431d099a9bfb31145"><td class="memItemLeft"><a id="af62372a0386992b431d099a9bfb31145" name="af62372a0386992b431d099a9bfb31145"></a>
+void&#160;</td><td class="memItemRight"><b>start_main_loop_synch</b> ()</td></tr>
+<tr class="memdesc:af62372a0386992b431d099a9bfb31145"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запуск главного цикла контроллера последовательно в вызываемом потоке. <br /></td></tr>
+<tr class="memitem:a155fe5dc11ed18c9362dd9fbe4ea8652" id="r_a155fe5dc11ed18c9362dd9fbe4ea8652"><td class="memItemLeft"><a id="a155fe5dc11ed18c9362dd9fbe4ea8652" name="a155fe5dc11ed18c9362dd9fbe4ea8652"></a>
+bool&#160;</td><td class="memItemRight"><b>is_interruption_requested</b> () const noexcept</td></tr>
+<tr class="memdesc:a155fe5dc11ed18c9362dd9fbe4ea8652"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрошено ли прерывание. <br /></td></tr>
+<tr class="memitem:aad8d10e450c2d24a26bcfbcc2c98e24d" id="r_aad8d10e450c2d24a26bcfbcc2c98e24d"><td class="memItemLeft"><a id="aad8d10e450c2d24a26bcfbcc2c98e24d" name="aad8d10e450c2d24a26bcfbcc2c98e24d"></a>
+void&#160;</td><td class="memItemRight"><b>interrupt_and_wait</b> ()</td></tr>
+<tr class="memdesc:aad8d10e450c2d24a26bcfbcc2c98e24d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прерываем выполнение обоих циклов и дожидаемся финальной обработки текущих задач. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:ae121efd338ba98e042402f78a2f3cf10" id="r_ae121efd338ba98e042402f78a2f3cf10"><td class="memItemLeft"><a id="ae121efd338ba98e042402f78a2f3cf10" name="ae121efd338ba98e042402f78a2f3cf10"></a>
+virtual void&#160;</td><td class="memItemRight"><b>main_loop</b> ()=0</td></tr>
+<tr class="memdesc:ae121efd338ba98e042402f78a2f3cf10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Основной цикл контроллера, который будет выполняться в отдельном потоке. <br /></td></tr>
+<tr class="memitem:a931aa9830360df4d05b0de0f624e3786" id="r_a931aa9830360df4d05b0de0f624e3786"><td class="memItemLeft"><a id="a931aa9830360df4d05b0de0f624e3786" name="a931aa9830360df4d05b0de0f624e3786"></a>
+virtual void&#160;</td><td class="memItemRight"><b>interrupt_main_loop</b> ()=0</td></tr>
+<tr class="memdesc:a931aa9830360df4d05b0de0f624e3786"><td class="mdescLeft">&#160;</td><td class="mdescRight">Остановка основного цикла. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:a743571fa704f49f5a6fcb0b1f1d0309e" id="r_a743571fa704f49f5a6fcb0b1f1d0309e"><td class="memItemLeft"><a id="a743571fa704f49f5a6fcb0b1f1d0309e" name="a743571fa704f49f5a6fcb0b1f1d0309e"></a>
+IJob&#160;</td><td class="memItemRight"><b>m_job_commands</b></td></tr>
+<tr class="memdesc:a743571fa704f49f5a6fcb0b1f1d0309e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поток, обрабатывающий процедуры от пользователя (update, echo и т.д.). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ac0a4677ae84c590bdb6819b1be5cce13" id="r_ac0a4677ae84c590bdb6819b1be5cce13"><td class="memItemLeft"><a id="ac0a4677ae84c590bdb6819b1be5cce13" name="ac0a4677ae84c590bdb6819b1be5cce13"></a>
+IJob&#160;</td><td class="memItemRight"><b>m_job_main_loop</b></td></tr>
+<tr class="memdesc:ac0a4677ae84c590bdb6819b1be5cce13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поток, обрабатывающий главный цикл событий текущего контрола при asynch запуске (может не использоваться в случае synch запуска). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс, предоставляющий возможности пользователю взаимодействовать с Workflow из <a class="el" href="a01234.html" title="Класс, содержащий контроллеры и рабочие пространства и управляющий взаимодействиями между ними....">WorkflowManager</a> @detail В данном классе есть два потока: 1) Обязательный поток, служащий для обработки процедур (update, echo и т.д.). 2) Опциональный поток, обрабатывающий главный цикл контроллера только при запросе на его асинхронный запуск. Это востребовано в случае, когда контроллеров в итоговом приложении несколько, и они должны работать параллельно друг другу. </p>
+</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/include/core_wrapper/<a class="el" href="a00479_source.html">IController.h</a></li>
+<li>core-wrapper/source/<b>IController.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

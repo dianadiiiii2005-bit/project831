@@ -1,0 +1,2191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс Aggregator</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="class_aggregator-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс Aggregator</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс, управляющий моделированием деформационного процесса.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_aggregator_8h_source.html">Aggregator.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a25bca5dde0ea06ed2b3165cc5d3cf148" id="r_a25bca5dde0ea06ed2b3165cc5d3cf148"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a25bca5dde0ea06ed2b3165cc5d3cf148">Aggregator</a> (const <a class="el" href="class_aggregator.html">Aggregator</a> &amp;)=delete</td></tr>
+<tr class="memitem:a9e68ce26c3d1d57f963a3ec0a597e10d" id="r_a9e68ce26c3d1d57f963a3ec0a597e10d"><td class="memItemLeft"><a class="el" href="class_aggregator.html">Aggregator</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9e68ce26c3d1d57f963a3ec0a597e10d">operator=</a> (const <a class="el" href="class_aggregator.html">Aggregator</a> &amp;)=delete</td></tr>
+<tr class="memitem:a6a308c0bdc71a78e73fa208dd56b8731" id="r_a6a308c0bdc71a78e73fa208dd56b8731"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6a308c0bdc71a78e73fa208dd56b8731">add_sample</a> (const char *sample_id, const char *str_json)</td></tr>
+<tr class="memitem:a7dffd3e2ae9a35c3569a6551deb66ac8" id="r_a7dffd3e2ae9a35c3569a6551deb66ac8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7dffd3e2ae9a35c3569a6551deb66ac8">set_material</a> (const char *sample_id, const char *str_json)</td></tr>
+<tr class="memitem:ac4413a0c7320d35d9e4dba83c22cdb1d" id="r_ac4413a0c7320d35d9e4dba83c22cdb1d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac4413a0c7320d35d9e4dba83c22cdb1d">add_instrument</a> (const char *instrument_id, const char *str_json)</td></tr>
+<tr class="memitem:a02a41c0d01bf036ce571ac589ce7fe43" id="r_a02a41c0d01bf036ce571ac589ce7fe43"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a02a41c0d01bf036ce571ac589ce7fe43">get_sample_json</a> (const char *sample_id, char *json_str)</td></tr>
+<tr class="memitem:a935cf35c17af911d1c8690f77956516e" id="r_a935cf35c17af911d1c8690f77956516e"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a935cf35c17af911d1c8690f77956516e">get_material_json</a> (const char *sample_id, char *json_str)</td></tr>
+<tr class="memitem:a9848fdf2f0acb34ab2524ec1a317edb9" id="r_a9848fdf2f0acb34ab2524ec1a317edb9"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a9848fdf2f0acb34ab2524ec1a317edb9">get_instrument_json</a> (const char *instrument_id, char *json_str)</td></tr>
+<tr class="memitem:adc140a09a6e5a5b5c388bb24adde8782" id="r_adc140a09a6e5a5b5c388bb24adde8782"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#adc140a09a6e5a5b5c388bb24adde8782">get_sample_ids</a> (char *str_json)</td></tr>
+<tr class="memitem:af676a0b01c03a3702f1c4c1f3f511aed" id="r_af676a0b01c03a3702f1c4c1f3f511aed"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#af676a0b01c03a3702f1c4c1f3f511aed">get_sample_nodes_data_ids</a> (const char *sample_id, char *str_json)</td></tr>
+<tr class="memitem:adb0064262bd2b5b8832f9c2f29412a03" id="r_adb0064262bd2b5b8832f9c2f29412a03"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#adb0064262bd2b5b8832f9c2f29412a03">get_sample_elements_data_ids</a> (const char *sample_id, char *str_json)</td></tr>
+<tr class="memitem:a79f7aded39cb59018020966358c00d51" id="r_a79f7aded39cb59018020966358c00d51"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a79f7aded39cb59018020966358c00d51">get_sample_bounds_data_ids</a> (const char *sample_id, char *str_json)</td></tr>
+<tr class="memitem:a5ab270ae6262e8b1a72efcd49901fc4d" id="r_a5ab270ae6262e8b1a72efcd49901fc4d"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5ab270ae6262e8b1a72efcd49901fc4d">get_sample_nodes_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a5ab270ae6262e8b1a72efcd49901fc4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число узлов образца.  <br /></td></tr>
+<tr class="memitem:a7eab6a9ddecf30a426ed882f29e5c7c8" id="r_a7eab6a9ddecf30a426ed882f29e5c7c8"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a7eab6a9ddecf30a426ed882f29e5c7c8">get_sample_nodes_bound_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a7eab6a9ddecf30a426ed882f29e5c7c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число граничных узлов образца.  <br /></td></tr>
+<tr class="memitem:ad6b21ec94d04031a52309cb0f1f4e371" id="r_ad6b21ec94d04031a52309cb0f1f4e371"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad6b21ec94d04031a52309cb0f1f4e371">get_sample_elements_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:ad6b21ec94d04031a52309cb0f1f4e371"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число элементов образца.  <br /></td></tr>
+<tr class="memitem:a4e7c890b8889e6f14f106fb4af0efb2f" id="r_a4e7c890b8889e6f14f106fb4af0efb2f"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a4e7c890b8889e6f14f106fb4af0efb2f">get_sample_elements_bound_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a4e7c890b8889e6f14f106fb4af0efb2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число граничных элементов образца.  <br /></td></tr>
+<tr class="memitem:a82d887ea58434ec228abd9645ced9067" id="r_a82d887ea58434ec228abd9645ced9067"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a82d887ea58434ec228abd9645ced9067">get_sample_nodes_in_element_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a82d887ea58434ec228abd9645ced9067"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число узлов в элементе образца.  <br /></td></tr>
+<tr class="memitem:a74fd9f1efe3a17b41e54c2e21f301eff" id="r_a74fd9f1efe3a17b41e54c2e21f301eff"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a74fd9f1efe3a17b41e54c2e21f301eff">get_sample_nodes_in_bound_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a74fd9f1efe3a17b41e54c2e21f301eff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число узлов в сегменте границы образца.  <br /></td></tr>
+<tr class="memitem:a6f9e3d8d80e34b8a3b4274dea9ef93dc" id="r_a6f9e3d8d80e34b8a3b4274dea9ef93dc"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a6f9e3d8d80e34b8a3b4274dea9ef93dc">get_sample_nodes_bound_ids</a> (const char *sample_id, uint32_t *nodes_ids_ptr)</td></tr>
+<tr class="memitem:a8cd37917c64514f46547355cd9d1bdc7" id="r_a8cd37917c64514f46547355cd9d1bdc7"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a8cd37917c64514f46547355cd9d1bdc7">get_sample_elements_bound_ids</a> (const char *sample_id, uint32_t *elements_ids_ptr)</td></tr>
+<tr class="memitem:ace79aba163c897bc72f308c098af8b35" id="r_ace79aba163c897bc72f308c098af8b35"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ace79aba163c897bc72f308c098af8b35">get_sample_nodes_ids_in_elements</a> (const char *sample_id, uint32_t *ptr_indices)</td></tr>
+<tr class="memitem:a0f451ceee5bb048b337c6f22ad40ad99" id="r_a0f451ceee5bb048b337c6f22ad40ad99"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0f451ceee5bb048b337c6f22ad40ad99">get_sample_nodes_ids_in_bounds</a> (const char *sample_id, uint32_t *ptr_indices)</td></tr>
+<tr class="memitem:a2dcd6cff6585ba11bbf69f51a5d8660d" id="r_a2dcd6cff6585ba11bbf69f51a5d8660d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2dcd6cff6585ba11bbf69f51a5d8660d">get_sample_nodes_data</a> (const char *sample_id, const char *field_id, double *data)</td></tr>
+<tr class="memitem:a399847c0f0e3c638dbeee9d754a484ce" id="r_a399847c0f0e3c638dbeee9d754a484ce"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a399847c0f0e3c638dbeee9d754a484ce">get_sample_elements_data</a> (const char *sample_id, const char *field_id, double *data)</td></tr>
+<tr class="memitem:a059f93fe4f052c477de80244333b17e2" id="r_a059f93fe4f052c477de80244333b17e2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a059f93fe4f052c477de80244333b17e2">get_sample_bounds_data</a> (const char *sample_id, const char *field_id, double *data)</td></tr>
+<tr class="memitem:ae27599e76bc9015aac6e2081d7dcfd7d" id="r_ae27599e76bc9015aac6e2081d7dcfd7d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae27599e76bc9015aac6e2081d7dcfd7d">set_sample_nodes_number</a> (const char *sample_id, uint32_t nodes_number)</td></tr>
+<tr class="memdesc:ae27599e76bc9015aac6e2081d7dcfd7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число узлов в образец.  <br /></td></tr>
+<tr class="memitem:a1b8c8cbae64bef2bf70ec20a959c6bdb" id="r_a1b8c8cbae64bef2bf70ec20a959c6bdb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1b8c8cbae64bef2bf70ec20a959c6bdb">set_sample_elements_number</a> (const char *sample_id, uint32_t elements_number)</td></tr>
+<tr class="memdesc:a1b8c8cbae64bef2bf70ec20a959c6bdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число элементов в образец.  <br /></td></tr>
+<tr class="memitem:a5656b28d880eb469139a5c3d2a8b4c3f" id="r_a5656b28d880eb469139a5c3d2a8b4c3f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5656b28d880eb469139a5c3d2a8b4c3f">set_sample_nodes_in_element_number</a> (const char *sample_id, uint32_t nodes_in_element_number)</td></tr>
+<tr class="memitem:a17aecf3c415e3f4e4697c54d276a01c0" id="r_a17aecf3c415e3f4e4697c54d276a01c0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a17aecf3c415e3f4e4697c54d276a01c0">set_sample_nodes_data</a> (const char *sample_id, const char *field_id, const double *const data)</td></tr>
+<tr class="memitem:a64e4de24992a30577252df65a8459e5d" id="r_a64e4de24992a30577252df65a8459e5d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a64e4de24992a30577252df65a8459e5d">set_sample_elements_data</a> (const char *sample_id, const char *field_id, const double *const data)</td></tr>
+<tr class="memitem:aa9630f3769a74b11b5d09257ec4dfd46" id="r_aa9630f3769a74b11b5d09257ec4dfd46"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa9630f3769a74b11b5d09257ec4dfd46">set_sample_nodes_ids_in_elements</a> (const char *sample_id, const uint32_t *const ptr_indices)</td></tr>
+<tr class="memitem:aaf16e7453de9ace104fd1290787af46a" id="r_aaf16e7453de9ace104fd1290787af46a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaf16e7453de9ace104fd1290787af46a">prepare_sample</a> (const char *sample_id)</td></tr>
+<tr class="memitem:a02150595f460af833f6c1c6ab3c9e7ef" id="r_a02150595f460af833f6c1c6ab3c9e7ef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a02150595f460af833f6c1c6ab3c9e7ef">remesh</a> (const char *sample_id, double mesh_edge_length)</td></tr>
+<tr class="memitem:a09d68a7172d896445bc09855ef397196" id="r_a09d68a7172d896445bc09855ef397196"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a09d68a7172d896445bc09855ef397196">remove_sample</a> (const char *sample_id)</td></tr>
+<tr class="memitem:a9f9b366188a483c4e46ff2d2d4406d99" id="r_a9f9b366188a483c4e46ff2d2d4406d99"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9f9b366188a483c4e46ff2d2d4406d99">remove_all_samples</a> ()</td></tr>
+<tr class="memitem:a196d430fd940a9ba86c885cbe8fadcfa" id="r_a196d430fd940a9ba86c885cbe8fadcfa"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a196d430fd940a9ba86c885cbe8fadcfa">get_instrument_ids</a> (char *str_json)</td></tr>
+<tr class="memitem:a47592f007ef4836a542f94eb43355754" id="r_a47592f007ef4836a542f94eb43355754"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a47592f007ef4836a542f94eb43355754">get_instrument_nodes_data_ids</a> (const char *instrument_id, char *str_json)</td></tr>
+<tr class="memitem:a8fe54026a0de7335f8e27dbf4a42d407" id="r_a8fe54026a0de7335f8e27dbf4a42d407"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a8fe54026a0de7335f8e27dbf4a42d407">get_instrument_nodes_number</a> (const char *instrument_id)</td></tr>
+<tr class="memitem:a4998f5e8b42ff23b4079f48416e4a4f0" id="r_a4998f5e8b42ff23b4079f48416e4a4f0"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a4998f5e8b42ff23b4079f48416e4a4f0">get_instrument_faces_number</a> (const char *instrument_id)</td></tr>
+<tr class="memitem:a5c55981ef20a9a5d81a10874fd0c9559" id="r_a5c55981ef20a9a5d81a10874fd0c9559"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5c55981ef20a9a5d81a10874fd0c9559">get_instrument_edges_number</a> (const char *instrument_id)</td></tr>
+<tr class="memitem:a20e1607d61fe69f5ee226985059a1641" id="r_a20e1607d61fe69f5ee226985059a1641"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a20e1607d61fe69f5ee226985059a1641">get_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, double *data)</td></tr>
+<tr class="memitem:acbc191ae85f3d7a8016fa8eb366a12fa" id="r_acbc191ae85f3d7a8016fa8eb366a12fa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acbc191ae85f3d7a8016fa8eb366a12fa">get_instrument_faces</a> (const char *instrument_id, <a class="el" href="struct_face.html">Face</a> *faces_data)</td></tr>
+<tr class="memitem:acf5b6124d0b6b0ae0b9d35a2daa61055" id="r_acf5b6124d0b6b0ae0b9d35a2daa61055"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acf5b6124d0b6b0ae0b9d35a2daa61055">get_instrument_edges</a> (const char *instrument_id, <a class="el" href="struct_half_edge.html">HalfEdge</a> *edges_data)</td></tr>
+<tr class="memitem:a4465f1dfe5a4cff6948f49a45ba93566" id="r_a4465f1dfe5a4cff6948f49a45ba93566"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a4465f1dfe5a4cff6948f49a45ba93566">get_instrument_force</a> (const char *instrument_id)</td></tr>
+<tr class="memitem:a2c8043ceb6203facbaab2dc27945a434" id="r_a2c8043ceb6203facbaab2dc27945a434"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a2c8043ceb6203facbaab2dc27945a434">get_instrument_force_by_XZ</a> (const char *sample_id)</td></tr>
+<tr class="memitem:aecdea9446b40667ff2cef98271ec4bc7" id="r_aecdea9446b40667ff2cef98271ec4bc7"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aecdea9446b40667ff2cef98271ec4bc7">get_instrument_force_by_power</a> (const char *sample_id, const char *instrument_id)</td></tr>
+<tr class="memitem:a4eb86fa78d46af17e5721d12e150d54b" id="r_a4eb86fa78d46af17e5721d12e150d54b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4eb86fa78d46af17e5721d12e150d54b">set_instrument_nodes_number</a> (const char *instrument_id, uint32_t nodes_number)</td></tr>
+<tr class="memdesc:a4eb86fa78d46af17e5721d12e150d54b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число узлов в образец.  <br /></td></tr>
+<tr class="memitem:a1622e0314adc092681ba1204049c62fb" id="r_a1622e0314adc092681ba1204049c62fb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1622e0314adc092681ba1204049c62fb">set_instrument_faces_and_edges_number</a> (const char *instrument_id, uint32_t faces_number, uint32_t edges_number)</td></tr>
+<tr class="memdesc:a1622e0314adc092681ba1204049c62fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число узлов в образец.  <br /></td></tr>
+<tr class="memitem:a894ebacf60623a46b6aaee22edf0e1cd" id="r_a894ebacf60623a46b6aaee22edf0e1cd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a894ebacf60623a46b6aaee22edf0e1cd">set_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, const double *const data)</td></tr>
+<tr class="memitem:a32472eb8eb0825adb46f9988bb3bd192" id="r_a32472eb8eb0825adb46f9988bb3bd192"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a32472eb8eb0825adb46f9988bb3bd192">set_instrument_faces</a> (const char *instrument_id, const <a class="el" href="struct_face.html">Face</a> *const faces_data)</td></tr>
+<tr class="memitem:aec15cf7d8967c047eb4622b2d13449ec" id="r_aec15cf7d8967c047eb4622b2d13449ec"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aec15cf7d8967c047eb4622b2d13449ec">set_instrument_edges</a> (const char *instrument_id, const <a class="el" href="struct_half_edge.html">HalfEdge</a> *const edges_data)</td></tr>
+<tr class="memitem:a8068c71263c9d763bb7aa77ec2bfcfef" id="r_a8068c71263c9d763bb7aa77ec2bfcfef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8068c71263c9d763bb7aa77ec2bfcfef">set_instrument_task</a> (const char *instrument_id, const char *task_json)</td></tr>
+<tr class="memitem:ac3dc82ffaf882516aad82d4357645985" id="r_ac3dc82ffaf882516aad82d4357645985"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac3dc82ffaf882516aad82d4357645985">remove_instrument</a> (const char *instrument_id)</td></tr>
+<tr class="memitem:ae0e1d8bee45b31aaf90f0827ee0ce5a6" id="r_ae0e1d8bee45b31aaf90f0827ee0ce5a6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae0e1d8bee45b31aaf90f0827ee0ce5a6">remove_all_instruments</a> ()</td></tr>
+<tr class="memitem:a325c50caf43eb3e9a988a0d7c5881474" id="r_a325c50caf43eb3e9a988a0d7c5881474"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a325c50caf43eb3e9a988a0d7c5881474">set_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
+<tr class="memitem:ae30eb2e672973060b7cf8f8f682d5e36" id="r_ae30eb2e672973060b7cf8f8f682d5e36"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae30eb2e672973060b7cf8f8f682d5e36">remove_boundary_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
+<tr class="memitem:a6e2f46fcfca4748ff1e44a7ea3ce0771" id="r_a6e2f46fcfca4748ff1e44a7ea3ce0771"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6e2f46fcfca4748ff1e44a7ea3ce0771">clear_boundary_fem_solution</a> ()</td></tr>
+<tr class="memitem:a346644feea1fb6e4efa8c4f779051d59" id="r_a346644feea1fb6e4efa8c4f779051d59"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a346644feea1fb6e4efa8c4f779051d59">set_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
+<tr class="memitem:aa4d962a0dd6ce83e80553f7343cf5ccb" id="r_aa4d962a0dd6ce83e80553f7343cf5ccb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa4d962a0dd6ce83e80553f7343cf5ccb">remove_boundary_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
+<tr class="memitem:a5df82daf5f525e7161babe20a9137dec" id="r_a5df82daf5f525e7161babe20a9137dec"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5df82daf5f525e7161babe20a9137dec">clear_boundary_fem_rhs</a> ()</td></tr>
+<tr class="memitem:a8166c183209069fcea95e7224638b4fd" id="r_a8166c183209069fcea95e7224638b4fd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8166c183209069fcea95e7224638b4fd">set_mesher</a> (const char *mesher_id)</td></tr>
+<tr class="memitem:a9fdaf0a9b55f6b1ade4d7c5a414eea0f" id="r_a9fdaf0a9b55f6b1ade4d7c5a414eea0f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9fdaf0a9b55f6b1ade4d7c5a414eea0f">set_solver</a> (const char *solver_id)</td></tr>
+<tr class="memitem:af26101811462628bf2108a359f2473bc" id="r_af26101811462628bf2108a359f2473bc"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#af26101811462628bf2108a359f2473bc">get_mesher_id</a> (char *mesher_id)</td></tr>
+<tr class="memitem:ad9c728e91706cca575cfaa5790169db7" id="r_ad9c728e91706cca575cfaa5790169db7"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad9c728e91706cca575cfaa5790169db7">get_solver_id</a> (char *solver_id)</td></tr>
+<tr class="memitem:a09bb2e5e328cb6306c2cb1fc38df55ec" id="r_a09bb2e5e328cb6306c2cb1fc38df55ec"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a09bb2e5e328cb6306c2cb1fc38df55ec">get_solver_ids</a> (char *str_json)</td></tr>
+<tr class="memitem:a33f479eeb108371420f20399e40315c0" id="r_a33f479eeb108371420f20399e40315c0"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a33f479eeb108371420f20399e40315c0">get_mesher_ids</a> (char *str_json)</td></tr>
+<tr class="memitem:a396e97d32cd251d3959456ac1578c88a" id="r_a396e97d32cd251d3959456ac1578c88a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a396e97d32cd251d3959456ac1578c88a">set_iteration_error</a> (double iteration_error)</td></tr>
+<tr class="memitem:a3519dba034d47370455a76fc8957fe60" id="r_a3519dba034d47370455a76fc8957fe60"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3519dba034d47370455a76fc8957fe60">set_iterations_per_step_maximum_number</a> (uint32_t iterations_number)</td></tr>
+<tr class="memitem:a35f0c28efe272e0d5de713257aafc4c1" id="r_a35f0c28efe272e0d5de713257aafc4c1"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a35f0c28efe272e0d5de713257aafc4c1">get_iteration_error</a> () noexcept</td></tr>
+<tr class="memitem:aa8858073b0556980de3f5aa6e905a85e" id="r_aa8858073b0556980de3f5aa6e905a85e"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aa8858073b0556980de3f5aa6e905a85e">get_iterations_per_step_current_number</a> () noexcept</td></tr>
+<tr class="memitem:a12b0bd8f132a4bea6c1ff59143bd7931" id="r_a12b0bd8f132a4bea6c1ff59143bd7931"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a12b0bd8f132a4bea6c1ff59143bd7931">get_iterations_per_step_maximum_number</a> () noexcept</td></tr>
+<tr class="memitem:a15b7ecbee6fc0251573797d4a1fb8bba" id="r_a15b7ecbee6fc0251573797d4a1fb8bba"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a15b7ecbee6fc0251573797d4a1fb8bba">set_solver_task</a> (const char *task_json)</td></tr>
+<tr class="memitem:a45e5f744c73d40fe4039d03f2ced138a" id="r_a45e5f744c73d40fe4039d03f2ced138a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a45e5f744c73d40fe4039d03f2ced138a">set_step_duration</a> (double step_duration)</td></tr>
+<tr class="memitem:a8d432eb8c222370b087f6a4439f9a30a" id="r_a8d432eb8c222370b087f6a4439f9a30a"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a8d432eb8c222370b087f6a4439f9a30a">get_step_duration</a> () noexcept</td></tr>
+<tr class="memdesc:a8d432eb8c222370b087f6a4439f9a30a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает длительность шага моделирования в секундах.  <br /></td></tr>
+<tr class="memitem:ac0495731fbc7c8902dfe35b90ab2b462" id="r_ac0495731fbc7c8902dfe35b90ab2b462"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac0495731fbc7c8902dfe35b90ab2b462">compute_solution</a> ()</td></tr>
+<tr class="memitem:aa67deafa99451b22210e2c69fd4482e1" id="r_aa67deafa99451b22210e2c69fd4482e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa67deafa99451b22210e2c69fd4482e1">apply_solution</a> ()</td></tr>
+<tr class="memitem:aa76b7de3128d44e7af9873aeb72652fe" id="r_aa76b7de3128d44e7af9873aeb72652fe"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#aa76b7de3128d44e7af9873aeb72652fe">get_error_description</a> ()</td></tr>
+<tr class="memdesc:aa76b7de3128d44e7af9873aeb72652fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает строковое описание возведенной ошибки.  <br /></td></tr>
+<tr class="memitem:a3ab95d53115a4cdb6412574f196ab89e" id="r_a3ab95d53115a4cdb6412574f196ab89e"><td class="memItemLeft"><a class="el" href="class_i_solver.html">ISolver</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3ab95d53115a4cdb6412574f196ab89e">get_solver</a> ()</td></tr>
+<tr class="memitem:afb95bac1d357184d24d85eedafb96a93" id="r_afb95bac1d357184d24d85eedafb96a93"><td class="memItemLeft"><a class="el" href="struct_i_mesher.html">IMesher</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afb95bac1d357184d24d85eedafb96a93">get_mesher</a> ()</td></tr>
+<tr class="memitem:a88d3b5c97bff2d0732b982f80312a377" id="r_a88d3b5c97bff2d0732b982f80312a377"><td class="memItemLeft"><a class="el" href="struct_translator.html">Translator</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a88d3b5c97bff2d0732b982f80312a377">get_translator</a> () noexcept</td></tr>
+<tr class="memitem:a885b49e607f48712101bee3b57595cc5" id="r_a885b49e607f48712101bee3b57595cc5"><td class="memItemLeft"><a class="el" href="struct_parser.html">Parser</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a885b49e607f48712101bee3b57595cc5">get_parser</a> () noexcept</td></tr>
+<tr class="memitem:a3fd58e984dc4ae53a1d44e2d511968d5" id="r_a3fd58e984dc4ae53a1d44e2d511968d5"><td class="memItemLeft"><a class="el" href="struct_model.html">Model</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3fd58e984dc4ae53a1d44e2d511968d5">get_model</a> () noexcept</td></tr>
+<tr class="memitem:aab96c4a12947539bbfe52724f623c0a0" id="r_aab96c4a12947539bbfe52724f623c0a0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aab96c4a12947539bbfe52724f623c0a0">check_model_ready</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:a02eff76d67d0549e8dce03a4ad1c7749" id="r_a02eff76d67d0549e8dce03a4ad1c7749"><td class="memItemLeft">static <a class="el" href="class_aggregator.html">Aggregator</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a02eff76d67d0549e8dce03a4ad1c7749">Instance</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a5ea92877f1b7ce0d642fb0ef11a87b26" id="r_a5ea92877f1b7ce0d642fb0ef11a87b26"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5ea92877f1b7ce0d642fb0ef11a87b26">Aggregator</a> ()</td></tr>
+<tr class="memdesc:a5ea92877f1b7ce0d642fb0ef11a87b26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создаёт фабрики материалов, солверов и мешеров  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a66ad9f81d1d3588df21cff9b127288fc" id="r_a66ad9f81d1d3588df21cff9b127288fc"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="class_i_solver.html">ISolver</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a66ad9f81d1d3588df21cff9b127288fc">m_ptr_solver</a> = nullptr</td></tr>
+<tr class="memitem:a8f9992ff47fe3edcb5ed6e5fa218b401" id="r_a8f9992ff47fe3edcb5ed6e5fa218b401"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="struct_i_mesher.html">IMesher</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8f9992ff47fe3edcb5ed6e5fa218b401">m_ptr_mesher</a> = nullptr</td></tr>
+<tr class="memitem:aefead81589b22469e207a23dda2312f8" id="r_aefead81589b22469e207a23dda2312f8"><td class="memItemLeft"><a class="el" href="struct_translator.html">Translator</a>&#160;</td><td class="memItemRight"><a class="el" href="#aefead81589b22469e207a23dda2312f8">m_translator</a></td></tr>
+<tr class="memitem:a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff" id="r_a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff"><td class="memItemLeft"><a class="el" href="struct_parser.html">Parser</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff">m_parser</a></td></tr>
+<tr class="memitem:a3e28b6b547fd9f15a9ae3627ea22f172" id="r_a3e28b6b547fd9f15a9ae3627ea22f172"><td class="memItemLeft"><a class="el" href="struct_model.html">Model</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e28b6b547fd9f15a9ae3627ea22f172">m_model</a></td></tr>
+<tr class="memitem:aed2548e2cb8daddbb5d56d4a177e4a98" id="r_aed2548e2cb8daddbb5d56d4a177e4a98"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aed2548e2cb8daddbb5d56d4a177e4a98">m_error_buf</a> = &quot;Everything is OK.&quot;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс, управляющий моделированием деформационного процесса. </p>
+<p>Класс, отвечающий за работу с состояниями и мониторинг ошибок. Содержит в себе Solver с функционалом, необходимым для задания начальных параметров инструмента деформации и образца, а также основные методы, контролирующие процесс моделирования. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a25bca5dde0ea06ed2b3165cc5d3cf148" name="a25bca5dde0ea06ed2b3165cc5d3cf148"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25bca5dde0ea06ed2b3165cc5d3cf148">&#9670;&#160;</a></span>Aggregator() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Aggregator::Aggregator </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_aggregator.html">Aggregator</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5ea92877f1b7ce0d642fb0ef11a87b26" name="a5ea92877f1b7ce0d642fb0ef11a87b26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ea92877f1b7ce0d642fb0ef11a87b26">&#9670;&#160;</a></span>Aggregator() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Aggregator::Aggregator </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Создаёт фабрики материалов, солверов и мешеров </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ac4413a0c7320d35d9e4dba83c22cdb1d" name="ac4413a0c7320d35d9e4dba83c22cdb1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4413a0c7320d35d9e4dba83c22cdb1d">&#9670;&#160;</a></span>add_instrument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::add_instrument </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6a308c0bdc71a78e73fa208dd56b8731" name="a6a308c0bdc71a78e73fa208dd56b8731"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a308c0bdc71a78e73fa208dd56b8731">&#9670;&#160;</a></span>add_sample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::add_sample </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa67deafa99451b22210e2c69fd4482e1" name="aa67deafa99451b22210e2c69fd4482e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa67deafa99451b22210e2c69fd4482e1">&#9670;&#160;</a></span>apply_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::apply_solution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000005">Необходимо сделать</a></b></dt><dd>в случае вращения инструмента нужно будет m_ptr_mesher-&gt;compute_normals(instrument); </dd></dl>
+
+</div>
+</div>
+<a id="aab96c4a12947539bbfe52724f623c0a0" name="aab96c4a12947539bbfe52724f623c0a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab96c4a12947539bbfe52724f623c0a0">&#9670;&#160;</a></span>check_model_ready()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Aggregator::check_model_ready </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5df82daf5f525e7161babe20a9137dec" name="a5df82daf5f525e7161babe20a9137dec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5df82daf5f525e7161babe20a9137dec">&#9670;&#160;</a></span>clear_boundary_fem_rhs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::clear_boundary_fem_rhs </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6e2f46fcfca4748ff1e44a7ea3ce0771" name="a6e2f46fcfca4748ff1e44a7ea3ce0771"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e2f46fcfca4748ff1e44a7ea3ce0771">&#9670;&#160;</a></span>clear_boundary_fem_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::clear_boundary_fem_solution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac0495731fbc7c8902dfe35b90ab2b462" name="ac0495731fbc7c8902dfe35b90ab2b462"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0495731fbc7c8902dfe35b90ab2b462">&#9670;&#160;</a></span>compute_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::compute_solution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa76b7de3128d44e7af9873aeb72652fe" name="aa76b7de3128d44e7af9873aeb72652fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa76b7de3128d44e7af9873aeb72652fe">&#9670;&#160;</a></span>get_error_description()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * Aggregator::get_error_description </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает строковое описание возведенной ошибки. </p>
+
+</div>
+</div>
+<a id="acf5b6124d0b6b0ae0b9d35a2daa61055" name="acf5b6124d0b6b0ae0b9d35a2daa61055"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf5b6124d0b6b0ae0b9d35a2daa61055">&#9670;&#160;</a></span>get_instrument_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_instrument_edges </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_half_edge.html">HalfEdge</a> *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5c55981ef20a9a5d81a10874fd0c9559" name="a5c55981ef20a9a5d81a10874fd0c9559"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c55981ef20a9a5d81a10874fd0c9559">&#9670;&#160;</a></span>get_instrument_edges_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_instrument_edges_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acbc191ae85f3d7a8016fa8eb366a12fa" name="acbc191ae85f3d7a8016fa8eb366a12fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbc191ae85f3d7a8016fa8eb366a12fa">&#9670;&#160;</a></span>get_instrument_faces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_instrument_faces </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_face.html">Face</a> *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4998f5e8b42ff23b4079f48416e4a4f0" name="a4998f5e8b42ff23b4079f48416e4a4f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4998f5e8b42ff23b4079f48416e4a4f0">&#9670;&#160;</a></span>get_instrument_faces_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_instrument_faces_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4465f1dfe5a4cff6948f49a45ba93566" name="a4465f1dfe5a4cff6948f49a45ba93566"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4465f1dfe5a4cff6948f49a45ba93566">&#9670;&#160;</a></span>get_instrument_force()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Aggregator::get_instrument_force </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000008">Необходимо сделать</a></b></dt><dd>Написать реализацию </dd></dl>
+
+</div>
+</div>
+<a id="aecdea9446b40667ff2cef98271ec4bc7" name="aecdea9446b40667ff2cef98271ec4bc7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecdea9446b40667ff2cef98271ec4bc7">&#9670;&#160;</a></span>get_instrument_force_by_power()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Aggregator::get_instrument_force_by_power </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2c8043ceb6203facbaab2dc27945a434" name="a2c8043ceb6203facbaab2dc27945a434"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c8043ceb6203facbaab2dc27945a434">&#9670;&#160;</a></span>get_instrument_force_by_XZ()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Aggregator::get_instrument_force_by_XZ </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a196d430fd940a9ba86c885cbe8fadcfa" name="a196d430fd940a9ba86c885cbe8fadcfa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a196d430fd940a9ba86c885cbe8fadcfa">&#9670;&#160;</a></span>get_instrument_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_instrument_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9848fdf2f0acb34ab2524ec1a317edb9" name="a9848fdf2f0acb34ab2524ec1a317edb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9848fdf2f0acb34ab2524ec1a317edb9">&#9670;&#160;</a></span>get_instrument_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_instrument_json </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>json_str</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a20e1607d61fe69f5ee226985059a1641" name="a20e1607d61fe69f5ee226985059a1641"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20e1607d61fe69f5ee226985059a1641">&#9670;&#160;</a></span>get_instrument_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_instrument_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a47592f007ef4836a542f94eb43355754" name="a47592f007ef4836a542f94eb43355754"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47592f007ef4836a542f94eb43355754">&#9670;&#160;</a></span>get_instrument_nodes_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_instrument_nodes_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8fe54026a0de7335f8e27dbf4a42d407" name="a8fe54026a0de7335f8e27dbf4a42d407"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fe54026a0de7335f8e27dbf4a42d407">&#9670;&#160;</a></span>get_instrument_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_instrument_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a35f0c28efe272e0d5de713257aafc4c1" name="a35f0c28efe272e0d5de713257aafc4c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35f0c28efe272e0d5de713257aafc4c1">&#9670;&#160;</a></span>get_iteration_error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Aggregator::get_iteration_error </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa8858073b0556980de3f5aa6e905a85e" name="aa8858073b0556980de3f5aa6e905a85e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8858073b0556980de3f5aa6e905a85e">&#9670;&#160;</a></span>get_iterations_per_step_current_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_iterations_per_step_current_number </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a12b0bd8f132a4bea6c1ff59143bd7931" name="a12b0bd8f132a4bea6c1ff59143bd7931"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12b0bd8f132a4bea6c1ff59143bd7931">&#9670;&#160;</a></span>get_iterations_per_step_maximum_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_iterations_per_step_maximum_number </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a935cf35c17af911d1c8690f77956516e" name="a935cf35c17af911d1c8690f77956516e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a935cf35c17af911d1c8690f77956516e">&#9670;&#160;</a></span>get_material_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_material_json </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>json_str</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afb95bac1d357184d24d85eedafb96a93" name="afb95bac1d357184d24d85eedafb96a93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb95bac1d357184d24d85eedafb96a93">&#9670;&#160;</a></span>get_mesher()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_mesher.html">IMesher</a> &amp; Aggregator::get_mesher </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af26101811462628bf2108a359f2473bc" name="af26101811462628bf2108a359f2473bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af26101811462628bf2108a359f2473bc">&#9670;&#160;</a></span>get_mesher_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_mesher_id </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>mesher_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a33f479eeb108371420f20399e40315c0" name="a33f479eeb108371420f20399e40315c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33f479eeb108371420f20399e40315c0">&#9670;&#160;</a></span>get_mesher_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_mesher_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3fd58e984dc4ae53a1d44e2d511968d5" name="a3fd58e984dc4ae53a1d44e2d511968d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fd58e984dc4ae53a1d44e2d511968d5">&#9670;&#160;</a></span>get_model()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_model.html">Model</a> &amp; Aggregator::get_model </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a885b49e607f48712101bee3b57595cc5" name="a885b49e607f48712101bee3b57595cc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a885b49e607f48712101bee3b57595cc5">&#9670;&#160;</a></span>get_parser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_parser.html">Parser</a> &amp; Aggregator::get_parser </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a059f93fe4f052c477de80244333b17e2" name="a059f93fe4f052c477de80244333b17e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a059f93fe4f052c477de80244333b17e2">&#9670;&#160;</a></span>get_sample_bounds_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_sample_bounds_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a79f7aded39cb59018020966358c00d51" name="a79f7aded39cb59018020966358c00d51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79f7aded39cb59018020966358c00d51">&#9670;&#160;</a></span>get_sample_bounds_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_bounds_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8cd37917c64514f46547355cd9d1bdc7" name="a8cd37917c64514f46547355cd9d1bdc7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cd37917c64514f46547355cd9d1bdc7">&#9670;&#160;</a></span>get_sample_elements_bound_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_elements_bound_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>elements_ids_ptr</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4e7c890b8889e6f14f106fb4af0efb2f" name="a4e7c890b8889e6f14f106fb4af0efb2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e7c890b8889e6f14f106fb4af0efb2f">&#9670;&#160;</a></span>get_sample_elements_bound_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_elements_bound_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает число граничных элементов образца. </p>
+
+</div>
+</div>
+<a id="a399847c0f0e3c638dbeee9d754a484ce" name="a399847c0f0e3c638dbeee9d754a484ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a399847c0f0e3c638dbeee9d754a484ce">&#9670;&#160;</a></span>get_sample_elements_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_sample_elements_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adb0064262bd2b5b8832f9c2f29412a03" name="adb0064262bd2b5b8832f9c2f29412a03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb0064262bd2b5b8832f9c2f29412a03">&#9670;&#160;</a></span>get_sample_elements_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_elements_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad6b21ec94d04031a52309cb0f1f4e371" name="ad6b21ec94d04031a52309cb0f1f4e371"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6b21ec94d04031a52309cb0f1f4e371">&#9670;&#160;</a></span>get_sample_elements_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_elements_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает число элементов образца. </p>
+
+</div>
+</div>
+<a id="adc140a09a6e5a5b5c388bb24adde8782" name="adc140a09a6e5a5b5c388bb24adde8782"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc140a09a6e5a5b5c388bb24adde8782">&#9670;&#160;</a></span>get_sample_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a02a41c0d01bf036ce571ac589ce7fe43" name="a02a41c0d01bf036ce571ac589ce7fe43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02a41c0d01bf036ce571ac589ce7fe43">&#9670;&#160;</a></span>get_sample_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_json </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>json_str</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6f9e3d8d80e34b8a3b4274dea9ef93dc" name="a6f9e3d8d80e34b8a3b4274dea9ef93dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f9e3d8d80e34b8a3b4274dea9ef93dc">&#9670;&#160;</a></span>get_sample_nodes_bound_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_nodes_bound_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>nodes_ids_ptr</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7eab6a9ddecf30a426ed882f29e5c7c8" name="a7eab6a9ddecf30a426ed882f29e5c7c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7eab6a9ddecf30a426ed882f29e5c7c8">&#9670;&#160;</a></span>get_sample_nodes_bound_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_nodes_bound_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает число граничных узлов образца. </p>
+
+</div>
+</div>
+<a id="a2dcd6cff6585ba11bbf69f51a5d8660d" name="a2dcd6cff6585ba11bbf69f51a5d8660d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2dcd6cff6585ba11bbf69f51a5d8660d">&#9670;&#160;</a></span>get_sample_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_sample_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af676a0b01c03a3702f1c4c1f3f511aed" name="af676a0b01c03a3702f1c4c1f3f511aed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af676a0b01c03a3702f1c4c1f3f511aed">&#9670;&#160;</a></span>get_sample_nodes_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_nodes_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0f451ceee5bb048b337c6f22ad40ad99" name="a0f451ceee5bb048b337c6f22ad40ad99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f451ceee5bb048b337c6f22ad40ad99">&#9670;&#160;</a></span>get_sample_nodes_ids_in_bounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_sample_nodes_ids_in_bounds </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>ptr_indices</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ace79aba163c897bc72f308c098af8b35" name="ace79aba163c897bc72f308c098af8b35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace79aba163c897bc72f308c098af8b35">&#9670;&#160;</a></span>get_sample_nodes_ids_in_elements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::get_sample_nodes_ids_in_elements </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>ptr_indices</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a74fd9f1efe3a17b41e54c2e21f301eff" name="a74fd9f1efe3a17b41e54c2e21f301eff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74fd9f1efe3a17b41e54c2e21f301eff">&#9670;&#160;</a></span>get_sample_nodes_in_bound_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_nodes_in_bound_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает число узлов в сегменте границы образца. </p>
+
+</div>
+</div>
+<a id="a82d887ea58434ec228abd9645ced9067" name="a82d887ea58434ec228abd9645ced9067"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82d887ea58434ec228abd9645ced9067">&#9670;&#160;</a></span>get_sample_nodes_in_element_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_nodes_in_element_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает число узлов в элементе образца. </p>
+
+</div>
+</div>
+<a id="a5ab270ae6262e8b1a72efcd49901fc4d" name="a5ab270ae6262e8b1a72efcd49901fc4d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ab270ae6262e8b1a72efcd49901fc4d">&#9670;&#160;</a></span>get_sample_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_sample_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает число узлов образца. </p>
+
+</div>
+</div>
+<a id="a3ab95d53115a4cdb6412574f196ab89e" name="a3ab95d53115a4cdb6412574f196ab89e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ab95d53115a4cdb6412574f196ab89e">&#9670;&#160;</a></span>get_solver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_i_solver.html">ISolver</a> &amp; Aggregator::get_solver </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000009">Необходимо сделать</a></b></dt><dd>нужно ли внедрить концепцию сервисов (по аналогии с ProjectManager)? </dd></dl>
+
+</div>
+</div>
+<a id="ad9c728e91706cca575cfaa5790169db7" name="ad9c728e91706cca575cfaa5790169db7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9c728e91706cca575cfaa5790169db7">&#9670;&#160;</a></span>get_solver_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_solver_id </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>solver_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a09bb2e5e328cb6306c2cb1fc38df55ec" name="a09bb2e5e328cb6306c2cb1fc38df55ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09bb2e5e328cb6306c2cb1fc38df55ec">&#9670;&#160;</a></span>get_solver_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Aggregator::get_solver_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8d432eb8c222370b087f6a4439f9a30a" name="a8d432eb8c222370b087f6a4439f9a30a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d432eb8c222370b087f6a4439f9a30a">&#9670;&#160;</a></span>get_step_duration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Aggregator::get_step_duration </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает длительность шага моделирования в секундах. </p>
+
+</div>
+</div>
+<a id="a88d3b5c97bff2d0732b982f80312a377" name="a88d3b5c97bff2d0732b982f80312a377"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88d3b5c97bff2d0732b982f80312a377">&#9670;&#160;</a></span>get_translator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_translator.html">Translator</a> &amp; Aggregator::get_translator </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a02eff76d67d0549e8dce03a4ad1c7749" name="a02eff76d67d0549e8dce03a4ad1c7749"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02eff76d67d0549e8dce03a4ad1c7749">&#9670;&#160;</a></span>Instance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_aggregator.html">Aggregator</a> &amp; Aggregator::Instance </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9e68ce26c3d1d57f963a3ec0a597e10d" name="a9e68ce26c3d1d57f963a3ec0a597e10d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e68ce26c3d1d57f963a3ec0a597e10d">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_aggregator.html">Aggregator</a> &amp; Aggregator::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_aggregator.html">Aggregator</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aaf16e7453de9ace104fd1290787af46a" name="aaf16e7453de9ace104fd1290787af46a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf16e7453de9ace104fd1290787af46a">&#9670;&#160;</a></span>prepare_sample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::prepare_sample </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a02150595f460af833f6c1c6ab3c9e7ef" name="a02150595f460af833f6c1c6ab3c9e7ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02150595f460af833f6c1c6ab3c9e7ef">&#9670;&#160;</a></span>remesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remesh </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>mesh_edge_length</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae0e1d8bee45b31aaf90f0827ee0ce5a6" name="ae0e1d8bee45b31aaf90f0827ee0ce5a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0e1d8bee45b31aaf90f0827ee0ce5a6">&#9670;&#160;</a></span>remove_all_instruments()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remove_all_instruments </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9f9b366188a483c4e46ff2d2d4406d99" name="a9f9b366188a483c4e46ff2d2d4406d99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f9b366188a483c4e46ff2d2d4406d99">&#9670;&#160;</a></span>remove_all_samples()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remove_all_samples </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa4d962a0dd6ce83e80553f7343cf5ccb" name="aa4d962a0dd6ce83e80553f7343cf5ccb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4d962a0dd6ce83e80553f7343cf5ccb">&#9670;&#160;</a></span>remove_boundary_fem_rhs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remove_boundary_fem_rhs </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae30eb2e672973060b7cf8f8f682d5e36" name="ae30eb2e672973060b7cf8f8f682d5e36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae30eb2e672973060b7cf8f8f682d5e36">&#9670;&#160;</a></span>remove_boundary_fem_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remove_boundary_fem_solution </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac3dc82ffaf882516aad82d4357645985" name="ac3dc82ffaf882516aad82d4357645985"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3dc82ffaf882516aad82d4357645985">&#9670;&#160;</a></span>remove_instrument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remove_instrument </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a09d68a7172d896445bc09855ef397196" name="a09d68a7172d896445bc09855ef397196"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09d68a7172d896445bc09855ef397196">&#9670;&#160;</a></span>remove_sample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::remove_sample </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a346644feea1fb6e4efa8c4f779051d59" name="a346644feea1fb6e4efa8c4f779051d59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a346644feea1fb6e4efa8c4f779051d59">&#9670;&#160;</a></span>set_fem_rhs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_fem_rhs </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a325c50caf43eb3e9a988a0d7c5881474" name="a325c50caf43eb3e9a988a0d7c5881474"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a325c50caf43eb3e9a988a0d7c5881474">&#9670;&#160;</a></span>set_fem_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_fem_solution </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aec15cf7d8967c047eb4622b2d13449ec" name="aec15cf7d8967c047eb4622b2d13449ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec15cf7d8967c047eb4622b2d13449ec">&#9670;&#160;</a></span>set_instrument_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_instrument_edges </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_half_edge.html">HalfEdge</a> *const</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000007">Необходимо сделать</a></b></dt><dd>сделать безопасную проверку индексов, чтобы не было выхода за границы массивов. </dd></dl>
+
+</div>
+</div>
+<a id="a32472eb8eb0825adb46f9988bb3bd192" name="a32472eb8eb0825adb46f9988bb3bd192"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32472eb8eb0825adb46f9988bb3bd192">&#9670;&#160;</a></span>set_instrument_faces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_instrument_faces </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_face.html">Face</a> *const</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000006">Необходимо сделать</a></b></dt><dd>сделать безопасную проверку индексов, чтобы не было выхода за границы массивов. </dd></dl>
+
+</div>
+</div>
+<a id="a1622e0314adc092681ba1204049c62fb" name="a1622e0314adc092681ba1204049c62fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1622e0314adc092681ba1204049c62fb">&#9670;&#160;</a></span>set_instrument_faces_and_edges_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_instrument_faces_and_edges_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>faces_number</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>edges_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число узлов в образец. </p>
+
+</div>
+</div>
+<a id="a894ebacf60623a46b6aaee22edf0e1cd" name="a894ebacf60623a46b6aaee22edf0e1cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a894ebacf60623a46b6aaee22edf0e1cd">&#9670;&#160;</a></span>set_instrument_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_instrument_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *const</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4eb86fa78d46af17e5721d12e150d54b" name="a4eb86fa78d46af17e5721d12e150d54b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eb86fa78d46af17e5721d12e150d54b">&#9670;&#160;</a></span>set_instrument_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_instrument_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>nodes_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число узлов в образец. </p>
+
+</div>
+</div>
+<a id="a8068c71263c9d763bb7aa77ec2bfcfef" name="a8068c71263c9d763bb7aa77ec2bfcfef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8068c71263c9d763bb7aa77ec2bfcfef">&#9670;&#160;</a></span>set_instrument_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_instrument_task </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>task_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a396e97d32cd251d3959456ac1578c88a" name="a396e97d32cd251d3959456ac1578c88a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a396e97d32cd251d3959456ac1578c88a">&#9670;&#160;</a></span>set_iteration_error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_iteration_error </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>iteration_error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3519dba034d47370455a76fc8957fe60" name="a3519dba034d47370455a76fc8957fe60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3519dba034d47370455a76fc8957fe60">&#9670;&#160;</a></span>set_iterations_per_step_maximum_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_iterations_per_step_maximum_number </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>iterations_number</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7dffd3e2ae9a35c3569a6551deb66ac8" name="a7dffd3e2ae9a35c3569a6551deb66ac8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7dffd3e2ae9a35c3569a6551deb66ac8">&#9670;&#160;</a></span>set_material()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_material </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8166c183209069fcea95e7224638b4fd" name="a8166c183209069fcea95e7224638b4fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8166c183209069fcea95e7224638b4fd">&#9670;&#160;</a></span>set_mesher()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_mesher </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>mesher_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a64e4de24992a30577252df65a8459e5d" name="a64e4de24992a30577252df65a8459e5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64e4de24992a30577252df65a8459e5d">&#9670;&#160;</a></span>set_sample_elements_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_sample_elements_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *const</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1b8c8cbae64bef2bf70ec20a959c6bdb" name="a1b8c8cbae64bef2bf70ec20a959c6bdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b8c8cbae64bef2bf70ec20a959c6bdb">&#9670;&#160;</a></span>set_sample_elements_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_sample_elements_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>elements_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число элементов в образец. </p>
+
+</div>
+</div>
+<a id="a17aecf3c415e3f4e4697c54d276a01c0" name="a17aecf3c415e3f4e4697c54d276a01c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17aecf3c415e3f4e4697c54d276a01c0">&#9670;&#160;</a></span>set_sample_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_sample_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *const</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa9630f3769a74b11b5d09257ec4dfd46" name="aa9630f3769a74b11b5d09257ec4dfd46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9630f3769a74b11b5d09257ec4dfd46">&#9670;&#160;</a></span>set_sample_nodes_ids_in_elements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_sample_nodes_ids_in_elements </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const uint32_t *const</td>          <td class="paramname"><span class="paramname"><em>ptr_indices</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5656b28d880eb469139a5c3d2a8b4c3f" name="a5656b28d880eb469139a5c3d2a8b4c3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5656b28d880eb469139a5c3d2a8b4c3f">&#9670;&#160;</a></span>set_sample_nodes_in_element_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_sample_nodes_in_element_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>nodes_in_element_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae27599e76bc9015aac6e2081d7dcfd7d" name="ae27599e76bc9015aac6e2081d7dcfd7d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae27599e76bc9015aac6e2081d7dcfd7d">&#9670;&#160;</a></span>set_sample_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_sample_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>nodes_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число узлов в образец. </p>
+
+</div>
+</div>
+<a id="a9fdaf0a9b55f6b1ade4d7c5a414eea0f" name="a9fdaf0a9b55f6b1ade4d7c5a414eea0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fdaf0a9b55f6b1ade4d7c5a414eea0f">&#9670;&#160;</a></span>set_solver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_solver </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>solver_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a15b7ecbee6fc0251573797d4a1fb8bba" name="a15b7ecbee6fc0251573797d4a1fb8bba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15b7ecbee6fc0251573797d4a1fb8bba">&#9670;&#160;</a></span>set_solver_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_solver_task </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>task_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000004">Необходимо сделать</a></b></dt><dd>Потом нужно разобраться, что из себя представляет задание. </dd></dl>
+
+</div>
+</div>
+<a id="a45e5f744c73d40fe4039d03f2ced138a" name="a45e5f744c73d40fe4039d03f2ced138a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45e5f744c73d40fe4039d03f2ced138a">&#9670;&#160;</a></span>set_step_duration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Aggregator::set_step_duration </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>step_duration</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="aed2548e2cb8daddbb5d56d4a177e4a98" name="aed2548e2cb8daddbb5d56d4a177e4a98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed2548e2cb8daddbb5d56d4a177e4a98">&#9670;&#160;</a></span>m_error_buf</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Aggregator::m_error_buf = &quot;Everything is OK.&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3e28b6b547fd9f15a9ae3627ea22f172" name="a3e28b6b547fd9f15a9ae3627ea22f172"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e28b6b547fd9f15a9ae3627ea22f172">&#9670;&#160;</a></span>m_model</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_model.html">Model</a> Aggregator::m_model</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff" name="a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c2ed5d4e8fcf5e38e2b56c5a9ba4eff">&#9670;&#160;</a></span>m_parser</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_parser.html">Parser</a> Aggregator::m_parser</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8f9992ff47fe3edcb5ed6e5fa218b401" name="a8f9992ff47fe3edcb5ed6e5fa218b401"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f9992ff47fe3edcb5ed6e5fa218b401">&#9670;&#160;</a></span>m_ptr_mesher</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="struct_i_mesher.html">IMesher</a>&gt; Aggregator::m_ptr_mesher = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a66ad9f81d1d3588df21cff9b127288fc" name="a66ad9f81d1d3588df21cff9b127288fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66ad9f81d1d3588df21cff9b127288fc">&#9670;&#160;</a></span>m_ptr_solver</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="class_i_solver.html">ISolver</a>&gt; Aggregator::m_ptr_solver = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aefead81589b22469e207a23dda2312f8" name="aefead81589b22469e207a23dda2312f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefead81589b22469e207a23dda2312f8">&#9670;&#160;</a></span>m_translator</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_translator.html">Translator</a> Aggregator::m_translator</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/source/<a class="el" href="_aggregator_8h_source.html">Aggregator.h</a></li>
+<li>core-wrapper/fem/source/<a class="el" href="_aggregator_8cpp.html">Aggregator.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

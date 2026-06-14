@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл render-data/source/ColorBar/InstrumentSettingsWidget.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>render-data</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>ColorBar</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">InstrumentSettingsWidget.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;render-data/BasicTypes.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QWidget&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QPushButton&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QLabel&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QSlider&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span></div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="a00858.html">   11</a></span><span class="keyword">class </span>InstrumentSettingsWidget : <span class="keyword">public</span> QWidget {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    Q_OBJECT</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keyword">explicit</span> InstrumentSettingsWidget(QWidget* parent, <span class="keyword">const</span> QString&amp; icon_path, <span class="keyword">const</span> QString&amp; title,</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keyword">const</span> QString&amp; opacity_icon_path, <span class="keywordtype">double</span> initial_opacity = 1.0);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>signals:</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="a00858.html#a7d96c389f15c697a75b019413299cb4a">   18</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="a00858.html#a7d96c389f15c697a75b019413299cb4a">display_mode_changed</a>(MeshDisplayMode mode); </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="a00858.html#a240cb528cc83c4f60613d1df544c67b7">   19</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="a00858.html#a240cb528cc83c4f60613d1df544c67b7">opacity_changed</a>(<span class="keywordtype">double</span> opacity); </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00858.html#a154bd2a5e4a473f212df9a17521b3334">cycle_display_mode</a>(); </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00858.html#ae26d2bb7e11766246f81e0a8e1a3cefc">update_mode_button_icon</a>(); </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="a00858.html#a2e3f8551c4c47fac3a7b55d9df6fc2a9">   26</a></span>    MeshDisplayMode <a class="code hl_variable" href="a00858.html#a2e3f8551c4c47fac3a7b55d9df6fc2a9">m_mode</a> = MeshDisplayMode::Both; </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="a00858.html#a685879acb9d43cf4fe548fd9cb2478e2">   27</a></span>    QPushButton* <a class="code hl_variable" href="a00858.html#a685879acb9d43cf4fe548fd9cb2478e2">m_mode_button</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="a00858.html#a2b2d25a694e1ff4326d84c08e6514973">   28</a></span>    QSlider* <a class="code hl_variable" href="a00858.html#a2b2d25a694e1ff4326d84c08e6514973">m_opacity_slider</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="a00858.html#a855b4e471a58b20e77573409e9d77503">   29</a></span>    QIcon <a class="code hl_variable" href="a00858.html#a855b4e471a58b20e77573409e9d77503">m_icon_edges</a>; </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="a00858.html#a11498779d1b9c71cf1c3aaa3cebbea5a">   30</a></span>    QIcon <a class="code hl_variable" href="a00858.html#a11498779d1b9c71cf1c3aaa3cebbea5a">m_icon_surface</a>; </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="a00858.html#a5f81f30599f74662c56f9ce17fbda546">   31</a></span>    QIcon <a class="code hl_variable" href="a00858.html#a5f81f30599f74662c56f9ce17fbda546">m_icon_both</a>; </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>};</div>
+</div>
+<div class="ttc" id="aa00858_html_a11498779d1b9c71cf1c3aaa3cebbea5a"><div class="ttname"><a href="a00858.html#a11498779d1b9c71cf1c3aaa3cebbea5a">InstrumentSettingsWidget::m_icon_surface</a></div><div class="ttdeci">QIcon m_icon_surface</div><div class="ttdoc">Иконка режима «только грани».</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.h:30</div></div>
+<div class="ttc" id="aa00858_html_a154bd2a5e4a473f212df9a17521b3334"><div class="ttname"><a href="a00858.html#a154bd2a5e4a473f212df9a17521b3334">InstrumentSettingsWidget::cycle_display_mode</a></div><div class="ttdeci">void cycle_display_mode()</div><div class="ttdoc">Переключает режим отображения по циклу: рёбра → грани → рёбра+грани → рёбра → ...</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.cpp:92</div></div>
+<div class="ttc" id="aa00858_html_a240cb528cc83c4f60613d1df544c67b7"><div class="ttname"><a href="a00858.html#a240cb528cc83c4f60613d1df544c67b7">InstrumentSettingsWidget::opacity_changed</a></div><div class="ttdeci">void opacity_changed(double opacity)</div><div class="ttdoc">Сигнал об изменении прозрачности.</div></div>
+<div class="ttc" id="aa00858_html_a2b2d25a694e1ff4326d84c08e6514973"><div class="ttname"><a href="a00858.html#a2b2d25a694e1ff4326d84c08e6514973">InstrumentSettingsWidget::m_opacity_slider</a></div><div class="ttdeci">QSlider * m_opacity_slider</div><div class="ttdoc">Слайдер прозрачности.</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.h:28</div></div>
+<div class="ttc" id="aa00858_html_a2e3f8551c4c47fac3a7b55d9df6fc2a9"><div class="ttname"><a href="a00858.html#a2e3f8551c4c47fac3a7b55d9df6fc2a9">InstrumentSettingsWidget::m_mode</a></div><div class="ttdeci">MeshDisplayMode m_mode</div><div class="ttdoc">Текущий режим отображения.</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.h:26</div></div>
+<div class="ttc" id="aa00858_html_a5f81f30599f74662c56f9ce17fbda546"><div class="ttname"><a href="a00858.html#a5f81f30599f74662c56f9ce17fbda546">InstrumentSettingsWidget::m_icon_both</a></div><div class="ttdeci">QIcon m_icon_both</div><div class="ttdoc">Иконка режима «рёбра + грани».</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.h:31</div></div>
+<div class="ttc" id="aa00858_html_a685879acb9d43cf4fe548fd9cb2478e2"><div class="ttname"><a href="a00858.html#a685879acb9d43cf4fe548fd9cb2478e2">InstrumentSettingsWidget::m_mode_button</a></div><div class="ttdeci">QPushButton * m_mode_button</div><div class="ttdoc">Кнопка циклического переключения режима.</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.h:27</div></div>
+<div class="ttc" id="aa00858_html_a7d96c389f15c697a75b019413299cb4a"><div class="ttname"><a href="a00858.html#a7d96c389f15c697a75b019413299cb4a">InstrumentSettingsWidget::display_mode_changed</a></div><div class="ttdeci">void display_mode_changed(MeshDisplayMode mode)</div><div class="ttdoc">Сигнал об изменении режима отображения меша.</div></div>
+<div class="ttc" id="aa00858_html_a855b4e471a58b20e77573409e9d77503"><div class="ttname"><a href="a00858.html#a855b4e471a58b20e77573409e9d77503">InstrumentSettingsWidget::m_icon_edges</a></div><div class="ttdeci">QIcon m_icon_edges</div><div class="ttdoc">Иконка режима «только рёбра».</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.h:29</div></div>
+<div class="ttc" id="aa00858_html_ae26d2bb7e11766246f81e0a8e1a3cefc"><div class="ttname"><a href="a00858.html#ae26d2bb7e11766246f81e0a8e1a3cefc">InstrumentSettingsWidget::update_mode_button_icon</a></div><div class="ttdeci">void update_mode_button_icon()</div><div class="ttdoc">Обновляет иконку кнопки режима в соответствии с текущим m_mode.</div><div class="ttdef"><b>Определения</b> InstrumentSettingsWidget.cpp:103</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

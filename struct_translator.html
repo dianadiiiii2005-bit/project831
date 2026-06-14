@@ -1,0 +1,314 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура Translator</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="struct_translator-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура Translator</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс переводящий данные из элементов образца в узлы и обратно.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_translator_8h_source.html">Translator.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a19787b560aae0da3cd01f125531630e6" id="r_a19787b560aae0da3cd01f125531630e6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a19787b560aae0da3cd01f125531630e6">copy_field_from_nodes_to_elements</a> (const <a class="el" href="struct_sample.html">Sample</a> &amp;sample, const std::string &amp;field_id, double *result_data) const noexcept</td></tr>
+<tr class="memdesc:a19787b560aae0da3cd01f125531630e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Копирует данные из узлов образца во внешнюю память, сохраняя их в интерпретации элементов.  <br /></td></tr>
+<tr class="memitem:a5d18263799a734de9e38a1d05f2e3046" id="r_a5d18263799a734de9e38a1d05f2e3046"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5d18263799a734de9e38a1d05f2e3046">move_field_from_nodes_to_elements</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample, const std::string &amp;field_id) const noexcept</td></tr>
+<tr class="memdesc:a5d18263799a734de9e38a1d05f2e3046"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перемещает данные из узлов образца в его элементы.  <br /></td></tr>
+<tr class="memitem:a23af6bbfd68a4f7aae9f4f8686e6beff" id="r_a23af6bbfd68a4f7aae9f4f8686e6beff"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a23af6bbfd68a4f7aae9f4f8686e6beff">copy_field_from_elements_to_nodes</a> (const <a class="el" href="struct_sample.html">Sample</a> &amp;sample, const std::string &amp;field_id, double *result_data) const noexcept</td></tr>
+<tr class="memdesc:a23af6bbfd68a4f7aae9f4f8686e6beff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Копирует данные из элементов образца во внешнюю память сохраняя их в интерпретации узлов.  <br /></td></tr>
+<tr class="memitem:a9f361144399e5fa1177b1911256fe891" id="r_a9f361144399e5fa1177b1911256fe891"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9f361144399e5fa1177b1911256fe891">move_field_from_elements_to_nodes</a> (<a class="el" href="struct_sample.html">Sample</a> &amp;sample, const std::string &amp;field_id) const noexcept</td></tr>
+<tr class="memdesc:a9f361144399e5fa1177b1911256fe891"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перемещает данные из элементов образца в его узлы.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс переводящий данные из элементов образца в узлы и обратно. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a23af6bbfd68a4f7aae9f4f8686e6beff" name="a23af6bbfd68a4f7aae9f4f8686e6beff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23af6bbfd68a4f7aae9f4f8686e6beff">&#9670;&#160;</a></span>copy_field_from_elements_to_nodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Translator::copy_field_from_elements_to_nodes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>result_data</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Копирует данные из элементов образца во внешнюю память сохраняя их в интерпретации узлов. </p>
+<p>Значение поля в узле вычисляется как взвешенная по норме сумма значений элементов, окружающих рассматриваемый узел.<br  />
+Нормой обычно служит объём "VOLUME", но если его нет, то площадь "AREA". </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample</td><td>Образец из которого будут скопированы данные. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля в элементах образца, по которому будут получены данные. </td></tr>
+    <tr><td class="paramname">destination</td><td>Внешний буфер памяти, в который заполняются данные в интерпретации узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a19787b560aae0da3cd01f125531630e6" name="a19787b560aae0da3cd01f125531630e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19787b560aae0da3cd01f125531630e6">&#9670;&#160;</a></span>copy_field_from_nodes_to_elements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Translator::copy_field_from_nodes_to_elements </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>destination</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Копирует данные из узлов образца во внешнюю память, сохраняя их в интерпретации элементов. </p>
+<p>Значение поля в элементе вычисляется как среднее значений его узлов. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample</td><td>Образец из которого будут скопированы данные. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля в узлах образца, по которому будут получены данные. </td></tr>
+    <tr><td class="paramname">destination</td><td>Внешний буфер памяти, в который заполняются данные в интерпретации элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a9f361144399e5fa1177b1911256fe891" name="a9f361144399e5fa1177b1911256fe891"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f361144399e5fa1177b1911256fe891">&#9670;&#160;</a></span>move_field_from_elements_to_nodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Translator::move_field_from_elements_to_nodes </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перемещает данные из элементов образца в его узлы. </p>
+<p>При реализации копирует данные из элементов в узлы с помощью copy_field_from_elements_to_nodes, после чего удаляет старое поле в элементах. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample</td><td>Образец над которым проводится преобразование. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля образца над которым проводится преобразование. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a5d18263799a734de9e38a1d05f2e3046" name="a5d18263799a734de9e38a1d05f2e3046"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d18263799a734de9e38a1d05f2e3046">&#9670;&#160;</a></span>move_field_from_nodes_to_elements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Translator::move_field_from_nodes_to_elements </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_sample.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Перемещает данные из узлов образца в его элементы. </p>
+<p>При реализации копирует данные из узлов в элементы с помощью copy_field_from_nodes_to_elements, после чего удаляет старое поле в узлах. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample</td><td>Образец над которым проводится преобразование. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля образца над которым проводится преобразование. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структур находятся в файлах:<ul>
+<li>core-wrapper/fem/source/Translator/<a class="el" href="_translator_8h_source.html">Translator.h</a></li>
+<li>core-wrapper/fem/source/Translator/<a class="el" href="_translator_8cpp.html">Translator.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

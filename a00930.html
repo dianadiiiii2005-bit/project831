@@ -1,0 +1,623 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс mesh2d::Node</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="a00693.html">mesh2d</a></li><li class="navelem"><a href="a00930.html">Node</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="a00927.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс mesh2d::Node</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="a00467_source.html">Node.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:af3ecf42f2bed7722a6755e384ee6ce3a" id="r_af3ecf42f2bed7722a6755e384ee6ce3a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> (double X=0, double Y=0)</td></tr>
+<tr class="memitem:a5a9caf7c0d6c67c73e45b9683b3b26f4" id="r_a5a9caf7c0d6c67c73e45b9683b3b26f4"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5a9caf7c0d6c67c73e45b9683b3b26f4">Node</a> (const Node &amp;DP)=default</td></tr>
+<tr class="memitem:aaf7ee9fd9f5c848e19b0c9f8b0b93e43" id="r_aaf7ee9fd9f5c848e19b0c9f8b0b93e43"><td class="memItemLeft"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aaf7ee9fd9f5c848e19b0c9f8b0b93e43">operator=</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP)=default</td></tr>
+<tr class="memitem:ae8c6db841dbea669b0d4a29ae25a7637" id="r_ae8c6db841dbea669b0d4a29ae25a7637"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ae8c6db841dbea669b0d4a29ae25a7637">distance_to_segment</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP2, <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;pDPRes) const</td></tr>
+<tr class="memdesc:ae8c6db841dbea669b0d4a29ae25a7637"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет расстояние до отрезка, заданным точками point1, point2.  <br /></td></tr>
+<tr class="memitem:ad0ef0f617f8c9b8ab400b261caf6955d" id="r_ad0ef0f617f8c9b8ab400b261caf6955d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ad0ef0f617f8c9b8ab400b261caf6955d">distance_to_point</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP) const</td></tr>
+<tr class="memdesc:ad0ef0f617f8c9b8ab400b261caf6955d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает расстояние до указанной точки point.  <br /></td></tr>
+<tr class="memitem:a5b67e9b34163fe1a1bfbacb30e3f7577" id="r_a5b67e9b34163fe1a1bfbacb30e3f7577"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5b67e9b34163fe1a1bfbacb30e3f7577">intersection_of_segments</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DPa1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DPa2, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DPb1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DPb2)</td></tr>
+<tr class="memdesc:a5b67e9b34163fe1a1bfbacb30e3f7577"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, пересекаются ли два отрезка (a0,a1), (b0,b1). Возвращает false, если отрезки совпадают. Если пересечение есть, то точка пересечения сохраняется в объект класса.  <br /></td></tr>
+<tr class="memitem:ae5f47217bb41d7a6590cd04a4f92f3ce" id="r_ae5f47217bb41d7a6590cd04a4f92f3ce"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae5f47217bb41d7a6590cd04a4f92f3ce">split_segment</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP2, double len)</td></tr>
+<tr class="memdesc:ae5f47217bb41d7a6590cd04a4f92f3ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Делит отрезок (p1,p2) точкой p так, чтобы |(p1,p)| = len. Координаты точки p сохраняются в объект данного класса.  <br /></td></tr>
+<tr class="memitem:ab23d2f7fc990bdf7c832ccf79f202418" id="r_ab23d2f7fc990bdf7c832ccf79f202418"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab23d2f7fc990bdf7c832ccf79f202418">construct_equilateral_triangle</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP2)</td></tr>
+<tr class="memdesc:ab23d2f7fc990bdf7c832ccf79f202418"><td class="mdescLeft">&#160;</td><td class="mdescRight">Достраивает треугольник с вершинами p1, p2 до правильного. Результат (третья вершина) сохраняется в объект класса.  <br /></td></tr>
+<tr class="memitem:ac1a2783f089fc5b1195f8945b27dc087" id="r_ac1a2783f089fc5b1195f8945b27dc087"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac1a2783f089fc5b1195f8945b27dc087">is_right</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP2) const</td></tr>
+<tr class="memdesc:ac1a2783f089fc5b1195f8945b27dc087"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, что точка находится правее оси, заданной вектором (P1, P2).  <br /></td></tr>
+<tr class="memitem:ada67ecdb35902187cf7ac897ddfce96b" id="r_ada67ecdb35902187cf7ac897ddfce96b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ada67ecdb35902187cf7ac897ddfce96b">if_too_close</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP2) const</td></tr>
+<tr class="memdesc:ada67ecdb35902187cf7ac897ddfce96b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, близка ли точка к отрезку.  <br /></td></tr>
+<tr class="memitem:a768e40230ae2cea224975da54ce8ba49" id="r_a768e40230ae2cea224975da54ce8ba49"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a768e40230ae2cea224975da54ce8ba49">splitting</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP2) const</td></tr>
+<tr class="memdesc:a768e40230ae2cea224975da54ce8ba49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пусть данная точка лежит на отрезке DP1, DP2. Функция вычисляет отношение в котором данная точка делит отрезок.  <br /></td></tr>
+<tr class="memitem:af084d8eca88225dd482c682df1587c62" id="r_af084d8eca88225dd482c682df1587c62"><td class="memItemLeft"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a>&#160;</td><td class="memItemRight"><a class="el" href="#af084d8eca88225dd482c682df1587c62">operator+</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP) const</td></tr>
+<tr class="memitem:ac4fb63334e2b9761609cecf93de8e0f0" id="r_ac4fb63334e2b9761609cecf93de8e0f0"><td class="memItemLeft"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac4fb63334e2b9761609cecf93de8e0f0">operator-</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP) const</td></tr>
+<tr class="memitem:ac0bbf917f8213a6eb7593dbda175fb5e" id="r_ac0bbf917f8213a6eb7593dbda175fb5e"><td class="memItemLeft"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac0bbf917f8213a6eb7593dbda175fb5e">operator*</a> (const double &amp;Mult) const</td></tr>
+<tr class="memitem:a8b344ecbc98f7186ce7317de84c48605" id="r_a8b344ecbc98f7186ce7317de84c48605"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8b344ecbc98f7186ce7317de84c48605">operator==</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;DP) const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:af81f0008061c48480c081329535c5d63" id="r_af81f0008061c48480c081329535c5d63"><td class="memItemLeft">static double&#160;</td><td class="memItemRight"><a class="el" href="#af81f0008061c48480c081329535c5d63">dot</a> (const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;p1, const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;p2)</td></tr>
+<tr class="memdesc:af81f0008061c48480c081329535c5d63"><td class="mdescLeft">&#160;</td><td class="mdescRight">вычисляет скалярное произведеие двух векторов.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:af61c93bae553864150705af71c01e003" id="r_af61c93bae553864150705af71c01e003"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#af61c93bae553864150705af71c01e003">m_x</a> {}</td></tr>
+<tr class="memitem:a942205d9c8cda63ee7bc1695043e43e6" id="r_a942205d9c8cda63ee7bc1695043e43e6"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a942205d9c8cda63ee7bc1695043e43e6">m_y</a> {}</td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="af3ecf42f2bed7722a6755e384ee6ce3a" name="af3ecf42f2bed7722a6755e384ee6ce3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3ecf42f2bed7722a6755e384ee6ce3a">&#9670;&#160;</a></span>Node() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">mesh2d::Node::Node </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>X</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>Y</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5a9caf7c0d6c67c73e45b9683b3b26f4" name="a5a9caf7c0d6c67c73e45b9683b3b26f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a9caf7c0d6c67c73e45b9683b3b26f4">&#9670;&#160;</a></span>Node() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">mesh2d::Node::Node </td>
+          <td>(</td>
+          <td class="paramtype">const Node &amp;</td>          <td class="paramname"><span class="paramname"><em>DP</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ab23d2f7fc990bdf7c832ccf79f202418" name="ab23d2f7fc990bdf7c832ccf79f202418"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab23d2f7fc990bdf7c832ccf79f202418">&#9670;&#160;</a></span>construct_equilateral_triangle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Node::construct_equilateral_triangle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP2</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Достраивает треугольник с вершинами p1, p2 до правильного. Результат (третья вершина) сохраняется в объект класса. </p>
+
+</div>
+</div>
+<a id="ad0ef0f617f8c9b8ab400b261caf6955d" name="ad0ef0f617f8c9b8ab400b261caf6955d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0ef0f617f8c9b8ab400b261caf6955d">&#9670;&#160;</a></span>distance_to_point()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double mesh2d::Node::distance_to_point </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает расстояние до указанной точки point. </p>
+
+</div>
+</div>
+<a id="ae8c6db841dbea669b0d4a29ae25a7637" name="ae8c6db841dbea669b0d4a29ae25a7637"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8c6db841dbea669b0d4a29ae25a7637">&#9670;&#160;</a></span>distance_to_segment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double mesh2d::Node::distance_to_segment </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>point1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>point2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>nearest_point</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычисляет расстояние до отрезка, заданным точками point1, point2. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">point1</td><td></td></tr>
+    <tr><td class="paramname">point2</td><td></td></tr>
+    <tr><td class="paramname">nearest_point</td><td>ближайшая точка отрезка. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>расстояние до отрезка. </dd></dl>
+
+</div>
+</div>
+<a id="af81f0008061c48480c081329535c5d63" name="af81f0008061c48480c081329535c5d63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af81f0008061c48480c081329535c5d63">&#9670;&#160;</a></span>dot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double mesh2d::Node::dot </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p2</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>вычисляет скалярное произведеие двух векторов. </p>
+
+</div>
+</div>
+<a id="ada67ecdb35902187cf7ac897ddfce96b" name="ada67ecdb35902187cf7ac897ddfce96b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada67ecdb35902187cf7ac897ddfce96b">&#9670;&#160;</a></span>if_too_close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Node::if_too_close </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP2</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет, близка ли точка к отрезку. </p>
+
+</div>
+</div>
+<a id="a5b67e9b34163fe1a1bfbacb30e3f7577" name="a5b67e9b34163fe1a1bfbacb30e3f7577"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b67e9b34163fe1a1bfbacb30e3f7577">&#9670;&#160;</a></span>intersection_of_segments()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Node::intersection_of_segments </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DPa1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DPa2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DPb1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DPb2</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет, пересекаются ли два отрезка (a0,a1), (b0,b1). Возвращает false, если отрезки совпадают. Если пересечение есть, то точка пересечения сохраняется в объект класса. </p>
+
+</div>
+</div>
+<a id="ac1a2783f089fc5b1195f8945b27dc087" name="ac1a2783f089fc5b1195f8945b27dc087"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1a2783f089fc5b1195f8945b27dc087">&#9670;&#160;</a></span>is_right()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Node::is_right </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP2</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет, что точка находится правее оси, заданной вектором (P1, P2). </p>
+<p>Вектор a = p2 - p1 является направляющим вектором прямой. Вектор n(-ay, ax) - нормаль к прямой Нам достаточно посчитать скалярное произведение (p - p1, n). Если оно меньше нуля, то точка p находится справа от прямой.</p>
+
+</div>
+</div>
+<a id="ac0bbf917f8213a6eb7593dbda175fb5e" name="ac0bbf917f8213a6eb7593dbda175fb5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0bbf917f8213a6eb7593dbda175fb5e">&#9670;&#160;</a></span>operator*()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> mesh2d::Node::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>Mult</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af084d8eca88225dd482c682df1587c62" name="af084d8eca88225dd482c682df1587c62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af084d8eca88225dd482c682df1587c62">&#9670;&#160;</a></span>operator+()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> mesh2d::Node::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac4fb63334e2b9761609cecf93de8e0f0" name="ac4fb63334e2b9761609cecf93de8e0f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4fb63334e2b9761609cecf93de8e0f0">&#9670;&#160;</a></span>operator-()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> mesh2d::Node::operator- </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aaf7ee9fd9f5c848e19b0c9f8b0b93e43" name="aaf7ee9fd9f5c848e19b0c9f8b0b93e43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf7ee9fd9f5c848e19b0c9f8b0b93e43">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp; mesh2d::Node::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8b344ecbc98f7186ce7317de84c48605" name="a8b344ecbc98f7186ce7317de84c48605"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b344ecbc98f7186ce7317de84c48605">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Node::operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae5f47217bb41d7a6590cd04a4f92f3ce" name="ae5f47217bb41d7a6590cd04a4f92f3ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5f47217bb41d7a6590cd04a4f92f3ce">&#9670;&#160;</a></span>split_segment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Node::split_segment </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Делит отрезок (p1,p2) точкой p так, чтобы |(p1,p)| = len. Координаты точки p сохраняются в объект данного класса. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если точка p находится внутри отрезка (p1,p2). </dd></dl>
+
+</div>
+</div>
+<a id="a768e40230ae2cea224975da54ce8ba49" name="a768e40230ae2cea224975da54ce8ba49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a768e40230ae2cea224975da54ce8ba49">&#9670;&#160;</a></span>splitting()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double mesh2d::Node::splitting </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#af3ecf42f2bed7722a6755e384ee6ce3a">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP2</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Пусть данная точка лежит на отрезке DP1, DP2. Функция вычисляет отношение в котором данная точка делит отрезок. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>0, если точка совпадает с DP1 и 1, если точка совпадает с DP2. </dd></dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="af61c93bae553864150705af71c01e003" name="af61c93bae553864150705af71c01e003"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af61c93bae553864150705af71c01e003">&#9670;&#160;</a></span>m_x</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double mesh2d::Node::m_x {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a942205d9c8cda63ee7bc1695043e43e6" name="a942205d9c8cda63ee7bc1695043e43e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a942205d9c8cda63ee7bc1695043e43e6">&#9670;&#160;</a></span>m_y</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double mesh2d::Node::m_y {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/mesh2d/source/<a class="el" href="a00467_source.html">Node.h</a></li>
+<li>core-wrapper/fem/mesh2d/source/<a class="el" href="a00464.html">Node.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

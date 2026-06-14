@@ -1,0 +1,548 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс Application</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="class_application-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс Application</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_application_8h_source.html">Application.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:QTInitializer" id="r_QTInitializer"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_application_1_1_q_t_initializer.html">QTInitializer</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a281649d1055ec5c11f9beb4b06129978" id="r_a281649d1055ec5c11f9beb4b06129978"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a281649d1055ec5c11f9beb4b06129978">Application</a> (int argc, char *argv[]) noexcept</td></tr>
+<tr class="memitem:a5732683ca0aaaa6b78f919e6dc93a0e2" id="r_a5732683ca0aaaa6b78f919e6dc93a0e2"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a5732683ca0aaaa6b78f919e6dc93a0e2">launch</a> () noexcept</td></tr>
+<tr class="memitem:a219184efd3b6af4883f80c8e0e3fd7eb" id="r_a219184efd3b6af4883f80c8e0e3fd7eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a219184efd3b6af4883f80c8e0e3fd7eb">set_next_state</a> (const QString &amp;title, <a class="el" href="struct_i_state_widget.html">IStateWidget</a> *widget) noexcept</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:ad5fa47de6fa00bd7c245369ae3e0531c" id="r_ad5fa47de6fa00bd7c245369ae3e0531c"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#ad5fa47de6fa00bd7c245369ae3e0531c">project_file_res</a></td></tr>
+<tr class="memdesc:ad5fa47de6fa00bd7c245369ae3e0531c"><td class="mdescLeft">&#160;</td><td class="mdescRight">файл, куда сохраняется весь проект (формат .res)  <br /></td></tr>
+<tr class="memitem:ab3fbea9723053433cb487b5d574b8d42" id="r_ab3fbea9723053433cb487b5d574b8d42"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab3fbea9723053433cb487b5d574b8d42">total_time</a> = 0.0</td></tr>
+<tr class="memdesc:ab3fbea9723053433cb487b5d574b8d42"><td class="mdescLeft">&#160;</td><td class="mdescRight">общее время моделирования  <br /></td></tr>
+<tr class="memitem:abb484dd95aa84a3431eaee84ea974d29" id="r_abb484dd95aa84a3431eaee84ea974d29"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#abb484dd95aa84a3431eaee84ea974d29">delta_time_initial</a> = 0.0005</td></tr>
+<tr class="memdesc:abb484dd95aa84a3431eaee84ea974d29"><td class="mdescLeft">&#160;</td><td class="mdescRight">изначальный шаг моделирования  <br /></td></tr>
+<tr class="memitem:a10826333959a849debd54b56ea63023d" id="r_a10826333959a849debd54b56ea63023d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a10826333959a849debd54b56ea63023d">delta_time_max</a> = 0.5</td></tr>
+<tr class="memdesc:a10826333959a849debd54b56ea63023d"><td class="mdescLeft">&#160;</td><td class="mdescRight">максимальный шаг моделирования  <br /></td></tr>
+<tr class="memitem:a41888c34ff9d374ccf3cb9cf5ad9cff4" id="r_a41888c34ff9d374ccf3cb9cf5ad9cff4"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a41888c34ff9d374ccf3cb9cf5ad9cff4">factor</a> = 1.0</td></tr>
+<tr class="memdesc:a41888c34ff9d374ccf3cb9cf5ad9cff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">как мельчить шаг  <br /></td></tr>
+<tr class="memitem:aa01457a7147c0519d7ac54938f8cc589" id="r_aa01457a7147c0519d7ac54938f8cc589"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aa01457a7147c0519d7ac54938f8cc589">fem_iteration_error</a> = 0.0001</td></tr>
+<tr class="memdesc:aa01457a7147c0519d7ac54938f8cc589"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальное значение невязки при расчёте FEM.  <br /></td></tr>
+<tr class="memitem:a46278677a946280acccb2c246f52210b" id="r_a46278677a946280acccb2c246f52210b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a46278677a946280acccb2c246f52210b">fem_iterations_per_step_maximum_number</a> = 400</td></tr>
+<tr class="memdesc:a46278677a946280acccb2c246f52210b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимальное количесто итераций на одном шаге FEM (верифицировано с Abaqus при значении 400).  <br /></td></tr>
+<tr class="memitem:ae649c13677fbb69a904e3e3554ff4625" id="r_ae649c13677fbb69a904e3e3554ff4625"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae649c13677fbb69a904e3e3554ff4625">fem_remeshing_step</a> = 0</td></tr>
+<tr class="memdesc:ae649c13677fbb69a904e3e3554ff4625"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество шагов до перестроения сетки (перестроение не происходит при значении равным 0).  <br /></td></tr>
+<tr class="memitem:a1ec0ee1c03672b409923a0c56a21e07e" id="r_a1ec0ee1c03672b409923a0c56a21e07e"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a1ec0ee1c03672b409923a0c56a21e07e">fem_mesh_edge_length</a> = 0.5</td></tr>
+<tr class="memdesc:a1ec0ee1c03672b409923a0c56a21e07e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Размер ребра сетки, используемый при перестроении сетки.  <br /></td></tr>
+<tr class="memitem:ab4602f3ac03398e44d0b317507fdc647" id="r_ab4602f3ac03398e44d0b317507fdc647"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab4602f3ac03398e44d0b317507fdc647">m_mu</a> = 1.0</td></tr>
+<tr class="memdesc:ab4602f3ac03398e44d0b317507fdc647"><td class="mdescLeft">&#160;</td><td class="mdescRight">По умолчанию стоит прилипание (0 - скольжение, 1 - прилипание).  <br /></td></tr>
+<tr class="memitem:adc8feb46efce736153019434daa0ddbf" id="r_adc8feb46efce736153019434daa0ddbf"><td class="memItemLeft">std::map&lt; double, double &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adc8feb46efce736153019434daa0ddbf">m_time_pressure_table</a></td></tr>
+<tr class="memdesc:adc8feb46efce736153019434daa0ddbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">таблица время-давление (если есть)  <br /></td></tr>
+<tr class="memitem:ad303d29224cd2a9e038beb27e68d1549" id="r_ad303d29224cd2a9e038beb27e68d1549"><td class="memItemLeft"><a class="el" href="struct_render_data.html">RenderData</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad303d29224cd2a9e038beb27e68d1549">m_render_data</a></td></tr>
+<tr class="memitem:a8e5754c10d08db54f37e78246cc92583" id="r_a8e5754c10d08db54f37e78246cc92583"><td class="memItemLeft">QJsonObject&#160;</td><td class="memItemRight"><a class="el" href="#a8e5754c10d08db54f37e78246cc92583">m_current_project_json</a></td></tr>
+<tr class="memitem:aa4469222812e2519dc951cfdbe7ff8d8" id="r_aa4469222812e2519dc951cfdbe7ff8d8"><td class="memItemLeft"><a class="el" href="classfem_1_1_project_job.html">fem::ProjectJob</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa4469222812e2519dc951cfdbe7ff8d8">m_project_job</a></td></tr>
+<tr class="memdesc:aa4469222812e2519dc951cfdbe7ff8d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Джоба с которой работаем  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ad96fe0366fcba5afffd160a51447cf97" id="r_ad96fe0366fcba5afffd160a51447cf97"><td class="memItemLeft">struct <a class="el" href="struct_application_1_1_q_t_initializer.html">Application::QTInitializer</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad96fe0366fcba5afffd160a51447cf97">m_initializer</a></td></tr>
+<tr class="memitem:a004bd81c91803ff80aa1e43635b80b33" id="r_a004bd81c91803ff80aa1e43635b80b33"><td class="memItemLeft">QApplication&#160;</td><td class="memItemRight"><a class="el" href="#a004bd81c91803ff80aa1e43635b80b33">m_app</a></td></tr>
+<tr class="memitem:a83239514f14a4dd267dcec3782506e7d" id="r_a83239514f14a4dd267dcec3782506e7d"><td class="memItemLeft"><a class="el" href="class_state_window.html">StateWindow</a>&#160;</td><td class="memItemRight"><a class="el" href="#a83239514f14a4dd267dcec3782506e7d">m_window</a></td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a281649d1055ec5c11f9beb4b06129978" name="a281649d1055ec5c11f9beb4b06129978"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a281649d1055ec5c11f9beb4b06129978">&#9670;&#160;</a></span>Application()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Application::Application </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>argv</em></span>[]&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a5732683ca0aaaa6b78f919e6dc93a0e2" name="a5732683ca0aaaa6b78f919e6dc93a0e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5732683ca0aaaa6b78f919e6dc93a0e2">&#9670;&#160;</a></span>launch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Application::launch </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a219184efd3b6af4883f80c8e0e3fd7eb" name="a219184efd3b6af4883f80c8e0e3fd7eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a219184efd3b6af4883f80c8e0e3fd7eb">&#9670;&#160;</a></span>set_next_state()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Application::set_next_state </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_i_state_widget.html">IStateWidget</a> *</td>          <td class="paramname"><span class="paramname"><em>widget</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="abb484dd95aa84a3431eaee84ea974d29" name="abb484dd95aa84a3431eaee84ea974d29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb484dd95aa84a3431eaee84ea974d29">&#9670;&#160;</a></span>delta_time_initial</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Application::delta_time_initial = 0.0005</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>изначальный шаг моделирования </p>
+
+</div>
+</div>
+<a id="a10826333959a849debd54b56ea63023d" name="a10826333959a849debd54b56ea63023d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10826333959a849debd54b56ea63023d">&#9670;&#160;</a></span>delta_time_max</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Application::delta_time_max = 0.5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>максимальный шаг моделирования </p>
+
+</div>
+</div>
+<a id="a41888c34ff9d374ccf3cb9cf5ad9cff4" name="a41888c34ff9d374ccf3cb9cf5ad9cff4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41888c34ff9d374ccf3cb9cf5ad9cff4">&#9670;&#160;</a></span>factor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Application::factor = 1.0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>как мельчить шаг </p>
+
+</div>
+</div>
+<a id="aa01457a7147c0519d7ac54938f8cc589" name="aa01457a7147c0519d7ac54938f8cc589"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa01457a7147c0519d7ac54938f8cc589">&#9670;&#160;</a></span>fem_iteration_error</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Application::fem_iteration_error = 0.0001</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Максимальное значение невязки при расчёте FEM. </p>
+
+</div>
+</div>
+<a id="a46278677a946280acccb2c246f52210b" name="a46278677a946280acccb2c246f52210b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46278677a946280acccb2c246f52210b">&#9670;&#160;</a></span>fem_iterations_per_step_maximum_number</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Application::fem_iterations_per_step_maximum_number = 400</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Максимальное количесто итераций на одном шаге FEM (верифицировано с Abaqus при значении 400). </p>
+
+</div>
+</div>
+<a id="a1ec0ee1c03672b409923a0c56a21e07e" name="a1ec0ee1c03672b409923a0c56a21e07e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ec0ee1c03672b409923a0c56a21e07e">&#9670;&#160;</a></span>fem_mesh_edge_length</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Application::fem_mesh_edge_length = 0.5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Размер ребра сетки, используемый при перестроении сетки. </p>
+
+</div>
+</div>
+<a id="ae649c13677fbb69a904e3e3554ff4625" name="ae649c13677fbb69a904e3e3554ff4625"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae649c13677fbb69a904e3e3554ff4625">&#9670;&#160;</a></span>fem_remeshing_step</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Application::fem_remeshing_step = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Количество шагов до перестроения сетки (перестроение не происходит при значении равным 0). </p>
+
+</div>
+</div>
+<a id="a004bd81c91803ff80aa1e43635b80b33" name="a004bd81c91803ff80aa1e43635b80b33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a004bd81c91803ff80aa1e43635b80b33">&#9670;&#160;</a></span>m_app</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QApplication Application::m_app</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8e5754c10d08db54f37e78246cc92583" name="a8e5754c10d08db54f37e78246cc92583"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e5754c10d08db54f37e78246cc92583">&#9670;&#160;</a></span>m_current_project_json</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QJsonObject Application::m_current_project_json</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad96fe0366fcba5afffd160a51447cf97" name="ad96fe0366fcba5afffd160a51447cf97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad96fe0366fcba5afffd160a51447cf97">&#9670;&#160;</a></span>m_initializer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct <a class="el" href="struct_application_1_1_q_t_initializer.html">Application::QTInitializer</a> Application::m_initializer</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab4602f3ac03398e44d0b317507fdc647" name="ab4602f3ac03398e44d0b317507fdc647"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4602f3ac03398e44d0b317507fdc647">&#9670;&#160;</a></span>m_mu</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Application::m_mu = 1.0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>По умолчанию стоит прилипание (0 - скольжение, 1 - прилипание). </p>
+
+</div>
+</div>
+<a id="aa4469222812e2519dc951cfdbe7ff8d8" name="aa4469222812e2519dc951cfdbe7ff8d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4469222812e2519dc951cfdbe7ff8d8">&#9670;&#160;</a></span>m_project_job</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classfem_1_1_project_job.html">fem::ProjectJob</a> Application::m_project_job</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Джоба с которой работаем </p>
+
+</div>
+</div>
+<a id="ad303d29224cd2a9e038beb27e68d1549" name="ad303d29224cd2a9e038beb27e68d1549"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad303d29224cd2a9e038beb27e68d1549">&#9670;&#160;</a></span>m_render_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_render_data.html">RenderData</a> Application::m_render_data</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adc8feb46efce736153019434daa0ddbf" name="adc8feb46efce736153019434daa0ddbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc8feb46efce736153019434daa0ddbf">&#9670;&#160;</a></span>m_time_pressure_table</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;double, double&gt; Application::m_time_pressure_table</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>таблица время-давление (если есть) </p>
+
+</div>
+</div>
+<a id="a83239514f14a4dd267dcec3782506e7d" name="a83239514f14a4dd267dcec3782506e7d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83239514f14a4dd267dcec3782506e7d">&#9670;&#160;</a></span>m_window</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_state_window.html">StateWindow</a> Application::m_window</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad5fa47de6fa00bd7c245369ae3e0531c" name="ad5fa47de6fa00bd7c245369ae3e0531c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5fa47de6fa00bd7c245369ae3e0531c">&#9670;&#160;</a></span>project_file_res</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString Application::project_file_res</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>файл, куда сохраняется весь проект (формат .res) </p>
+
+</div>
+</div>
+<a id="ab3fbea9723053433cb487b5d574b8d42" name="ab3fbea9723053433cb487b5d574b8d42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3fbea9723053433cb487b5d574b8d42">&#9670;&#160;</a></span>total_time</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Application::total_time = 0.0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>общее время моделирования </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>source/Application/<a class="el" href="_application_8h_source.html">Application.h</a></li>
+<li>source/Application/<a class="el" href="_application_8cpp.html">Application.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

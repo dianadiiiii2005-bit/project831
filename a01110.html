@@ -1,0 +1,809 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс fem::IController</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="a00695.html">fem</a></li><li class="navelem"><a href="a01110.html">IController</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-methods">Защищенные члены</a> &#124;
+<a href="#pro-attribs">Защищенные данные</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a01107.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс fem::IController<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс, предоставляющий возможности пользователю взаимодействовать с <a class="el" href="a01218.html">Workflow</a> из <a class="el" href="a01222.html" title="Класс, содержащий контроллеры и рабочие пространства и управляющий взаимодействиями между ними....">WorkflowManager</a> @detail В данном классе есть два потока: 1) Обязательный поток, служащий для обработки процедур (update, echo и т.д.). 2) Опциональный поток, обрабатывающий главный цикл контроллера только при запросе на его асинхронный запуск. Это востребовано в случае, когда контроллеров в итоговом приложении несколько, и они должны работать параллельно друг другу.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00479_source.html">IController.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a4436256ffbcfa7c2d2501188aba12bb7" id="r_a4436256ffbcfa7c2d2501188aba12bb7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a4436256ffbcfa7c2d2501188aba12bb7">IController</a> (<a class="el" href="a01222.html">WorkflowManager</a> &amp;workflow_manager)</td></tr>
+<tr class="memitem:a840ac5a3fb6adeca3de87127cd60467c" id="r_a840ac5a3fb6adeca3de87127cd60467c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a840ac5a3fb6adeca3de87127cd60467c">IController</a> (const IController &amp;)=delete</td></tr>
+<tr class="memitem:af2c18120646fa83548a8a6a7946d57a5" id="r_af2c18120646fa83548a8a6a7946d57a5"><td class="memItemLeft"><a class="el" href="#a4436256ffbcfa7c2d2501188aba12bb7">IController</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#af2c18120646fa83548a8a6a7946d57a5">operator=</a> (const <a class="el" href="#a4436256ffbcfa7c2d2501188aba12bb7">IController</a> &amp;)=delete</td></tr>
+<tr class="memitem:ade18d99a28c6615fba6ff16e47ece58a" id="r_ade18d99a28c6615fba6ff16e47ece58a"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#ade18d99a28c6615fba6ff16e47ece58a">~IController</a> ()=default</td></tr>
+<tr class="memitem:af57a9d500663d565950795f272b4283b" id="r_af57a9d500663d565950795f272b4283b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af57a9d500663d565950795f272b4283b">start_main_loop_asynch</a> ()</td></tr>
+<tr class="memdesc:af57a9d500663d565950795f272b4283b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запуск главного цикла контроллера асинхронно в собственном потоке.  <br /></td></tr>
+<tr class="memitem:af62372a0386992b431d099a9bfb31145" id="r_af62372a0386992b431d099a9bfb31145"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af62372a0386992b431d099a9bfb31145">start_main_loop_synch</a> ()</td></tr>
+<tr class="memdesc:af62372a0386992b431d099a9bfb31145"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запуск главного цикла контроллера последовательно в вызываемом потоке.  <br /></td></tr>
+<tr class="memitem:a155fe5dc11ed18c9362dd9fbe4ea8652" id="r_a155fe5dc11ed18c9362dd9fbe4ea8652"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a155fe5dc11ed18c9362dd9fbe4ea8652">is_interruption_requested</a> () const noexcept</td></tr>
+<tr class="memdesc:a155fe5dc11ed18c9362dd9fbe4ea8652"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрошено ли прерывание.  <br /></td></tr>
+<tr class="memitem:aad8d10e450c2d24a26bcfbcc2c98e24d" id="r_aad8d10e450c2d24a26bcfbcc2c98e24d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aad8d10e450c2d24a26bcfbcc2c98e24d">interrupt_and_wait</a> ()</td></tr>
+<tr class="memdesc:aad8d10e450c2d24a26bcfbcc2c98e24d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прерываем выполнение обоих циклов и дожидаемся финальной обработки текущих задач.  <br /></td></tr>
+<tr class="memitem:ac951b68d5960dc151228d351307f90bf" id="r_ac951b68d5960dc151228d351307f90bf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac951b68d5960dc151228d351307f90bf">request_workflow_create</a> (const std::string &amp;name)</td></tr>
+<tr class="memitem:ad3cab73b6ab613899da9b6efacde3fe0" id="r_ad3cab73b6ab613899da9b6efacde3fe0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad3cab73b6ab613899da9b6efacde3fe0">request_workflow_delete</a> (const std::string &amp;name)</td></tr>
+<tr class="memitem:af8fbc26b632c9d7bb5aa6f40014a32d6" id="r_af8fbc26b632c9d7bb5aa6f40014a32d6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af8fbc26b632c9d7bb5aa6f40014a32d6">request_workflow_delete_all</a> ()</td></tr>
+<tr class="memitem:a8126722e9a9edac8e4bf0f7aa1f1a309" id="r_a8126722e9a9edac8e4bf0f7aa1f1a309"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8126722e9a9edac8e4bf0f7aa1f1a309">request_exit</a> ()</td></tr>
+<tr class="memitem:ad032ca2bf46ba0b729b2898399013465" id="r_ad032ca2bf46ba0b729b2898399013465"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="a01142.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad032ca2bf46ba0b729b2898399013465">receive_echo</a> (const std::string &amp;message)</td></tr>
+<tr class="memitem:a68a979925732115316b7220dce1c1570" id="r_a68a979925732115316b7220dce1c1570"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="a01142.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a68a979925732115316b7220dce1c1570">receive_workflow_created</a> (const std::string &amp;name, <a class="el" href="a01218.html">Workflow</a> *ptr_workflow)</td></tr>
+<tr class="memitem:af4f2c70177bf03969ec0dac9c66a62e2" id="r_af4f2c70177bf03969ec0dac9c66a62e2"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="a01142.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af4f2c70177bf03969ec0dac9c66a62e2">receive_workflow_deleted</a> (const std::string &amp;name)</td></tr>
+<tr class="memitem:a2f80b132ad7a6658d1b8906e33ac2997" id="r_a2f80b132ad7a6658d1b8906e33ac2997"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="a01142.html">Condition</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2f80b132ad7a6658d1b8906e33ac2997">receive_workflow_deleted_all</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:adb6a88945f34f7bb76f717b0c5ce63c5" id="r_adb6a88945f34f7bb76f717b0c5ce63c5"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#adb6a88945f34f7bb76f717b0c5ce63c5">handle_echo</a> (const std::string &amp;message)=0</td></tr>
+<tr class="memitem:a00c9ce6e3bea245e1891850a057e6d5d" id="r_a00c9ce6e3bea245e1891850a057e6d5d"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a00c9ce6e3bea245e1891850a057e6d5d">handle_workflow_created</a> (const std::string &amp;name, <a class="el" href="a01218.html">Workflow</a> *ptr_workflow)=0</td></tr>
+<tr class="memitem:ad83e5a582b219bf533e0737a0714010c" id="r_ad83e5a582b219bf533e0737a0714010c"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad83e5a582b219bf533e0737a0714010c">handle_workflow_deleted</a> (const std::string &amp;name)=0</td></tr>
+<tr class="memitem:ab900e14054316d09553df5a946502c11" id="r_ab900e14054316d09553df5a946502c11"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ab900e14054316d09553df5a946502c11">handle_workflow_deleted_all</a> ()=0</td></tr>
+<tr class="memitem:ae121efd338ba98e042402f78a2f3cf10" id="r_ae121efd338ba98e042402f78a2f3cf10"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ae121efd338ba98e042402f78a2f3cf10">main_loop</a> ()=0</td></tr>
+<tr class="memdesc:ae121efd338ba98e042402f78a2f3cf10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Основной цикл контроллера, который будет выполняться в отдельном потоке.  <br /></td></tr>
+<tr class="memitem:a931aa9830360df4d05b0de0f624e3786" id="r_a931aa9830360df4d05b0de0f624e3786"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a931aa9830360df4d05b0de0f624e3786">interrupt_main_loop</a> ()=0</td></tr>
+<tr class="memdesc:a931aa9830360df4d05b0de0f624e3786"><td class="mdescLeft">&#160;</td><td class="mdescRight">Остановка основного цикла.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:aa195509855b2d629a876c516b647d906" id="r_aa195509855b2d629a876c516b647d906"><td class="memItemLeft"><a class="el" href="a01222.html">WorkflowManager</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aa195509855b2d629a876c516b647d906">m_workflow_manager</a></td></tr>
+<tr class="memitem:a743571fa704f49f5a6fcb0b1f1d0309e" id="r_a743571fa704f49f5a6fcb0b1f1d0309e"><td class="memItemLeft"><a class="el" href="a01122.html">IJob</a>&#160;</td><td class="memItemRight"><a class="el" href="#a743571fa704f49f5a6fcb0b1f1d0309e">m_job_commands</a></td></tr>
+<tr class="memdesc:a743571fa704f49f5a6fcb0b1f1d0309e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поток, обрабатывающий процедуры от пользователя (update, echo и т.д.).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a6bf74f4dcd2907a603fb0931fa04090c" id="r_a6bf74f4dcd2907a603fb0931fa04090c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6bf74f4dcd2907a603fb0931fa04090c">launch_main_loop</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ab8fef8df593787d458286a5519b4f075" id="r_ab8fef8df593787d458286a5519b4f075"><td class="memItemLeft">std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab8fef8df593787d458286a5519b4f075">m_main_loop_launched</a> = false</td></tr>
+<tr class="memitem:ac0a4677ae84c590bdb6819b1be5cce13" id="r_ac0a4677ae84c590bdb6819b1be5cce13"><td class="memItemLeft"><a class="el" href="a01122.html">IJob</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac0a4677ae84c590bdb6819b1be5cce13">m_job_main_loop</a></td></tr>
+<tr class="memdesc:ac0a4677ae84c590bdb6819b1be5cce13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поток, обрабатывающий главный цикл событий текущего контрола при asynch запуске (может не использоваться в случае synch запуска).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс, предоставляющий возможности пользователю взаимодействовать с <a class="el" href="a01218.html">Workflow</a> из <a class="el" href="a01222.html" title="Класс, содержащий контроллеры и рабочие пространства и управляющий взаимодействиями между ними....">WorkflowManager</a> @detail В данном классе есть два потока: 1) Обязательный поток, служащий для обработки процедур (update, echo и т.д.). 2) Опциональный поток, обрабатывающий главный цикл контроллера только при запросе на его асинхронный запуск. Это востребовано в случае, когда контроллеров в итоговом приложении несколько, и они должны работать параллельно друг другу. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a4436256ffbcfa7c2d2501188aba12bb7" name="a4436256ffbcfa7c2d2501188aba12bb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4436256ffbcfa7c2d2501188aba12bb7">&#9670;&#160;</a></span>IController() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::IController::IController </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01222.html">WorkflowManager</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>workflow_manager</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a840ac5a3fb6adeca3de87127cd60467c" name="a840ac5a3fb6adeca3de87127cd60467c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a840ac5a3fb6adeca3de87127cd60467c">&#9670;&#160;</a></span>IController() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">fem::IController::IController </td>
+          <td>(</td>
+          <td class="paramtype">const IController &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ade18d99a28c6615fba6ff16e47ece58a" name="ade18d99a28c6615fba6ff16e47ece58a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade18d99a28c6615fba6ff16e47ece58a">&#9670;&#160;</a></span>~IController()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual fem::IController::~IController </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="adb6a88945f34f7bb76f717b0c5ce63c5" name="adb6a88945f34f7bb76f717b0c5ce63c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb6a88945f34f7bb76f717b0c5ce63c5">&#9670;&#160;</a></span>handle_echo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::IController::handle_echo </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a00c9ce6e3bea245e1891850a057e6d5d" name="a00c9ce6e3bea245e1891850a057e6d5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00c9ce6e3bea245e1891850a057e6d5d">&#9670;&#160;</a></span>handle_workflow_created()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::IController::handle_workflow_created </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="a01218.html">Workflow</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr_workflow</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad83e5a582b219bf533e0737a0714010c" name="ad83e5a582b219bf533e0737a0714010c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad83e5a582b219bf533e0737a0714010c">&#9670;&#160;</a></span>handle_workflow_deleted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::IController::handle_workflow_deleted </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab900e14054316d09553df5a946502c11" name="ab900e14054316d09553df5a946502c11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab900e14054316d09553df5a946502c11">&#9670;&#160;</a></span>handle_workflow_deleted_all()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::IController::handle_workflow_deleted_all </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aad8d10e450c2d24a26bcfbcc2c98e24d" name="aad8d10e450c2d24a26bcfbcc2c98e24d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad8d10e450c2d24a26bcfbcc2c98e24d">&#9670;&#160;</a></span>interrupt_and_wait()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::interrupt_and_wait </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Прерываем выполнение обоих циклов и дожидаемся финальной обработки текущих задач. </p>
+
+</div>
+</div>
+<a id="a931aa9830360df4d05b0de0f624e3786" name="a931aa9830360df4d05b0de0f624e3786"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a931aa9830360df4d05b0de0f624e3786">&#9670;&#160;</a></span>interrupt_main_loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::IController::interrupt_main_loop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Остановка основного цикла. </p>
+
+</div>
+</div>
+<a id="a155fe5dc11ed18c9362dd9fbe4ea8652" name="a155fe5dc11ed18c9362dd9fbe4ea8652"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a155fe5dc11ed18c9362dd9fbe4ea8652">&#9670;&#160;</a></span>is_interruption_requested()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool fem::IController::is_interruption_requested </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запрошено ли прерывание. </p>
+
+</div>
+</div>
+<a id="a6bf74f4dcd2907a603fb0931fa04090c" name="a6bf74f4dcd2907a603fb0931fa04090c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bf74f4dcd2907a603fb0931fa04090c">&#9670;&#160;</a></span>launch_main_loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::launch_main_loop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae121efd338ba98e042402f78a2f3cf10" name="ae121efd338ba98e042402f78a2f3cf10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae121efd338ba98e042402f78a2f3cf10">&#9670;&#160;</a></span>main_loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fem::IController::main_loop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Основной цикл контроллера, который будет выполняться в отдельном потоке. </p>
+
+</div>
+</div>
+<a id="af2c18120646fa83548a8a6a7946d57a5" name="af2c18120646fa83548a8a6a7946d57a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2c18120646fa83548a8a6a7946d57a5">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a4436256ffbcfa7c2d2501188aba12bb7">IController</a> &amp; fem::IController::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a4436256ffbcfa7c2d2501188aba12bb7">IController</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad032ca2bf46ba0b729b2898399013465" name="ad032ca2bf46ba0b729b2898399013465"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad032ca2bf46ba0b729b2898399013465">&#9670;&#160;</a></span>receive_echo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="a01142.html">fem::Condition</a> &gt; fem::IController::receive_echo </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a68a979925732115316b7220dce1c1570" name="a68a979925732115316b7220dce1c1570"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68a979925732115316b7220dce1c1570">&#9670;&#160;</a></span>receive_workflow_created()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="a01142.html">fem::Condition</a> &gt; fem::IController::receive_workflow_created </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="a01218.html">Workflow</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr_workflow</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af4f2c70177bf03969ec0dac9c66a62e2" name="af4f2c70177bf03969ec0dac9c66a62e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4f2c70177bf03969ec0dac9c66a62e2">&#9670;&#160;</a></span>receive_workflow_deleted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="a01142.html">fem::Condition</a> &gt; fem::IController::receive_workflow_deleted </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2f80b132ad7a6658d1b8906e33ac2997" name="a2f80b132ad7a6658d1b8906e33ac2997"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f80b132ad7a6658d1b8906e33ac2997">&#9670;&#160;</a></span>receive_workflow_deleted_all()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="a01142.html">fem::Condition</a> &gt; fem::IController::receive_workflow_deleted_all </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8126722e9a9edac8e4bf0f7aa1f1a309" name="a8126722e9a9edac8e4bf0f7aa1f1a309"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8126722e9a9edac8e4bf0f7aa1f1a309">&#9670;&#160;</a></span>request_exit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::request_exit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac951b68d5960dc151228d351307f90bf" name="ac951b68d5960dc151228d351307f90bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac951b68d5960dc151228d351307f90bf">&#9670;&#160;</a></span>request_workflow_create()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::request_workflow_create </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad3cab73b6ab613899da9b6efacde3fe0" name="ad3cab73b6ab613899da9b6efacde3fe0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3cab73b6ab613899da9b6efacde3fe0">&#9670;&#160;</a></span>request_workflow_delete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::request_workflow_delete </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af8fbc26b632c9d7bb5aa6f40014a32d6" name="af8fbc26b632c9d7bb5aa6f40014a32d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8fbc26b632c9d7bb5aa6f40014a32d6">&#9670;&#160;</a></span>request_workflow_delete_all()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::request_workflow_delete_all </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af57a9d500663d565950795f272b4283b" name="af57a9d500663d565950795f272b4283b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af57a9d500663d565950795f272b4283b">&#9670;&#160;</a></span>start_main_loop_asynch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::start_main_loop_asynch </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запуск главного цикла контроллера асинхронно в собственном потоке. </p>
+
+</div>
+</div>
+<a id="af62372a0386992b431d099a9bfb31145" name="af62372a0386992b431d099a9bfb31145"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af62372a0386992b431d099a9bfb31145">&#9670;&#160;</a></span>start_main_loop_synch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fem::IController::start_main_loop_synch </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Запуск главного цикла контроллера последовательно в вызываемом потоке. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a743571fa704f49f5a6fcb0b1f1d0309e" name="a743571fa704f49f5a6fcb0b1f1d0309e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a743571fa704f49f5a6fcb0b1f1d0309e">&#9670;&#160;</a></span>m_job_commands</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a01122.html">IJob</a> fem::IController::m_job_commands</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Поток, обрабатывающий процедуры от пользователя (update, echo и т.д.). </p>
+
+</div>
+</div>
+<a id="ac0a4677ae84c590bdb6819b1be5cce13" name="ac0a4677ae84c590bdb6819b1be5cce13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0a4677ae84c590bdb6819b1be5cce13">&#9670;&#160;</a></span>m_job_main_loop</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a01122.html">IJob</a> fem::IController::m_job_main_loop</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Поток, обрабатывающий главный цикл событий текущего контрола при asynch запуске (может не использоваться в случае synch запуска). </p>
+
+</div>
+</div>
+<a id="ab8fef8df593787d458286a5519b4f075" name="ab8fef8df593787d458286a5519b4f075"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8fef8df593787d458286a5519b4f075">&#9670;&#160;</a></span>m_main_loop_launched</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;bool&gt; fem::IController::m_main_loop_launched = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa195509855b2d629a876c516b647d906" name="aa195509855b2d629a876c516b647d906"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa195509855b2d629a876c516b647d906">&#9670;&#160;</a></span>m_workflow_manager</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a01222.html">WorkflowManager</a>&amp; fem::IController::m_workflow_manager</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/include/core_wrapper/<a class="el" href="a00479_source.html">IController.h</a></li>
+<li>core-wrapper/source/<a class="el" href="a00557.html">IController.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Файл core-wrapper/fem/source/Instrument.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл Instrument.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;<a class="el" href="a00221_source.html">Instrument.h</a>&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a6d637f6164dce942c7f2a2e4348b4678" id="r_a6d637f6164dce942c7f2a2e4348b4678"><td class="memItemLeft"><a class="el" href="a00958.html">Instrument::Face</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a6d637f6164dce942c7f2a2e4348b4678">neightbour</a> (const <a class="el" href="a00954.html">Instrument::HalfEdge</a> &amp;edge) noexcept</td></tr>
+<tr class="memdesc:a6d637f6164dce942c7f2a2e4348b4678"><td class="mdescLeft">&#160;</td><td class="mdescRight">Находит треугольник, который граничит с текущим по заданному полуребру.  <br /></td></tr>
+<tr class="memitem:a1b2c2c33c7cf74365bcc526955d83b8e" id="r_a1b2c2c33c7cf74365bcc526955d83b8e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1b2c2c33c7cf74365bcc526955d83b8e">is_border</a> (const <a class="el" href="a00954.html">Instrument::HalfEdge</a> &amp;edge) noexcept</td></tr>
+<tr class="memdesc:a1b2c2c33c7cf74365bcc526955d83b8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, является ли полуребро граничным для инструмента.  <br /></td></tr>
+<tr class="memitem:a51135d4e34b6f94ee9d4dcc80ffa2c60" id="r_a51135d4e34b6f94ee9d4dcc80ffa2c60"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a51135d4e34b6f94ee9d4dcc80ffa2c60">is_border</a> (const <a class="el" href="a00958.html">Instrument::Face</a> &amp;face) noexcept</td></tr>
+<tr class="memdesc:a51135d4e34b6f94ee9d4dcc80ffa2c60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, является ли треугольник граничным для инструмента.  <br /></td></tr>
+<tr class="memitem:a396a2c36cbf62e4defda64a335d4062e" id="r_a396a2c36cbf62e4defda64a335d4062e"><td class="memItemLeft">std::vector&lt; <a class="el" href="a01355.html#af2918aa82c0bc07e76135738605f178f">Vector</a>&lt; 3 &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a396a2c36cbf62e4defda64a335d4062e">compute_normals</a> (const <a class="el" href="a00950.html">Instrument</a> &amp;instrument) noexcept</td></tr>
+<tr class="memdesc:a396a2c36cbf62e4defda64a335d4062e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет единичные вектора нормали для граней инструмента.  <br /></td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="a396a2c36cbf62e4defda64a335d4062e" name="a396a2c36cbf62e4defda64a335d4062e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a396a2c36cbf62e4defda64a335d4062e">&#9670;&#160;</a></span>compute_normals()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="a01355.html#af2918aa82c0bc07e76135738605f178f">Vector</a>&lt; 3 &gt; &gt; compute_normals </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a00950.html">Instrument</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>instrument</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисляет единичные вектора нормали для граней инструмента. </p>
+<p>Перед вызовом этого метода важно заполнить грани (edges[3]) и полурёбра (node_id), а в узлах должна быть описана информация о координатах X, Y, Z. </p>
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000011">Необходимо сделать</a></b></dt><dd>Мешер будет пересчитывать нормали =&gt; получится избежать копирования массива или проверки на его отсутствие. </dd></dl>
+
+</div>
+</div>
+<a id="a51135d4e34b6f94ee9d4dcc80ffa2c60" name="a51135d4e34b6f94ee9d4dcc80ffa2c60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51135d4e34b6f94ee9d4dcc80ffa2c60">&#9670;&#160;</a></span>is_border() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool is_border </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a00958.html">Instrument::Face</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>face</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, является ли треугольник граничным для инструмента. </p>
+<p>Пользуется функией border для поиска граничного ребра в треугольнике. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">face</td><td>Треугольник, в котором происходит проверка. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true в случае, если треугольник является граничным, false - иначе. </dd></dl>
+
+</div>
+</div>
+<a id="a1b2c2c33c7cf74365bcc526955d83b8e" name="a1b2c2c33c7cf74365bcc526955d83b8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b2c2c33c7cf74365bcc526955d83b8e">&#9670;&#160;</a></span>is_border() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool is_border </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a00954.html">Instrument::HalfEdge</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>edge</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, является ли полуребро граничным для инструмента. </p>
+<p>Пользуется ресурсами структуры для получения результата. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">edge</td><td>Полуребро, для которого происходит проверка. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true в случае, если полуребро является граничным, false - иначе. </dd></dl>
+
+</div>
+</div>
+<a id="a6d637f6164dce942c7f2a2e4348b4678" name="a6d637f6164dce942c7f2a2e4348b4678"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d637f6164dce942c7f2a2e4348b4678">&#9670;&#160;</a></span>neightbour()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00958.html">Instrument::Face</a> * neightbour </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="a00954.html">Instrument::HalfEdge</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>edge</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Находит треугольник, который граничит с текущим по заданному полуребру. </p>
+<p>Пользуется ресурсами структуры для перехода на соседний треугольник. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">edge</td><td>Граничное полуребро. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Указатель на соседний треугольник. </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

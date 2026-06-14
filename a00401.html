@@ -1,0 +1,2540 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Файл core-wrapper/fem/source/API_FEM.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл API_FEM.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;<a class="el" href="a00362_source.html">Aggregator.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="a00215_source.html">fem/API_FEM.h</a>&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a0e1eb9d0e1c90892c1dc6e0c94fd85e8" id="r_a0e1eb9d0e1c90892c1dc6e0c94fd85e8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0e1eb9d0e1c90892c1dc6e0c94fd85e8">set_sample_nodes_data</a> (const char *sample_id, const char *field_id, const double *const data)</td></tr>
+<tr class="memdesc:a0e1eb9d0e1c90892c1dc6e0c94fd85e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает значение поля образца в интерпретации узлов.  <br /></td></tr>
+<tr class="memitem:a4c05facbf958ef7291529c1efdcb5be0" id="r_a4c05facbf958ef7291529c1efdcb5be0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4c05facbf958ef7291529c1efdcb5be0">set_sample_elements_data</a> (const char *sample_id, const char *field_id, const double *const data)</td></tr>
+<tr class="memdesc:a4c05facbf958ef7291529c1efdcb5be0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает значение поля образца в интерпретации элементов.  <br /></td></tr>
+<tr class="memitem:aecae93284553461caa8d08dd02e23617" id="r_aecae93284553461caa8d08dd02e23617"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aecae93284553461caa8d08dd02e23617">set_solver</a> (const char *solver_id)</td></tr>
+<tr class="memdesc:aecae93284553461caa8d08dd02e23617"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает Solver.  <br /></td></tr>
+<tr class="memitem:a9ea00d558738de412d896ba61b118908" id="r_a9ea00d558738de412d896ba61b118908"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9ea00d558738de412d896ba61b118908">set_mesher</a> (const char *mesher_id)</td></tr>
+<tr class="memdesc:a9ea00d558738de412d896ba61b118908"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает Mesher.  <br /></td></tr>
+<tr class="memitem:a79a052570f5a732bf246519eb928720c" id="r_a79a052570f5a732bf246519eb928720c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a79a052570f5a732bf246519eb928720c">add_sample</a> (const char *sample_id, const char *str_json)</td></tr>
+<tr class="memdesc:a79a052570f5a732bf246519eb928720c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавляет образец в модель.  <br /></td></tr>
+<tr class="memitem:a02a1e46df7342274783baf71130da971" id="r_a02a1e46df7342274783baf71130da971"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a02a1e46df7342274783baf71130da971">remove_sample</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a02a1e46df7342274783baf71130da971"><td class="mdescLeft">&#160;</td><td class="mdescRight">Удаляет образец из модели.  <br /></td></tr>
+<tr class="memitem:ae25b227e2190acf032bc0d7287028d41" id="r_ae25b227e2190acf032bc0d7287028d41"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae25b227e2190acf032bc0d7287028d41">remove_all_samples</a> ()</td></tr>
+<tr class="memdesc:ae25b227e2190acf032bc0d7287028d41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Удаляет все образцы из модели.  <br /></td></tr>
+<tr class="memitem:a216590610c3ca2549c9ca35d5b4f0752" id="r_a216590610c3ca2549c9ca35d5b4f0752"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a216590610c3ca2549c9ca35d5b4f0752">set_material</a> (const char *sample_id, const char *str_json)</td></tr>
+<tr class="memdesc:a216590610c3ca2549c9ca35d5b4f0752"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает параметры материала.  <br /></td></tr>
+<tr class="memitem:a405c8176cd7666b4645f8f3bee8ab83a" id="r_a405c8176cd7666b4645f8f3bee8ab83a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a405c8176cd7666b4645f8f3bee8ab83a">add_instrument</a> (const char *instrument_id, const char *str_json)</td></tr>
+<tr class="memdesc:a405c8176cd7666b4645f8f3bee8ab83a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавляет инструмент в модель.  <br /></td></tr>
+<tr class="memitem:a96810ac4ad02ed02f3c849224aba1a76" id="r_a96810ac4ad02ed02f3c849224aba1a76"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a96810ac4ad02ed02f3c849224aba1a76">remove_instrument</a> (const char *instrument_id)</td></tr>
+<tr class="memdesc:a96810ac4ad02ed02f3c849224aba1a76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Удаляет инструмент из модели.  <br /></td></tr>
+<tr class="memitem:a1f0ff0794f8af6f67ff547bd7b970854" id="r_a1f0ff0794f8af6f67ff547bd7b970854"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1f0ff0794f8af6f67ff547bd7b970854">remove_all_instruments</a> ()</td></tr>
+<tr class="memdesc:a1f0ff0794f8af6f67ff547bd7b970854"><td class="mdescLeft">&#160;</td><td class="mdescRight">Удаляет все инструменты из модели.  <br /></td></tr>
+<tr class="memitem:a91f62e8e3a39f2f25536e5b734149ea9" id="r_a91f62e8e3a39f2f25536e5b734149ea9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a91f62e8e3a39f2f25536e5b734149ea9">set_solver_task</a> (const char *task_json)</td></tr>
+<tr class="memdesc:a91f62e8e3a39f2f25536e5b734149ea9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает задание для Solver'а.  <br /></td></tr>
+<tr class="memitem:a1a9f00f828893a91e369e80fa2686b4b" id="r_a1a9f00f828893a91e369e80fa2686b4b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1a9f00f828893a91e369e80fa2686b4b">remesh</a> (const char *sample_id, double mesh_edge_length_param)</td></tr>
+<tr class="memdesc:a1a9f00f828893a91e369e80fa2686b4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перестраивает сетку указанного образца.  <br /></td></tr>
+<tr class="memitem:ab483587056338d244d96476fc91367e4" id="r_ab483587056338d244d96476fc91367e4"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#ab483587056338d244d96476fc91367e4">get_error_description</a> ()</td></tr>
+<tr class="memdesc:ab483587056338d244d96476fc91367e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает строковое описание случившийся ошибки.  <br /></td></tr>
+<tr class="memitem:aad7948db7f0f353047027a857276779e" id="r_aad7948db7f0f353047027a857276779e"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aad7948db7f0f353047027a857276779e">get_sample_nodes_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:aad7948db7f0f353047027a857276779e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе узлов в образце.  <br /></td></tr>
+<tr class="memitem:a731bb7e197f4ddf9be1ffdb196749694" id="r_a731bb7e197f4ddf9be1ffdb196749694"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a731bb7e197f4ddf9be1ffdb196749694">get_sample_elements_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a731bb7e197f4ddf9be1ffdb196749694"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе элементов в образце.  <br /></td></tr>
+<tr class="memitem:aa6e984f88dd061ab5ed1c38402aa68fa" id="r_aa6e984f88dd061ab5ed1c38402aa68fa"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aa6e984f88dd061ab5ed1c38402aa68fa">get_sample_nodes_in_element_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:aa6e984f88dd061ab5ed1c38402aa68fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе узлов в элементе образца.  <br /></td></tr>
+<tr class="memitem:ad213c6afe605fc29efa807e22b9e9fe3" id="r_ad213c6afe605fc29efa807e22b9e9fe3"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad213c6afe605fc29efa807e22b9e9fe3">get_sample_nodes_bound_ids</a> (const char *sample_id, uint32_t *nodes_ids_ptr)</td></tr>
+<tr class="memdesc:ad213c6afe605fc29efa807e22b9e9fe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к граничным узлам образца.  <br /></td></tr>
+<tr class="memitem:a8e2b097bb904e25e8df043a638a23c85" id="r_a8e2b097bb904e25e8df043a638a23c85"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8e2b097bb904e25e8df043a638a23c85">get_sample_nodes_ids_in_elements</a> (const char *sample_id, uint32_t *ptr_indices)</td></tr>
+<tr class="memdesc:a8e2b097bb904e25e8df043a638a23c85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к сетке образца.  <br /></td></tr>
+<tr class="memitem:a95368f5186e5bdf6262ced7c634adf1b" id="r_a95368f5186e5bdf6262ced7c634adf1b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a95368f5186e5bdf6262ced7c634adf1b">get_sample_nodes_data</a> (const char *sample_id, const char *field_id, double *data)</td></tr>
+<tr class="memdesc:a95368f5186e5bdf6262ced7c634adf1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полю образца в интерпретации узлов.  <br /></td></tr>
+<tr class="memitem:ada3f98c1256801389e1cad3dbf62749a" id="r_ada3f98c1256801389e1cad3dbf62749a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ada3f98c1256801389e1cad3dbf62749a">get_sample_elements_data</a> (const char *sample_id, const char *field_id, double *data)</td></tr>
+<tr class="memdesc:ada3f98c1256801389e1cad3dbf62749a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полю образца в интерпретации элементов.  <br /></td></tr>
+<tr class="memitem:a9e1108537ace74bec4ffd4f8bea7df57" id="r_a9e1108537ace74bec4ffd4f8bea7df57"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9e1108537ace74bec4ffd4f8bea7df57">set_sample_nodes_ids_in_elements</a> (const char *sample_id, const uint32_t *const ptr_indices)</td></tr>
+<tr class="memdesc:a9e1108537ace74bec4ffd4f8bea7df57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает сетку образца.  <br /></td></tr>
+<tr class="memitem:a201143a3b71c1a8bd5b0272dbf629113" id="r_a201143a3b71c1a8bd5b0272dbf629113"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a201143a3b71c1a8bd5b0272dbf629113">get_sample_ids</a> (char *str_json)</td></tr>
+<tr class="memdesc:a201143a3b71c1a8bd5b0272dbf629113"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех образцов.  <br /></td></tr>
+<tr class="memitem:a8ca6495d76050f55bd486ca4c4bcc42c" id="r_a8ca6495d76050f55bd486ca4c4bcc42c"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a8ca6495d76050f55bd486ca4c4bcc42c">get_sample_nodes_data_ids</a> (const char *sample_id, char *str_json)</td></tr>
+<tr class="memdesc:a8ca6495d76050f55bd486ca4c4bcc42c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех полей, значения которых хранятся в узлах образца.  <br /></td></tr>
+<tr class="memitem:aa837e6c35876caafe6fd2c525dae9f01" id="r_aa837e6c35876caafe6fd2c525dae9f01"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aa837e6c35876caafe6fd2c525dae9f01">get_sample_elements_data_ids</a> (const char *sample_id, char *str_json)</td></tr>
+<tr class="memdesc:aa837e6c35876caafe6fd2c525dae9f01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех полей в элементах образца.  <br /></td></tr>
+<tr class="memitem:a233fc74393e16ecadcf2cf0e6f723005" id="r_a233fc74393e16ecadcf2cf0e6f723005"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a233fc74393e16ecadcf2cf0e6f723005">get_instrument_nodes_number</a> (const char *instrument_id)</td></tr>
+<tr class="memdesc:a233fc74393e16ecadcf2cf0e6f723005"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе узлов в инструменте.  <br /></td></tr>
+<tr class="memitem:a5c8f31a01eed1888ef6cee65ed6445e6" id="r_a5c8f31a01eed1888ef6cee65ed6445e6"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5c8f31a01eed1888ef6cee65ed6445e6">get_instrument_faces_number</a> (const char *instrument_id)</td></tr>
+<tr class="memdesc:a5c8f31a01eed1888ef6cee65ed6445e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе треугольников в инструменте.  <br /></td></tr>
+<tr class="memitem:aadd94459b121285d6df2c1747451eed0" id="r_aadd94459b121285d6df2c1747451eed0"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aadd94459b121285d6df2c1747451eed0">get_instrument_edges_number</a> (const char *instrument_id)</td></tr>
+<tr class="memdesc:aadd94459b121285d6df2c1747451eed0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе полурёбер в инструменте.  <br /></td></tr>
+<tr class="memitem:a62445673f5a41e946bc1182dfa7e0558" id="r_a62445673f5a41e946bc1182dfa7e0558"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a62445673f5a41e946bc1182dfa7e0558">get_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, double *data)</td></tr>
+<tr class="memdesc:a62445673f5a41e946bc1182dfa7e0558"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к полю инструмента в узлах.  <br /></td></tr>
+<tr class="memitem:aec57dede5937e55a3a69ad0a5e46dd6b" id="r_aec57dede5937e55a3a69ad0a5e46dd6b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aec57dede5937e55a3a69ad0a5e46dd6b">get_instrument_faces</a> (const char *instrument_id, <a class="el" href="a00886.html">Face</a> *faces_data)</td></tr>
+<tr class="memdesc:aec57dede5937e55a3a69ad0a5e46dd6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к данным о треугольниках инструмента.  <br /></td></tr>
+<tr class="memitem:a644016338d6236af7dde3a150fdec610" id="r_a644016338d6236af7dde3a150fdec610"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a644016338d6236af7dde3a150fdec610">get_instrument_edges</a> (const char *instrument_id, <a class="el" href="a00882.html">HalfEdge</a> *edges_data)</td></tr>
+<tr class="memdesc:a644016338d6236af7dde3a150fdec610"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к данным о полурёбрах инструмента.  <br /></td></tr>
+<tr class="memitem:a24abcaa779965fb62d175608c26f8d46" id="r_a24abcaa779965fb62d175608c26f8d46"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a24abcaa779965fb62d175608c26f8d46">set_instrument_nodes_data</a> (const char *instrument_id, const char *field_id, const double *const data)</td></tr>
+<tr class="memdesc:a24abcaa779965fb62d175608c26f8d46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает значение поля инструмента в узлы.  <br /></td></tr>
+<tr class="memitem:a0ec53ea0dbb8422222463ddb893773c2" id="r_a0ec53ea0dbb8422222463ddb893773c2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0ec53ea0dbb8422222463ddb893773c2">set_instrument_faces</a> (const char *instrument_id, const <a class="el" href="a00886.html">Face</a> *const faces_data)</td></tr>
+<tr class="memdesc:a0ec53ea0dbb8422222463ddb893773c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает треугольники инструмента.  <br /></td></tr>
+<tr class="memitem:a197eaad991f6d5fefb1961e268916870" id="r_a197eaad991f6d5fefb1961e268916870"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a197eaad991f6d5fefb1961e268916870">set_instrument_edges</a> (const char *instrument_id, const <a class="el" href="a00882.html">HalfEdge</a> *const edges_data)</td></tr>
+<tr class="memdesc:a197eaad991f6d5fefb1961e268916870"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает полурёбра инструмента.  <br /></td></tr>
+<tr class="memitem:afae107b7a0bd9d6e6155bad69d7b1702" id="r_afae107b7a0bd9d6e6155bad69d7b1702"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afae107b7a0bd9d6e6155bad69d7b1702">set_instrument_task</a> (const char *instrument_id, const char *task_json)</td></tr>
+<tr class="memdesc:afae107b7a0bd9d6e6155bad69d7b1702"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает задание для инструмента.  <br /></td></tr>
+<tr class="memitem:acfd8162f91bda9a93480587ffbc1030d" id="r_acfd8162f91bda9a93480587ffbc1030d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#acfd8162f91bda9a93480587ffbc1030d">get_step_duration</a> ()</td></tr>
+<tr class="memdesc:acfd8162f91bda9a93480587ffbc1030d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает итоговое время шага, установленное Solver при compute_solution.  <br /></td></tr>
+<tr class="memitem:aa78776833ca03f80694ad24bf65e64cf" id="r_aa78776833ca03f80694ad24bf65e64cf"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa78776833ca03f80694ad24bf65e64cf">set_step_duration</a> (double step_duration)</td></tr>
+<tr class="memdesc:aa78776833ca03f80694ad24bf65e64cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает рекомендованную длительность шага моделирования.  <br /></td></tr>
+<tr class="memitem:a68db291faeff74d130d1a63a65d5f5bf" id="r_a68db291faeff74d130d1a63a65d5f5bf"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a68db291faeff74d130d1a63a65d5f5bf">get_material_json</a> (const char *sample_id, char *json_str)</td></tr>
+<tr class="memdesc:a68db291faeff74d130d1a63a65d5f5bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к материалу образца.  <br /></td></tr>
+<tr class="memitem:a12d41b65fd22f736ff6076d6c6a7c666" id="r_a12d41b65fd22f736ff6076d6c6a7c666"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a12d41b65fd22f736ff6076d6c6a7c666">get_sample_json</a> (const char *sample_id, char *json_str)</td></tr>
+<tr class="memdesc:a12d41b65fd22f736ff6076d6c6a7c666"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ ко всем данным образца.  <br /></td></tr>
+<tr class="memitem:a50ef1188fa06e4eccf2927a7ba4f4fad" id="r_a50ef1188fa06e4eccf2927a7ba4f4fad"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a50ef1188fa06e4eccf2927a7ba4f4fad">get_instrument_json</a> (const char *instrument_id, char *json_str)</td></tr>
+<tr class="memdesc:a50ef1188fa06e4eccf2927a7ba4f4fad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ ко всем данным об инструменте.  <br /></td></tr>
+<tr class="memitem:af246e150b58fa7d1c8bb4e3ac6aa13e7" id="r_af246e150b58fa7d1c8bb4e3ac6aa13e7"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#af246e150b58fa7d1c8bb4e3ac6aa13e7">get_instrument_force</a> (const char *instrument_id)</td></tr>
+<tr class="memdesc:af246e150b58fa7d1c8bb4e3ac6aa13e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет значение силы, с которой образец действует на инструмент.  <br /></td></tr>
+<tr class="memitem:a4555d3e7c4ef011c844273ab33bd2e7f" id="r_a4555d3e7c4ef011c844273ab33bd2e7f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a4555d3e7c4ef011c844273ab33bd2e7f">get_instrument_force_by_XZ</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a4555d3e7c4ef011c844273ab33bd2e7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет значение силы, с которой инструмент действует на образец с помощью нормалей напряжений в плоскости симметрии XZ.  <br /></td></tr>
+<tr class="memitem:aaaaa6f5b413cdc181d36e979f1d7d3c5" id="r_aaaaa6f5b413cdc181d36e979f1d7d3c5"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aaaaa6f5b413cdc181d36e979f1d7d3c5">get_instrument_force_by_power</a> (const char *sample_id, const char *instrument_id)</td></tr>
+<tr class="memdesc:aaaaa6f5b413cdc181d36e979f1d7d3c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет значение силы, с которой инструмент действует на образец с помощью мощностей.  <br /></td></tr>
+<tr class="memitem:a0ed7cf05fb015334d54b7ae285c0f070" id="r_a0ed7cf05fb015334d54b7ae285c0f070"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0ed7cf05fb015334d54b7ae285c0f070">set_instrument_nodes_number</a> (const char *instrument_id, uint32_t nodes_number)</td></tr>
+<tr class="memdesc:a0ed7cf05fb015334d54b7ae285c0f070"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число узлов в инструмент.  <br /></td></tr>
+<tr class="memitem:ab00ce4ed84cca5730740b7736b51352a" id="r_ab00ce4ed84cca5730740b7736b51352a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab00ce4ed84cca5730740b7736b51352a">set_instrument_faces_and_edges_number</a> (const char *instrument_id, uint32_t faces_number, uint32_t edges_number)</td></tr>
+<tr class="memdesc:ab00ce4ed84cca5730740b7736b51352a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число граней и полурёбер в инструмент.  <br /></td></tr>
+<tr class="memitem:ac6758de9642cc1232532b317708e0cf6" id="r_ac6758de9642cc1232532b317708e0cf6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac6758de9642cc1232532b317708e0cf6">set_sample_nodes_number</a> (const char *sample_id, uint32_t nodes_number)</td></tr>
+<tr class="memdesc:ac6758de9642cc1232532b317708e0cf6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число узлов в образец.  <br /></td></tr>
+<tr class="memitem:aaef7fd8d2b334cf3b318f5088d05a11b" id="r_aaef7fd8d2b334cf3b318f5088d05a11b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaef7fd8d2b334cf3b318f5088d05a11b">set_sample_elements_number</a> (const char *sample_id, uint32_t elements_number)</td></tr>
+<tr class="memdesc:aaef7fd8d2b334cf3b318f5088d05a11b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число элементов в образец.  <br /></td></tr>
+<tr class="memitem:a19bb99c5b0e68426cd894e83b754da63" id="r_a19bb99c5b0e68426cd894e83b754da63"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a19bb99c5b0e68426cd894e83b754da63">prepare_sample</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a19bb99c5b0e68426cd894e83b754da63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Подготавливает образец к моделированию.  <br /></td></tr>
+<tr class="memitem:ad1f85275029adfde9266da3a5846845f" id="r_ad1f85275029adfde9266da3a5846845f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad1f85275029adfde9266da3a5846845f">compute_solution</a> ()</td></tr>
+<tr class="memdesc:ad1f85275029adfde9266da3a5846845f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Решает уравнение в частных производных.  <br /></td></tr>
+<tr class="memitem:adfe9a6e73db1a4a848a09f592daa5cd4" id="r_adfe9a6e73db1a4a848a09f592daa5cd4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adfe9a6e73db1a4a848a09f592daa5cd4">apply_solution</a> ()</td></tr>
+<tr class="memdesc:adfe9a6e73db1a4a848a09f592daa5cd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Применяет решение уравнения в частных производных.  <br /></td></tr>
+<tr class="memitem:a77652387984ad9c4f6cbf2154fede02a" id="r_a77652387984ad9c4f6cbf2154fede02a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a77652387984ad9c4f6cbf2154fede02a">set_sample_nodes_in_element_number</a> (const char *sample_id, uint32_t nodes_in_element_number)</td></tr>
+<tr class="memdesc:a77652387984ad9c4f6cbf2154fede02a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает число узлов в элементе образца.  <br /></td></tr>
+<tr class="memitem:aca15c255763dac8a73e0161fdd754096" id="r_aca15c255763dac8a73e0161fdd754096"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aca15c255763dac8a73e0161fdd754096">set_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
+<tr class="memdesc:aca15c255763dac8a73e0161fdd754096"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет фиксировать значение целевой функции в узле.  <br /></td></tr>
+<tr class="memitem:a0b1186854708b751ef55e34f50716d36" id="r_a0b1186854708b751ef55e34f50716d36"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0b1186854708b751ef55e34f50716d36">remove_boundary_fem_solution</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
+<tr class="memdesc:a0b1186854708b751ef55e34f50716d36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Убирает граничное условие первого рода.  <br /></td></tr>
+<tr class="memitem:a01c198d256f8e94228b527fa540ce7d4" id="r_a01c198d256f8e94228b527fa540ce7d4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a01c198d256f8e94228b527fa540ce7d4">clear_boundary_fem_solution</a> ()</td></tr>
+<tr class="memdesc:a01c198d256f8e94228b527fa540ce7d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Убирает все ранее выставленные граничные условия первого рода.  <br /></td></tr>
+<tr class="memitem:a13e422c11191d8cf12c25b37bf922c41" id="r_a13e422c11191d8cf12c25b37bf922c41"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a13e422c11191d8cf12c25b37bf922c41">set_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id, double value)</td></tr>
+<tr class="memdesc:a13e422c11191d8cf12c25b37bf922c41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Позволяет фиксировать значение правой части уравнения в узле.  <br /></td></tr>
+<tr class="memitem:abae8d4ef4f85a723b84679041c505fa0" id="r_abae8d4ef4f85a723b84679041c505fa0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abae8d4ef4f85a723b84679041c505fa0">remove_boundary_fem_rhs</a> (const char *sample_id, uint32_t node_id, const char *component_id)</td></tr>
+<tr class="memdesc:abae8d4ef4f85a723b84679041c505fa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Убирает граничное условие второго рода.  <br /></td></tr>
+<tr class="memitem:a7e0368e85018f11f8bc0d8a8d9d4880a" id="r_a7e0368e85018f11f8bc0d8a8d9d4880a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7e0368e85018f11f8bc0d8a8d9d4880a">clear_boundary_fem_rhs</a> ()</td></tr>
+<tr class="memdesc:a7e0368e85018f11f8bc0d8a8d9d4880a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Убирает все ранее выставленные граничные условия второго рода.  <br /></td></tr>
+<tr class="memitem:a92f36f5727d366eb6770318df6363f11" id="r_a92f36f5727d366eb6770318df6363f11"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a92f36f5727d366eb6770318df6363f11">get_instrument_nodes_data_ids</a> (const char *instrument_id, char *str_json)</td></tr>
+<tr class="memdesc:a92f36f5727d366eb6770318df6363f11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех полей в узлах инструмента.  <br /></td></tr>
+<tr class="memitem:acc1fdce8c21f7633d5b790914e89651c" id="r_acc1fdce8c21f7633d5b790914e89651c"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#acc1fdce8c21f7633d5b790914e89651c">get_solver_id</a> (char *solver_id)</td></tr>
+<tr class="memdesc:acc1fdce8c21f7633d5b790914e89651c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имя текущего установленного Solver.  <br /></td></tr>
+<tr class="memitem:a5b71307322584c57cd6dc4ccc2ef9f7f" id="r_a5b71307322584c57cd6dc4ccc2ef9f7f"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5b71307322584c57cd6dc4ccc2ef9f7f">get_solver_ids</a> (char *solver_ids)</td></tr>
+<tr class="memdesc:a5b71307322584c57cd6dc4ccc2ef9f7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех Solver'ов.  <br /></td></tr>
+<tr class="memitem:a8b0e374b2c529fa2e530f437d1235f65" id="r_a8b0e374b2c529fa2e530f437d1235f65"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a8b0e374b2c529fa2e530f437d1235f65">get_mesher_id</a> (char *mesher_id)</td></tr>
+<tr class="memdesc:a8b0e374b2c529fa2e530f437d1235f65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имя текущего установленного Mesher.  <br /></td></tr>
+<tr class="memitem:a5debed74ed838aa527b72dde99772f9e" id="r_a5debed74ed838aa527b72dde99772f9e"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5debed74ed838aa527b72dde99772f9e">get_mesher_ids</a> (char *mesher_ids)</td></tr>
+<tr class="memdesc:a5debed74ed838aa527b72dde99772f9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех Mesher'ов.  <br /></td></tr>
+<tr class="memitem:a95b5a9a3857ab248632b536466530cd8" id="r_a95b5a9a3857ab248632b536466530cd8"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a95b5a9a3857ab248632b536466530cd8">get_instrument_ids</a> (char *str_json)</td></tr>
+<tr class="memdesc:a95b5a9a3857ab248632b536466530cd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех инструментов.  <br /></td></tr>
+<tr class="memitem:a7d17191cb2283fc3a35bf1f8dfad0524" id="r_a7d17191cb2283fc3a35bf1f8dfad0524"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7d17191cb2283fc3a35bf1f8dfad0524">set_iteration_error</a> (double iteration_error)</td></tr>
+<tr class="memdesc:a7d17191cb2283fc3a35bf1f8dfad0524"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает значение невязки.  <br /></td></tr>
+<tr class="memitem:ada05d7052a0f3495f32d15e0ee0b5813" id="r_ada05d7052a0f3495f32d15e0ee0b5813"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ada05d7052a0f3495f32d15e0ee0b5813">set_iterations_per_step_maximum_number</a> (uint32_t iterations_number)</td></tr>
+<tr class="memdesc:ada05d7052a0f3495f32d15e0ee0b5813"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает ограничение на максимальное количество итераций.  <br /></td></tr>
+<tr class="memitem:ad2332053b7fa0a196f9affdc0896262f" id="r_ad2332053b7fa0a196f9affdc0896262f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ad2332053b7fa0a196f9affdc0896262f">get_iteration_error</a> () noexcept</td></tr>
+<tr class="memdesc:ad2332053b7fa0a196f9affdc0896262f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о значении невязки.  <br /></td></tr>
+<tr class="memitem:aa586f64fe516819ce7880a65f7cd9dcf" id="r_aa586f64fe516819ce7880a65f7cd9dcf"><td class="memItemLeft">uint32_t FEM_EXPORT&#160;</td><td class="memItemRight"><a class="el" href="#aa586f64fe516819ce7880a65f7cd9dcf">get_iterations_per_step_current_number</a> () noexcept</td></tr>
+<tr class="memdesc:aa586f64fe516819ce7880a65f7cd9dcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о текущем количестве итераций.  <br /></td></tr>
+<tr class="memitem:ac5313a1cdb5fecfa5770433f9735ac80" id="r_ac5313a1cdb5fecfa5770433f9735ac80"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ac5313a1cdb5fecfa5770433f9735ac80">get_iterations_per_step_maximum_number</a> () noexcept</td></tr>
+<tr class="memdesc:ac5313a1cdb5fecfa5770433f9735ac80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию об ограничении на максимальное количество итераций.  <br /></td></tr>
+<tr class="memitem:a76c736b9663d53b58f502883680e3ede" id="r_a76c736b9663d53b58f502883680e3ede"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a76c736b9663d53b58f502883680e3ede">get_sample_elements_bound_ids</a> (const char *sample_id, uint32_t *elements_ids_ptr)</td></tr>
+<tr class="memdesc:a76c736b9663d53b58f502883680e3ede"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к граничным элементам образца.  <br /></td></tr>
+<tr class="memitem:a0c85770c65fede87f6559791b276c562" id="r_a0c85770c65fede87f6559791b276c562"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a0c85770c65fede87f6559791b276c562">get_sample_nodes_in_bound_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a0c85770c65fede87f6559791b276c562"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе узлов в сегменте границы образца.  <br /></td></tr>
+<tr class="memitem:acdfe09399cfec62fa3e6aa520da0571e" id="r_acdfe09399cfec62fa3e6aa520da0571e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acdfe09399cfec62fa3e6aa520da0571e">get_sample_nodes_ids_in_bounds</a> (const char *sample_id, uint32_t *ptr_indices)</td></tr>
+<tr class="memdesc:acdfe09399cfec62fa3e6aa520da0571e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к границе образца.  <br /></td></tr>
+<tr class="memitem:a1798370e6559cd6adb87082988551c35" id="r_a1798370e6559cd6adb87082988551c35"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a1798370e6559cd6adb87082988551c35">get_sample_nodes_bound_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a1798370e6559cd6adb87082988551c35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе граничных узлов в образце.  <br /></td></tr>
+<tr class="memitem:a26b38b188bb2976410c80639feefdabe" id="r_a26b38b188bb2976410c80639feefdabe"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a26b38b188bb2976410c80639feefdabe">get_sample_elements_bound_number</a> (const char *sample_id)</td></tr>
+<tr class="memdesc:a26b38b188bb2976410c80639feefdabe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет информацию о числе граничных элементов в образце.  <br /></td></tr>
+<tr class="memitem:a722e5de192e17e78b55b87bb05d3485f" id="r_a722e5de192e17e78b55b87bb05d3485f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a722e5de192e17e78b55b87bb05d3485f">get_sample_bounds_data</a> (const char *sample_id, const char *field_id, double *data)</td></tr>
+<tr class="memdesc:a722e5de192e17e78b55b87bb05d3485f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет доступ к граничному полю образца.  <br /></td></tr>
+<tr class="memitem:aedccb0ece89c4cc36fa1ebf6cc63352d" id="r_aedccb0ece89c4cc36fa1ebf6cc63352d"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aedccb0ece89c4cc36fa1ebf6cc63352d">get_sample_bounds_data_ids</a> (const char *sample_id, char *str_json)</td></tr>
+<tr class="memdesc:aedccb0ece89c4cc36fa1ebf6cc63352d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Предоставляет имена всех полей в граничных элементах образца.  <br /></td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="a405c8176cd7666b4645f8f3bee8ab83a" name="a405c8176cd7666b4645f8f3bee8ab83a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a405c8176cd7666b4645f8f3bee8ab83a">&#9670;&#160;</a></span>add_instrument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool add_instrument </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Добавляет инструмент в модель. </p>
+<p>Добавляет в модель инструмент с именем instrument_id. Его геометрия и данные о поверхностях задаются через str_json. <br  />
+Если в модели уже существует инструмент с именем instrument_id, то операция будет считаться неуспешной, модель не будет изменена. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, который будет добавлен. </td></tr>
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которой содержится информация об инструменте в json представлении. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a79a052570f5a732bf246519eb928720c" name="a79a052570f5a732bf246519eb928720c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79a052570f5a732bf246519eb928720c">&#9670;&#160;</a></span>add_sample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool add_sample </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Добавляет образец в модель. </p>
+<p>Добавляет в модель образец с именем sample_id. Через str_json может быть задана сетка образца вместе с данными в узлах и элементах или его контур. <br  />
+Если str_json задает сетку, то функция рассчитает контур образца.<br  />
+Если str_json задает контур образца, то функция построит по этому контуру сетку.<br  />
+Если в модели уже существует образец с именем sample_id, или передан некорректный str_json или Mesher не был установлен, модель не будет изменена. Операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, который будет установлен. </td></tr>
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которой содержится информация об образце в json представлении. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="adfe9a6e73db1a4a848a09f592daa5cd4" name="adfe9a6e73db1a4a848a09f592daa5cd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfe9a6e73db1a4a848a09f592daa5cd4">&#9670;&#160;</a></span>apply_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool apply_solution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Применяет решение уравнения в частных производных. </p>
+<p>Применяет решение, найденное в <a class="el" href="a00215.html#a0254a81011f97eadf82cf61ff14e54a6" title="Решает уравнение в частных производных.">compute_solution()</a> в соответствующие поля. Например, при деформировании твёрдого тела в <a class="el" href="a00215.html#a0254a81011f97eadf82cf61ff14e54a6" title="Решает уравнение в частных производных.">compute_solution()</a> вычисляются скорости перемещения узлов, а в <a class="el" href="a00215.html#a84d26de92522cf91bfcaf904660ce0b0" title="Применяет решение уравнения в частных производных.">apply_solution()</a> такие скорости применяются к координатам за указанную дельту времени шага. </p><dl class="section return"><dt>Возвращает</dt><dd>Удалось ли применить решение. </dd></dl>
+
+</div>
+</div>
+<a id="a7e0368e85018f11f8bc0d8a8d9d4880a" name="a7e0368e85018f11f8bc0d8a8d9d4880a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e0368e85018f11f8bc0d8a8d9d4880a">&#9670;&#160;</a></span>clear_boundary_fem_rhs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool clear_boundary_fem_rhs </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Убирает все ранее выставленные граничные условия второго рода. </p>
+<p>Убирает у всех образцов, из всех узлов, фиксацию любых производных компонент решения уравнения. <br  />
+Если Solver не был установлен операция будет считаться неуспешной. <br  />
+</p><dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a01c198d256f8e94228b527fa540ce7d4" name="a01c198d256f8e94228b527fa540ce7d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01c198d256f8e94228b527fa540ce7d4">&#9670;&#160;</a></span>clear_boundary_fem_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool clear_boundary_fem_solution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Убирает все ранее выставленные граничные условия первого рода. </p>
+<p>Убирает у всех образцов, из всех узлов, фиксацию любых компонент решения уравнения. <br  />
+Если Solver не был установлен операция будет считаться неуспешной. <br  />
+</p><dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="ad1f85275029adfde9266da3a5846845f" name="ad1f85275029adfde9266da3a5846845f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1f85275029adfde9266da3a5846845f">&#9670;&#160;</a></span>compute_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool compute_solution </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Решает уравнение в частных производных. </p>
+<p>Выполняет расчёт поставленного задания с помощью метода конечных элементов. При необходимости время выполнения задания может быть уменьшено с соответствующим перерасчётом самого задания. </p><dl class="section return"><dt>Возвращает</dt><dd>Удалось ли найти решение. </dd></dl>
+
+</div>
+</div>
+<a id="ab483587056338d244d96476fc91367e4" name="ab483587056338d244d96476fc91367e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab483587056338d244d96476fc91367e4">&#9670;&#160;</a></span>get_error_description()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * get_error_description </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает строковое описание случившийся ошибки. </p>
+<p>Если предыдущая операция была неуспешной, то функция вернет описание произошедшей ошибки в виде C-style строки. <br  />
+Если предыдущая операция была успешна, вернет строку "Everything is OK!" </p><dl class="section return"><dt>Возвращает</dt><dd>Текстовое описание ошибки. </dd></dl>
+
+</div>
+</div>
+<a id="a644016338d6236af7dde3a150fdec610" name="a644016338d6236af7dde3a150fdec610"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a644016338d6236af7dde3a150fdec610">&#9670;&#160;</a></span>get_instrument_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_instrument_edges </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="a00882.html">HalfEdge</a> *</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к данным о полурёбрах инструмента. </p>
+<p>Заполняет массив edges_data, данными о полурёбрах инструмента, в формате: <br  />
+[индексированные_полуребро_1, индексированное_полуребро_2]. <br  />
+Пользователь должен самостоятельно выделить память для edges_data, достаточную для хранения данных о полурёбрах. <br  />
+Если было выделено недостаточное количество памяти под массив edges_data, то поведение не определено. <br  />
+Если введен несуществующий в модели instrument_id, операция будет считаться не успешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, поверхности которого будут возвращены. </td></tr>
+    <tr><td class="paramname">edges_data</td><td>Массив, который будет заполнен данными о полурёбрах инструмента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="aadd94459b121285d6df2c1747451eed0" name="aadd94459b121285d6df2c1747451eed0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadd94459b121285d6df2c1747451eed0">&#9670;&#160;</a></span>get_instrument_edges_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_instrument_edges_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе полурёбер в инструменте. </p>
+<p>Предоставляет информацию о числе полубёбер в инструменте с именем instrument_id. Если веден несуществующий в модели instrument_id, функция вернет 0, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, число поверхностей которого будет получено. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число полурёбер в инструменте. </dd></dl>
+
+</div>
+</div>
+<a id="aec57dede5937e55a3a69ad0a5e46dd6b" name="aec57dede5937e55a3a69ad0a5e46dd6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec57dede5937e55a3a69ad0a5e46dd6b">&#9670;&#160;</a></span>get_instrument_faces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_instrument_faces </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="a00886.html">Face</a> *</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к данным о треугольниках инструмента. </p>
+<p>Заполняет массив faces_data, данными о треугольниках инструмента, в формате: <br  />
+[индекированный_треугольник_1, индексированный_треугольник_2, ...]. <br  />
+Пользователь должен самостоятельно выделить память для faces_data, достаточную для хранения данных о треугольниках. <br  />
+Если было выделено недостаточное количество памяти под массив faces_data, то поведение не определено. <br  />
+Если введен несуществующий в модели instrument_id, операция будет считаться не успешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, треугольники которого будут возвращены. </td></tr>
+    <tr><td class="paramname">faces_data</td><td>Массив, который будет заполнен данными о треугольниках инструмента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a5c8f31a01eed1888ef6cee65ed6445e6" name="a5c8f31a01eed1888ef6cee65ed6445e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c8f31a01eed1888ef6cee65ed6445e6">&#9670;&#160;</a></span>get_instrument_faces_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_instrument_faces_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе треугольников в инструменте. </p>
+<p>Предоставляет информацию о числе треугольников в инструменте с именем instrument_id. Если веден несуществующий в модели instrument_id, функция вернет 0, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, число поверхностей которого будет получено. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число треугольников в инструменте. </dd></dl>
+
+</div>
+</div>
+<a id="af246e150b58fa7d1c8bb4e3ac6aa13e7" name="af246e150b58fa7d1c8bb4e3ac6aa13e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af246e150b58fa7d1c8bb4e3ac6aa13e7">&#9670;&#160;</a></span>get_instrument_force()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double get_instrument_force </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет значение силы, с которой образец действует на инструмент. </p>
+<p>Предоставляет значение силы, с которой образец действует на инструмент с именем instrument_id.<br  />
+Если введен несуществующий в модели instrument_id, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, сила воздействия на который будет получена. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сила, с которой образец воздействует на инструмент. </dd></dl>
+
+</div>
+</div>
+<a id="aaaaa6f5b413cdc181d36e979f1d7d3c5" name="aaaaa6f5b413cdc181d36e979f1d7d3c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaaaa6f5b413cdc181d36e979f1d7d3c5">&#9670;&#160;</a></span>get_instrument_force_by_power()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double get_instrument_force_by_power </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет значение силы, с которой инструмент действует на образец с помощью мощностей. </p>
+<p>Предоставляет значение силы, с которой инструмент действует на образец с именем sample_id.<br  />
+Если введен несуществующий в модели sample_id, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, сила воздействия на который будет получена. </td></tr>
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, который действует на образец. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сила, с которой образец воздействует на инструмент. </dd></dl>
+
+</div>
+</div>
+<a id="a4555d3e7c4ef011c844273ab33bd2e7f" name="a4555d3e7c4ef011c844273ab33bd2e7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4555d3e7c4ef011c844273ab33bd2e7f">&#9670;&#160;</a></span>get_instrument_force_by_XZ()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double get_instrument_force_by_XZ </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет значение силы, с которой инструмент действует на образец с помощью нормалей напряжений в плоскости симметрии XZ. </p>
+<p>Предоставляет значение силы, с которой инструмент действует на образец с именем sample_id.<br  />
+Если введен несуществующий в модели sample_id, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, сила воздействия на который будет получена. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сила, с которой образец воздействует на инструмент. </dd></dl>
+
+</div>
+</div>
+<a id="a95b5a9a3857ab248632b536466530cd8" name="a95b5a9a3857ab248632b536466530cd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95b5a9a3857ab248632b536466530cd8">&#9670;&#160;</a></span>get_instrument_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_instrument_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех инструментов. </p>
+<p>Предоставляет имена всех инструментов в json представлении: ["instrument_id_1", "instrument_id_2", ... ]. Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которую будут скопированы все имена инструментов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки str_json. </dd></dl>
+
+</div>
+</div>
+<a id="a50ef1188fa06e4eccf2927a7ba4f4fad" name="a50ef1188fa06e4eccf2927a7ba4f4fad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50ef1188fa06e4eccf2927a7ba4f4fad">&#9670;&#160;</a></span>get_instrument_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_instrument_json </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>json_str</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ ко всем данным об инструменте. </p>
+<p>Заполняет строку json_str информацией об инструменте с именем instrument_id в json представлении. В строке json_str окажется число узлов, число поверхностей, данные из всех полей узлов.<br  />
+Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. Если введен несуществующий в модели instrument_id, функция вернет 0, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, геометрия которого будет помещена в json_str. </td></tr>
+    <tr><td class="paramname">json_str</td><td>C-style строка, в которую будет помещено json-представление инструмента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки json_str. </dd></dl>
+
+</div>
+</div>
+<a id="a62445673f5a41e946bc1182dfa7e0558" name="a62445673f5a41e946bc1182dfa7e0558"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62445673f5a41e946bc1182dfa7e0558">&#9670;&#160;</a></span>get_instrument_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_instrument_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к полю инструмента в узлах. </p>
+<p>Заполняет массив data значениями поля field_id инструмента instrument_id в узлах, поочередно, в формате: [x0, x1, x2, ...] (пример, когда выбрано поле X). <br  />
+Пользователь должен самостоятельно выделить память под массив data размера равного количеству узлов в инструменте instrument_id. <br  />
+Чтобы узнать количество узлов в инструменте, необходимо вызвать get_instrument_nodes_number. Если введен несуществующий в модели instrument_id, или поле с названием field_id отсутствует в данных инструмента, операция будет считаться не успешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя образца, чьи данные будут получены. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля, по которому будут получены данные. </td></tr>
+    <tr><td class="paramname">data</td><td>Массив, который будет заполнен данными в узлах. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a92f36f5727d366eb6770318df6363f11" name="a92f36f5727d366eb6770318df6363f11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92f36f5727d366eb6770318df6363f11">&#9670;&#160;</a></span>get_instrument_nodes_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_instrument_nodes_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех полей в узлах инструмента. </p>
+<p>Заполняет str_json именами полей в узлах инструмента instrument_id в json представлении: ["field_id_1", "field_id_2", ...]. Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. Если введен несуществующий в модели instrument_id, функция вернет 0, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, имена полей в узлах которого будут получены. </td></tr>
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которую будут скопированы все имена полей из узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки str_json. </dd></dl>
+
+</div>
+</div>
+<a id="a233fc74393e16ecadcf2cf0e6f723005" name="a233fc74393e16ecadcf2cf0e6f723005"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a233fc74393e16ecadcf2cf0e6f723005">&#9670;&#160;</a></span>get_instrument_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_instrument_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе узлов в инструменте. </p>
+<p>Предоставляет информацию о числе узлов в инструменте с именем instrument_id. <br  />
+Если введен несуществующий в модели instrument_id, функция вернет 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, число узлов которого будет получено. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Возвращает число узлов инструмента. </dd></dl>
+
+</div>
+</div>
+<a id="ad2332053b7fa0a196f9affdc0896262f" name="ad2332053b7fa0a196f9affdc0896262f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2332053b7fa0a196f9affdc0896262f">&#9670;&#160;</a></span>get_iteration_error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double get_iteration_error </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о значении невязки. </p>
+<p>Предоставляет информацию о значении невязки, установленном в заданом Solver. <br  />
+Если Solver не был установлен, функция вернет 0, а операция будет считаться неуспешной. </p><dl class="section return"><dt>Возвращает</dt><dd>Возвращает значение невязки, установленное в заданом Solver. </dd></dl>
+
+</div>
+</div>
+<a id="aa586f64fe516819ce7880a65f7cd9dcf" name="aa586f64fe516819ce7880a65f7cd9dcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa586f64fe516819ce7880a65f7cd9dcf">&#9670;&#160;</a></span>get_iterations_per_step_current_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t FEM_EXPORT get_iterations_per_step_current_number </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о текущем количестве итераций. </p>
+<p>Предоставляет информацию о текущем количестве итераций, требуемых для расчёта одного шага моделирования, установленном в заданом Solver. <br  />
+Если Solver не был установлен, функция вернет 0, а операция будет считаться неуспешной. </p><dl class="section return"><dt>Возвращает</dt><dd>Возвращает значение текущего количества итераций в заданом Solver. </dd></dl>
+
+</div>
+</div>
+<a id="ac5313a1cdb5fecfa5770433f9735ac80" name="ac5313a1cdb5fecfa5770433f9735ac80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5313a1cdb5fecfa5770433f9735ac80">&#9670;&#160;</a></span>get_iterations_per_step_maximum_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_iterations_per_step_maximum_number </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию об ограничении на максимальное количество итераций. </p>
+<p>Предоставляет информацию об ограничении на максимально количество итераций, требуемых для расчёта одного шага моделирования, установленном в заданом Solver. <br  />
+Если Solver не был установлен, функция вернет 0, а операция будет считаться неуспешной. </p><dl class="section return"><dt>Возвращает</dt><dd>Возвращает значение ограничения на максимальное количество итераций, установленное в заданом Solver. </dd></dl>
+
+</div>
+</div>
+<a id="a68db291faeff74d130d1a63a65d5f5bf" name="a68db291faeff74d130d1a63a65d5f5bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68db291faeff74d130d1a63a65d5f5bf">&#9670;&#160;</a></span>get_material_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_material_json </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>json_str</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к материалу образца. </p>
+<p>Заполняет строку json_str информацией о материале образца с именем sample_id в json представлении.<br  />
+Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. Если введен несуществующий в модели sample_id, функция вернет 0, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, материал которого будет помещен в json_str. </td></tr>
+    <tr><td class="paramname">json_str</td><td>C-style строка, в которую будет помещено json-представление параметров материала. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки json_str. </dd></dl>
+
+</div>
+</div>
+<a id="a8b0e374b2c529fa2e530f437d1235f65" name="a8b0e374b2c529fa2e530f437d1235f65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b0e374b2c529fa2e530f437d1235f65">&#9670;&#160;</a></span>get_mesher_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_mesher_id </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>mesher_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имя текущего установленного Mesher. </p>
+<p>Предоставляет имя текущего установленного Mesher. Запишет имя в mesher_id. Пользователь должен самостоятельно выделить память под mesher_id. Чтобы узнать необходимый размер строки mesher_id, необходимо в качестве mesher_id передать указатель </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mesher_id</td><td>C-style строка, в которую будет помещено имя текущего установленного Mesher. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки mesher_id. </dd></dl>
+
+</div>
+</div>
+<a id="a5debed74ed838aa527b72dde99772f9e" name="a5debed74ed838aa527b72dde99772f9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5debed74ed838aa527b72dde99772f9e">&#9670;&#160;</a></span>get_mesher_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_mesher_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>mesher_ids</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех Mesher'ов. </p>
+<p>Предоставляет имя всех Mesher'ов. Запишет имена в mesher_ids в json представлении: ["mesher_id_1", "mesher_id_2", ... ]. Пользователь должен самостоятельно выделить память под mesher_ids. Чтобы узнать необходимый размер строки mesher_ids, необходимо в качестве mesher_ids передать пустой указатель. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mesher_ids</td><td>C-style строка, в которую будут помещены имена Mesher'ов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки mesher_ids. </dd></dl>
+
+</div>
+</div>
+<a id="a722e5de192e17e78b55b87bb05d3485f" name="a722e5de192e17e78b55b87bb05d3485f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a722e5de192e17e78b55b87bb05d3485f">&#9670;&#160;</a></span>get_sample_bounds_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_sample_bounds_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к граничному полю образца. </p>
+<p>Заполняет массив data значениями граничного поля field_id образца sample_id, поочередно, в формате: [N_X0, N_X1, N_X2, ...] (пример, когда выбрано поле N_X). <br  />
+Пользователь должен самостоятельно выделить память под массив data размера равного количеству граничных элементов в образце sample_id. <br  />
+Чтобы узнать количество граничных элементов в образце, необходимо вызвать get_sample_elements_bound_number. Если введен несуществующий в модели sample_id, поле с названием field_id отсутствует в данных образца или образец еще не готов, массив data не будет изменен. Операция будет считаться не успешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, чьи данные будут получены. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля, по которому будут получены данные. </td></tr>
+    <tr><td class="paramname">data</td><td>Массив, который будет заполнен данными граничного поля. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="aedccb0ece89c4cc36fa1ebf6cc63352d" name="aedccb0ece89c4cc36fa1ebf6cc63352d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedccb0ece89c4cc36fa1ebf6cc63352d">&#9670;&#160;</a></span>get_sample_bounds_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_bounds_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех полей в граничных элементах образца. </p>
+<p>Заполняет str_json именами полей в граничных элементах образца sample_id в json представлении: ["field_id_1", "field_id_2", ...]. Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. Если введен некорректный sample_id, функция вернет 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, имена полей в элементах которого будут получены. </td></tr>
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которую будут скопированы все имена полей из граничных элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки str_json. </dd></dl>
+
+</div>
+</div>
+<a id="a76c736b9663d53b58f502883680e3ede" name="a76c736b9663d53b58f502883680e3ede"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76c736b9663d53b58f502883680e3ede">&#9670;&#160;</a></span>get_sample_elements_bound_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_elements_bound_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>elements_ids_ptr</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к граничным элементам образца. </p>
+<p>Заполняет массив elements_ids_ptr номерами граничных элементов образца sample_id. elements_ids_ptr заполняется элементами вида: [n1, n2, n3, ...]. Пользователь должен самостоятельно выделить память для elements_ids_ptr. Чтобы узнать о требуемом количестве элементов, необходимо передать в качестве elements_ids_ptr пустой указатель. Если введен несуществующий в модели sample_id или образец еще не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, граница которого будет получена. </td></tr>
+    <tr><td class="paramname">elements_ids_ptr</td><td>Массив, который будет заполнен номерами граничных элементов образца. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число граничных элементов образца. </dd></dl>
+
+</div>
+</div>
+<a id="a26b38b188bb2976410c80639feefdabe" name="a26b38b188bb2976410c80639feefdabe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26b38b188bb2976410c80639feefdabe">&#9670;&#160;</a></span>get_sample_elements_bound_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_elements_bound_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе граничных элементов в образце. </p>
+<p>Предоставляет информацию о числе граничных элементов в образце с именем sample_id. <br  />
+Если введен несуществующий в модели sample_id или образец не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого будет получено число граничных элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число элементов образца. </dd></dl>
+
+</div>
+</div>
+<a id="ada3f98c1256801389e1cad3dbf62749a" name="ada3f98c1256801389e1cad3dbf62749a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada3f98c1256801389e1cad3dbf62749a">&#9670;&#160;</a></span>get_sample_elements_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_sample_elements_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к полю образца в интерпретации элементов. </p>
+<p>Заполняет массив data значениями поля field_id образца sample_id в интерпретации элементов, поочередно, в формате: [V0, V1, V2, ...] (пример, когда выбрано поле VOLUME). <br  />
+Пользователь должен самостоятельно выделить память под массив data размера равного количеству узлов в образце sample_id. <br  />
+Чтобы узнать количество элементов в образце, необходимо вызвать get_sample_elements_number. Если введен несуществующий в модели sample_id, поле с названием field_id отсутствует в данных образца или образец еще не готов, массив data не будет изменен. Операция будет считаться не успешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, чьи данные будут получены. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля, по которому будут получены данные. </td></tr>
+    <tr><td class="paramname">data</td><td>Массив, который будет заполнен данными из элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="aa837e6c35876caafe6fd2c525dae9f01" name="aa837e6c35876caafe6fd2c525dae9f01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa837e6c35876caafe6fd2c525dae9f01">&#9670;&#160;</a></span>get_sample_elements_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_elements_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех полей в элементах образца. </p>
+<p>Заполняет str_json именами полей в элементах образца sample_id в json представлении: ["field_id_1", "field_id_2", ...]. Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. Если введен некорректный sample_id, функция вернет 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, имена полей в элементах которого будут получены. </td></tr>
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которую будут скопированы все имена полей из элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки str_json. </dd></dl>
+
+</div>
+</div>
+<a id="a731bb7e197f4ddf9be1ffdb196749694" name="a731bb7e197f4ddf9be1ffdb196749694"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a731bb7e197f4ddf9be1ffdb196749694">&#9670;&#160;</a></span>get_sample_elements_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_elements_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе элементов в образце. </p>
+<p>Предоставляет информацию о числе элементов в образце с именем sample_id. <br  />
+Если введен несуществующий в модели sample_id или образец не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого будет получено число элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число элементов образца. </dd></dl>
+
+</div>
+</div>
+<a id="a201143a3b71c1a8bd5b0272dbf629113" name="a201143a3b71c1a8bd5b0272dbf629113"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a201143a3b71c1a8bd5b0272dbf629113">&#9670;&#160;</a></span>get_sample_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех образцов. </p>
+<p>Предоставляет имена всех образцов в json представлении: ["sample_id_1", "sample_id_2", ... ]. Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которую будут скопированы все имена образцов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки str_json. </dd></dl>
+
+</div>
+</div>
+<a id="a12d41b65fd22f736ff6076d6c6a7c666" name="a12d41b65fd22f736ff6076d6c6a7c666"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12d41b65fd22f736ff6076d6c6a7c666">&#9670;&#160;</a></span>get_sample_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_json </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>json_str</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ ко всем данным образца. </p>
+<p>Заполняет строку json_str информацией об образце с именем sample_id в json представлении. В строке json_str будет представлено число узлов, число элементов, сетка образца в виде [i1, j1, k1, ... , i2, j2, k2, ...], где i1, j1, k1, и последующие - индексы узлов образца, что соединяет первый элемент, значения всех полей, хранящихся в узлах, и значения всех полей, хранящихся в элементах.<br  />
+Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. Если введен несуществующий в модели sample_id, функция вернет 0, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, геометрия которого будет помещена в json_str. </td></tr>
+    <tr><td class="paramname">json_str</td><td>C-style строка, в которую будет помещено json-представление образца. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки json_str. </dd></dl>
+
+</div>
+</div>
+<a id="ad213c6afe605fc29efa807e22b9e9fe3" name="ad213c6afe605fc29efa807e22b9e9fe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad213c6afe605fc29efa807e22b9e9fe3">&#9670;&#160;</a></span>get_sample_nodes_bound_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_nodes_bound_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>nodes_ids_ptr</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к граничным узлам образца. </p>
+<p>Заполняет массив nodes_ids_ptr номерами граничных узлов образца sample_id. nodes_ids_ptr заполняется элементами вида: [n1, n2, n3, ...]. Пользователь должен самостоятельно выделить память для nodes_ids_ptr. Чтобы узнать о требуемом количестве элементов, необходимо передать в качестве nodes_ids_ptr пустой указатель. Если введен несуществующий в модели sample_id или образец еще не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, граница которого будет получена. </td></tr>
+    <tr><td class="paramname">nodes_ids_ptr</td><td>Массив, который будет заполнен номерами граничных узлов образца. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число граничных узлов образца. </dd></dl>
+
+</div>
+</div>
+<a id="a1798370e6559cd6adb87082988551c35" name="a1798370e6559cd6adb87082988551c35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1798370e6559cd6adb87082988551c35">&#9670;&#160;</a></span>get_sample_nodes_bound_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_nodes_bound_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе граничных узлов в образце. </p>
+<p>Предоставляет информацию о числе граничных узлов в образце с именем sample_id. <br  />
+Если введен несуществующий в модели sample_id или образец не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого будет получено число граничных узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число элементов образца. </dd></dl>
+
+</div>
+</div>
+<a id="a95368f5186e5bdf6262ced7c634adf1b" name="a95368f5186e5bdf6262ced7c634adf1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95368f5186e5bdf6262ced7c634adf1b">&#9670;&#160;</a></span>get_sample_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_sample_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к полю образца в интерпретации узлов. </p>
+<p>Заполняет массив data значениями поля field_id образца sample_id в интерпретации узлов, поочередно, в формате: [x0, x1, x2, ...] (пример, когда выбрано поле X). <br  />
+Пользователь должен самостоятельно выделить память под массив data размера равного количеству узлов в образце sample_id. <br  />
+Чтобы узнать количество узлов в образце, необходимо вызвать get_sample_nodes_number. Если введен несуществующий в модели sample_id, поле с названием field_id отсутствует в данных образца или образец еще не готов, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, чьи данные будут получены. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля, по которому будут получены данные. </td></tr>
+    <tr><td class="paramname">data</td><td>Массив, который будет заполнен данными из узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a8ca6495d76050f55bd486ca4c4bcc42c" name="a8ca6495d76050f55bd486ca4c4bcc42c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ca6495d76050f55bd486ca4c4bcc42c">&#9670;&#160;</a></span>get_sample_nodes_data_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_nodes_data_ids </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех полей, значения которых хранятся в узлах образца. </p>
+<p>Заполняет str_json именами полей в узлах образца sample_id в json представлении: ["field_id_1", "field_id_2", ...]. Пользователь должен самостоятельно выделить память для str_json. Чтобы узнать о требуемом количестве букв, необходимо передать в качестве str_json пустой указатель. Если введен несуществующий в модели sample_id, функция вернет 0, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, имена полей в узлах которого будут получены. </td></tr>
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которую будут скопированы все имена полей из узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки str_json. </dd></dl>
+
+</div>
+</div>
+<a id="acdfe09399cfec62fa3e6aa520da0571e" name="acdfe09399cfec62fa3e6aa520da0571e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdfe09399cfec62fa3e6aa520da0571e">&#9670;&#160;</a></span>get_sample_nodes_ids_in_bounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_sample_nodes_ids_in_bounds </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>ptr_indices</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к границе образца. </p>
+<p>Заполняет массив ptr_indices индексами узлов образца, перечисляя подряд сегменты, описанные в виде упорядоченного набора узлов. ptr_indices заполняется элементами вида: [i1, j1,... , i2, j2, ...]. i1, j1, и последующие - индексы узлов образца, описывающие первый сегмент. Полученный массив не содержит информацию о том, сколько узлов в одном сегменте. Чтобы узнать число узлов в одном сегменте, необходимо вызвать get_sample_nodes_in_bound_number. Чтобы узнать число граничных узлов в образце, необходимо вызвать get_sample_nodes_bound_number. Пользователь должен самостоятельно выделить память на массив размера число узлов в одном сегменте * число граничных узлов. Если введен несуществующий в модели sample_id, массив data не будет изменен. Операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, сетка которого будет возвращена. </td></tr>
+    <tr><td class="paramname">ptr_indices</td><td>Массив, который будет заполнен индексами узлов образца, где каждый набор индексов - множество узлов, описывающих один сегмент границы. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a8e2b097bb904e25e8df043a638a23c85" name="a8e2b097bb904e25e8df043a638a23c85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e2b097bb904e25e8df043a638a23c85">&#9670;&#160;</a></span>get_sample_nodes_ids_in_elements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool get_sample_nodes_ids_in_elements </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t *</td>          <td class="paramname"><span class="paramname"><em>ptr_indices</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет доступ к сетке образца. </p>
+<p>Заполняет массив ptr_indices индексами узлов образца, перечисляя подряд элементы, описанные в виде упорядоченного набора узлов. ptr_indices заполняется элементами вида: [i1, j1, k1,... , i2, j2, k2, ...]. i1, j1, k1, и последующие - индексы узлов образца, описывающие первый элемент. Полученный массив не содержит информацию о том, сколько узлов в одном элементе. Чтобы узнать число узлов в одном элементе, необходимо вызвать get_sample_nodes_in_element_number. Чтобы узнать число элементов в образце, необходимо вызвать get_sample_elements_number. Пользователь должен самостоятельно выделить память на массив размера число узлов в одном элементе * число элементов. Если введен несуществующий в модели sample_id, массив data не будет изменен. Операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, сетка которого будет возвращена. </td></tr>
+    <tr><td class="paramname">ptr_indices</td><td>Массив, который будет заполнен индексами узлов образца, где каждый набор индексов - множество узлов, описывающих один элемент. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a0c85770c65fede87f6559791b276c562" name="a0c85770c65fede87f6559791b276c562"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c85770c65fede87f6559791b276c562">&#9670;&#160;</a></span>get_sample_nodes_in_bound_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_nodes_in_bound_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе узлов в сегменте границы образца. </p>
+<p>Предоставляет информацию о числе узлов в одном сегменте границы образца с именем sample_id. <br  />
+Например, для двумерного образца сегмент границы - это отрезок, поэтому будет возвращено число 2. Если введен несуществующий в модели sample_id или образец не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого будет получено число узлов в одном сегменте границы. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число узлов в элементе. </dd></dl>
+
+</div>
+</div>
+<a id="aa6e984f88dd061ab5ed1c38402aa68fa" name="aa6e984f88dd061ab5ed1c38402aa68fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6e984f88dd061ab5ed1c38402aa68fa">&#9670;&#160;</a></span>get_sample_nodes_in_element_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_nodes_in_element_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе узлов в элементе образца. </p>
+<p>Предоставляет информацию о числе узлов в одном элементе образца с именем sample_id. <br  />
+Если введен несуществующий в модели sample_id или образец не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого будет получено число узлов в элементе. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число узлов в элементе. </dd></dl>
+
+</div>
+</div>
+<a id="aad7948db7f0f353047027a857276779e" name="aad7948db7f0f353047027a857276779e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad7948db7f0f353047027a857276779e">&#9670;&#160;</a></span>get_sample_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_sample_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет информацию о числе узлов в образце. </p>
+<p>Предоставляет информацию о числе узлов в образце с именем sample_id. <br  />
+Если введен несуществующий в модели sample_id или образец не готов, то будет возвращен 0, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого будет получено число узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Число узлов образца. </dd></dl>
+
+</div>
+</div>
+<a id="acc1fdce8c21f7633d5b790914e89651c" name="acc1fdce8c21f7633d5b790914e89651c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc1fdce8c21f7633d5b790914e89651c">&#9670;&#160;</a></span>get_solver_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_solver_id </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>solver_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имя текущего установленного Solver. </p>
+<p>Предоставляет имя текущего установленного Solver. Запишет имя в solver_id. Пользователь должен самостоятельно выделить память под solver_id. Чтобы узнать необходимый размер строки solver_id, необходимо в качестве solver_id передать указатель </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">solver_id</td><td>C-style строка, в которую будет помещено имя текущего установленного Solver. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки solver_id. </dd></dl>
+
+</div>
+</div>
+<a id="a5b71307322584c57cd6dc4ccc2ef9f7f" name="a5b71307322584c57cd6dc4ccc2ef9f7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b71307322584c57cd6dc4ccc2ef9f7f">&#9670;&#160;</a></span>get_solver_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t get_solver_ids </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>solver_ids</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Предоставляет имена всех Solver'ов. </p>
+<p>Предоставляет имя всех Solver'ов. Запишет имена в solver_ids в json представлении: ["solver_id_1", "solver_id_2", ... ]. Пользователь должен самостоятельно выделить память под solver_ids. Чтобы узнать необходимый размер строки solver_ids, необходимо в качестве solver_ids передать пустой указатель. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">solver_ids</td><td>C-style строка, в которую будут помещены имена Solver'ов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Необходимый размер строки solver_ids. </dd></dl>
+
+</div>
+</div>
+<a id="acfd8162f91bda9a93480587ffbc1030d" name="acfd8162f91bda9a93480587ffbc1030d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfd8162f91bda9a93480587ffbc1030d">&#9670;&#160;</a></span>get_step_duration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double get_step_duration </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает итоговое время шага, установленное Solver при compute_solution. </p>
+
+</div>
+</div>
+<a id="a19bb99c5b0e68426cd894e83b754da63" name="a19bb99c5b0e68426cd894e83b754da63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19bb99c5b0e68426cd894e83b754da63">&#9670;&#160;</a></span>prepare_sample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool prepare_sample </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Подготавливает образец к моделированию. </p>
+<p>Подготавливает образец к моделированию, в процессе происходит расчет значений геометрических полей (например, расчет объемов или площадей элементов). Необходимо вызвать прежде compute_solution в случае настройки образца в бинарном режиме. Если введен несуществующий в модели sample_id, до вызова функции ни один Mesher не был успешно установлен, или в узлах образца нет полей, требуемых установленным Mesher, операция будет считаться неуспешной. <br  />
+</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, который будет подготовлен к моделированию. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a1a9f00f828893a91e369e80fa2686b4b" name="a1a9f00f828893a91e369e80fa2686b4b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a9f00f828893a91e369e80fa2686b4b">&#9670;&#160;</a></span>remesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool remesh </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>mesh_edge_length_param</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Перестраивает сетку указанного образца. </p>
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000010">Необходимо сделать</a></b></dt><dd>В планах передавать не только длину ребра, но и (как вариант) условия на точки концентрации. </dd></dl>
+<p>Если сетку не удалось перестроить, то прежняя сетка остается неизменной, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, сетка которого будет перестроена. </td></tr>
+    <tr><td class="paramname">mesh_edge_length_param</td><td>Средняя длина ребра элемента.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000001">Необходимо сделать</a></b></dt><dd>Убедиться в корректности названия параметра mesh_edge_length_param. </dd></dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a1f0ff0794f8af6f67ff547bd7b970854" name="a1f0ff0794f8af6f67ff547bd7b970854"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f0ff0794f8af6f67ff547bd7b970854">&#9670;&#160;</a></span>remove_all_instruments()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool remove_all_instruments </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Удаляет все инструменты из модели. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. Возвращает false, если никаких образцов не было. </dd></dl>
+
+</div>
+</div>
+<a id="ae25b227e2190acf032bc0d7287028d41" name="ae25b227e2190acf032bc0d7287028d41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae25b227e2190acf032bc0d7287028d41">&#9670;&#160;</a></span>remove_all_samples()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool remove_all_samples </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Удаляет все образцы из модели. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. Возвращает false, если никаких образцов не было. </dd></dl>
+
+</div>
+</div>
+<a id="abae8d4ef4f85a723b84679041c505fa0" name="abae8d4ef4f85a723b84679041c505fa0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abae8d4ef4f85a723b84679041c505fa0">&#9670;&#160;</a></span>remove_boundary_fem_rhs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool remove_boundary_fem_rhs </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Убирает граничное условие второго рода. </p>
+<p>Убирает у образца с именем sample_id, из узла под номером node_id, фиксацию компоненты вектора правой части component_id. <br  />
+Если Solver не был установлен, введен несуществующий в модели sample_id, несуществующий номер узла или несуществующая компонента производной решения операция будет считаться неуспешной. <br  />
+</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, в котором будет установлено граничное условие. </td></tr>
+    <tr><td class="paramname">node_id</td><td>Номер узла образца, в котором будет установлено граничное условие. </td></tr>
+    <tr><td class="paramname">component_id</td><td>Название производной компоненты решения которая будет зафиксирована значением. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a0b1186854708b751ef55e34f50716d36" name="a0b1186854708b751ef55e34f50716d36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b1186854708b751ef55e34f50716d36">&#9670;&#160;</a></span>remove_boundary_fem_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool remove_boundary_fem_solution </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Убирает граничное условие первого рода. </p>
+<p>Убирает у образца с именем sample_id, из узла под номером node_id, фиксацию компоненты component_id решения уравнения. <br  />
+Если Solver не был установлен, передан несуществующий в модели sample_id, несуществующий номер узла или несуществующая компонента производной решения операция будет считаться неуспешной. <br  />
+</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, в котором будет установлено граничное условие. </td></tr>
+    <tr><td class="paramname">node_id</td><td>Номер узла образца, в котором будет установлено граничное условие. </td></tr>
+    <tr><td class="paramname">component_id</td><td>Название производной компоненты решения которая будет зафиксирована значением. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a96810ac4ad02ed02f3c849224aba1a76" name="a96810ac4ad02ed02f3c849224aba1a76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96810ac4ad02ed02f3c849224aba1a76">&#9670;&#160;</a></span>remove_instrument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool remove_instrument </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Удаляет инструмент из модели. </p>
+<p>Удаляет из модели инструмент с именем instrument_id. <br  />
+Если введен несуществующий в модели instrument_id, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, который будет удален. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a02a1e46df7342274783baf71130da971" name="a02a1e46df7342274783baf71130da971"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02a1e46df7342274783baf71130da971">&#9670;&#160;</a></span>remove_sample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool remove_sample </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Удаляет образец из модели. </p>
+<p>Удаляет из модели образец с именем sample_id. <br  />
+Если введен несуществующий в модели sample_id, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, который будет удален. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a13e422c11191d8cf12c25b37bf922c41" name="a13e422c11191d8cf12c25b37bf922c41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13e422c11191d8cf12c25b37bf922c41">&#9670;&#160;</a></span>set_fem_rhs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_fem_rhs </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Позволяет фиксировать значение правой части уравнения в узле. </p>
+<p>Устанавливает у образца с именем sample_id в узел под номером node_id, в компоненту вектора правой части component_id значение, равное value. <br  />
+Пример использования — установка граничных условий второго рода. <br  />
+Если Solver не был установлен, передан несуществующий в модели sample_id, несуществующий номер узла или несуществующая компонента производной решения, операция считается неуспешной. <br  />
+</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого задаётся значение правой части. </td></tr>
+    <tr><td class="paramname">node_id</td><td>Номер узла образца, в котором фиксируется значение. </td></tr>
+    <tr><td class="paramname">component_id</td><td>Название производной компоненты решения, которая будет зафиксирована значением. </td></tr>
+    <tr><td class="paramname">value</td><td>Значение, которое будет присвоено соответствующей производной компоненте решения уравнения. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="aca15c255763dac8a73e0161fdd754096" name="aca15c255763dac8a73e0161fdd754096"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca15c255763dac8a73e0161fdd754096">&#9670;&#160;</a></span>set_fem_solution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_fem_solution </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>node_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>component_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Позволяет фиксировать значение целевой функции в узле. </p>
+<p>Устанавливает у образца с именем sample_id в узел под номером node_id, в компоненту решения component_id значение, равное value, т.е. фиксирует компоненту решения уравнения. <br  />
+Пример использования — установка граничных условий первого рода. <br  />
+Если Solver не был установлен, передан несуществующий в модели sample_id, несуществующий номер узла или несуществующая компонента решения, операция считается неуспешной. <br  />
+</p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого задаётся значение решения. </td></tr>
+    <tr><td class="paramname">node_id</td><td>Номер узла образца, в котором фиксируется значение. </td></tr>
+    <tr><td class="paramname">component_id</td><td>Название компоненты решения, которая будет зафиксирована значением. </td></tr>
+    <tr><td class="paramname">value</td><td>Значение, которое будет присвоено соответствующей компоненте решения уравнения. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a197eaad991f6d5fefb1961e268916870" name="a197eaad991f6d5fefb1961e268916870"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a197eaad991f6d5fefb1961e268916870">&#9670;&#160;</a></span>set_instrument_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_instrument_edges </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="a00882.html">HalfEdge</a> *const</td>          <td class="paramname"><span class="paramname"><em>edges_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает полурёбра инструмента. </p>
+<p>Устанавливает поверхности инструмента instrument_id в соответствии с edges_data. <br  />
+Пользователь должен самостоятельно проследить, чтобы размер edges_data соответствовал размеру количества полурёбер в иструменте. <br  />
+Если размер не соответствует предполагаемому, то поведение не определено. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, поверхности которого будут установлены. </td></tr>
+    <tr><td class="paramname">edges_data</td><td>Массив индексов узлов, близнецов и треугольников, принадлежащих полуребру. Массив должен быть в формате: <br  />
+[индексированное_полуребро_1, индексированное_полуребро_2, ...]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a0ec53ea0dbb8422222463ddb893773c2" name="a0ec53ea0dbb8422222463ddb893773c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ec53ea0dbb8422222463ddb893773c2">&#9670;&#160;</a></span>set_instrument_faces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_instrument_faces </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="a00886.html">Face</a> *const</td>          <td class="paramname"><span class="paramname"><em>faces_data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает треугольники инструмента. </p>
+<p>Устанавливает поверхности инструмента instrument_id в соответствии с faces_data. <br  />
+Пользователь должен самостоятельно проследить, чтобы размер faces_data соответствовал размеру количества треугольиков в иструменте. <br  />
+Если размер не соответсвует предполагаемому, то поведение не опредлено. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, поверхности которого будут установлены. </td></tr>
+    <tr><td class="paramname">faces_data</td><td>Массив индексов полурёбер, принадлежащих треугольникам. Массив должен быть в формате: <br  />
+[индексированный_треугольник_1, индексированный_треугольник_2, ...]. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="ab00ce4ed84cca5730740b7736b51352a" name="ab00ce4ed84cca5730740b7736b51352a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab00ce4ed84cca5730740b7736b51352a">&#9670;&#160;</a></span>set_instrument_faces_and_edges_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_instrument_faces_and_edges_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>faces_number</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>edges_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число граней и полурёбер в инструмент. </p>
+<p>Устанавливает число граней и полурёбер, равное значению faces_number и edges_number, в инструмент с именем instrument_id. Если в модели не существует образец с именем instrument_id, то он будет создан. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя образца, число граней и полурёбер которого будет изменено. </td></tr>
+    <tr><td class="paramname">faces_number</td><td>Число граней. </td></tr>
+    <tr><td class="paramname">edges_number</td><td>Число полурёбер. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a24abcaa779965fb62d175608c26f8d46" name="a24abcaa779965fb62d175608c26f8d46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24abcaa779965fb62d175608c26f8d46">&#9670;&#160;</a></span>set_instrument_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_instrument_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *const</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает значение поля инструмента в узлы. </p>
+<p>Устанавливает значение поля field_id из массива data в узлы инструмента instrument_id. <br  />
+Размер массива должен быть равен числу узлов инструмента. <br  />
+Чтобы узнать число узлов инструмента, необходимо вызывать get_instrument_nodes_number. <br  />
+Если введен несуществующий в модели instrument_id, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя образца, в который будут установлены данные. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля, в которое будут установлены данные. </td></tr>
+    <tr><td class="paramname">data</td><td>Массив данных узлов в формате: [f0, f1, f2, ...], где f0, f1, f2 и последующие - значения, которые будут установлены в поле f инструмента в узлы. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a0ed7cf05fb015334d54b7ae285c0f070" name="a0ed7cf05fb015334d54b7ae285c0f070"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ed7cf05fb015334d54b7ae285c0f070">&#9670;&#160;</a></span>set_instrument_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_instrument_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>nodes_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число узлов в инструмент. </p>
+<p>Устанавливает число узлов, равное значению nodes_number, в инструмент с именем instrument_id. Если в модели не существует образец с именем instrument_id, то он будет создан. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя образца, число узлов которого будет изменено. </td></tr>
+    <tr><td class="paramname">nodes_number</td><td>Число узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="afae107b7a0bd9d6e6155bad69d7b1702" name="afae107b7a0bd9d6e6155bad69d7b1702"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afae107b7a0bd9d6e6155bad69d7b1702">&#9670;&#160;</a></span>set_instrument_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_instrument_task </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>instrument_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>task_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает задание для инструмента. </p>
+<p>Устанавливает задание на изменение состояния инструмента с именем instrument_id из task_json. Если инструмент не найден или задание некорректно, прежнее задание не будет изменено, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instrument_id</td><td>Имя инструмента, для которого выставляется задание. </td></tr>
+    <tr><td class="paramname">task_json</td><td>C-style строка формата JSON с описанием правил по изменению состояния инструмента. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a7d17191cb2283fc3a35bf1f8dfad0524" name="a7d17191cb2283fc3a35bf1f8dfad0524"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d17191cb2283fc3a35bf1f8dfad0524">&#9670;&#160;</a></span>set_iteration_error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_iteration_error </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>iteration_error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает значение невязки. </p>
+<p>Задает в Solver значение невязки (сравнение результатов разных итераций в одном шаге). <br  />
+Если Solver не был установлен, то невязку некуда устанавливать, следовательно операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">iteration_error</td><td>значение невязки, которое будет установлено. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="ada05d7052a0f3495f32d15e0ee0b5813" name="ada05d7052a0f3495f32d15e0ee0b5813"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada05d7052a0f3495f32d15e0ee0b5813">&#9670;&#160;</a></span>set_iterations_per_step_maximum_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_iterations_per_step_maximum_number </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>iterations_number</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает ограничение на максимальное количество итераций. </p>
+<p>Задает в Solver ограничение на максимально количество итераций, требуемых для расчёта одного шага моделирования. <br  />
+Если Solver не был установлен, значение максимально количества итераций некуда устанавливать, следовательно операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">iterations_number</td><td>значение ограничения на максимальное количество итераций, которое будет установлено. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a216590610c3ca2549c9ca35d5b4f0752" name="a216590610c3ca2549c9ca35d5b4f0752"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a216590610c3ca2549c9ca35d5b4f0752">&#9670;&#160;</a></span>set_material()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_material </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>str_json</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает параметры материала. </p>
+<p>Устанавливает параметры материала из str_json в образец с именем sample_id. <br  />
+Если введен несуществующий в модели sample_id или параметры материала заданы в неверном формате, операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, для которого будут заданы параметры материала. </td></tr>
+    <tr><td class="paramname">str_json</td><td>C-style строка, в которой содержатся параметры материала в json представлении. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a9ea00d558738de412d896ba61b118908" name="a9ea00d558738de412d896ba61b118908"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ea00d558738de412d896ba61b118908">&#9670;&#160;</a></span>set_mesher()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_mesher </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>mesher_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает Mesher. </p>
+<p>Устанавливает Mesher в соответствии с mesher_id. <br  />
+Если введен некорректный mesher_id, предыдущий Mesher останется установленным. Операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mesher_id</td><td>C-style строка, содержащая название конкретного Mesher'а. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a4c05facbf958ef7291529c1efdcb5be0" name="a4c05facbf958ef7291529c1efdcb5be0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c05facbf958ef7291529c1efdcb5be0">&#9670;&#160;</a></span>set_sample_elements_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_sample_elements_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *const</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает значение поля образца в интерпретации элементов. </p>
+<p>Устанавливает данные из массива data в поле field_id образца sample_id в интерпретации элементов. <br  />
+Размер массива должен быть равен числу элементов образца. Чтобы узнать число элементов образца, необходимо вызвать get_sample_elements_number. <br  />
+Если образец sample_id не готов или введен несуществующий в модели sample_id, данные в элементах не изменятся. Операция будет считаться неуспешной. <br  />
+При успехе операции образец помечается неготовым. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, в который будут установлены данные. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля, в которое будут установлены данные. </td></tr>
+    <tr><td class="paramname">data</td><td>Массив данных элементов в формате: [f0, f1, f2, ...], где f0, f1, f2 и последующие - значения, которые будут установлены в поле f образца в интерпретации элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="aaef7fd8d2b334cf3b318f5088d05a11b" name="aaef7fd8d2b334cf3b318f5088d05a11b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaef7fd8d2b334cf3b318f5088d05a11b">&#9670;&#160;</a></span>set_sample_elements_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_sample_elements_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>elements_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число элементов в образец. </p>
+<p>Устанавливает число элементов, равное значению elements_number, в образец с именем sample_id. Если в модели не существует образец с именем sample_id, то он будет создан. При успехе операции образец помечается неготовым. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, число элементов которого будет изменено. </td></tr>
+    <tr><td class="paramname">elements_number</td><td>Число элементов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a0e1eb9d0e1c90892c1dc6e0c94fd85e8" name="a0e1eb9d0e1c90892c1dc6e0c94fd85e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e1eb9d0e1c90892c1dc6e0c94fd85e8">&#9670;&#160;</a></span>set_sample_nodes_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_sample_nodes_data </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *const</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает значение поля образца в интерпретации узлов. </p>
+<p>Устанавливает данные из массива data в поле field_id образца sample_id в интерпретации узлов. <br  />
+Размер массива должен быть равен числу узлов образца. Чтобы узнать число узлов образца, необходимо вызвать get_sample_nodes_number. <br  />
+Если образец sample_id не готов или введен несуществующий в модели sample_id, данные в узлах не изменятся. Операция будет считаться неуспешной. <br  />
+При успехе операции образец помечается неготовым. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, в который будут установлены данные. </td></tr>
+    <tr><td class="paramname">field_id</td><td>Имя поля, в которое будут установлены данные. </td></tr>
+    <tr><td class="paramname">data</td><td>Массив данных узлов в формате: [f0, f1, f2, ...], где f0, f1, f2 и последующие - значения, которые будут установлены в поле f в интерпретации узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a9e1108537ace74bec4ffd4f8bea7df57" name="a9e1108537ace74bec4ffd4f8bea7df57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e1108537ace74bec4ffd4f8bea7df57">&#9670;&#160;</a></span>set_sample_nodes_ids_in_elements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_sample_nodes_ids_in_elements </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const uint32_t *const</td>          <td class="paramname"><span class="paramname"><em>ptr_indices</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает сетку образца. </p>
+<p>Устанавливает сетку образца с именем sample_id. <br  />
+Массив должен быть размера число элементов образца * число узлов в одном элементе. Чтобы узнать число элементов образца, необходимо вызвать get_sample_elements_number. Чтобы узнать число узлов в одном элементе, необходимо вызвать get_sample_nodes_in_element_number. Если образец sample_id не готов или передан несуществующий в модели sample_id, сетка не изменится. Операция будет считаться неуспешной. <br  />
+При успехе операции образец помечается неготовым. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, в который будет установлена сетка. </td></tr>
+    <tr><td class="paramname">ptr_indices</td><td>Массив индексов элементов разбиения в формате: [i1, j1, k1, ..., i2, ...], i1, j1, k1, и последующие - индексы узлов образца, что соединяет первый элемент. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a77652387984ad9c4f6cbf2154fede02a" name="a77652387984ad9c4f6cbf2154fede02a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77652387984ad9c4f6cbf2154fede02a">&#9670;&#160;</a></span>set_sample_nodes_in_element_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_sample_nodes_in_element_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>nodes_in_element_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число узлов в элементе образца. </p>
+<p>Устанавливает число узлов в элементе, равное значению nodes_in_elements, в образец с именем sample_id. Если в модели не существует образец с именем sample_id, то он будет создан. При успехе операции образец помечается неготовым. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, число узлов в элементах которого будет изменено. </td></tr>
+    <tr><td class="paramname">nodes_in_element_number</td><td>Число узлов в элементе. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="ac6758de9642cc1232532b317708e0cf6" name="ac6758de9642cc1232532b317708e0cf6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6758de9642cc1232532b317708e0cf6">&#9670;&#160;</a></span>set_sample_nodes_number()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_sample_nodes_number </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>sample_id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>nodes_number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает число узлов в образец. </p>
+<p>Устанавливает число узлов, равное значению nodes_number, в образец с именем sample_id. Если в модели не существует образец с именем sample_id, то он будет создан. При успехе операции образец помечается неготовым. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sample_id</td><td>Имя образца, число узлов которого будет изменено. </td></tr>
+    <tr><td class="paramname">nodes_number</td><td>Число узлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="aecae93284553461caa8d08dd02e23617" name="aecae93284553461caa8d08dd02e23617"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecae93284553461caa8d08dd02e23617">&#9670;&#160;</a></span>set_solver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_solver </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>solver_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает Solver. </p>
+<p>Устанавливает Solver в соответствии с solver_id. <br  />
+Если введен некорректный solver_id, предыдущий Solver останется установленным. Операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">solver_id</td><td>C-style строка, содержащая название конкретного Solver'а. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="a91f62e8e3a39f2f25536e5b734149ea9" name="a91f62e8e3a39f2f25536e5b734149ea9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91f62e8e3a39f2f25536e5b734149ea9">&#9670;&#160;</a></span>set_solver_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_solver_task </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>task_json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает задание для Solver'а. </p>
+<p>Устанавливает задание на изменение состояния модели для текущего заданного Solver'а из task_json. Если Solver не установлен или задание некорректно, прежнее задание не будет изменено, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">task_json</td><td>C-style строка формата JSON с описанием правил по изменению состояния модели. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+<a id="aa78776833ca03f80694ad24bf65e64cf" name="aa78776833ca03f80694ad24bf65e64cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa78776833ca03f80694ad24bf65e64cf">&#9670;&#160;</a></span>set_step_duration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool set_step_duration </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>step_duration</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает рекомендованную длительность шага моделирования. </p>
+<p>Устанавливает рекомендованную длительность шага моделирования. После вызова compute_solution длительность шага может быть меньше. Например, если в течение заданного времени образец пересечется с инструментом, то будет выбрано время, чтобы образец касался инструмента. Если передано отрицательное или нулевое время, модель не будет изменена, а операция будет считаться неуспешной. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">step_duration</td><td>длительность следующего шага моделирования в секундах. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Успешно ли прошла операция. </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,580 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс Logger</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Открытые типы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="#pri-static-attribs">Закрытые статические данные</a> &#124;
+<a href="class_logger-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс Logger</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс, представляющий собой обертку над библиотекой spdlog.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="spd-logger-wrapper_2logger_8h_source.html">logger.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Открытые типы</h2></td></tr>
+<tr class="memitem:a6a80b4ab29ce30526eb818c0e53e2b91" id="r_a6a80b4ab29ce30526eb818c0e53e2b91"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91">PriorityEnum</a> { <a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91a551b723eafd6a31d444fcb2f5920fbd3">INFO</a>
+, <a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91a059e9861e0400dfbe05c98a841f3f96b">WARNING</a>
+, <a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91a99cd1c61610c76a57cb8d10d6df6b870">CRITICAL</a>
+ }</td></tr>
+<tr class="memdesc:a6a80b4ab29ce30526eb818c0e53e2b91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Набор возможных приоритетов записи.  <a href="#a6a80b4ab29ce30526eb818c0e53e2b91">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:add0f34d4c753c86af8074840a72366b3" id="r_add0f34d4c753c86af8074840a72366b3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#add0f34d4c753c86af8074840a72366b3">Logger</a> (const <a class="el" href="class_logger.html">Logger</a> &amp;)=delete</td></tr>
+<tr class="memitem:a8c0ca770cdc91ca9fc3015286568e1ea" id="r_a8c0ca770cdc91ca9fc3015286568e1ea"><td class="memItemLeft"><a class="el" href="class_logger.html">Logger</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a8c0ca770cdc91ca9fc3015286568e1ea">operator=</a> (const <a class="el" href="class_logger.html">Logger</a> &amp;)=delete</td></tr>
+<tr class="memitem:a15abd881d1744463db08314a9294df74" id="r_a15abd881d1744463db08314a9294df74"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
+<tr class="memitem:a15abd881d1744463db08314a9294df74 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a15abd881d1744463db08314a9294df74">log</a> (<a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91">PriorityEnum</a> priority, const std::string fmt, Args &amp;&amp;... args)</td></tr>
+<tr class="memdesc:a15abd881d1744463db08314a9294df74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Шаблонный метод записи в лог.  <br /></td></tr>
+<tr class="memitem:a42fe811b7d144528ba6ba77fc5ed92fb" id="r_a42fe811b7d144528ba6ba77fc5ed92fb"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
+<tr class="memitem:a42fe811b7d144528ba6ba77fc5ed92fb template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a42fe811b7d144528ba6ba77fc5ed92fb">log_command</a> (const std::string fmt, Args &amp;&amp;... args)</td></tr>
+<tr class="memdesc:a42fe811b7d144528ba6ba77fc5ed92fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Шаблонный метод записи в лог.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:ab72bf7e89486563061c6bb14f0f374ec" id="r_ab72bf7e89486563061c6bb14f0f374ec"><td class="memItemLeft">static <a class="el" href="class_logger.html">Logger</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ab72bf7e89486563061c6bb14f0f374ec">Instance</a> ()</td></tr>
+<tr class="memdesc:ab72bf7e89486563061c6bb14f0f374ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает ссылку на объект класса.  <br /></td></tr>
+<tr class="memitem:acf597febfaae15324e87158dbafb3d3c" id="r_acf597febfaae15324e87158dbafb3d3c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#acf597febfaae15324e87158dbafb3d3c">set_log_directory</a> (std::string str)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:abc41bfb031d896170c7675fa96a6b30c" id="r_abc41bfb031d896170c7675fa96a6b30c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abc41bfb031d896170c7675fa96a6b30c">Logger</a> ()</td></tr>
+<tr class="memdesc:abc41bfb031d896170c7675fa96a6b30c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор основного класса логгера.  <br /></td></tr>
+<tr class="memitem:a76139f6f0eb788b5bb419dafd24d680e" id="r_a76139f6f0eb788b5bb419dafd24d680e"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a76139f6f0eb788b5bb419dafd24d680e">make_log_file_name</a> ()</td></tr>
+<tr class="memdesc:a76139f6f0eb788b5bb419dafd24d680e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Метод для создания имени файла по шаблону log-[date]-[time].txt.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a56ecfd15422c53416a906d607122fcc5" id="r_a56ecfd15422c53416a906d607122fcc5"><td class="memItemLeft">std::shared_ptr&lt; spdlog::logger &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a56ecfd15422c53416a906d607122fcc5">m_logger</a></td></tr>
+<tr class="memdesc:a56ecfd15422c53416a906d607122fcc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Объект spdlog::logger, обернутый в std::shared_ptr согласно api библиотеки.  <br /></td></tr>
+<tr class="memitem:a3683b02cfbf72bb0afefb4a617586f78" id="r_a3683b02cfbf72bb0afefb4a617586f78"><td class="memItemLeft">spdlog::stopwatch&#160;</td><td class="memItemRight"><a class="el" href="#a3683b02cfbf72bb0afefb4a617586f78">m_sw</a></td></tr>
+<tr class="memdesc:a3683b02cfbf72bb0afefb4a617586f78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Секундомер.  <br /></td></tr>
+<tr class="memitem:af7238150a5c279899e4056e6115141f4" id="r_af7238150a5c279899e4056e6115141f4"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#af7238150a5c279899e4056e6115141f4">m_command_pattern</a> = &quot;#[%H:%M:%S.%e][thread %t][%^%L%$]\n%v&quot;</td></tr>
+<tr class="memitem:a992b588039d8bed37bd79bf151dcf69c" id="r_a992b588039d8bed37bd79bf151dcf69c"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a992b588039d8bed37bd79bf151dcf69c">m_user_pattern</a> = &quot;#[%H:%M:%S.%e][thread %t][%^%L%$] - %v&quot;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:a7c860831916443047dfb51e55028909f" id="r_a7c860831916443047dfb51e55028909f"><td class="memItemLeft">static std::string&#160;</td><td class="memItemRight"><a class="el" href="#a7c860831916443047dfb51e55028909f">file_path</a> = &quot;./&quot;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс, представляющий собой обертку над библиотекой spdlog. </p>
+<p>Класс является по своей сути Singleton. Для использования определены макросы: MESSAGE_LOGGER_INFO - вывод в лог информационного сообщения. MESSAGE_LOGGER_WARN - вывод в лог сообщения с предупреждением. MESSAGE_LOGGER_CRIT - вывод в лог критической ошибки. MESSAGE_LOGGER_COMMAND - вывод в лог команд, вводимых в консоль. Макросы поддерживают форматированный ввод строк. Например MESSAGE_LOGGER_INFO("sleep {}", 4); Конструктор копирования и оператор присваивания явным образом запрещены. В случае необходимости - информацию по функционалу spdlog можно почитать на github - <a href="https://github.com/gabime/spdlog">https://github.com/gabime/spdlog</a> </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a6a80b4ab29ce30526eb818c0e53e2b91" name="a6a80b4ab29ce30526eb818c0e53e2b91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a80b4ab29ce30526eb818c0e53e2b91">&#9670;&#160;</a></span>PriorityEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91">Logger::PriorityEnum</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Набор возможных приоритетов записи. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a6a80b4ab29ce30526eb818c0e53e2b91a551b723eafd6a31d444fcb2f5920fbd3" name="a6a80b4ab29ce30526eb818c0e53e2b91a551b723eafd6a31d444fcb2f5920fbd3"></a>INFO&#160;</td><td class="fielddoc"><p>Информационный. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a6a80b4ab29ce30526eb818c0e53e2b91a059e9861e0400dfbe05c98a841f3f96b" name="a6a80b4ab29ce30526eb818c0e53e2b91a059e9861e0400dfbe05c98a841f3f96b"></a>WARNING&#160;</td><td class="fielddoc"><p>Предупреждение. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a6a80b4ab29ce30526eb818c0e53e2b91a99cd1c61610c76a57cb8d10d6df6b870" name="a6a80b4ab29ce30526eb818c0e53e2b91a99cd1c61610c76a57cb8d10d6df6b870"></a>CRITICAL&#160;</td><td class="fielddoc"><p>Критическая ошибка. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="add0f34d4c753c86af8074840a72366b3" name="add0f34d4c753c86af8074840a72366b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add0f34d4c753c86af8074840a72366b3">&#9670;&#160;</a></span>Logger() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Logger::Logger </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_logger.html">Logger</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abc41bfb031d896170c7675fa96a6b30c" name="abc41bfb031d896170c7675fa96a6b30c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc41bfb031d896170c7675fa96a6b30c">&#9670;&#160;</a></span>Logger() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Logger::Logger </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конструктор основного класса логгера. </p>
+<p>Определяется имя файла, задается логгер по умолчанию (файл), отключается глубина ведения лога. </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ab72bf7e89486563061c6bb14f0f374ec" name="ab72bf7e89486563061c6bb14f0f374ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab72bf7e89486563061c6bb14f0f374ec">&#9670;&#160;</a></span>Instance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_logger.html">Logger</a> &amp; Logger::Instance </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает ссылку на объект класса. </p>
+
+</div>
+</div>
+<a id="a15abd881d1744463db08314a9294df74" name="a15abd881d1744463db08314a9294df74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15abd881d1744463db08314a9294df74">&#9670;&#160;</a></span>log()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Logger::log </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91">PriorityEnum</a></td>          <td class="paramname"><span class="paramname"><em>priority</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string</td>          <td class="paramname"><span class="paramname"><em>fmt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Шаблонный метод записи в лог. </p>
+<p>Шаблонный метод записи в лог (стандарт C++20). Формирует сообщения согласно переданному формату и аргументам. Сообщение записывается с приоритетом из перечесления <a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91" title="Набор возможных приоритетов записи.">Logger::PriorityEnum</a> в сгенерированный файл в директорию workdir. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">PriorityEnum</td><td>- приоритет записи </td></tr>
+    <tr><td class="paramname">const</td><td>std::string fmt - формат сообщения </td></tr>
+    <tr><td class="paramname">Args...</td><td>args - переменное число аргументов для формата. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a42fe811b7d144528ba6ba77fc5ed92fb" name="a42fe811b7d144528ba6ba77fc5ed92fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42fe811b7d144528ba6ba77fc5ed92fb">&#9670;&#160;</a></span>log_command()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Logger::log_command </td>
+          <td>(</td>
+          <td class="paramtype">const std::string</td>          <td class="paramname"><span class="paramname"><em>fmt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Шаблонный метод записи в лог. </p>
+<p>Шаблонный метод записи в лог (стандарт C++20). Формирует сообщения согласно переданному формату и аргументам. Сообщение записывается с приоритетом из перечесления <a class="el" href="#a6a80b4ab29ce30526eb818c0e53e2b91" title="Набор возможных приоритетов записи.">Logger::PriorityEnum</a> в сгенерированный файл в директорию workdir. Используется для записи введенной пользователем в консоль команды. Перед самой командой записывается команда sleep, время отсчитывается от предыдущей введенной команды. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">const</td><td>std::string fmt - формат сообщения </td></tr>
+    <tr><td class="paramname">Args...</td><td>args - переменное число аргументов для формата. </td></tr>
+  </table>
+  </dd>
+</dl>
+<p>&lt; Убираем 's' на конце строки.</p>
+
+</div>
+</div>
+<a id="a76139f6f0eb788b5bb419dafd24d680e" name="a76139f6f0eb788b5bb419dafd24d680e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76139f6f0eb788b5bb419dafd24d680e">&#9670;&#160;</a></span>make_log_file_name()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Logger::make_log_file_name </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Метод для создания имени файла по шаблону log-[date]-[time].txt. </p>
+<p>Метод для создания имени файла логгера.</p>
+<p>Генерирует имя файла согласно шаблону log-[date]-[time].txt, где date - текущая дата, time - текущее время. Пример log-2024_04_07_15-9-36.txt </p>
+
+</div>
+</div>
+<a id="a8c0ca770cdc91ca9fc3015286568e1ea" name="a8c0ca770cdc91ca9fc3015286568e1ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c0ca770cdc91ca9fc3015286568e1ea">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_logger.html">Logger</a> &amp; Logger::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_logger.html">Logger</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acf597febfaae15324e87158dbafb3d3c" name="acf597febfaae15324e87158dbafb3d3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf597febfaae15324e87158dbafb3d3c">&#9670;&#160;</a></span>set_log_directory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Logger::set_log_directory </td>
+          <td>(</td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a7c860831916443047dfb51e55028909f" name="a7c860831916443047dfb51e55028909f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c860831916443047dfb51e55028909f">&#9670;&#160;</a></span>file_path</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Logger::file_path = &quot;./&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af7238150a5c279899e4056e6115141f4" name="af7238150a5c279899e4056e6115141f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7238150a5c279899e4056e6115141f4">&#9670;&#160;</a></span>m_command_pattern</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Logger::m_command_pattern = &quot;#[%H:%M:%S.%e][thread %t][%^%L%$]\n%v&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a56ecfd15422c53416a906d607122fcc5" name="a56ecfd15422c53416a906d607122fcc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56ecfd15422c53416a906d607122fcc5">&#9670;&#160;</a></span>m_logger</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt;spdlog::logger&gt; Logger::m_logger</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Объект spdlog::logger, обернутый в std::shared_ptr согласно api библиотеки. </p>
+
+</div>
+</div>
+<a id="a3683b02cfbf72bb0afefb4a617586f78" name="a3683b02cfbf72bb0afefb4a617586f78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3683b02cfbf72bb0afefb4a617586f78">&#9670;&#160;</a></span>m_sw</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">spdlog::stopwatch Logger::m_sw</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Секундомер. </p>
+
+</div>
+</div>
+<a id="a992b588039d8bed37bd79bf151dcf69c" name="a992b588039d8bed37bd79bf151dcf69c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a992b588039d8bed37bd79bf151dcf69c">&#9670;&#160;</a></span>m_user_pattern</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Logger::m_user_pattern = &quot;#[%H:%M:%S.%e][thread %t][%^%L%$] - %v&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/logger/include/spd-logger-wrapper/<a class="el" href="spd-logger-wrapper_2logger_8h_source.html">logger.h</a></li>
+<li>core-wrapper/logger/source/<a class="el" href="logger_8cpp.html">logger.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

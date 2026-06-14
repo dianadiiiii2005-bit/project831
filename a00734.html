@@ -1,0 +1,320 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс PressureTableEditor</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-slots">Закрытые слоты</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a00731.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс PressureTableEditor</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Виджет изменения таблицы давления  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00005_source.html">PressureDialog.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:PressureTableEditor:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a00734.png" alt=""/>
+ </div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a7d0582df461fb82e46bc3877206a4d91" id="r_a7d0582df461fb82e46bc3877206a4d91"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7d0582df461fb82e46bc3877206a4d91">PressureTableEditor</a> (std::map&lt; double, double &gt; &amp;time_pressure_map, QWidget *parent=nullptr)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
+Закрытые слоты</h2></td></tr>
+<tr class="memitem:a1c2e68630dd4bda58d883fde10c7b157" id="r_a1c2e68630dd4bda58d883fde10c7b157"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1c2e68630dd4bda58d883fde10c7b157">add_row</a> (const QString &amp;time, const QString &amp;pressure)</td></tr>
+<tr class="memdesc:a1c2e68630dd4bda58d883fde10c7b157"><td class="mdescLeft">&#160;</td><td class="mdescRight">добавить новое время-давление  <br /></td></tr>
+<tr class="memitem:aae3ab6769541f237db3b7f9d97ac833f" id="r_aae3ab6769541f237db3b7f9d97ac833f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aae3ab6769541f237db3b7f9d97ac833f">load_from_csv</a> ()</td></tr>
+<tr class="memdesc:aae3ab6769541f237db3b7f9d97ac833f"><td class="mdescLeft">&#160;</td><td class="mdescRight">загрузить таблицу из csv  <br /></td></tr>
+<tr class="memitem:a930323ee727f16fbd0b20772278165c1" id="r_a930323ee727f16fbd0b20772278165c1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a930323ee727f16fbd0b20772278165c1">save_and_close</a> ()</td></tr>
+<tr class="memdesc:a930323ee727f16fbd0b20772278165c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">сохранить данные и выйти из модального окна  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ac02bc275f9f928a05054a56f8405ae4b" id="r_ac02bc275f9f928a05054a56f8405ae4b"><td class="memItemLeft">QTableWidget *&#160;</td><td class="memItemRight"><a class="el" href="#ac02bc275f9f928a05054a56f8405ae4b">m_table</a></td></tr>
+<tr class="memitem:ae1bf6cebb672c9d42178bade1fafc80f" id="r_ae1bf6cebb672c9d42178bade1fafc80f"><td class="memItemLeft">std::map&lt; double, double &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ae1bf6cebb672c9d42178bade1fafc80f">m_time_pressure_map</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Виджет изменения таблицы давления </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a7d0582df461fb82e46bc3877206a4d91" name="a7d0582df461fb82e46bc3877206a4d91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d0582df461fb82e46bc3877206a4d91">&#9670;&#160;</a></span>PressureTableEditor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">PressureTableEditor::PressureTableEditor </td>
+          <td>(</td>
+          <td class="paramtype">std::map&lt; double, double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>time_pressure_map</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a1c2e68630dd4bda58d883fde10c7b157" name="a1c2e68630dd4bda58d883fde10c7b157"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c2e68630dd4bda58d883fde10c7b157">&#9670;&#160;</a></span>add_row</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PressureTableEditor::add_row </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>time</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>pressure</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>добавить новое время-давление </p>
+
+</div>
+</div>
+<a id="aae3ab6769541f237db3b7f9d97ac833f" name="aae3ab6769541f237db3b7f9d97ac833f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae3ab6769541f237db3b7f9d97ac833f">&#9670;&#160;</a></span>load_from_csv</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PressureTableEditor::load_from_csv </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>загрузить таблицу из csv </p>
+
+</div>
+</div>
+<a id="a930323ee727f16fbd0b20772278165c1" name="a930323ee727f16fbd0b20772278165c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a930323ee727f16fbd0b20772278165c1">&#9670;&#160;</a></span>save_and_close</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PressureTableEditor::save_and_close </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>сохранить данные и выйти из модального окна </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="ac02bc275f9f928a05054a56f8405ae4b" name="ac02bc275f9f928a05054a56f8405ae4b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac02bc275f9f928a05054a56f8405ae4b">&#9670;&#160;</a></span>m_table</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QTableWidget* PressureTableEditor::m_table</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae1bf6cebb672c9d42178bade1fafc80f" name="ae1bf6cebb672c9d42178bade1fafc80f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1bf6cebb672c9d42178bade1fafc80f">&#9670;&#160;</a></span>m_time_pressure_map</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::map&lt;double, double&gt;&amp; PressureTableEditor::m_time_pressure_map</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>source/States/Project/<a class="el" href="a00005_source.html">PressureDialog.h</a></li>
+<li>source/States/Project/<a class="el" href="a00026.html">PressureDialog.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

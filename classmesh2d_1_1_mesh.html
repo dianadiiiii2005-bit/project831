@@ -1,0 +1,828 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс mesh2d::Mesh</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="namespacemesh2d.html">mesh2d</a></li><li class="navelem"><a href="classmesh2d_1_1_mesh.html">Mesh</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pro-methods">Защищенные члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classmesh2d_1_1_mesh-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс mesh2d::Mesh</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_mesh_8h_source.html">Mesh.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:mesh2d::Mesh:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="classmesh2d_1_1_mesh.png" usemap="#mesh2d_3A_3AMesh_map" alt=""/>
+  <map id="mesh2d_3A_3AMesh_map" name="mesh2d_3A_3AMesh_map">
+<area href="classmesh2d_1_1_foundation.html" title="Класс, хранящий в себе информацию, по которой будет строится сетка: опорные вершины,..." alt="mesh2d::Foundation" shape="rect" coords="0,0,124,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a345f61159617af4b75bb36c7e416e220" id="r_a345f61159617af4b75bb36c7e416e220"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a345f61159617af4b75bb36c7e416e220">Mesh</a> (const Mesh &amp;)=delete</td></tr>
+<tr class="memitem:a05bbd218597cf5ca4b43a689b3917a7b" id="r_a05bbd218597cf5ca4b43a689b3917a7b"><td class="memItemLeft"><a class="el" href="#a690badfda058b8d5f2108e145cefc297">Mesh</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a05bbd218597cf5ca4b43a689b3917a7b">operator=</a> (const <a class="el" href="#a690badfda058b8d5f2108e145cefc297">Mesh</a> &amp;)=delete</td></tr>
+<tr class="memitem:a18e025cb9a4a51fb54cf7c9573ac136d" id="r_a18e025cb9a4a51fb54cf7c9573ac136d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a18e025cb9a4a51fb54cf7c9573ac136d">GetStar</a> (int nPoint, std::vector&lt; int &gt; &amp;Star) const</td></tr>
+<tr class="memitem:aa74e8d367ed67240673c54a4c267fe8e" id="r_aa74e8d367ed67240673c54a4c267fe8e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa74e8d367ed67240673c54a4c267fe8e">Optimize</a> (int n=3)</td></tr>
+<tr class="memitem:a906111f825fd954421476733e6e9cac8" id="r_a906111f825fd954421476733e6e9cac8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a906111f825fd954421476733e6e9cac8">Renumber</a> (const std::vector&lt; std::vector&lt; int &gt; &gt; &amp;Stars, const std::vector&lt; int &gt; &amp;StarSize)</td></tr>
+<tr class="memitem:a59c07077b2d9a81eccb28701d9fd803a" id="r_a59c07077b2d9a81eccb28701d9fd803a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a59c07077b2d9a81eccb28701d9fd803a">AddPoint</a> (const <a class="el" href="classmesh2d_1_1_node.html">Node</a> &amp;DP, const <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &amp;FI)</td></tr>
+<tr class="memitem:afcb809d6bf8e539a00a143df037fa98e" id="r_afcb809d6bf8e539a00a143df037fa98e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#afcb809d6bf8e539a00a143df037fa98e">AddElement</a> (const <a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;FinEl)</td></tr>
+<tr class="memitem:a886c024779c1948e6478d28be321028b" id="r_a886c024779c1948e6478d28be321028b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a886c024779c1948e6478d28be321028b">GenerateMesh</a> (<a class="el" href="namespacemesh2d.html#a6f50f0301bb718a7e4c7803f3cd9ad07">GenerationType</a> MeshType, double dRibLen, double Ang)</td></tr>
+<tr class="memitem:ac9055d28238487c4666ad45fa8dce6bb" id="r_ac9055d28238487c4666ad45fa8dce6bb"><td class="memItemLeft"><a class="el" href="classmesh2d_1_1_element.html">Element</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac9055d28238487c4666ad45fa8dce6bb">NewElement</a> ()</td></tr>
+<tr class="memitem:a5a365bc13235b1edc02657dcc9339ac3" id="r_a5a365bc13235b1edc02657dcc9339ac3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5a365bc13235b1edc02657dcc9339ac3">ChangePoint</a> (int pOld, int pNew, int pNewInf)</td></tr>
+<tr class="memitem:a91e5ae43caaea078cddcac3afb93c013" id="r_a91e5ae43caaea078cddcac3afb93c013"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a91e5ae43caaea078cddcac3afb93c013">Load</a> ()</td></tr>
+<tr class="memdesc:a91e5ae43caaea078cddcac3afb93c013"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разбивает ребра граничного контура на достаточное количество точек, чтобы точки на ребре распологались достаточно близко к друг другу.  <br /></td></tr>
+<tr class="memitem:a7fd8ce9aeec5db615930c4aaa751ac62" id="r_a7fd8ce9aeec5db615930c4aaa751ac62"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7fd8ce9aeec5db615930c4aaa751ac62">AddRib</a> (int pDP1, int pDP2, int pInf1, int pInf2, bool bDel=true)</td></tr>
+<tr class="memitem:a152e574488521a9aad5a0a9b87223e73" id="r_a152e574488521a9aad5a0a9b87223e73"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a152e574488521a9aad5a0a9b87223e73">IfVertArea</a> (<a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;pFinEl, bool &amp;b_pDPk)</td></tr>
+<tr class="memdesc:a152e574488521a9aad5a0a9b87223e73"><td class="mdescLeft">&#160;</td><td class="mdescRight">???  <br /></td></tr>
+<tr class="memitem:a49a75b68d61ad6c702d840f7227c6c98" id="r_a49a75b68d61ad6c702d840f7227c6c98"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a49a75b68d61ad6c702d840f7227c6c98">IfTooClose</a> (<a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;pFinEl, bool &amp;b_pDPk)</td></tr>
+<tr class="memdesc:a49a75b68d61ad6c702d840f7227c6c98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, находится ли третья точка элемента pFinEl слишком близко к какому-то ребру. Если действительно близко, то перестраивает треугольник так, чтобы такого не было.  <br /></td></tr>
+<tr class="memitem:a25a24cb562a9683382a61baabcc280ed" id="r_a25a24cb562a9683382a61baabcc280ed"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a25a24cb562a9683382a61baabcc280ed">IfCross</a> (<a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;pFinEl, bool &amp;b_pDPk)</td></tr>
+<tr class="memitem:abaf4dc3cffdaa9d5ebddd7e7de7ef650" id="r_abaf4dc3cffdaa9d5ebddd7e7de7ef650"><td class="memItemLeft">const std::vector&lt; <a class="el" href="classmesh2d_1_1_element.html">Element</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#abaf4dc3cffdaa9d5ebddd7e7de7ef650">getElements</a> () const</td></tr>
+<tr class="memitem:a1e16de055566d857823a1996c6f26fdd" id="r_a1e16de055566d857823a1996c6f26fdd"><td class="memItemLeft">const std::vector&lt; <a class="el" href="classmesh2d_1_1_node.html">Node</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a1e16de055566d857823a1996c6f26fdd">getNodes</a> () const</td></tr>
+<tr class="memitem:a5c21eb707dac45a74dcd17143c6af952" id="r_a5c21eb707dac45a74dcd17143c6af952"><td class="memItemLeft">const std::vector&lt; <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a5c21eb707dac45a74dcd17143c6af952">getNodeTypes</a> () const</td></tr>
+<tr class="memitem:ad9ad21339f0ef99998ad9e9da2af3746" id="r_ad9ad21339f0ef99998ad9e9da2af3746"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad9ad21339f0ef99998ad9e9da2af3746">reset</a> ()</td></tr>
+<tr class="inherit_header pub_methods_classmesh2d_1_1_foundation"><td colspan="2">Открытые члены унаследованные от <a class="el" href="classmesh2d_1_1_foundation.html">mesh2d::Foundation</a></td></tr>
+<tr class="memitem:aed181024a78e12b5efb843c37efc596b pub_methods_classmesh2d_1_1_foundation" id="r_aed181024a78e12b5efb843c37efc596b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#aed181024a78e12b5efb843c37efc596b">get_base_nodes_count</a> () const</td></tr>
+<tr class="memitem:a769fee5a7bbfc05ee4e7013f15fd5e57 pub_methods_classmesh2d_1_1_foundation" id="r_a769fee5a7bbfc05ee4e7013f15fd5e57"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a769fee5a7bbfc05ee4e7013f15fd5e57">GetValue</a> (const <a class="el" href="classmesh2d_1_1_node.html">Node</a> &amp;DP)</td></tr>
+<tr class="memdesc:a769fee5a7bbfc05ee4e7013f15fd5e57 pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">определяет "вес" (?) точки DP.  <br /></td></tr>
+<tr class="memitem:ab9ee0e88826a4142cdcf73c6c584cb9d pub_methods_classmesh2d_1_1_foundation" id="r_ab9ee0e88826a4142cdcf73c6c584cb9d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#ab9ee0e88826a4142cdcf73c6c584cb9d">GetLoopsNum</a> () const</td></tr>
+<tr class="memitem:a17302273f9c95aeb73303bfbc89365c3 pub_methods_classmesh2d_1_1_foundation" id="r_a17302273f9c95aeb73303bfbc89365c3"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a17302273f9c95aeb73303bfbc89365c3">GetPointsNum</a> (const int nLoop) const</td></tr>
+<tr class="memitem:abf8749e470cd580b1b3f186c7f2d5e0e pub_methods_classmesh2d_1_1_foundation" id="r_abf8749e470cd580b1b3f186c7f2d5e0e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#abf8749e470cd580b1b3f186c7f2d5e0e">AddBasePoint</a> (const <a class="el" href="classmesh2d_1_1_node.html">Node</a> &amp;DBLP, double dWeight=-1)</td></tr>
+<tr class="memdesc:abf8749e470cd580b1b3f186c7f2d5e0e pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">добавляет опорную вершину  <br /></td></tr>
+<tr class="memitem:a4de0fded1814946f27c0589766215fe6 pub_methods_classmesh2d_1_1_foundation" id="r_a4de0fded1814946f27c0589766215fe6"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a4de0fded1814946f27c0589766215fe6">AddLoop</a> (const <a class="el" href="structmesh2d_1_1_chain.html">Chain</a> &amp;LL)</td></tr>
+<tr class="memitem:ae602d051ca781d77a37f668d778cb74e pub_methods_classmesh2d_1_1_foundation" id="r_ae602d051ca781d77a37f668d778cb74e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#ae602d051ca781d77a37f668d778cb74e">AddFreePoint</a> (const <a class="el" href="classmesh2d_1_1_node.html">Node</a> &amp;DBLP, double dWeight)</td></tr>
+<tr class="memitem:abb32e356f2faaf93c84078581a0e0eee pub_methods_classmesh2d_1_1_foundation" id="r_abb32e356f2faaf93c84078581a0e0eee"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#abb32e356f2faaf93c84078581a0e0eee">CheckWeights</a> ()</td></tr>
+<tr class="memitem:a896efac48b36adc12d42c6f8feeccbd1 pub_methods_classmesh2d_1_1_foundation" id="r_a896efac48b36adc12d42c6f8feeccbd1"><td class="memItemLeft"><a class="el" href="classmesh2d_1_1_node.html">Node</a>&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a896efac48b36adc12d42c6f8feeccbd1">get_point</a> (int nLoop, int nRib)</td></tr>
+<tr class="memdesc:a896efac48b36adc12d42c6f8feeccbd1 pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает точку из цепи chain_id точку point_index_in_loop. @detail Если цепь замкнута, берет point_index_in_loop по модулю количества точек цепи. Если цепь не замкнута, приводит значения point_index_in_loop к диапозону [0, size - 1] простой обрезкой.  <br /></td></tr>
+<tr class="memitem:a5c19563475f7cf9c35609f34d1dad9db pub_methods_classmesh2d_1_1_foundation" id="r_a5c19563475f7cf9c35609f34d1dad9db"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a5c19563475f7cf9c35609f34d1dad9db">get_point_index</a> (int nLoop, int nRib) const</td></tr>
+<tr class="memdesc:a5c19563475f7cf9c35609f34d1dad9db pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает индекс точки из цепи chain_id точку point_index_in_loop. @detail Если цепь замкнута, берет point_index_in_loop по модулю количества точек цепи. Если цепь не замкнута, приводит значения nRib к диапозону [0, size - 1] простой обрезкой.  <br /></td></tr>
+<tr class="memitem:ab45ba2ab48c14e19c76b6b8762188700 pub_methods_classmesh2d_1_1_foundation" id="r_ab45ba2ab48c14e19c76b6b8762188700"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#ab45ba2ab48c14e19c76b6b8762188700">is_front_chain</a> (int nLoop) const</td></tr>
+<tr class="memitem:aaf2e97149271e9e3ea149a66526e4201 pub_methods_classmesh2d_1_1_foundation" id="r_aaf2e97149271e9e3ea149a66526e4201"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#aaf2e97149271e9e3ea149a66526e4201">is_closed_chain</a> (int nLoop) const</td></tr>
+<tr class="memitem:a528958f0f74aa34be9cec0cdf1aefb75 pub_methods_classmesh2d_1_1_foundation" id="r_a528958f0f74aa34be9cec0cdf1aefb75"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a528958f0f74aa34be9cec0cdf1aefb75">have_inside</a> (double x, double y)</td></tr>
+<tr class="memdesc:a528958f0f74aa34be9cec0cdf1aefb75 pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">Определяет, лежит ли точка в одном из контуров (точка, лежащая на границе контура считается лежащей в контуре).  <br /></td></tr>
+<tr class="memitem:a19d42dbd77afb41bc4a2d378f698a830 pub_methods_classmesh2d_1_1_foundation" id="r_a19d42dbd77afb41bc4a2d378f698a830"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a19d42dbd77afb41bc4a2d378f698a830">Cross</a> (const <a class="el" href="classmesh2d_1_1_node.html">Node</a> &amp;DP1, const <a class="el" href="classmesh2d_1_1_node.html">Node</a> &amp;DP2, const <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &amp;inf1, const <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &amp;inf2)</td></tr>
+<tr class="memdesc:a19d42dbd77afb41bc4a2d378f698a830 pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, пересекает ли отрезок контур, но исключает ребра с точками forbidden_info1, forbidden_info2.  <br /></td></tr>
+<tr class="memitem:a0ddc1f884f1f58cc0fb2d2aa32465ee0 pub_methods_classmesh2d_1_1_foundation" id="r_a0ddc1f884f1f58cc0fb2d2aa32465ee0"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a0ddc1f884f1f58cc0fb2d2aa32465ee0">GetWeight</a> (int index)</td></tr>
+<tr class="memdesc:a0ddc1f884f1f58cc0fb2d2aa32465ee0 pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">Похоже на расстояние до ближайшего звена цепей  <br /></td></tr>
+<tr class="memitem:a03f6b97ecfaf6142dca50ae575a42376 pub_methods_classmesh2d_1_1_foundation" id="r_a03f6b97ecfaf6142dca50ae575a42376"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a03f6b97ecfaf6142dca50ae575a42376">SameLine</a> (const <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &amp;FI1, const <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &amp;FI2) const</td></tr>
+<tr class="memdesc:a03f6b97ecfaf6142dca50ae575a42376 pub_methods_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">Принадлежат ли эти вершины одному ребру.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:ac33e8659d2c0d92d81eb54fb8446de62" id="r_ac33e8659d2c0d92d81eb54fb8446de62"><td class="memItemLeft">static <a class="el" href="#a690badfda058b8d5f2108e145cefc297">Mesh</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac33e8659d2c0d92d81eb54fb8446de62">Instance</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:a690badfda058b8d5f2108e145cefc297" id="r_a690badfda058b8d5f2108e145cefc297"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a690badfda058b8d5f2108e145cefc297">Mesh</a> ()=default</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a52a66d6f4482366da449e5994d5c1176" id="r_a52a66d6f4482366da449e5994d5c1176"><td class="memItemLeft">std::vector&lt; <a class="el" href="classmesh2d_1_1_element.html">Element</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a52a66d6f4482366da449e5994d5c1176">m_elements</a> {}</td></tr>
+<tr class="memdesc:a52a66d6f4482366da449e5994d5c1176"><td class="mdescLeft">&#160;</td><td class="mdescRight">[пусто на момент начала построения сетки]  <br /></td></tr>
+<tr class="memitem:a10ddd5d3dbdc53a3f3fce548b6fb49d3" id="r_a10ddd5d3dbdc53a3f3fce548b6fb49d3"><td class="memItemLeft">std::vector&lt; <a class="el" href="classmesh2d_1_1_node.html">Node</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a10ddd5d3dbdc53a3f3fce548b6fb49d3">m_nodes</a> {}</td></tr>
+<tr class="memdesc:a10ddd5d3dbdc53a3f3fce548b6fb49d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">[пусто на момент начала построения сетки]  <br /></td></tr>
+<tr class="memitem:a546b13631745841147680777cd697b3b" id="r_a546b13631745841147680777cd697b3b"><td class="memItemLeft">std::vector&lt; <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a546b13631745841147680777cd697b3b">m_node_types</a> {}</td></tr>
+<tr class="memitem:a0a43b94f9e3b1ea2c322612324a87953" id="r_a0a43b94f9e3b1ea2c322612324a87953"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a0a43b94f9e3b1ea2c322612324a87953">m_dRibLen</a> {}</td></tr>
+<tr class="memitem:a809b251a81d40ee7f3f5a398aae16b50" id="r_a809b251a81d40ee7f3f5a398aae16b50"><td class="memItemLeft">std::list&lt; <a class="el" href="structmesh2d_1_1_edge.html">Edge</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a809b251a81d40ee7f3f5a398aae16b50">m_RibLine</a> {}</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Дополнительные унаследованные члены</h2></td></tr>
+<tr class="inherit_header pro_attribs_classmesh2d_1_1_foundation"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="classmesh2d_1_1_foundation.html">mesh2d::Foundation</a></td></tr>
+<tr class="memitem:a22ed8a46c539caa39972dee620917a4a pro_attribs_classmesh2d_1_1_foundation" id="r_a22ed8a46c539caa39972dee620917a4a"><td class="memItemLeft">std::vector&lt; <a class="el" href="classmesh2d_1_1_node.html">Node</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a22ed8a46c539caa39972dee620917a4a">m_base_nodes</a> {}</td></tr>
+<tr class="memdesc:a22ed8a46c539caa39972dee620917a4a pro_attribs_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">массив опорных вершин  <br /></td></tr>
+<tr class="memitem:aaeac39c7d0e17d3097315c10fb2fc149 pro_attribs_classmesh2d_1_1_foundation" id="r_aaeac39c7d0e17d3097315c10fb2fc149"><td class="memItemLeft">std::vector&lt; double &gt;&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#aaeac39c7d0e17d3097315c10fb2fc149">m_weights</a> {}</td></tr>
+<tr class="memdesc:aaeac39c7d0e17d3097315c10fb2fc149 pro_attribs_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">веса опорных вершин  <br /></td></tr>
+<tr class="memitem:afedd487c553733a7efe4c620eb53a397 pro_attribs_classmesh2d_1_1_foundation" id="r_afedd487c553733a7efe4c620eb53a397"><td class="memItemLeft">std::vector&lt; int &gt;&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#afedd487c553733a7efe4c620eb53a397">m_bRib</a> {}</td></tr>
+<tr class="memitem:a8c2ac0b2e8f432cb195af3119551cd80 pro_attribs_classmesh2d_1_1_foundation" id="r_a8c2ac0b2e8f432cb195af3119551cd80"><td class="memItemLeft">std::vector&lt; <a class="el" href="classmesh2d_1_1_node.html">Node</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a8c2ac0b2e8f432cb195af3119551cd80">m_free_points</a> {}</td></tr>
+<tr class="memdesc:a8c2ac0b2e8f432cb195af3119551cd80 pro_attribs_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">свободные точки (точки концентрации)  <br /></td></tr>
+<tr class="memitem:a3eabed1c3eff250dd766a714c3908053 pro_attribs_classmesh2d_1_1_foundation" id="r_a3eabed1c3eff250dd766a714c3908053"><td class="memItemLeft">std::vector&lt; double &gt;&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a3eabed1c3eff250dd766a714c3908053">m_free_points_weights</a> {}</td></tr>
+<tr class="memdesc:a3eabed1c3eff250dd766a714c3908053 pro_attribs_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">веса свободный точек  <br /></td></tr>
+<tr class="memitem:ad8a144f6feb06d914882ea669466a465 pro_attribs_classmesh2d_1_1_foundation" id="r_ad8a144f6feb06d914882ea669466a465"><td class="memItemLeft">std::vector&lt; <a class="el" href="structmesh2d_1_1_chain.html">Chain</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#ad8a144f6feb06d914882ea669466a465">m_chains</a> {}</td></tr>
+<tr class="memdesc:ad8a144f6feb06d914882ea669466a465 pro_attribs_classmesh2d_1_1_foundation"><td class="mdescLeft">&#160;</td><td class="mdescRight">цепи.  <br /></td></tr>
+<tr class="memitem:a3d47a0920c44744c5f700c15da74712a pro_attribs_classmesh2d_1_1_foundation" id="r_a3d47a0920c44744c5f700c15da74712a"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a3d47a0920c44744c5f700c15da74712a">m_TgAng</a> = 0</td></tr>
+<tr class="memitem:a2c7043c464aa9faeb0065e55d737d974 pro_attribs_classmesh2d_1_1_foundation" id="r_a2c7043c464aa9faeb0065e55d737d974"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#a2c7043c464aa9faeb0065e55d737d974">m_dCeiling</a> = 1</td></tr>
+<tr class="memitem:aa83859b47685ff5206c2fd526fd27abb pro_attribs_classmesh2d_1_1_foundation" id="r_aa83859b47685ff5206c2fd526fd27abb"><td class="memItemLeft"><a class="el" href="namespacemesh2d.html#a6f50f0301bb718a7e4c7803f3cd9ad07">GenerationType</a>&#160;</td><td class="memItemRight"><a class="el" href="classmesh2d_1_1_foundation.html#aa83859b47685ff5206c2fd526fd27abb">m_generation_type</a> = <a class="el" href="namespacemesh2d.html#a6f50f0301bb718a7e4c7803f3cd9ad07abb7a35c7d088f054ab3062106b0c9c2b">GenerationType::WEIGHTS_OF_POINTS</a></td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a690badfda058b8d5f2108e145cefc297" name="a690badfda058b8d5f2108e145cefc297"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a690badfda058b8d5f2108e145cefc297">&#9670;&#160;</a></span>Mesh() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">mesh2d::Mesh::Mesh </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a345f61159617af4b75bb36c7e416e220" name="a345f61159617af4b75bb36c7e416e220"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a345f61159617af4b75bb36c7e416e220">&#9670;&#160;</a></span>Mesh() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">mesh2d::Mesh::Mesh </td>
+          <td>(</td>
+          <td class="paramtype">const Mesh &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="afcb809d6bf8e539a00a143df037fa98e" name="afcb809d6bf8e539a00a143df037fa98e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcb809d6bf8e539a00a143df037fa98e">&#9670;&#160;</a></span>AddElement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int mesh2d::Mesh::AddElement </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>FinEl</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a59c07077b2d9a81eccb28701d9fd803a" name="a59c07077b2d9a81eccb28701d9fd803a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59c07077b2d9a81eccb28701d9fd803a">&#9670;&#160;</a></span>AddPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int mesh2d::Mesh::AddPoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classmesh2d_1_1_node.html">Node</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>DP</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>FI</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7fd8ce9aeec5db615930c4aaa751ac62" name="a7fd8ce9aeec5db615930c4aaa751ac62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fd8ce9aeec5db615930c4aaa751ac62">&#9670;&#160;</a></span>AddRib()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Mesh::AddRib </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pDP1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pDP2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pInf1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pInf2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>bDel</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5a365bc13235b1edc02657dcc9339ac3" name="a5a365bc13235b1edc02657dcc9339ac3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a365bc13235b1edc02657dcc9339ac3">&#9670;&#160;</a></span>ChangePoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mesh2d::Mesh::ChangePoint </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pOld</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pNew</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pNewInf</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a886c024779c1948e6478d28be321028b" name="a886c024779c1948e6478d28be321028b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a886c024779c1948e6478d28be321028b">&#9670;&#160;</a></span>GenerateMesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Mesh::GenerateMesh </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacemesh2d.html#a6f50f0301bb718a7e4c7803f3cd9ad07">GenerationType</a></td>          <td class="paramname"><span class="paramname"><em>MeshType</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dRibLen</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>Ang</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abaf4dc3cffdaa9d5ebddd7e7de7ef650" name="abaf4dc3cffdaa9d5ebddd7e7de7ef650"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abaf4dc3cffdaa9d5ebddd7e7de7ef650">&#9670;&#160;</a></span>getElements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; <a class="el" href="classmesh2d_1_1_element.html">Element</a> &gt; &amp; mesh2d::Mesh::getElements </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1e16de055566d857823a1996c6f26fdd" name="a1e16de055566d857823a1996c6f26fdd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e16de055566d857823a1996c6f26fdd">&#9670;&#160;</a></span>getNodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; <a class="el" href="classmesh2d_1_1_node.html">Node</a> &gt; &amp; mesh2d::Mesh::getNodes </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5c21eb707dac45a74dcd17143c6af952" name="a5c21eb707dac45a74dcd17143c6af952"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c21eb707dac45a74dcd17143c6af952">&#9670;&#160;</a></span>getNodeTypes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; <a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a> &gt; &amp; mesh2d::Mesh::getNodeTypes </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a18e025cb9a4a51fb54cf7c9573ac136d" name="a18e025cb9a4a51fb54cf7c9573ac136d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18e025cb9a4a51fb54cf7c9573ac136d">&#9670;&#160;</a></span>GetStar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int mesh2d::Mesh::GetStar </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nPoint</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Star</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a25a24cb562a9683382a61baabcc280ed" name="a25a24cb562a9683382a61baabcc280ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25a24cb562a9683382a61baabcc280ed">&#9670;&#160;</a></span>IfCross()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Mesh::IfCross </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pFinEl</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;</td>          <td class="paramname"><span class="paramname"><em>b_pDPk</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a49a75b68d61ad6c702d840f7227c6c98" name="a49a75b68d61ad6c702d840f7227c6c98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49a75b68d61ad6c702d840f7227c6c98">&#9670;&#160;</a></span>IfTooClose()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Mesh::IfTooClose </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pFinEl</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;</td>          <td class="paramname"><span class="paramname"><em>b_pDPk</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет, находится ли третья точка элемента pFinEl слишком близко к какому-то ребру. Если действительно близко, то перестраивает треугольник так, чтобы такого не было. </p>
+
+</div>
+</div>
+<a id="a152e574488521a9aad5a0a9b87223e73" name="a152e574488521a9aad5a0a9b87223e73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a152e574488521a9aad5a0a9b87223e73">&#9670;&#160;</a></span>IfVertArea()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Mesh::IfVertArea </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmesh2d_1_1_element.html">Element</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pFinEl</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;</td>          <td class="paramname"><span class="paramname"><em>b_pDPk</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>??? </p>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000003">Необходимо сделать</a></b></dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="ac33e8659d2c0d92d81eb54fb8446de62" name="ac33e8659d2c0d92d81eb54fb8446de62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac33e8659d2c0d92d81eb54fb8446de62">&#9670;&#160;</a></span>Instance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a690badfda058b8d5f2108e145cefc297">Mesh</a> &amp; mesh2d::Mesh::Instance </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a91e5ae43caaea078cddcac3afb93c013" name="a91e5ae43caaea078cddcac3afb93c013"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91e5ae43caaea078cddcac3afb93c013">&#9670;&#160;</a></span>Load()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mesh2d::Mesh::Load </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Разбивает ребра граничного контура на достаточное количество точек, чтобы точки на ребре распологались достаточно близко к друг другу. </p>
+
+</div>
+</div>
+<a id="ac9055d28238487c4666ad45fa8dce6bb" name="ac9055d28238487c4666ad45fa8dce6bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9055d28238487c4666ad45fa8dce6bb">&#9670;&#160;</a></span>NewElement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmesh2d_1_1_element.html">mesh2d::Element</a> mesh2d::Mesh::NewElement </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a05bbd218597cf5ca4b43a689b3917a7b" name="a05bbd218597cf5ca4b43a689b3917a7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05bbd218597cf5ca4b43a689b3917a7b">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a690badfda058b8d5f2108e145cefc297">Mesh</a> &amp; mesh2d::Mesh::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a690badfda058b8d5f2108e145cefc297">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa74e8d367ed67240673c54a4c267fe8e" name="aa74e8d367ed67240673c54a4c267fe8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa74e8d367ed67240673c54a4c267fe8e">&#9670;&#160;</a></span>Optimize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mesh2d::Mesh::Optimize </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n</em></span><span class="paramdefsep"> = </span><span class="paramdefval">3</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a906111f825fd954421476733e6e9cac8" name="a906111f825fd954421476733e6e9cac8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a906111f825fd954421476733e6e9cac8">&#9670;&#160;</a></span>Renumber()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mesh2d::Mesh::Renumber </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; std::vector&lt; int &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Stars</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>StarSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad9ad21339f0ef99998ad9e9da2af3746" name="ad9ad21339f0ef99998ad9e9da2af3746"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9ad21339f0ef99998ad9e9da2af3746">&#9670;&#160;</a></span>reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mesh2d::Mesh::reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a0a43b94f9e3b1ea2c322612324a87953" name="a0a43b94f9e3b1ea2c322612324a87953"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a43b94f9e3b1ea2c322612324a87953">&#9670;&#160;</a></span>m_dRibLen</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double mesh2d::Mesh::m_dRibLen {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a52a66d6f4482366da449e5994d5c1176" name="a52a66d6f4482366da449e5994d5c1176"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52a66d6f4482366da449e5994d5c1176">&#9670;&#160;</a></span>m_elements</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="classmesh2d_1_1_element.html">Element</a>&gt; mesh2d::Mesh::m_elements {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>[пусто на момент начала построения сетки] </p>
+
+</div>
+</div>
+<a id="a546b13631745841147680777cd697b3b" name="a546b13631745841147680777cd697b3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a546b13631745841147680777cd697b3b">&#9670;&#160;</a></span>m_node_types</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structmesh2d_1_1_node_type.html">NodeType</a>&gt; mesh2d::Mesh::m_node_types {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a10ddd5d3dbdc53a3f3fce548b6fb49d3" name="a10ddd5d3dbdc53a3f3fce548b6fb49d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10ddd5d3dbdc53a3f3fce548b6fb49d3">&#9670;&#160;</a></span>m_nodes</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="classmesh2d_1_1_node.html">Node</a>&gt; mesh2d::Mesh::m_nodes {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>[пусто на момент начала построения сетки] </p>
+
+</div>
+</div>
+<a id="a809b251a81d40ee7f3f5a398aae16b50" name="a809b251a81d40ee7f3f5a398aae16b50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a809b251a81d40ee7f3f5a398aae16b50">&#9670;&#160;</a></span>m_RibLine</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::list&lt;<a class="el" href="structmesh2d_1_1_edge.html">Edge</a>&gt; mesh2d::Mesh::m_RibLine {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/mesh2d/source/<a class="el" href="_mesh_8h_source.html">Mesh.h</a></li>
+<li>core-wrapper/fem/mesh2d/source/<a class="el" href="_mesh_8cpp.html">Mesh.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,715 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс IdentificationState</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="a00715.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс IdentificationState</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="a00044_source.html">IdentificationState.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:IdentificationState:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a00718.png" usemap="#IdentificationState_map" alt=""/>
+  <map id="IdentificationState_map" name="IdentificationState_map">
+<area href="a00710.html" alt="IStateWidget" shape="rect" coords="0,56,119,80"/>
+<area href="a01166.html" alt="fem::IFemObserver" shape="rect" coords="129,56,248,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a2fa3af4e631d7ac2794a996467c4d939" id="r_a2fa3af4e631d7ac2794a996467c4d939"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2fa3af4e631d7ac2794a996467c4d939">request_exit</a> ()</td></tr>
+<tr class="memitem:a02efee1bda8332d7ec69af097976858d" id="r_a02efee1bda8332d7ec69af097976858d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a02efee1bda8332d7ec69af097976858d">fem_data_updated</a> ()</td></tr>
+<tr class="memitem:ac83bff3f6971b314ce175db25b298e3b" id="r_ac83bff3f6971b314ce175db25b298e3b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac83bff3f6971b314ce175db25b298e3b">job_data_updated</a> ()</td></tr>
+<tr class="memitem:ace3a8df5caea3ad8b91ac077434f9b32" id="r_ace3a8df5caea3ad8b91ac077434f9b32"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ace3a8df5caea3ad8b91ac077434f9b32">job_state_updated</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:aa29eb3b522556b307f23b210d9cc1f07" id="r_aa29eb3b522556b307f23b210d9cc1f07"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa29eb3b522556b307f23b210d9cc1f07">IdentificationState</a> (<a class="el" href="a00702.html">Application</a> &amp;app, const QString &amp;recordingFilePath)</td></tr>
+<tr class="memitem:a06ad58b285984d2a25ba7495a119ed2e" id="r_a06ad58b285984d2a25ba7495a119ed2e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a06ad58b285984d2a25ba7495a119ed2e">~IdentificationState</a> () override=default</td></tr>
+<tr class="memitem:a44569fdefe00e4ca23b6433c8589767e" id="r_a44569fdefe00e4ca23b6433c8589767e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a44569fdefe00e4ca23b6433c8589767e">load_pressure_data</a> ()</td></tr>
+<tr class="memitem:aa5c3c29546ef6c18f6e8ff696826fbdf" id="r_aa5c3c29546ef6c18f6e8ff696826fbdf"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa5c3c29546ef6c18f6e8ff696826fbdf">try_close</a> () override</td></tr>
+<tr class="memdesc:aa5c3c29546ef6c18f6e8ff696826fbdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вызывается при запросе на закрытие окна (если вернёт true, то закроется).  <br /></td></tr>
+<tr class="inherit_header pub_methods_a01166"><td colspan="2">Открытые члены унаследованные от <a class="el" href="a01166.html">fem::IFemObserver</a></td></tr>
+<tr class="memitem:ae58a3f5538f7e3d09ecf3c461fc608f0 pub_methods_a01166" id="r_ae58a3f5538f7e3d09ecf3c461fc608f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="a01166.html#ae58a3f5538f7e3d09ecf3c461fc608f0">connect</a> (<a class="el" href="a01162.html">IFemObservable</a> *observable)</td></tr>
+<tr class="memitem:aedd04ea5bb7e8202ab6d6938a9ad8e96 pub_methods_a01166" id="r_aedd04ea5bb7e8202ab6d6938a9ad8e96"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="a01166.html#aedd04ea5bb7e8202ab6d6938a9ad8e96">disconnect</a> ()</td></tr>
+<tr class="memdesc:aedd04ea5bb7e8202ab6d6938a9ad8e96 pub_methods_a01166"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разрыв ассоциации на случай, если хранимый в ресурсах <a class="el" href="a01162.html">IFemObservable</a> умрёт раньше, чем текущий <a class="el" href="a01166.html">IFemObserver</a>.  <br /></td></tr>
+<tr class="memitem:aeb338a4bb8e5ba27fcd014df573b0466 pub_methods_a01166" id="r_aeb338a4bb8e5ba27fcd014df573b0466"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="a01166.html#aeb338a4bb8e5ba27fcd014df573b0466">~IFemObserver</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a7fc076cf5e319e5366f9379425e90c0f" id="r_a7fc076cf5e319e5366f9379425e90c0f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7fc076cf5e319e5366f9379425e90c0f">update_fem_data</a> () override</td></tr>
+<tr class="memitem:ab7c72020b4731ea17ca6f955440c9ccc" id="r_ab7c72020b4731ea17ca6f955440c9ccc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab7c72020b4731ea17ca6f955440c9ccc">update_job_data</a> () override</td></tr>
+<tr class="memitem:ad22902f9f7b2d031f6a5e4712587e45d" id="r_ad22902f9f7b2d031f6a5e4712587e45d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad22902f9f7b2d031f6a5e4712587e45d">update_job_state</a> () override</td></tr>
+<tr class="memitem:ab3086ba38dd0a5c9e0b6d32b8a59f13a" id="r_ab3086ba38dd0a5c9e0b6d32b8a59f13a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab3086ba38dd0a5c9e0b6d32b8a59f13a">connect_to_job_and_reset_camera</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a2b7132fed64c9594681ce917b09780b4" id="r_a2b7132fed64c9594681ce917b09780b4"><td class="memItemLeft"><a class="el" href="a00702.html">Application</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a2b7132fed64c9594681ce917b09780b4">m_app</a></td></tr>
+<tr class="memitem:afa5d9345e585aee1d9b653dce28ff608" id="r_afa5d9345e585aee1d9b653dce28ff608"><td class="memItemLeft"><a class="el" href="a01138.html">fem::RecordingJob</a>&#160;</td><td class="memItemRight"><a class="el" href="#afa5d9345e585aee1d9b653dce28ff608">m_recording_job</a></td></tr>
+<tr class="memitem:af841996cd21dc98e652ec616c6b9e341" id="r_af841996cd21dc98e652ec616c6b9e341"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#af841996cd21dc98e652ec616c6b9e341">m_recording_file_path</a></td></tr>
+<tr class="memitem:a80712627f00ddfde0ee6ea174fd1ae6e" id="r_a80712627f00ddfde0ee6ea174fd1ae6e"><td class="memItemLeft"><a class="el" href="a00746.html">ModelingViewWidget</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a80712627f00ddfde0ee6ea174fd1ae6e">m_modeling_view</a> = nullptr</td></tr>
+<tr class="memitem:ae67a57d8a48e3122283a1278f62527d0" id="r_ae67a57d8a48e3122283a1278f62527d0"><td class="memItemLeft"><a class="el" href="a00806.html">ProgressBar</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ae67a57d8a48e3122283a1278f62527d0">m_progress_bar</a> = nullptr</td></tr>
+<tr class="memitem:a1f8a78b99d701100100f514ca0c95f27" id="r_a1f8a78b99d701100100f514ca0c95f27"><td class="memItemLeft">QPushButton *&#160;</td><td class="memItemRight"><a class="el" href="#a1f8a78b99d701100100f514ca0c95f27">m_button_play</a> = nullptr</td></tr>
+<tr class="memitem:a16dc405009dfd6c42a43dda610dd4016" id="r_a16dc405009dfd6c42a43dda610dd4016"><td class="memItemLeft">QMutex&#160;</td><td class="memItemRight"><a class="el" href="#a16dc405009dfd6c42a43dda610dd4016">m_mutex_fem_data</a></td></tr>
+<tr class="memitem:a215fea6348372ece314274b676f99ed7" id="r_a215fea6348372ece314274b676f99ed7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a215fea6348372ece314274b676f99ed7">m_is_running</a> = false</td></tr>
+<tr class="memitem:af39e16b8371ec7e80adfecf96daf7e74" id="r_af39e16b8371ec7e80adfecf96daf7e74"><td class="memItemLeft">QChartView *&#160;</td><td class="memItemRight"><a class="el" href="#af39e16b8371ec7e80adfecf96daf7e74">m_chart_view</a> = nullptr</td></tr>
+<tr class="memitem:a4acf0ff40ba8e7cd270c2b93c36a88bd" id="r_a4acf0ff40ba8e7cd270c2b93c36a88bd"><td class="memItemLeft">QLineSeries *&#160;</td><td class="memItemRight"><a class="el" href="#a4acf0ff40ba8e7cd270c2b93c36a88bd">m_series</a> = nullptr</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Дополнительные унаследованные члены</h2></td></tr>
+<tr class="inherit_header pro_attribs_a01166"><td colspan="2">Защищенные данные унаследованные от <a class="el" href="a01166.html">fem::IFemObserver</a></td></tr>
+<tr class="memitem:aa43492fa41838f462cfcc44ac2030f0d pro_attribs_a01166" id="r_aa43492fa41838f462cfcc44ac2030f0d"><td class="memItemLeft"><a class="el" href="a01162.html">IFemObservable</a> *&#160;</td><td class="memItemRight"><a class="el" href="a01166.html#aa43492fa41838f462cfcc44ac2030f0d">m_observable</a> = nullptr</td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="aa29eb3b522556b307f23b210d9cc1f07" name="aa29eb3b522556b307f23b210d9cc1f07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa29eb3b522556b307f23b210d9cc1f07">&#9670;&#160;</a></span>IdentificationState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IdentificationState::IdentificationState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a00702.html">Application</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>app</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>recordingFilePath</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a06ad58b285984d2a25ba7495a119ed2e" name="a06ad58b285984d2a25ba7495a119ed2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06ad58b285984d2a25ba7495a119ed2e">&#9670;&#160;</a></span>~IdentificationState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IdentificationState::~IdentificationState </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ab3086ba38dd0a5c9e0b6d32b8a59f13a" name="ab3086ba38dd0a5c9e0b6d32b8a59f13a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3086ba38dd0a5c9e0b6d32b8a59f13a">&#9670;&#160;</a></span>connect_to_job_and_reset_camera()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::connect_to_job_and_reset_camera </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a02efee1bda8332d7ec69af097976858d" name="a02efee1bda8332d7ec69af097976858d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02efee1bda8332d7ec69af097976858d">&#9670;&#160;</a></span>fem_data_updated</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::fem_data_updated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac83bff3f6971b314ce175db25b298e3b" name="ac83bff3f6971b314ce175db25b298e3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac83bff3f6971b314ce175db25b298e3b">&#9670;&#160;</a></span>job_data_updated</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::job_data_updated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ace3a8df5caea3ad8b91ac077434f9b32" name="ace3a8df5caea3ad8b91ac077434f9b32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace3a8df5caea3ad8b91ac077434f9b32">&#9670;&#160;</a></span>job_state_updated</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::job_state_updated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a44569fdefe00e4ca23b6433c8589767e" name="a44569fdefe00e4ca23b6433c8589767e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44569fdefe00e4ca23b6433c8589767e">&#9670;&#160;</a></span>load_pressure_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::load_pressure_data </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2fa3af4e631d7ac2794a996467c4d939" name="a2fa3af4e631d7ac2794a996467c4d939"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fa3af4e631d7ac2794a996467c4d939">&#9670;&#160;</a></span>request_exit</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::request_exit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa5c3c29546ef6c18f6e8ff696826fbdf" name="aa5c3c29546ef6c18f6e8ff696826fbdf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5c3c29546ef6c18f6e8ff696826fbdf">&#9670;&#160;</a></span>try_close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IdentificationState::try_close </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вызывается при запросе на закрытие окна (если вернёт true, то закроется). </p>
+
+<p>Замещает <a class="el" href="a00710.html#aba633fdd3e9cd0d83b2a408bec81a6fe">IStateWidget</a>.</p>
+
+</div>
+</div>
+<a id="a7fc076cf5e319e5366f9379425e90c0f" name="a7fc076cf5e319e5366f9379425e90c0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fc076cf5e319e5366f9379425e90c0f">&#9670;&#160;</a></span>update_fem_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::update_fem_data </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещает <a class="el" href="a01166.html#a23f9c57870d8144ecc0ecd034e3c842f">fem::IFemObserver</a>.</p>
+
+</div>
+</div>
+<a id="ab7c72020b4731ea17ca6f955440c9ccc" name="ab7c72020b4731ea17ca6f955440c9ccc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7c72020b4731ea17ca6f955440c9ccc">&#9670;&#160;</a></span>update_job_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::update_job_data </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещает <a class="el" href="a01166.html#a344440315fe6a9cd1ee651ae20cd1ac4">fem::IFemObserver</a>.</p>
+
+</div>
+</div>
+<a id="ad22902f9f7b2d031f6a5e4712587e45d" name="ad22902f9f7b2d031f6a5e4712587e45d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad22902f9f7b2d031f6a5e4712587e45d">&#9670;&#160;</a></span>update_job_state()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IdentificationState::update_job_state </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Замещает <a class="el" href="a01166.html#a843ba8d9127507f97c256e5a995f9116">fem::IFemObserver</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a2b7132fed64c9594681ce917b09780b4" name="a2b7132fed64c9594681ce917b09780b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b7132fed64c9594681ce917b09780b4">&#9670;&#160;</a></span>m_app</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00702.html">Application</a>&amp; IdentificationState::m_app</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1f8a78b99d701100100f514ca0c95f27" name="a1f8a78b99d701100100f514ca0c95f27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f8a78b99d701100100f514ca0c95f27">&#9670;&#160;</a></span>m_button_play</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPushButton* IdentificationState::m_button_play = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af39e16b8371ec7e80adfecf96daf7e74" name="af39e16b8371ec7e80adfecf96daf7e74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af39e16b8371ec7e80adfecf96daf7e74">&#9670;&#160;</a></span>m_chart_view</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QChartView* IdentificationState::m_chart_view = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a215fea6348372ece314274b676f99ed7" name="a215fea6348372ece314274b676f99ed7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a215fea6348372ece314274b676f99ed7">&#9670;&#160;</a></span>m_is_running</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IdentificationState::m_is_running = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a80712627f00ddfde0ee6ea174fd1ae6e" name="a80712627f00ddfde0ee6ea174fd1ae6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80712627f00ddfde0ee6ea174fd1ae6e">&#9670;&#160;</a></span>m_modeling_view</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00746.html">ModelingViewWidget</a>* IdentificationState::m_modeling_view = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a16dc405009dfd6c42a43dda610dd4016" name="a16dc405009dfd6c42a43dda610dd4016"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16dc405009dfd6c42a43dda610dd4016">&#9670;&#160;</a></span>m_mutex_fem_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QMutex IdentificationState::m_mutex_fem_data</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae67a57d8a48e3122283a1278f62527d0" name="ae67a57d8a48e3122283a1278f62527d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae67a57d8a48e3122283a1278f62527d0">&#9670;&#160;</a></span>m_progress_bar</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00806.html">ProgressBar</a>* IdentificationState::m_progress_bar = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af841996cd21dc98e652ec616c6b9e341" name="af841996cd21dc98e652ec616c6b9e341"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af841996cd21dc98e652ec616c6b9e341">&#9670;&#160;</a></span>m_recording_file_path</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString IdentificationState::m_recording_file_path</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afa5d9345e585aee1d9b653dce28ff608" name="afa5d9345e585aee1d9b653dce28ff608"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa5d9345e585aee1d9b653dce28ff608">&#9670;&#160;</a></span>m_recording_job</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a01138.html">fem::RecordingJob</a> IdentificationState::m_recording_job</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4acf0ff40ba8e7cd270c2b93c36a88bd" name="a4acf0ff40ba8e7cd270c2b93c36a88bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4acf0ff40ba8e7cd270c2b93c36a88bd">&#9670;&#160;</a></span>m_series</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QLineSeries* IdentificationState::m_series = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>source/States/Identification/<a class="el" href="a00044_source.html">IdentificationState.h</a></li>
+<li>source/States/Identification/<a class="el" href="a00047.html">IdentificationState.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

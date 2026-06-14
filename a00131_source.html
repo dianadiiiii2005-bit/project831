@@ -1,0 +1,199 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл render-data/source/ColorBar/ValueRangeControl.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>render-data</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>ColorBar</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">ValueRangeControl.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QWidget&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">class </span>QDoubleSpinBox;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">class </span><a class="code hl_class" href="a00846.html">GradientBarWidget</a>;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">class </span><a class="code hl_struct" href="a00834.html">ToggleIconButton</a>;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="a00866.html">   10</a></span><span class="keyword">class </span>ValueRangeControl : <span class="keyword">public</span> QWidget {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    Q_OBJECT</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">explicit</span> ValueRangeControl(QWidget* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>signals:</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="a00866.html#aeefcd99aab1e188053be98f28441efbd">   16</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="a00866.html#aeefcd99aab1e188053be98f28441efbd">value_range_colored_changed</a>(<span class="keywordtype">double</span> min_value, <span class="keywordtype">double</span> max_value); </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">public</span> slots:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#acb2d07c0f5bd8c6165d77eac1a43c7e7">update_colors_number</a>(<span class="keywordtype">int</span> number); </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#acd330c5357505c5ef630744e6274e781">update_hue_range</a>(<span class="keywordtype">double</span> hue_min, <span class="keywordtype">double</span> hue_max, <span class="keywordtype">bool</span> ccw); </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#a52cf11349a408628873d16570a4563e2">update_value_range_limits</a>(<span class="keywordtype">double</span> min, <span class="keywordtype">double</span> max); </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#afebd8476905da974a6f31c5cb15ca9d6">colored_min_value_changed</a>(<span class="keywordtype">double</span> colored_min); </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#a371be73426908d14a447b032465c3f64">colored_max_value_changed</a>(<span class="keywordtype">double</span> colored_max); </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#ad3075d9e75f23a3156515ef0d262bb2e">on_gradient_bar_changed</a>(<span class="keywordtype">double</span> min_t, <span class="keywordtype">double</span> max_t); </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#a78db32ad2ae2ca8b8a200826aa14106b">reset</a>(); </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#a1ac25c34537742a84017462495a4ee7e">on_fix_min_toggled</a>(<span class="keywordtype">bool</span> checked); </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="a00866.html#a0492b403c9f88cf81dc6a430107d9cda">on_fix_max_toggled</a>(<span class="keywordtype">bool</span> checked); </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00866.html#a2370ece887b51bc83cbaaa323a3b6810">update_gradient</a>(); </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00866.html#a6a4fb659e2a78895249d47e1cd8e1243">update_spinbox_ranges</a>(); </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00866.html#a4536662aa2622b3ae31ed267a0f91741">sync_bar_positions</a>(); </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="a00866.html#a902aa900523e10b41a0f258b4d0a84b6">   37</a></span>    QDoubleSpinBox* <a class="code hl_variable" href="a00866.html#a902aa900523e10b41a0f258b4d0a84b6">m_min_spin</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="a00866.html#a27ad1388c52706e3d49c53af8660048e">   38</a></span>    QDoubleSpinBox* <a class="code hl_variable" href="a00866.html#a27ad1388c52706e3d49c53af8660048e">m_max_spin</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="a00866.html#adac6d7d74f3d8d43894ea51a3043d2d6">   39</a></span>    <a class="code hl_class" href="a00846.html">GradientBarWidget</a>* <a class="code hl_variable" href="a00866.html#adac6d7d74f3d8d43894ea51a3043d2d6">m_gradient_bar</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="a00866.html#acdb5673649131a8a8b487cd06eb453f9">   40</a></span>    <a class="code hl_struct" href="a00834.html">ToggleIconButton</a>* <a class="code hl_variable" href="a00866.html#acdb5673649131a8a8b487cd06eb453f9">m_fix_min_button</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="a00866.html#a2303cc3c29b3b1659bca1b0434baa116">   41</a></span>    <a class="code hl_struct" href="a00834.html">ToggleIconButton</a>* <a class="code hl_variable" href="a00866.html#a2303cc3c29b3b1659bca1b0434baa116">m_fix_max_button</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="a00866.html#ac60c1083f3e733c3dc61c354ae22c0c4">   43</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a00866.html#ac60c1083f3e733c3dc61c354ae22c0c4">m_value_range_limit_min</a> = 0.0; </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="a00866.html#ac3fecad003dc599603be0e902c950f6c">   44</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a00866.html#ac3fecad003dc599603be0e902c950f6c">m_value_range_limit_max</a> = 1.0; </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="a00866.html#a7efa4ffa7afa8728f649534a3f6f3daf">   45</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a00866.html#a7efa4ffa7afa8728f649534a3f6f3daf">m_value_range_colored_min</a> = 0.0; </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="a00866.html#a136a22e6360267f9148b2a96091217df">   46</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a00866.html#a136a22e6360267f9148b2a96091217df">m_value_range_colored_max</a> = 1.0; </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="a00866.html#a631d3b3a91d7995cf0720cc27ece0040">   47</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a00866.html#a631d3b3a91d7995cf0720cc27ece0040">m_hue_min</a> = 0.0; </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="a00866.html#a5a30d9ac31284d211161f64565fc3a12">   48</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a00866.html#a5a30d9ac31284d211161f64565fc3a12">m_hue_max</a> = 240.0 / 360.0; </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="a00866.html#aaef9e4eb6507e4b083c944e5ced89a81">   49</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="a00866.html#aaef9e4eb6507e4b083c944e5ced89a81">m_clockwise</a> = <span class="keyword">true</span>; </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="a00866.html#a0abb66aa6021ad1fc662b77e7b2c1e2b">   50</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="a00866.html#a0abb66aa6021ad1fc662b77e7b2c1e2b">m_num_of_colors</a> = 256; </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="a00866.html#aa278e3822b5b8d44b51b1c570db460ac">   51</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="a00866.html#aa278e3822b5b8d44b51b1c570db460ac">m_min_fixed</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="a00866.html#a415621b15f02fd5f9d8c8004c526c195">   52</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="a00866.html#a415621b15f02fd5f9d8c8004c526c195">m_max_fixed</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>};</div>
+</div>
+<div class="ttc" id="aa00834_html"><div class="ttname"><a href="a00834.html">ToggleIconButton</a></div><div class="ttdoc">Кнопка с двумя состояниями включено/выключено на которые назначается разные иконки.</div><div class="ttdef"><b>Определения</b> ToggleIconButton.h:8</div></div>
+<div class="ttc" id="aa00846_html"><div class="ttname"><a href="a00846.html">GradientBarWidget</a></div><div class="ttdoc">Вспомогательный виджет для отрисовки вертикальной градиентной полосы с маркерами.</div><div class="ttdef"><b>Определения</b> GradientBarWidget.h:8</div></div>
+<div class="ttc" id="aa00866_html_a0492b403c9f88cf81dc6a430107d9cda"><div class="ttname"><a href="a00866.html#a0492b403c9f88cf81dc6a430107d9cda">ValueRangeControl::on_fix_max_toggled</a></div><div class="ttdeci">void on_fix_max_toggled(bool checked)</div><div class="ttdoc">Слот для переключения фиксации максимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:220</div></div>
+<div class="ttc" id="aa00866_html_a0abb66aa6021ad1fc662b77e7b2c1e2b"><div class="ttname"><a href="a00866.html#a0abb66aa6021ad1fc662b77e7b2c1e2b">ValueRangeControl::m_num_of_colors</a></div><div class="ttdeci">int m_num_of_colors</div><div class="ttdoc">Количество цветов в палитре градиента.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:50</div></div>
+<div class="ttc" id="aa00866_html_a136a22e6360267f9148b2a96091217df"><div class="ttname"><a href="a00866.html#a136a22e6360267f9148b2a96091217df">ValueRangeControl::m_value_range_colored_max</a></div><div class="ttdeci">double m_value_range_colored_max</div><div class="ttdoc">Максимальное значение в окрашиваемых данных.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:46</div></div>
+<div class="ttc" id="aa00866_html_a1ac25c34537742a84017462495a4ee7e"><div class="ttname"><a href="a00866.html#a1ac25c34537742a84017462495a4ee7e">ValueRangeControl::on_fix_min_toggled</a></div><div class="ttdeci">void on_fix_min_toggled(bool checked)</div><div class="ttdoc">Слот для переключения фиксации минимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:210</div></div>
+<div class="ttc" id="aa00866_html_a2303cc3c29b3b1659bca1b0434baa116"><div class="ttname"><a href="a00866.html#a2303cc3c29b3b1659bca1b0434baa116">ValueRangeControl::m_fix_max_button</a></div><div class="ttdeci">ToggleIconButton * m_fix_max_button</div><div class="ttdoc">Кнопка фиксации максимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:41</div></div>
+<div class="ttc" id="aa00866_html_a2370ece887b51bc83cbaaa323a3b6810"><div class="ttname"><a href="a00866.html#a2370ece887b51bc83cbaaa323a3b6810">ValueRangeControl::update_gradient</a></div><div class="ttdeci">void update_gradient()</div><div class="ttdoc">Обновляет градиент на цветной полосе.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:281</div></div>
+<div class="ttc" id="aa00866_html_a27ad1388c52706e3d49c53af8660048e"><div class="ttname"><a href="a00866.html#a27ad1388c52706e3d49c53af8660048e">ValueRangeControl::m_max_spin</a></div><div class="ttdeci">QDoubleSpinBox * m_max_spin</div><div class="ttdoc">Спинбокс для максимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:38</div></div>
+<div class="ttc" id="aa00866_html_a371be73426908d14a447b032465c3f64"><div class="ttname"><a href="a00866.html#a371be73426908d14a447b032465c3f64">ValueRangeControl::colored_max_value_changed</a></div><div class="ttdeci">void colored_max_value_changed(double colored_max)</div><div class="ttdoc">Слот для изменения максимального значения через спинбокс.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:246</div></div>
+<div class="ttc" id="aa00866_html_a415621b15f02fd5f9d8c8004c526c195"><div class="ttname"><a href="a00866.html#a415621b15f02fd5f9d8c8004c526c195">ValueRangeControl::m_max_fixed</a></div><div class="ttdeci">bool m_max_fixed</div><div class="ttdoc">Флаг фиксации максимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:52</div></div>
+<div class="ttc" id="aa00866_html_a4536662aa2622b3ae31ed267a0f91741"><div class="ttname"><a href="a00866.html#a4536662aa2622b3ae31ed267a0f91741">ValueRangeControl::sync_bar_positions</a></div><div class="ttdeci">void sync_bar_positions()</div><div class="ttdoc">Синхронизирует позиции маркеров и затемнение реальных данных на градиентной полосе.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:325</div></div>
+<div class="ttc" id="aa00866_html_a52cf11349a408628873d16570a4563e2"><div class="ttname"><a href="a00866.html#a52cf11349a408628873d16570a4563e2">ValueRangeControl::update_value_range_limits</a></div><div class="ttdeci">void update_value_range_limits(double min, double max)</div><div class="ttdoc">Устанавливает полный диапазон скалярных значений.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:99</div></div>
+<div class="ttc" id="aa00866_html_a5a30d9ac31284d211161f64565fc3a12"><div class="ttname"><a href="a00866.html#a5a30d9ac31284d211161f64565fc3a12">ValueRangeControl::m_hue_max</a></div><div class="ttdeci">double m_hue_max</div><div class="ttdoc">Максимальный оттенок.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:48</div></div>
+<div class="ttc" id="aa00866_html_a631d3b3a91d7995cf0720cc27ece0040"><div class="ttname"><a href="a00866.html#a631d3b3a91d7995cf0720cc27ece0040">ValueRangeControl::m_hue_min</a></div><div class="ttdeci">double m_hue_min</div><div class="ttdoc">Минимальный оттенок.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:47</div></div>
+<div class="ttc" id="aa00866_html_a6a4fb659e2a78895249d47e1cd8e1243"><div class="ttname"><a href="a00866.html#a6a4fb659e2a78895249d47e1cd8e1243">ValueRangeControl::update_spinbox_ranges</a></div><div class="ttdeci">void update_spinbox_ranges()</div><div class="ttdoc">Обновляет допустимые диапазоны спинбоксов с учётом режима фиксации.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:305</div></div>
+<div class="ttc" id="aa00866_html_a78db32ad2ae2ca8b8a200826aa14106b"><div class="ttname"><a href="a00866.html#a78db32ad2ae2ca8b8a200826aa14106b">ValueRangeControl::reset</a></div><div class="ttdeci">void reset()</div><div class="ttdoc">Сбрасывает диапазон цветных значений к значениям полного диапазона.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:168</div></div>
+<div class="ttc" id="aa00866_html_a7efa4ffa7afa8728f649534a3f6f3daf"><div class="ttname"><a href="a00866.html#a7efa4ffa7afa8728f649534a3f6f3daf">ValueRangeControl::m_value_range_colored_min</a></div><div class="ttdeci">double m_value_range_colored_min</div><div class="ttdoc">Минимальное значение в окрашиваемых данных.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:45</div></div>
+<div class="ttc" id="aa00866_html_a902aa900523e10b41a0f258b4d0a84b6"><div class="ttname"><a href="a00866.html#a902aa900523e10b41a0f258b4d0a84b6">ValueRangeControl::m_min_spin</a></div><div class="ttdeci">QDoubleSpinBox * m_min_spin</div><div class="ttdoc">Спинбокс для минимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:37</div></div>
+<div class="ttc" id="aa00866_html_aa278e3822b5b8d44b51b1c570db460ac"><div class="ttname"><a href="a00866.html#aa278e3822b5b8d44b51b1c570db460ac">ValueRangeControl::m_min_fixed</a></div><div class="ttdeci">bool m_min_fixed</div><div class="ttdoc">Флаг фиксации минимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:51</div></div>
+<div class="ttc" id="aa00866_html_aaef9e4eb6507e4b083c944e5ced89a81"><div class="ttname"><a href="a00866.html#aaef9e4eb6507e4b083c944e5ced89a81">ValueRangeControl::m_clockwise</a></div><div class="ttdeci">bool m_clockwise</div><div class="ttdoc">Направление обхода цветового круга.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:49</div></div>
+<div class="ttc" id="aa00866_html_ac3fecad003dc599603be0e902c950f6c"><div class="ttname"><a href="a00866.html#ac3fecad003dc599603be0e902c950f6c">ValueRangeControl::m_value_range_limit_max</a></div><div class="ttdeci">double m_value_range_limit_max</div><div class="ttdoc">Максимально возможное значение в данных.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:44</div></div>
+<div class="ttc" id="aa00866_html_ac60c1083f3e733c3dc61c354ae22c0c4"><div class="ttname"><a href="a00866.html#ac60c1083f3e733c3dc61c354ae22c0c4">ValueRangeControl::m_value_range_limit_min</a></div><div class="ttdeci">double m_value_range_limit_min</div><div class="ttdoc">Минимально возможное значение в данных.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:43</div></div>
+<div class="ttc" id="aa00866_html_acb2d07c0f5bd8c6165d77eac1a43c7e7"><div class="ttname"><a href="a00866.html#acb2d07c0f5bd8c6165d77eac1a43c7e7">ValueRangeControl::update_colors_number</a></div><div class="ttdeci">void update_colors_number(int number)</div><div class="ttdoc">Устанавливает количество цветов, используемых в градиенте.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:198</div></div>
+<div class="ttc" id="aa00866_html_acd330c5357505c5ef630744e6274e781"><div class="ttname"><a href="a00866.html#acd330c5357505c5ef630744e6274e781">ValueRangeControl::update_hue_range</a></div><div class="ttdeci">void update_hue_range(double hue_min, double hue_max, bool ccw)</div><div class="ttdoc">Устанавливает диапазон оттенков для отображения градиента.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:203</div></div>
+<div class="ttc" id="aa00866_html_acdb5673649131a8a8b487cd06eb453f9"><div class="ttname"><a href="a00866.html#acdb5673649131a8a8b487cd06eb453f9">ValueRangeControl::m_fix_min_button</a></div><div class="ttdeci">ToggleIconButton * m_fix_min_button</div><div class="ttdoc">Кнопка фиксации минимального значения.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:40</div></div>
+<div class="ttc" id="aa00866_html_ad3075d9e75f23a3156515ef0d262bb2e"><div class="ttname"><a href="a00866.html#ad3075d9e75f23a3156515ef0d262bb2e">ValueRangeControl::on_gradient_bar_changed</a></div><div class="ttdeci">void on_gradient_bar_changed(double min_t, double max_t)</div><div class="ttdoc">Слот для изменения диапазона через маркеры на полосе.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:262</div></div>
+<div class="ttc" id="aa00866_html_adac6d7d74f3d8d43894ea51a3043d2d6"><div class="ttname"><a href="a00866.html#adac6d7d74f3d8d43894ea51a3043d2d6">ValueRangeControl::m_gradient_bar</a></div><div class="ttdeci">GradientBarWidget * m_gradient_bar</div><div class="ttdoc">Виджет с цветным градиентом и маркерами.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.h:39</div></div>
+<div class="ttc" id="aa00866_html_aeefcd99aab1e188053be98f28441efbd"><div class="ttname"><a href="a00866.html#aeefcd99aab1e188053be98f28441efbd">ValueRangeControl::value_range_colored_changed</a></div><div class="ttdeci">void value_range_colored_changed(double min_value, double max_value)</div><div class="ttdoc">Сигнализирует об изменении диапазона значений.</div></div>
+<div class="ttc" id="aa00866_html_afebd8476905da974a6f31c5cb15ca9d6"><div class="ttname"><a href="a00866.html#afebd8476905da974a6f31c5cb15ca9d6">ValueRangeControl::colored_min_value_changed</a></div><div class="ttdeci">void colored_min_value_changed(double colored_min)</div><div class="ttdoc">Слот для изменения минимального значения через спинбокс.</div><div class="ttdef"><b>Определения</b> ValueRangeControl.cpp:230</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

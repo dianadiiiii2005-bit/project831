@@ -1,0 +1,255 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл render-data/include/render-data/RenderDataViewer.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_0bcc595e2a99c955afa597c5ec830d34.html">render-data</a></li><li class="navelem"><a href="dir_4c791095a0ee53d431cd5dcd5a84e62f.html">include</a></li><li class="navelem"><a href="dir_b0d9f5ecffc097cecdea7d6ece65e560.html">render-data</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">RenderDataViewer.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_render_data_viewer_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="_render_data_8h.html">render-data/RenderData.h</a>&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;<a class="code" href="_basic_types_8h.html">render-data/BasicTypes.h</a>&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QVTKOpenGLNativeWidget.h&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;vtkGenericOpenGLRenderWindow.h&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;vtkRenderer.h&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;vtkPolyDataMapper.h&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vtkDataSetMapper.h&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;vtkActor.h&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;vtkAxesActor.h&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;vtkCubeAxesActor.h&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;vtkLookupTable.h&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;vtkScalarBarActor.h&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html">   18</a></span><span class="keyword">class </span>RENDERDATA_EXPORT <a class="code hl_function" href="class_render_data_viewer.html#a30282c64aec3269028a5655dc520e170">RenderDataViewer</a>: <span class="keyword">public</span> QWidget {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    Q_OBJECT</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_render_data_viewer.html#a30282c64aec3269028a5655dc520e170">RenderDataViewer</a>(QWidget* parent = <span class="keyword">nullptr</span>, <span class="keywordtype">bool</span> interactions_enabled = <span class="keyword">true</span>, <span class="keyword">const</span> QColor&amp; background_color = QColor(42, 38, 39));</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_render_data_viewer.html#a6c65bf589a0e2baae4a36d6eb68bb26e">update_visualisation</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_render_data.html">RenderData</a>&amp; render_data, <span class="keywordtype">bool</span> lock_mutex = <span class="keyword">true</span>); </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>signals:</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a6fd2a3b6a5c94710c926588bc00b8055">   25</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_render_data_viewer.html#a6fd2a3b6a5c94710c926588bc00b8055">value_range_limits_updated</a>(<span class="keywordtype">double</span> min, <span class="keywordtype">double</span> max); </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">public</span> slots: <span class="comment">// Слоты запрашиваемые напрямую из ViewPreferences без запроса на обновление FEM.</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a53e0b426ddf8a19cd25adfd1a1f944ea">set_view_preset</a>(<a class="code hl_enumeration" href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60">ViewPreset</a> preset, <span class="keywordtype">double</span> offset_ratio=0.9); </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a57929d8d716818ebdd628033a2d0a58b">changed_axis_visibility</a>(<span class="keywordtype">bool</span> visible); </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a039b9cf7120ffb119fb50b8ddd90116c">changed_grid_visibility</a>(<span class="keywordtype">bool</span> visible); </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#ad8803dca6520cb9eada0f8202898eede">changed_samples_mesh_visibility</a>(<span class="keywordtype">bool</span> visible); </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#aa10e9d90ed7b290173d446dbad4a8a41">changed_instruments_mesh_visibility</a>(<span class="keywordtype">bool</span> visible); </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a3c28cc219c4bda962cd478cd61a49f8e">set_instrument_opacity</a>(<span class="keywordtype">double</span> opacity); </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a2b3f6439ef089823c2401b842d8bd738">set_sample_opacity</a>(<span class="keywordtype">double</span> opacity); </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a95646889094c92774cfc466e5c4998f1">set_sample_display_mode</a>(<a class="code hl_enumeration" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> mode); </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#aa21e70217fcfbbba6632bf29507a9beb">set_instrument_display_mode</a>(<a class="code hl_enumeration" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> mode); </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a6907bacf0297268dc24e19f0d3755e07">changed_color_bar_visibility</a>(<span class="keywordtype">bool</span> visible); </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a1642596919aec47386fae78037e2b546">changed_perspective</a>(<span class="keywordtype">double</span> t); </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keyword">public</span> slots: <span class="comment">// Слоты запрашиваемые напрямую из ColorBarPreferences без запроса на обновление FEM.</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a945d33be1dba3fe3922ea55074252aa0">changed_colors_number</a>(<span class="keywordtype">int</span> number); </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a3a08fbc24c427b2099fac3ddd3f8542a">changed_saturation</a>(<span class="keywordtype">int</span> value); </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a7ede5df678e46b0d4593ef438751b497">changed_lightness</a>(<span class="keywordtype">int</span> value); </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a4823e727d937c1dd03f3348f733b43e7">update_hue_range</a>(<span class="keywordtype">double</span> min_hue, <span class="keywordtype">double</span> max_hue, <span class="keywordtype">bool</span> clockwise); </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#ab96c173b4489149c2245afdb2b659fcf">update_value_range_colored</a>(<span class="keywordtype">double</span> min_value, <span class="keywordtype">double</span> max_value); </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_render_data_viewer.html#a9fa1ccc7e19a3cbaf23a0374d71a8fc2">update_lut_table</a>(); </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_render_data_viewer.html#a0f6cccb824c55ef249e5f389849d780a">update_axis</a>(); </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#aae6550aa4483528054b3f57fe1a6c89a">   52</a></span>    QVTKOpenGLNativeWidget* <a class="code hl_variable" href="class_render_data_viewer.html#aae6550aa4483528054b3f57fe1a6c89a">m_vtk_widget</a> = <span class="keyword">nullptr</span>; </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#aa52158f2c70d29d37ebd445e0600daa3">   53</a></span>    vtkSmartPointer&lt;vtkGenericOpenGLRenderWindow&gt; <a class="code hl_variable" href="class_render_data_viewer.html#aa52158f2c70d29d37ebd445e0600daa3">m_render_window</a>; </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a90f698ac1780414325ae4add04bf16e3">   54</a></span>    vtkSmartPointer&lt;vtkRenderer&gt; <a class="code hl_variable" href="class_render_data_viewer.html#a90f698ac1780414325ae4add04bf16e3">m_renderer</a>; </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#aa866b7cf8b7732c0e4328ea60d8635f6">   56</a></span>    std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkDataSetMapper&gt;&gt; <a class="code hl_variable" href="class_render_data_viewer.html#aa866b7cf8b7732c0e4328ea60d8635f6">m_sample_mappers</a>; </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a2a0d92ff4a15f4eeb80112e04a794f3c">   57</a></span>    std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkActor&gt;&gt; <a class="code hl_variable" href="class_render_data_viewer.html#a2a0d92ff4a15f4eeb80112e04a794f3c">m_sample_actors</a>; </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#aee8de5f980e4c9e06bcf8c33e54ace4c">   59</a></span>    std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkPolyDataMapper&gt;&gt; <a class="code hl_variable" href="class_render_data_viewer.html#aee8de5f980e4c9e06bcf8c33e54ace4c">m_instrument_mappers</a>; </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#acbffa5614662d9b5096fcc306d7999fd">   60</a></span>    std::unordered_map&lt;QString, vtkSmartPointer&lt;vtkActor&gt;&gt; <a class="code hl_variable" href="class_render_data_viewer.html#acbffa5614662d9b5096fcc306d7999fd">m_instrument_actors</a>; </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#ad50ae616f49fc4fa1ea64b5d3f1bf691">   62</a></span>    vtkSmartPointer&lt;vtkAxesActor&gt; <a class="code hl_variable" href="class_render_data_viewer.html#ad50ae616f49fc4fa1ea64b5d3f1bf691">m_axis</a>; </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a867f06b698556e368d8a3c6b914af0a8">   63</a></span>    vtkSmartPointer&lt;vtkCubeAxesActor&gt; <a class="code hl_variable" href="class_render_data_viewer.html#a867f06b698556e368d8a3c6b914af0a8">m_grid</a>; </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a19cd07fabee5127f7f69c394dba71971">   65</a></span>    vtkSmartPointer&lt;vtkLookupTable&gt; <a class="code hl_variable" href="class_render_data_viewer.html#a19cd07fabee5127f7f69c394dba71971">m_samples_lut</a>; </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a226d08147b3834717c988db9a4105b50">   66</a></span>    vtkSmartPointer&lt;vtkScalarBarActor&gt; <a class="code hl_variable" href="class_render_data_viewer.html#a226d08147b3834717c988db9a4105b50">m_color_bar</a>; </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a0323c5fe599bc64563564203d7cfafe1">   67</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_render_data_viewer.html#a0323c5fe599bc64563564203d7cfafe1">m_value_range_limits</a>[2]{0.0, 1.0}; </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a995d97a78be2b3823d80fb80d3286ab7">   68</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="class_render_data_viewer.html#a995d97a78be2b3823d80fb80d3286ab7">m_has_scalar_range</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a23be56d978573bab4eab401dbdb9918e">   71</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="class_render_data_viewer.html#a23be56d978573bab4eab401dbdb9918e">m_samples_mesh_visible</a> = <span class="keyword">true</span>; </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a648ee53921f4472b1377ed560ce59173">   72</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="class_render_data_viewer.html#a648ee53921f4472b1377ed560ce59173">m_instruments_mesh_visible</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a9b9e32c5265afe3cd40ae122c9de78f6">   73</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="class_render_data_viewer.html#a9b9e32c5265afe3cd40ae122c9de78f6">m_instrument_opacity</a> = 1.0; </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#ad54aadb22788ce022ad61e0840b3c388">   74</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="class_render_data_viewer.html#ad54aadb22788ce022ad61e0840b3c388">m_sample_opacity</a> = 1.0; </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a3fd573d03949646d3466d6f3dba55580">   75</a></span>    <a class="code hl_enumeration" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> <a class="code hl_variable" href="class_render_data_viewer.html#a3fd573d03949646d3466d6f3dba55580">m_sample_display_mode</a> = <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a>; </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a4ed141e15fcc785b92c9c37aa0eeed22">   76</a></span>    <a class="code hl_enumeration" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a> <a class="code hl_variable" href="class_render_data_viewer.html#a4ed141e15fcc785b92c9c37aa0eeed22">m_instrument_display_mode</a> = <a class="code hl_enumvalue" href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a>; </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a81d2c4621651efe1aac76e2df70897ab">   77</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_render_data_viewer.html#a81d2c4621651efe1aac76e2df70897ab">m_hue_min</a> = 0.0; </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a58d0ecdc60becbfd8e50de39b8d2ed9b">   78</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_render_data_viewer.html#a58d0ecdc60becbfd8e50de39b8d2ed9b">m_hue_max</a> = 240.0 / 360.0;  </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#aaf105f25fb88ccf69049826b6b1cebaa">   79</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_render_data_viewer.html#aaf105f25fb88ccf69049826b6b1cebaa">m_num_of_colors</a> = 256; </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a41a5ffe90960c187d6d67a3eed874935">   80</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_render_data_viewer.html#a41a5ffe90960c187d6d67a3eed874935">m_lightness</a> = 1.0; </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a0054ac28909033af229991606aed39be">   81</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_render_data_viewer.html#a0054ac28909033af229991606aed39be">m_saturation</a> = 1.0; </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a176fe0b5c47ca0b85de03aca60a3d6e9">   82</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="class_render_data_viewer.html#a176fe0b5c47ca0b85de03aca60a3d6e9">m_clockwise</a> = <span class="keyword">true</span>; </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a21946921f7e902a76bd4f61fa7c50bc0">   83</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_render_data_viewer.html#a21946921f7e902a76bd4f61fa7c50bc0">m_value_range_colored_min</a> = 0.0; </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="class_render_data_viewer.html#a014d83d044fd17b237a225ef20d31400">   84</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="class_render_data_viewer.html#a014d83d044fd17b237a225ef20d31400">m_value_range_colored_max</a> = 1.0; </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>};</div>
+</div>
+<div class="ttc" id="a_basic_types_8h_html"><div class="ttname"><a href="_basic_types_8h.html">BasicTypes.h</a></div></div>
+<div class="ttc" id="a_basic_types_8h_html_a79b856e62d8d3979c95af67c20f73c60"><div class="ttname"><a href="_basic_types_8h.html#a79b856e62d8d3979c95af67c20f73c60">ViewPreset</a></div><div class="ttdeci">ViewPreset</div><div class="ttdef"><b>Определения</b> BasicTypes.h:3</div></div>
+<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2d"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2d">MeshDisplayMode</a></div><div class="ttdeci">MeshDisplayMode</div><div class="ttdoc">Режим отображения меша.</div><div class="ttdef"><b>Определения</b> BasicTypes.h:6</div></div>
+<div class="ttc" id="a_basic_types_8h_html_ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e"><div class="ttname"><a href="_basic_types_8h.html#ab1dd5a2f983dbeaad90311e64bcd1d2da130c5b3473c57faa76e2a1c54e26f88e">MeshDisplayMode::Both</a></div><div class="ttdeci">@ Both</div><div class="ttdoc">Отображаются и рёбра, и грани (surface + edge visibility).</div><div class="ttdef"><b>Определения</b> BasicTypes.h:9</div></div>
+<div class="ttc" id="a_render_data_8h_html"><div class="ttname"><a href="_render_data_8h.html">RenderData.h</a></div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a0054ac28909033af229991606aed39be"><div class="ttname"><a href="class_render_data_viewer.html#a0054ac28909033af229991606aed39be">RenderDataViewer::m_saturation</a></div><div class="ttdeci">double m_saturation</div><div class="ttdoc">Насыщенность градиента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:81</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a014d83d044fd17b237a225ef20d31400"><div class="ttname"><a href="class_render_data_viewer.html#a014d83d044fd17b237a225ef20d31400">RenderDataViewer::m_value_range_colored_max</a></div><div class="ttdeci">double m_value_range_colored_max</div><div class="ttdoc">Максимальное значение диапазона для раскраски (значения больше отображаются серым).</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:84</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a0323c5fe599bc64563564203d7cfafe1"><div class="ttname"><a href="class_render_data_viewer.html#a0323c5fe599bc64563564203d7cfafe1">RenderDataViewer::m_value_range_limits</a></div><div class="ttdeci">double m_value_range_limits[2]</div><div class="ttdoc">Значения минимального и максимального значения поля для колор бара с учетом всех образцов.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:67</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a039b9cf7120ffb119fb50b8ddd90116c"><div class="ttname"><a href="class_render_data_viewer.html#a039b9cf7120ffb119fb50b8ddd90116c">RenderDataViewer::changed_grid_visibility</a></div><div class="ttdeci">void changed_grid_visibility(bool visible)</div><div class="ttdoc">Отображает/убирает координатные оси.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:247</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a0f6cccb824c55ef249e5f389849d780a"><div class="ttname"><a href="class_render_data_viewer.html#a0f6cccb824c55ef249e5f389849d780a">RenderDataViewer::update_axis</a></div><div class="ttdeci">void update_axis()</div><div class="ttdoc">Перерасчет осей.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:86</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a1642596919aec47386fae78037e2b546"><div class="ttname"><a href="class_render_data_viewer.html#a1642596919aec47386fae78037e2b546">RenderDataViewer::changed_perspective</a></div><div class="ttdeci">void changed_perspective(double t)</div><div class="ttdoc">Меняет 3D перспективу где от 0 = ортографическая проекция до 1 = максимальная перспектива.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:325</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a176fe0b5c47ca0b85de03aca60a3d6e9"><div class="ttname"><a href="class_render_data_viewer.html#a176fe0b5c47ca0b85de03aca60a3d6e9">RenderDataViewer::m_clockwise</a></div><div class="ttdeci">bool m_clockwise</div><div class="ttdoc">Определяет обход цветового круга.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:82</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a19cd07fabee5127f7f69c394dba71971"><div class="ttname"><a href="class_render_data_viewer.html#a19cd07fabee5127f7f69c394dba71971">RenderDataViewer::m_samples_lut</a></div><div class="ttdeci">vtkSmartPointer&lt; vtkLookupTable &gt; m_samples_lut</div><div class="ttdoc">LookUpTable для образцов. Отвечает за то, как &quot;раскрашивать&quot; образцы.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:65</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a21946921f7e902a76bd4f61fa7c50bc0"><div class="ttname"><a href="class_render_data_viewer.html#a21946921f7e902a76bd4f61fa7c50bc0">RenderDataViewer::m_value_range_colored_min</a></div><div class="ttdeci">double m_value_range_colored_min</div><div class="ttdoc">Минимальное значение диапазона для раскраски (значения меньше отображаются серым).</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:83</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a226d08147b3834717c988db9a4105b50"><div class="ttname"><a href="class_render_data_viewer.html#a226d08147b3834717c988db9a4105b50">RenderDataViewer::m_color_bar</a></div><div class="ttdeci">vtkSmartPointer&lt; vtkScalarBarActor &gt; m_color_bar</div><div class="ttdoc">Колор бар.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:66</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a23be56d978573bab4eab401dbdb9918e"><div class="ttname"><a href="class_render_data_viewer.html#a23be56d978573bab4eab401dbdb9918e">RenderDataViewer::m_samples_mesh_visible</a></div><div class="ttdeci">bool m_samples_mesh_visible</div><div class="ttdoc">Отображать ли сетку образца.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:71</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a2a0d92ff4a15f4eeb80112e04a794f3c"><div class="ttname"><a href="class_render_data_viewer.html#a2a0d92ff4a15f4eeb80112e04a794f3c">RenderDataViewer::m_sample_actors</a></div><div class="ttdeci">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkActor &gt; &gt; m_sample_actors</div><div class="ttdoc">Акторы всех образцов.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:57</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a2b3f6439ef089823c2401b842d8bd738"><div class="ttname"><a href="class_render_data_viewer.html#a2b3f6439ef089823c2401b842d8bd738">RenderDataViewer::set_sample_opacity</a></div><div class="ttdeci">void set_sample_opacity(double opacity)</div><div class="ttdoc">Устанавливает указанную прозрачность образца.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:265</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a30282c64aec3269028a5655dc520e170"><div class="ttname"><a href="class_render_data_viewer.html#a30282c64aec3269028a5655dc520e170">RenderDataViewer::RenderDataViewer</a></div><div class="ttdeci">RenderDataViewer(QWidget *parent=nullptr, bool interactions_enabled=true, const QColor &amp;background_color=QColor(42, 38, 39))</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:19</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a3a08fbc24c427b2099fac3ddd3f8542a"><div class="ttname"><a href="class_render_data_viewer.html#a3a08fbc24c427b2099fac3ddd3f8542a">RenderDataViewer::changed_saturation</a></div><div class="ttdeci">void changed_saturation(int value)</div><div class="ttdoc">Изменение насыщенности колор бара.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:578</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a3c28cc219c4bda962cd478cd61a49f8e"><div class="ttname"><a href="class_render_data_viewer.html#a3c28cc219c4bda962cd478cd61a49f8e">RenderDataViewer::set_instrument_opacity</a></div><div class="ttdeci">void set_instrument_opacity(double opacity)</div><div class="ttdoc">Устанавливает указанную прозрачность инструмента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:255</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a3fd573d03949646d3466d6f3dba55580"><div class="ttname"><a href="class_render_data_viewer.html#a3fd573d03949646d3466d6f3dba55580">RenderDataViewer::m_sample_display_mode</a></div><div class="ttdeci">MeshDisplayMode m_sample_display_mode</div><div class="ttdoc">Режим отображения меша образца.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:75</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a41a5ffe90960c187d6d67a3eed874935"><div class="ttname"><a href="class_render_data_viewer.html#a41a5ffe90960c187d6d67a3eed874935">RenderDataViewer::m_lightness</a></div><div class="ttdeci">double m_lightness</div><div class="ttdoc">Яркость градиента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:80</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a4823e727d937c1dd03f3348f733b43e7"><div class="ttname"><a href="class_render_data_viewer.html#a4823e727d937c1dd03f3348f733b43e7">RenderDataViewer::update_hue_range</a></div><div class="ttdeci">void update_hue_range(double min_hue, double max_hue, bool clockwise)</div><div class="ttdoc">Изменение значений оттенка для шкалы градиента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:590</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a4ed141e15fcc785b92c9c37aa0eeed22"><div class="ttname"><a href="class_render_data_viewer.html#a4ed141e15fcc785b92c9c37aa0eeed22">RenderDataViewer::m_instrument_display_mode</a></div><div class="ttdeci">MeshDisplayMode m_instrument_display_mode</div><div class="ttdoc">Режим отображения меша инструмента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:76</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a53e0b426ddf8a19cd25adfd1a1f944ea"><div class="ttname"><a href="class_render_data_viewer.html#a53e0b426ddf8a19cd25adfd1a1f944ea">RenderDataViewer::set_view_preset</a></div><div class="ttdeci">void set_view_preset(ViewPreset preset, double offset_ratio=0.9)</div><div class="ttdoc">Выставляет указанный стандартный вид.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:169</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a57929d8d716818ebdd628033a2d0a58b"><div class="ttname"><a href="class_render_data_viewer.html#a57929d8d716818ebdd628033a2d0a58b">RenderDataViewer::changed_axis_visibility</a></div><div class="ttdeci">void changed_axis_visibility(bool visible)</div><div class="ttdoc">Отображает/убирает оси.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:239</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a58d0ecdc60becbfd8e50de39b8d2ed9b"><div class="ttname"><a href="class_render_data_viewer.html#a58d0ecdc60becbfd8e50de39b8d2ed9b">RenderDataViewer::m_hue_max</a></div><div class="ttdeci">double m_hue_max</div><div class="ttdoc">Конечное(верхнее) значения оттенка для шкалы градиента...</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:78</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a648ee53921f4472b1377ed560ce59173"><div class="ttname"><a href="class_render_data_viewer.html#a648ee53921f4472b1377ed560ce59173">RenderDataViewer::m_instruments_mesh_visible</a></div><div class="ttdeci">bool m_instruments_mesh_visible</div><div class="ttdoc">Отображать ли сетку инструмента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:72</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a6907bacf0297268dc24e19f0d3755e07"><div class="ttname"><a href="class_render_data_viewer.html#a6907bacf0297268dc24e19f0d3755e07">RenderDataViewer::changed_color_bar_visibility</a></div><div class="ttdeci">void changed_color_bar_visibility(bool visible)</div><div class="ttdoc">Отображает/убирает колор бар.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:319</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a6c65bf589a0e2baae4a36d6eb68bb26e"><div class="ttname"><a href="class_render_data_viewer.html#a6c65bf589a0e2baae4a36d6eb68bb26e">RenderDataViewer::update_visualisation</a></div><div class="ttdeci">void update_visualisation(const RenderData &amp;render_data, bool lock_mutex=true)</div><div class="ttdoc">Метод обновляет отображение образцов/инструментов в виджете.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:393</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a6fd2a3b6a5c94710c926588bc00b8055"><div class="ttname"><a href="class_render_data_viewer.html#a6fd2a3b6a5c94710c926588bc00b8055">RenderDataViewer::value_range_limits_updated</a></div><div class="ttdeci">void value_range_limits_updated(double min, double max)</div><div class="ttdoc">Сигнализирует об обновлении диапазона скалярных значений.</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a7ede5df678e46b0d4593ef438751b497"><div class="ttname"><a href="class_render_data_viewer.html#a7ede5df678e46b0d4593ef438751b497">RenderDataViewer::changed_lightness</a></div><div class="ttdeci">void changed_lightness(int value)</div><div class="ttdoc">Изменение яркости колор бара.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:584</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a81d2c4621651efe1aac76e2df70897ab"><div class="ttname"><a href="class_render_data_viewer.html#a81d2c4621651efe1aac76e2df70897ab">RenderDataViewer::m_hue_min</a></div><div class="ttdeci">double m_hue_min</div><div class="ttdoc">Начальное(нижнее) значение оттенка для шкалы градиента. Используется цветовое пространство (HSL).</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:77</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a867f06b698556e368d8a3c6b914af0a8"><div class="ttname"><a href="class_render_data_viewer.html#a867f06b698556e368d8a3c6b914af0a8">RenderDataViewer::m_grid</a></div><div class="ttdeci">vtkSmartPointer&lt; vtkCubeAxesActor &gt; m_grid</div><div class="ttdoc">Координатная сетка.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:63</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a90f698ac1780414325ae4add04bf16e3"><div class="ttname"><a href="class_render_data_viewer.html#a90f698ac1780414325ae4add04bf16e3">RenderDataViewer::m_renderer</a></div><div class="ttdeci">vtkSmartPointer&lt; vtkRenderer &gt; m_renderer</div><div class="ttdoc">Основной рендерер VTK, отвечающий за отображение сцены.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:54</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a945d33be1dba3fe3922ea55074252aa0"><div class="ttname"><a href="class_render_data_viewer.html#a945d33be1dba3fe3922ea55074252aa0">RenderDataViewer::changed_colors_number</a></div><div class="ttdeci">void changed_colors_number(int number)</div><div class="ttdoc">Изменение количества цветов для отображения поля.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:572</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a95646889094c92774cfc466e5c4998f1"><div class="ttname"><a href="class_render_data_viewer.html#a95646889094c92774cfc466e5c4998f1">RenderDataViewer::set_sample_display_mode</a></div><div class="ttdeci">void set_sample_display_mode(MeshDisplayMode mode)</div><div class="ttdoc">Устанавливает режим отображения меша образца (рёбра/грани/оба).</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:275</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a995d97a78be2b3823d80fb80d3286ab7"><div class="ttname"><a href="class_render_data_viewer.html#a995d97a78be2b3823d80fb80d3286ab7">RenderDataViewer::m_has_scalar_range</a></div><div class="ttdeci">bool m_has_scalar_range</div><div class="ttdoc">Может ли быть получен m_scalar_range.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:68</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a9b9e32c5265afe3cd40ae122c9de78f6"><div class="ttname"><a href="class_render_data_viewer.html#a9b9e32c5265afe3cd40ae122c9de78f6">RenderDataViewer::m_instrument_opacity</a></div><div class="ttdeci">float m_instrument_opacity</div><div class="ttdoc">Прозрачность инструмента (от 0 до 1).</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:73</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_a9fa1ccc7e19a3cbaf23a0374d71a8fc2"><div class="ttname"><a href="class_render_data_viewer.html#a9fa1ccc7e19a3cbaf23a0374d71a8fc2">RenderDataViewer::update_lut_table</a></div><div class="ttdeci">void update_lut_table()</div><div class="ttdoc">Пересобираем Look Up Table, исходя из текущих параметров RenderMode.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:605</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_aa10e9d90ed7b290173d446dbad4a8a41"><div class="ttname"><a href="class_render_data_viewer.html#aa10e9d90ed7b290173d446dbad4a8a41">RenderDataViewer::changed_instruments_mesh_visibility</a></div><div class="ttdeci">void changed_instruments_mesh_visibility(bool visible)</div><div class="ttdoc">Отображает/убирает сетку инструмента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:229</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_aa21e70217fcfbbba6632bf29507a9beb"><div class="ttname"><a href="class_render_data_viewer.html#aa21e70217fcfbbba6632bf29507a9beb">RenderDataViewer::set_instrument_display_mode</a></div><div class="ttdeci">void set_instrument_display_mode(MeshDisplayMode mode)</div><div class="ttdoc">Устанавливает режим отображения меша инструмента (рёбра/грани/оба).</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:297</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_aa52158f2c70d29d37ebd445e0600daa3"><div class="ttname"><a href="class_render_data_viewer.html#aa52158f2c70d29d37ebd445e0600daa3">RenderDataViewer::m_render_window</a></div><div class="ttdeci">vtkSmartPointer&lt; vtkGenericOpenGLRenderWindow &gt; m_render_window</div><div class="ttdoc">Окно рендеринга VTK, связующее звено между Qt-виджетом и системой рендеринга OpenGL.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:53</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_aa866b7cf8b7732c0e4328ea60d8635f6"><div class="ttname"><a href="class_render_data_viewer.html#aa866b7cf8b7732c0e4328ea60d8635f6">RenderDataViewer::m_sample_mappers</a></div><div class="ttdeci">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkDataSetMapper &gt; &gt; m_sample_mappers</div><div class="ttdoc">Мапперы всех образцов.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:56</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_aae6550aa4483528054b3f57fe1a6c89a"><div class="ttname"><a href="class_render_data_viewer.html#aae6550aa4483528054b3f57fe1a6c89a">RenderDataViewer::m_vtk_widget</a></div><div class="ttdeci">QVTKOpenGLNativeWidget * m_vtk_widget</div><div class="ttdoc">Виджет Qt, внутри которого отображается VTK-сцена.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:52</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_aaf105f25fb88ccf69049826b6b1cebaa"><div class="ttname"><a href="class_render_data_viewer.html#aaf105f25fb88ccf69049826b6b1cebaa">RenderDataViewer::m_num_of_colors</a></div><div class="ttdeci">int m_num_of_colors</div><div class="ttdoc">Количество цветов в палитре градиента.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:79</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_ab96c173b4489149c2245afdb2b659fcf"><div class="ttname"><a href="class_render_data_viewer.html#ab96c173b4489149c2245afdb2b659fcf">RenderDataViewer::update_value_range_colored</a></div><div class="ttdeci">void update_value_range_colored(double min_value, double max_value)</div><div class="ttdoc">Изменение диапазона значений для раскраски.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:598</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_acbffa5614662d9b5096fcc306d7999fd"><div class="ttname"><a href="class_render_data_viewer.html#acbffa5614662d9b5096fcc306d7999fd">RenderDataViewer::m_instrument_actors</a></div><div class="ttdeci">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkActor &gt; &gt; m_instrument_actors</div><div class="ttdoc">Акторы всех инструментов.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:60</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_ad50ae616f49fc4fa1ea64b5d3f1bf691"><div class="ttname"><a href="class_render_data_viewer.html#ad50ae616f49fc4fa1ea64b5d3f1bf691">RenderDataViewer::m_axis</a></div><div class="ttdeci">vtkSmartPointer&lt; vtkAxesActor &gt; m_axis</div><div class="ttdoc">Оси.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:62</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_ad54aadb22788ce022ad61e0840b3c388"><div class="ttname"><a href="class_render_data_viewer.html#ad54aadb22788ce022ad61e0840b3c388">RenderDataViewer::m_sample_opacity</a></div><div class="ttdeci">float m_sample_opacity</div><div class="ttdoc">Прозрачность образца (от 0 до 1).</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:74</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_ad8803dca6520cb9eada0f8202898eede"><div class="ttname"><a href="class_render_data_viewer.html#ad8803dca6520cb9eada0f8202898eede">RenderDataViewer::changed_samples_mesh_visibility</a></div><div class="ttdeci">void changed_samples_mesh_visibility(bool visible)</div><div class="ttdoc">Отображает/убирает сетку образца.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.cpp:219</div></div>
+<div class="ttc" id="aclass_render_data_viewer_html_aee8de5f980e4c9e06bcf8c33e54ace4c"><div class="ttname"><a href="class_render_data_viewer.html#aee8de5f980e4c9e06bcf8c33e54ace4c">RenderDataViewer::m_instrument_mappers</a></div><div class="ttdeci">std::unordered_map&lt; QString, vtkSmartPointer&lt; vtkPolyDataMapper &gt; &gt; m_instrument_mappers</div><div class="ttdoc">Мапперы всех инструментов.</div><div class="ttdef"><b>Определения</b> RenderDataViewer.h:59</div></div>
+<div class="ttc" id="astruct_render_data_html"><div class="ttname"><a href="struct_render_data.html">RenderData</a></div><div class="ttdoc">Класс для обработки данных для отображения.</div><div class="ttdef"><b>Определения</b> RenderData.h:18</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Solver/IViscoplasticitySolver.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>core-wrapper</b></li><li class="navelem"><b>fem</b></li><li class="navelem"><b>source</b></li><li class="navelem"><b>Solver</b></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">IViscoplasticitySolver.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="a00230.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. </span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * Copyright (c) FemHseTeam</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Source code available at: https://git.miem.hse.ru/1566/fem */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="a00263.html">Solver/ISolver.h</a>&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;<a class="code" href="a00392.html">Material/IViscoplasticityMaterial.h</a>&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;<a class="code" href="a00227.html">Instrument.h</a>&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;set&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="a01086.html">   23</a></span><span class="keyword">class </span><a class="code hl_class" href="a01086.html">IViscoplasticitySolver</a>: <span class="keyword">public</span> ISolver {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">using </span>ISolver::ISolver;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="a01086.html#aca4438c16f7497a99bb8b561de2245c4">   26</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#aca4438c16f7497a99bb8b561de2245c4">set_material</a>(<span class="keyword">const</span> <a class="code hl_struct" href="a00998.html">IViscoplasticityMaterial</a>&amp; material)<span class="keyword"> override </span>{ m_ptr_material = &amp;material; }</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00215.html#a7812998c8bf640e350773542da6f9ade">set_iteration_error</a>(<span class="keywordtype">double</span> iteration_error) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a00215.html#a6af230cbfdad4e268f4fd199ea251139">set_iterations_per_step_maximum_number</a>(uint32_t iterations_number) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#abdf544518f52b120900ae8140061b2ab">set_solver_task</a>(<span class="keyword">const</span> nlohmann::json&amp; task_json) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="a00215.html#a791747b27534f06f4f2896dc03abbc9b">get_iteration_error</a>() const noexcept<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="a01086.html#adc5bed5f8edb56cdf9b5842ebdc438f8">m_iteration_error</a>; }</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    uint32_t <a class="code hl_function" href="a00215.html#aa586f64fe516819ce7880a65f7cd9dcf">get_iterations_per_step_current_number</a>() const noexcept<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="a01086.html#aaaf027a1f6909cae326f3455ad227617">m_iterations_per_step_current_number</a>; }</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    uint32_t <a class="code hl_function" href="a00215.html#aa811053bd9f291b89d1fb0e39e1f7d9d">get_iterations_per_step_maximum_number</a>() const noexcept<span class="keyword"> override </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="a01086.html#a979d26a54c58ba8997c1454a1e13b8ab">m_iterations_per_step_maximum_number</a>; }</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> set_solver_task_additional(<span class="keyword">const</span> nlohmann::json&amp; task_json) { } <span class="comment">// Hook: если понадобится, наследник допишет.</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="a01086.html#a7c0139639cbd89e006cc316c3d8bb9c1">is_node_in_contact</a>(uint32_t node_id) <span class="keyword">const</span>; </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#af07b3766e1d97e22eb2c9e059bcbf776">prepare_to_compute_solver_category</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#a551215792d9dddcb797e97f92577409b">apply_boundary_conditions_solution_additional</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#a83d617de4861cee7ff45aec8ce05f27a">compute_additional_values_initial</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#a8b82a5cdb6874db547da325039a1807c">compute_additional_values_current</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#ac2418f47741f5f17d9770a7228107127">save_additional_values</a>() <span class="keyword">override</span>; </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="a01086.html#a2a2350d53ee983b411be34c22bf7c38f">compute_KK</a>(<span class="keywordtype">double</span> viscosity_coef) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="a01086.html#aa81861300a07a6a1dcf48a89376d09bd">   42</a></span>    <span class="keyword">virtual</span> std::array&lt;double, 6&gt; <a class="code hl_function" href="a01086.html#aa81861300a07a6a1dcf48a89376d09bd">compute_SR</a>(<span class="keywordtype">size_t</span> element_id, <span class="keywordtype">bool</span> global) <span class="keyword">const</span> = 0; </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="a01086.html#a2c047d540299f9c3ba7d8e06d3717a5d">compute_fem_solution</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">const</span> <a class="code hl_struct" href="a00998.html">IViscoplasticityMaterial</a>* m_ptr_material = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="a01086.html#acdd2902f7c239621ed2da3a062986660">   47</a></span>    std::map&lt;const Instrument*, std::set&lt;uint32_t&gt;&gt; <a class="code hl_variable" href="a01086.html#acdd2902f7c239621ed2da3a062986660">m_node_ids_in_contact_with_instrument</a>; </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">protected</span>: <span class="comment">// Параметры численного метода:</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="a01086.html#a01b113f524ba5a8c1e3fd8e7257434d5">   49</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a01086.html#a01b113f524ba5a8c1e3fd8e7257434d5">m_initial_strain_rate</a> = 0.0001; </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="a01086.html#a722b7efaaa0c0b77b0374255270b93bf">   50</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a01086.html#a722b7efaaa0c0b77b0374255270b93bf">m_coef_volume_compression</a> = 1000000;  </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="a01086.html#aaaf027a1f6909cae326f3455ad227617">   51</a></span>    uint32_t <a class="code hl_variable" href="a01086.html#aaaf027a1f6909cae326f3455ad227617">m_iterations_per_step_current_number</a> = 0;   </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="a01086.html#a979d26a54c58ba8997c1454a1e13b8ab">   52</a></span>    uint32_t <a class="code hl_variable" href="a01086.html#a979d26a54c58ba8997c1454a1e13b8ab">m_iterations_per_step_maximum_number</a> = 400; </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="a01086.html#adc5bed5f8edb56cdf9b5842ebdc438f8">   53</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="a01086.html#adc5bed5f8edb56cdf9b5842ebdc438f8">m_iteration_error</a> = 0.0001;                   </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="a01086.html#a0e360cab3358b84cd3a450aec9c9f0e2">   55</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="a01086.html#a0e360cab3358b84cd3a450aec9c9f0e2">m_is_symmetry_xz</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="a01086.html#ace08aa741b22a7fdec63ac2bff6badef">   56</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="a01086.html#ace08aa741b22a7fdec63ac2bff6badef">m_is_symmetry_yz</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="a01086.html#a7d5c7c9f1431a8d411ce40c56a5ab286">   57</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="a01086.html#a7d5c7c9f1431a8d411ce40c56a5ab286">m_is_symmetry_xy</a> = <span class="keyword">false</span>; </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>};</div>
+</div>
+<div class="ttc" id="aa00215_html_a6af230cbfdad4e268f4fd199ea251139"><div class="ttname"><a href="a00215.html#a6af230cbfdad4e268f4fd199ea251139">set_iterations_per_step_maximum_number</a></div><div class="ttdeci">bool FEM_EXPORT set_iterations_per_step_maximum_number(uint32_t iterations_number)</div><div class="ttdoc">Устанавливает ограничение на максимальное количество итераций.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:268</div></div>
+<div class="ttc" id="aa00215_html_a7812998c8bf640e350773542da6f9ade"><div class="ttname"><a href="a00215.html#a7812998c8bf640e350773542da6f9ade">set_iteration_error</a></div><div class="ttdeci">bool FEM_EXPORT set_iteration_error(double iteration_error)</div><div class="ttdoc">Устанавливает значение невязки.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:264</div></div>
+<div class="ttc" id="aa00215_html_a791747b27534f06f4f2896dc03abbc9b"><div class="ttname"><a href="a00215.html#a791747b27534f06f4f2896dc03abbc9b">get_iteration_error</a></div><div class="ttdeci">double FEM_EXPORT get_iteration_error() noexcept</div><div class="ttdoc">Предоставляет информацию о значении невязки.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:272</div></div>
+<div class="ttc" id="aa00215_html_aa586f64fe516819ce7880a65f7cd9dcf"><div class="ttname"><a href="a00215.html#aa586f64fe516819ce7880a65f7cd9dcf">get_iterations_per_step_current_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_iterations_per_step_current_number() noexcept</div><div class="ttdoc">Предоставляет информацию о текущем количестве итераций.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:276</div></div>
+<div class="ttc" id="aa00215_html_aa811053bd9f291b89d1fb0e39e1f7d9d"><div class="ttname"><a href="a00215.html#aa811053bd9f291b89d1fb0e39e1f7d9d">get_iterations_per_step_maximum_number</a></div><div class="ttdeci">uint32_t FEM_EXPORT get_iterations_per_step_maximum_number() noexcept</div><div class="ttdoc">Предоставляет информацию об ограничении на максимальное количество итераций.</div><div class="ttdef"><b>Определения</b> API_FEM.cpp:280</div></div>
+<div class="ttc" id="aa00227_html"><div class="ttname"><a href="a00227.html">Instrument.h</a></div></div>
+<div class="ttc" id="aa00263_html"><div class="ttname"><a href="a00263.html">ISolver.h</a></div></div>
+<div class="ttc" id="aa00392_html"><div class="ttname"><a href="a00392.html">IViscoplasticityMaterial.h</a></div></div>
+<div class="ttc" id="aa00998_html"><div class="ttname"><a href="a00998.html">IViscoplasticityMaterial</a></div><div class="ttdoc">Абстракция вязко-пластичных свойств материала.</div><div class="ttdef"><b>Определения</b> IViscoplasticityMaterial.h:19</div></div>
+<div class="ttc" id="aa01086_html"><div class="ttname"><a href="a01086.html">IViscoplasticitySolver</a></div><div class="ttdoc">Абстрактный класс для солверов для расчета уравнения равновесия (деформация тела).</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:23</div></div>
+<div class="ttc" id="aa01086_html_a01b113f524ba5a8c1e3fd8e7257434d5"><div class="ttname"><a href="a01086.html#a01b113f524ba5a8c1e3fd8e7257434d5">IViscoplasticitySolver::m_initial_strain_rate</a></div><div class="ttdeci">double m_initial_strain_rate</div><div class="ttdoc">Значение для начального приближения скоростей деформации.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:49</div></div>
+<div class="ttc" id="aa01086_html_a0e360cab3358b84cd3a450aec9c9f0e2"><div class="ttname"><a href="a01086.html#a0e360cab3358b84cd3a450aec9c9f0e2">IViscoplasticitySolver::m_is_symmetry_xz</a></div><div class="ttdeci">bool m_is_symmetry_xz</div><div class="ttdoc">Является ли XZ плоскостью симметрии.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:55</div></div>
+<div class="ttc" id="aa01086_html_a2a2350d53ee983b411be34c22bf7c38f"><div class="ttname"><a href="a01086.html#a2a2350d53ee983b411be34c22bf7c38f">IViscoplasticitySolver::compute_KK</a></div><div class="ttdeci">double compute_KK(double viscosity_coef) const</div><div class="ttdoc">KK - обозначение.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:233</div></div>
+<div class="ttc" id="aa01086_html_a2c047d540299f9c3ba7d8e06d3717a5d"><div class="ttname"><a href="a01086.html#a2c047d540299f9c3ba7d8e06d3717a5d">IViscoplasticitySolver::compute_fem_solution</a></div><div class="ttdeci">void compute_fem_solution() override</div><div class="ttdoc">Выполняет расчёт одной итерации.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:240</div></div>
+<div class="ttc" id="aa01086_html_a551215792d9dddcb797e97f92577409b"><div class="ttname"><a href="a01086.html#a551215792d9dddcb797e97f92577409b">IViscoplasticitySolver::apply_boundary_conditions_solution_additional</a></div><div class="ttdeci">void apply_boundary_conditions_solution_additional() override</div><div class="ttdoc">внедряет граничные условия 1-го рода: кинематические исходя из симметрии.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:86</div></div>
+<div class="ttc" id="aa01086_html_a722b7efaaa0c0b77b0374255270b93bf"><div class="ttname"><a href="a01086.html#a722b7efaaa0c0b77b0374255270b93bf">IViscoplasticitySolver::m_coef_volume_compression</a></div><div class="ttdeci">double m_coef_volume_compression</div><div class="ttdoc">Коэффициент объемного сжатия.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:50</div></div>
+<div class="ttc" id="aa01086_html_a7c0139639cbd89e006cc316c3d8bb9c1"><div class="ttname"><a href="a01086.html#a7c0139639cbd89e006cc316c3d8bb9c1">IViscoplasticitySolver::is_node_in_contact</a></div><div class="ttdeci">bool is_node_in_contact(uint32_t node_id) const</div><div class="ttdoc">Проверяет, находится ли точка в контакте с каким-либо инструментом.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:55</div></div>
+<div class="ttc" id="aa01086_html_a7d5c7c9f1431a8d411ce40c56a5ab286"><div class="ttname"><a href="a01086.html#a7d5c7c9f1431a8d411ce40c56a5ab286">IViscoplasticitySolver::m_is_symmetry_xy</a></div><div class="ttdeci">bool m_is_symmetry_xy</div><div class="ttdoc">Является ли XY плоскостью симметрии.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:57</div></div>
+<div class="ttc" id="aa01086_html_a83d617de4861cee7ff45aec8ce05f27a"><div class="ttname"><a href="a01086.html#a83d617de4861cee7ff45aec8ce05f27a">IViscoplasticitySolver::compute_additional_values_initial</a></div><div class="ttdeci">void compute_additional_values_initial() override</div><div class="ttdoc">Вычисляет начальные скорость деформации &quot;SR&quot; и кажущийся коэффициент вязкости &quot;MU&quot;.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:133</div></div>
+<div class="ttc" id="aa01086_html_a8b82a5cdb6874db547da325039a1807c"><div class="ttname"><a href="a01086.html#a8b82a5cdb6874db547da325039a1807c">IViscoplasticitySolver::compute_additional_values_current</a></div><div class="ttdeci">void compute_additional_values_current() override</div><div class="ttdoc">Вычисляет текущие скорость деформации &quot;SR&quot; и кажущийся коэффициент вязкости &quot;MU&quot;.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:142</div></div>
+<div class="ttc" id="aa01086_html_a979d26a54c58ba8997c1454a1e13b8ab"><div class="ttname"><a href="a01086.html#a979d26a54c58ba8997c1454a1e13b8ab">IViscoplasticitySolver::m_iterations_per_step_maximum_number</a></div><div class="ttdeci">uint32_t m_iterations_per_step_maximum_number</div><div class="ttdoc">Ограничение на максимально количество итераций, требуемых для расчёта одного шага моделирования.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:52</div></div>
+<div class="ttc" id="aa01086_html_aa81861300a07a6a1dcf48a89376d09bd"><div class="ttname"><a href="a01086.html#aa81861300a07a6a1dcf48a89376d09bd">IViscoplasticitySolver::compute_SR</a></div><div class="ttdeci">virtual std::array&lt; double, 6 &gt; compute_SR(size_t element_id, bool global) const =0</div><div class="ttdoc">Вычисляет компоненты тензора скоростей деформации в элементе element_id.</div></div>
+<div class="ttc" id="aa01086_html_aaaf027a1f6909cae326f3455ad227617"><div class="ttname"><a href="a01086.html#aaaf027a1f6909cae326f3455ad227617">IViscoplasticitySolver::m_iterations_per_step_current_number</a></div><div class="ttdeci">uint32_t m_iterations_per_step_current_number</div><div class="ttdoc">Количество итераций, потребовавшихся для расчёта одного шага моделирования.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:51</div></div>
+<div class="ttc" id="aa01086_html_abdf544518f52b120900ae8140061b2ab"><div class="ttname"><a href="a01086.html#abdf544518f52b120900ae8140061b2ab">IViscoplasticitySolver::set_solver_task</a></div><div class="ttdeci">void set_solver_task(const nlohmann::json &amp;task_json) override</div><div class="ttdoc">Устанавливает задание.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:25</div></div>
+<div class="ttc" id="aa01086_html_ac2418f47741f5f17d9770a7228107127"><div class="ttname"><a href="a01086.html#ac2418f47741f5f17d9770a7228107127">IViscoplasticitySolver::save_additional_values</a></div><div class="ttdeci">void save_additional_values() override</div><div class="ttdoc">Сохраняет в образец вспомогательные значения шага моделирования.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:155</div></div>
+<div class="ttc" id="aa01086_html_aca4438c16f7497a99bb8b561de2245c4"><div class="ttname"><a href="a01086.html#aca4438c16f7497a99bb8b561de2245c4">IViscoplasticitySolver::set_material</a></div><div class="ttdeci">void set_material(const IViscoplasticityMaterial &amp;material) override</div><div class="ttdoc">Hook: заменить, если подходит.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:26</div></div>
+<div class="ttc" id="aa01086_html_acdd2902f7c239621ed2da3a062986660"><div class="ttname"><a href="a01086.html#acdd2902f7c239621ed2da3a062986660">IViscoplasticitySolver::m_node_ids_in_contact_with_instrument</a></div><div class="ttdeci">std::map&lt; const Instrument *, std::set&lt; uint32_t &gt; &gt; m_node_ids_in_contact_with_instrument</div><div class="ttdoc">Индексы узлов образцов контактирующих с соответствующим по ключу инструментом.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:47</div></div>
+<div class="ttc" id="aa01086_html_ace08aa741b22a7fdec63ac2bff6badef"><div class="ttname"><a href="a01086.html#ace08aa741b22a7fdec63ac2bff6badef">IViscoplasticitySolver::m_is_symmetry_yz</a></div><div class="ttdeci">bool m_is_symmetry_yz</div><div class="ttdoc">Является ли YZ плоскостью симметрии.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:56</div></div>
+<div class="ttc" id="aa01086_html_adc5bed5f8edb56cdf9b5842ebdc438f8"><div class="ttname"><a href="a01086.html#adc5bed5f8edb56cdf9b5842ebdc438f8">IViscoplasticitySolver::m_iteration_error</a></div><div class="ttdeci">double m_iteration_error</div><div class="ttdoc">Значение невязки (сравнение результатов разных итераций в одном шаге).</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.h:53</div></div>
+<div class="ttc" id="aa01086_html_af07b3766e1d97e22eb2c9e059bcbf776"><div class="ttname"><a href="a01086.html#af07b3766e1d97e22eb2c9e059bcbf776">IViscoplasticitySolver::prepare_to_compute_solver_category</a></div><div class="ttdeci">void prepare_to_compute_solver_category() override</div><div class="ttdoc">Приведение Solver&#39;а к виду, в котором можно запускать моделирование.</div><div class="ttdef"><b>Определения</b> IViscoplasticitySolver.cpp:67</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

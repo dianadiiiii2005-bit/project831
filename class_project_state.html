@@ -1,0 +1,574 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс ProjectState</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-slots">Открытые слоты</a> &#124;
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-attribs">Защищенные данные</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="class_project_state-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс ProjectState</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_project_state_8h_source.html">ProjectState.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:ProjectState:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_project_state.png" usemap="#ProjectState_map" alt=""/>
+  <map id="ProjectState_map" name="ProjectState_map">
+<area href="struct_i_state_widget.html" alt="IStateWidget" shape="rect" coords="0,56,81,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-slots" class="groupheader"><a id="pub-slots" name="pub-slots"></a>
+Открытые слоты</h2></td></tr>
+<tr class="memitem:abf899fd2e2d227a674dbe0a9dd18a341" id="r_abf899fd2e2d227a674dbe0a9dd18a341"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abf899fd2e2d227a674dbe0a9dd18a341">save_project</a> ()</td></tr>
+<tr class="memitem:aa241ff4be48a2a4ff1f75469f481e278" id="r_aa241ff4be48a2a4ff1f75469f481e278"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa241ff4be48a2a4ff1f75469f481e278">load_project</a> ()</td></tr>
+<tr class="memitem:ab563d16c3206f16b3cf041e7feb65bbc" id="r_ab563d16c3206f16b3cf041e7feb65bbc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab563d16c3206f16b3cf041e7feb65bbc">load_process_manager</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a9d951c805b865915792723769935bcfe" id="r_a9d951c805b865915792723769935bcfe"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9d951c805b865915792723769935bcfe">fem_data_updated</a> ()</td></tr>
+<tr class="memitem:aa898c3bc645990064c2496443c6321bc" id="r_aa898c3bc645990064c2496443c6321bc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa898c3bc645990064c2496443c6321bc">render_data_changed</a> ()</td></tr>
+<tr class="memitem:a346cb6e986db0b8cc20d813b25cc40f3" id="r_a346cb6e986db0b8cc20d813b25cc40f3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a346cb6e986db0b8cc20d813b25cc40f3">boundary_conditions_updated</a> ()</td></tr>
+<tr class="memitem:aceffa725a4d5574c506732bf4bf43342" id="r_aceffa725a4d5574c506732bf4bf43342"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aceffa725a4d5574c506732bf4bf43342">experiment_data_updated</a> ()</td></tr>
+<tr class="memitem:a5b3fe16f1ab1303c32dc414a766b4f0b" id="r_a5b3fe16f1ab1303c32dc414a766b4f0b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b3fe16f1ab1303c32dc414a766b4f0b">project_file_res_changed</a> (const QString &amp;path)</td></tr>
+<tr class="memitem:a53d03167bf629d9893236a99ccaf02c6" id="r_a53d03167bf629d9893236a99ccaf02c6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a53d03167bf629d9893236a99ccaf02c6">project_material_changed</a> (const QString &amp;material_id)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a88791a412c8e13d98c6bdc8f084ad884" id="r_a88791a412c8e13d98c6bdc8f084ad884"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a88791a412c8e13d98c6bdc8f084ad884">ProjectState</a> (<a class="el" href="class_application.html">Application</a> &amp;app)</td></tr>
+<tr class="memitem:a159dd05d38179405a5edfe9cf87310cf" id="r_a159dd05d38179405a5edfe9cf87310cf"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a159dd05d38179405a5edfe9cf87310cf">try_close</a> () override</td></tr>
+<tr class="memdesc:a159dd05d38179405a5edfe9cf87310cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вызывается при запросе на закрытие окна (если вернёт true, то закроется).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Защищенные данные</h2></td></tr>
+<tr class="memitem:a020efdbcdd7fbebc28a7e3c3809d9463" id="r_a020efdbcdd7fbebc28a7e3c3809d9463"><td class="memItemLeft">QMutex&#160;</td><td class="memItemRight"><a class="el" href="#a020efdbcdd7fbebc28a7e3c3809d9463">m_mutex_fem_data</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a8db26506810a2799a735ee98c07307ec" id="r_a8db26506810a2799a735ee98c07307ec"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a8db26506810a2799a735ee98c07307ec">m_current_material_path</a></td></tr>
+<tr class="memdesc:a8db26506810a2799a735ee98c07307ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">файл с материалом  <br /></td></tr>
+<tr class="memitem:a5e0aeedfa191ad97ac00232d62d37f4f" id="r_a5e0aeedfa191ad97ac00232d62d37f4f"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a5e0aeedfa191ad97ac00232d62d37f4f">m_current_sample_path</a></td></tr>
+<tr class="memdesc:a5e0aeedfa191ad97ac00232d62d37f4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">файл с образцом  <br /></td></tr>
+<tr class="memitem:a1a42b1ec51bcf7eeb22e1a6dbb041aeb" id="r_a1a42b1ec51bcf7eeb22e1a6dbb041aeb"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a1a42b1ec51bcf7eeb22e1a6dbb041aeb">m_current_instrument_path</a></td></tr>
+<tr class="memdesc:a1a42b1ec51bcf7eeb22e1a6dbb041aeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">файл с инструментом  <br /></td></tr>
+<tr class="memitem:a7542e13dd615f11641d22c6f5cf3d728" id="r_a7542e13dd615f11641d22c6f5cf3d728"><td class="memItemLeft"><a class="el" href="class_application.html">Application</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a7542e13dd615f11641d22c6f5cf3d728">m_app</a></td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a88791a412c8e13d98c6bdc8f084ad884" name="a88791a412c8e13d98c6bdc8f084ad884"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88791a412c8e13d98c6bdc8f084ad884">&#9670;&#160;</a></span>ProjectState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ProjectState::ProjectState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_application.html">Application</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>app</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a346cb6e986db0b8cc20d813b25cc40f3" name="a346cb6e986db0b8cc20d813b25cc40f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a346cb6e986db0b8cc20d813b25cc40f3">&#9670;&#160;</a></span>boundary_conditions_updated</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::boundary_conditions_updated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aceffa725a4d5574c506732bf4bf43342" name="aceffa725a4d5574c506732bf4bf43342"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aceffa725a4d5574c506732bf4bf43342">&#9670;&#160;</a></span>experiment_data_updated</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::experiment_data_updated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9d951c805b865915792723769935bcfe" name="a9d951c805b865915792723769935bcfe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d951c805b865915792723769935bcfe">&#9670;&#160;</a></span>fem_data_updated</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::fem_data_updated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab563d16c3206f16b3cf041e7feb65bbc" name="ab563d16c3206f16b3cf041e7feb65bbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab563d16c3206f16b3cf041e7feb65bbc">&#9670;&#160;</a></span>load_process_manager</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::load_process_manager </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa241ff4be48a2a4ff1f75469f481e278" name="aa241ff4be48a2a4ff1f75469f481e278"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa241ff4be48a2a4ff1f75469f481e278">&#9670;&#160;</a></span>load_project</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::load_project </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5b3fe16f1ab1303c32dc414a766b4f0b" name="a5b3fe16f1ab1303c32dc414a766b4f0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b3fe16f1ab1303c32dc414a766b4f0b">&#9670;&#160;</a></span>project_file_res_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::project_file_res_changed </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a53d03167bf629d9893236a99ccaf02c6" name="a53d03167bf629d9893236a99ccaf02c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53d03167bf629d9893236a99ccaf02c6">&#9670;&#160;</a></span>project_material_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::project_material_changed </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>material_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa898c3bc645990064c2496443c6321bc" name="aa898c3bc645990064c2496443c6321bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa898c3bc645990064c2496443c6321bc">&#9670;&#160;</a></span>render_data_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::render_data_changed </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abf899fd2e2d227a674dbe0a9dd18a341" name="abf899fd2e2d227a674dbe0a9dd18a341"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf899fd2e2d227a674dbe0a9dd18a341">&#9670;&#160;</a></span>save_project</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ProjectState::save_project </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a159dd05d38179405a5edfe9cf87310cf" name="a159dd05d38179405a5edfe9cf87310cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a159dd05d38179405a5edfe9cf87310cf">&#9670;&#160;</a></span>try_close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ProjectState::try_close </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вызывается при запросе на закрытие окна (если вернёт true, то закроется). </p>
+
+<p>Замещает <a class="el" href="struct_i_state_widget.html#aba633fdd3e9cd0d83b2a408bec81a6fe">IStateWidget</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a7542e13dd615f11641d22c6f5cf3d728" name="a7542e13dd615f11641d22c6f5cf3d728"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7542e13dd615f11641d22c6f5cf3d728">&#9670;&#160;</a></span>m_app</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_application.html">Application</a>&amp; ProjectState::m_app</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1a42b1ec51bcf7eeb22e1a6dbb041aeb" name="a1a42b1ec51bcf7eeb22e1a6dbb041aeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a42b1ec51bcf7eeb22e1a6dbb041aeb">&#9670;&#160;</a></span>m_current_instrument_path</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString ProjectState::m_current_instrument_path</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>файл с инструментом </p>
+
+</div>
+</div>
+<a id="a8db26506810a2799a735ee98c07307ec" name="a8db26506810a2799a735ee98c07307ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8db26506810a2799a735ee98c07307ec">&#9670;&#160;</a></span>m_current_material_path</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString ProjectState::m_current_material_path</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>файл с материалом </p>
+
+</div>
+</div>
+<a id="a5e0aeedfa191ad97ac00232d62d37f4f" name="a5e0aeedfa191ad97ac00232d62d37f4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e0aeedfa191ad97ac00232d62d37f4f">&#9670;&#160;</a></span>m_current_sample_path</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString ProjectState::m_current_sample_path</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>файл с образцом </p>
+
+</div>
+</div>
+<a id="a020efdbcdd7fbebc28a7e3c3809d9463" name="a020efdbcdd7fbebc28a7e3c3809d9463"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a020efdbcdd7fbebc28a7e3c3809d9463">&#9670;&#160;</a></span>m_mutex_fem_data</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QMutex ProjectState::m_mutex_fem_data</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>source/States/Project/<a class="el" href="_project_state_8h_source.html">ProjectState.h</a></li>
+<li>source/States/Project/<a class="el" href="_project_state_8cpp.html">ProjectState.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

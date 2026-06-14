@@ -1,0 +1,1031 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс HueCircleWidget</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-slots">Открытые слоты</a> &#124;
+<a href="#signals">Сигналы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-types">Закрытые типы</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="#pri-static-attribs">Закрытые статические данные</a> &#124;
+<a href="class_hue_circle_widget-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс HueCircleWidget</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Widget для выбора диапазона оттенков на цветовом кольце (только само кольцо с кнопкой reset внутри).  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_hue_circle_widget_8h_source.html">HueCircleWidget.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:HueCircleWidget:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_hue_circle_widget.png" alt=""/>
+ </div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-slots" class="groupheader"><a id="pub-slots" name="pub-slots"></a>
+Открытые слоты</h2></td></tr>
+<tr class="memitem:ab5188be2da3d14a46a66c18455c8096c" id="r_ab5188be2da3d14a46a66c18455c8096c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab5188be2da3d14a46a66c18455c8096c">on_reset_clicked</a> ()</td></tr>
+<tr class="memdesc:ab5188be2da3d14a46a66c18455c8096c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для обработки сброса настроек к исходным.  <br /></td></tr>
+<tr class="memitem:ad267ef086e49bede4c0828cb31357985" id="r_ad267ef086e49bede4c0828cb31357985"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad267ef086e49bede4c0828cb31357985">clockwise_changed</a> (bool clockwise)</td></tr>
+<tr class="memdesc:ad267ef086e49bede4c0828cb31357985"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для обработки смены направления обхода круга цветов.  <br /></td></tr>
+<tr class="memitem:a533a4822317f69b75f23f2a16dd3a9da" id="r_a533a4822317f69b75f23f2a16dd3a9da"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a533a4822317f69b75f23f2a16dd3a9da">min_hue_changed</a> (double min_hue)</td></tr>
+<tr class="memdesc:a533a4822317f69b75f23f2a16dd3a9da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для выставления минимального hue.  <br /></td></tr>
+<tr class="memitem:a41726831016793ef701fd644cf7845ac" id="r_a41726831016793ef701fd644cf7845ac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a41726831016793ef701fd644cf7845ac">max_hue_changed</a> (double max_hue)</td></tr>
+<tr class="memdesc:a41726831016793ef701fd644cf7845ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слот для выставления максимального hue.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
+Сигналы</h2></td></tr>
+<tr class="memitem:a37cd4f78e9a44a2509d53f082a94a55e" id="r_a37cd4f78e9a44a2509d53f082a94a55e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a37cd4f78e9a44a2509d53f082a94a55e">range_changed</a> (double min_hue, double max_hue, bool clockwise)</td></tr>
+<tr class="memdesc:a37cd4f78e9a44a2509d53f082a94a55e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сигнал изменения диапазона оттенков и направления обхода.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a75b7a766987851062444b901721d3120" id="r_a75b7a766987851062444b901721d3120"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a75b7a766987851062444b901721d3120">HueCircleWidget</a> (QWidget *parent=nullptr)</td></tr>
+<tr class="memitem:af75aa9fd7951b6fb5aebadfe8fc84bc8" id="r_af75aa9fd7951b6fb5aebadfe8fc84bc8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af75aa9fd7951b6fb5aebadfe8fc84bc8">set_range</a> (double min_hue, double max_hue, bool clockwise)</td></tr>
+<tr class="memdesc:af75aa9fd7951b6fb5aebadfe8fc84bc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установить диапазон оттенков и направление обхода.  <br /></td></tr>
+<tr class="memitem:a99c23ba87e36b0f57619e697a992c98c" id="r_a99c23ba87e36b0f57619e697a992c98c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a99c23ba87e36b0f57619e697a992c98c">get_clockwise</a> () const</td></tr>
+<tr class="memdesc:a99c23ba87e36b0f57619e697a992c98c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить направление обхода.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
+Закрытые типы</h2></td></tr>
+<tr class="memitem:a833ce75d8eaf879b1b216b0fd4912953" id="r_a833ce75d8eaf879b1b216b0fd4912953"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953">Handle</a> { <a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953a6adf97f83acf6453d4a6a4b1070f3754">None</a>
+, <a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953a78d811e98514cd165dda532286610fd2">Min</a>
+, <a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953a6a061313d22e51e0f25b7cd4dc065233">Max</a>
+ }</td></tr>
+<tr class="memdesc:a833ce75d8eaf879b1b216b0fd4912953"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enum для описания того какой маркер сейчас активен (перетаскивается) — min, max или ни один.  <a href="#a833ce75d8eaf879b1b216b0fd4912953">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a8b9f4e4e381ed0d255cd473bc6909b2b" id="r_a8b9f4e4e381ed0d255cd473bc6909b2b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8b9f4e4e381ed0d255cd473bc6909b2b">paintEvent</a> (QPaintEvent *) override</td></tr>
+<tr class="memdesc:a8b9f4e4e381ed0d255cd473bc6909b2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Рисует кольцо оттенков, затемняет неиспользуемый диапазон и рисует маркеры.  <br /></td></tr>
+<tr class="memitem:a2839dc5483fc291fea7e69d2751c8b74" id="r_a2839dc5483fc291fea7e69d2751c8b74"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2839dc5483fc291fea7e69d2751c8b74">draw_handle</a> (QPainter &amp;p, double angle, double radius, bool is_min)</td></tr>
+<tr class="memdesc:a2839dc5483fc291fea7e69d2751c8b74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Рисует маркер на заданном угле и радиусе.  <br /></td></tr>
+<tr class="memitem:ad9e7e28bc0536d074ae676a887bbaf20" id="r_ad9e7e28bc0536d074ae676a887bbaf20"><td class="memItemLeft">QPoint&#160;</td><td class="memItemRight"><a class="el" href="#ad9e7e28bc0536d074ae676a887bbaf20">point_from_angle</a> (double angle, double radius) const</td></tr>
+<tr class="memdesc:ad9e7e28bc0536d074ae676a887bbaf20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет позицию точки на окружности по углу и радиусу.  <br /></td></tr>
+<tr class="memitem:aa60ba9b9bb5bd7daa4b65b1075b9a82c" id="r_aa60ba9b9bb5bd7daa4b65b1075b9a82c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aa60ba9b9bb5bd7daa4b65b1075b9a82c">angle_from_pos</a> (const QPoint &amp;pos) const</td></tr>
+<tr class="memdesc:aa60ba9b9bb5bd7daa4b65b1075b9a82c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет угол (в градусах) от центра виджета до заданной позиции.  <br /></td></tr>
+<tr class="memitem:a70ee79628d9272cb018424ac3a2bf548" id="r_a70ee79628d9272cb018424ac3a2bf548"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a70ee79628d9272cb018424ac3a2bf548">resizeEvent</a> (QResizeEvent *event) override</td></tr>
+<tr class="memdesc:a70ee79628d9272cb018424ac3a2bf548"><td class="mdescLeft">&#160;</td><td class="mdescRight">Размещает кнопку Reset в центре виджета при изменении размера.  <br /></td></tr>
+<tr class="memitem:aff728524526ec8e7f89d8ad6d9bf111d" id="r_aff728524526ec8e7f89d8ad6d9bf111d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aff728524526ec8e7f89d8ad6d9bf111d">mousePressEvent</a> (QMouseEvent *) override</td></tr>
+<tr class="memdesc:aff728524526ec8e7f89d8ad6d9bf111d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обрабатывает нажатие мыши для выбора маркера.  <br /></td></tr>
+<tr class="memitem:a943815191629b97f81493a9e950e211e" id="r_a943815191629b97f81493a9e950e211e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a943815191629b97f81493a9e950e211e">mouseReleaseEvent</a> (QMouseEvent *) override</td></tr>
+<tr class="memdesc:a943815191629b97f81493a9e950e211e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обрабатывает отпускание мыши для сброса выбора маркера.  <br /></td></tr>
+<tr class="memitem:a2e04d671bd3f9bee51f4057416364b20" id="r_a2e04d671bd3f9bee51f4057416364b20"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2e04d671bd3f9bee51f4057416364b20">mouseMoveEvent</a> (QMouseEvent *) override</td></tr>
+<tr class="memdesc:a2e04d671bd3f9bee51f4057416364b20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обрабатывает движение мыши для перетаскивания маркера.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a4b8a734b7ebc11f6d01b389d3188caf4" id="r_a4b8a734b7ebc11f6d01b389d3188caf4"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a4b8a734b7ebc11f6d01b389d3188caf4">m_min_hue</a> = 0.0</td></tr>
+<tr class="memdesc:a4b8a734b7ebc11f6d01b389d3188caf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Начальный hue диапазона.  <br /></td></tr>
+<tr class="memitem:a284fdbfa3cfb0f133ecd6386a60cebbf" id="r_a284fdbfa3cfb0f133ecd6386a60cebbf"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a284fdbfa3cfb0f133ecd6386a60cebbf">m_max_hue</a> = 240.0</td></tr>
+<tr class="memdesc:a284fdbfa3cfb0f133ecd6386a60cebbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конечный hue диапазона.  <br /></td></tr>
+<tr class="memitem:aa2defd3f16f455249fa9f92e54a994c4" id="r_aa2defd3f16f455249fa9f92e54a994c4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa2defd3f16f455249fa9f92e54a994c4">m_clockwise</a> = true</td></tr>
+<tr class="memdesc:aa2defd3f16f455249fa9f92e54a994c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Направление обхода от min к max.  <br /></td></tr>
+<tr class="memitem:a51f36c77f7da34f6ad153c90c0f1fc87" id="r_a51f36c77f7da34f6ad153c90c0f1fc87"><td class="memItemLeft"><a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953">Handle</a>&#160;</td><td class="memItemRight"><a class="el" href="#a51f36c77f7da34f6ad153c90c0f1fc87">m_active_handle</a> = <a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953a6adf97f83acf6453d4a6a4b1070f3754">Handle::None</a></td></tr>
+<tr class="memdesc:a51f36c77f7da34f6ad153c90c0f1fc87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Какой маркер сейчас перетаскивается.  <br /></td></tr>
+<tr class="memitem:a317193d426980ca20d62974d1c2282a9" id="r_a317193d426980ca20d62974d1c2282a9"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a317193d426980ca20d62974d1c2282a9">m_last_handle_angle</a> = 0.0</td></tr>
+<tr class="memdesc:a317193d426980ca20d62974d1c2282a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Последний угол активного маркера.  <br /></td></tr>
+<tr class="memitem:aea4222a22c6a3d16da7cd857ae1eb70c" id="r_aea4222a22c6a3d16da7cd857ae1eb70c"><td class="memItemLeft">QPushButton *&#160;</td><td class="memItemRight"><a class="el" href="#aea4222a22c6a3d16da7cd857ae1eb70c">m_resetButton</a> = nullptr</td></tr>
+<tr class="memdesc:aea4222a22c6a3d16da7cd857ae1eb70c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Кнопка сброса.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:a1703c361f632ae079fa2efb25bff2742" id="r_a1703c361f632ae079fa2efb25bff2742"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a1703c361f632ae079fa2efb25bff2742">m_ring_margin</a> = 22</td></tr>
+<tr class="memdesc:a1703c361f632ae079fa2efb25bff2742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отступ кольца от границы виджета.  <br /></td></tr>
+<tr class="memitem:ac7cb26bef6e14cab02c32ac49edd83ce" id="r_ac7cb26bef6e14cab02c32ac49edd83ce"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ac7cb26bef6e14cab02c32ac49edd83ce">m_ring_thickness</a> = 30</td></tr>
+<tr class="memdesc:ac7cb26bef6e14cab02c32ac49edd83ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Толщина цветового кольца.  <br /></td></tr>
+<tr class="memitem:a4f580cd60dbcda6ddb06064002e1b02c" id="r_a4f580cd60dbcda6ddb06064002e1b02c"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a4f580cd60dbcda6ddb06064002e1b02c">m_handle_length</a> = 22</td></tr>
+<tr class="memdesc:a4f580cd60dbcda6ddb06064002e1b02c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Длина маркера вдоль радиуса.  <br /></td></tr>
+<tr class="memitem:ad75f44bf6844bf5a65c7eb7d48f2e3f6" id="r_ad75f44bf6844bf5a65c7eb7d48f2e3f6"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ad75f44bf6844bf5a65c7eb7d48f2e3f6">m_handle_width</a> = 7</td></tr>
+<tr class="memdesc:ad75f44bf6844bf5a65c7eb7d48f2e3f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Толщина маркера.  <br /></td></tr>
+<tr class="memitem:a03b7176cfba1c94e95086abd0128286a" id="r_a03b7176cfba1c94e95086abd0128286a"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a03b7176cfba1c94e95086abd0128286a">m_handle_offset</a> = 15</td></tr>
+<tr class="memdesc:a03b7176cfba1c94e95086abd0128286a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Насколько маркер уходит внутрь от внешнего радиуса.  <br /></td></tr>
+<tr class="memitem:a3af5facfe44c43590eadb2dd289c5b29" id="r_a3af5facfe44c43590eadb2dd289c5b29"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a3af5facfe44c43590eadb2dd289c5b29">m_handle_radius</a> = 15</td></tr>
+<tr class="memdesc:a3af5facfe44c43590eadb2dd289c5b29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Радиус кликабельной зоны маркера.  <br /></td></tr>
+<tr class="memitem:adf6457a18414f265a5713ef1b5b79daa" id="r_adf6457a18414f265a5713ef1b5b79daa"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#adf6457a18414f265a5713ef1b5b79daa">m_reset_button_size</a> = 60</td></tr>
+<tr class="memdesc:adf6457a18414f265a5713ef1b5b79daa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Размер кнопки Reset.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Widget для выбора диапазона оттенков на цветовом кольце (только само кольцо с кнопкой reset внутри). </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a833ce75d8eaf879b1b216b0fd4912953" name="a833ce75d8eaf879b1b216b0fd4912953"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a833ce75d8eaf879b1b216b0fd4912953">&#9670;&#160;</a></span>Handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953">HueCircleWidget::Handle</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Enum для описания того какой маркер сейчас активен (перетаскивается) — min, max или ни один. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a833ce75d8eaf879b1b216b0fd4912953a6adf97f83acf6453d4a6a4b1070f3754" name="a833ce75d8eaf879b1b216b0fd4912953a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a833ce75d8eaf879b1b216b0fd4912953a78d811e98514cd165dda532286610fd2" name="a833ce75d8eaf879b1b216b0fd4912953a78d811e98514cd165dda532286610fd2"></a>Min&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a833ce75d8eaf879b1b216b0fd4912953a6a061313d22e51e0f25b7cd4dc065233" name="a833ce75d8eaf879b1b216b0fd4912953a6a061313d22e51e0f25b7cd4dc065233"></a>Max&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a75b7a766987851062444b901721d3120" name="a75b7a766987851062444b901721d3120"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75b7a766987851062444b901721d3120">&#9670;&#160;</a></span>HueCircleWidget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">HueCircleWidget::HueCircleWidget </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *</td>          <td class="paramname"><span class="paramname"><em>parent</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="aa60ba9b9bb5bd7daa4b65b1075b9a82c" name="aa60ba9b9bb5bd7daa4b65b1075b9a82c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa60ba9b9bb5bd7daa4b65b1075b9a82c">&#9670;&#160;</a></span>angle_from_pos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double HueCircleWidget::angle_from_pos </td>
+          <td>(</td>
+          <td class="paramtype">const QPoint &amp;</td>          <td class="paramname"><span class="paramname"><em>pos</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисляет угол (в градусах) от центра виджета до заданной позиции. </p>
+
+</div>
+</div>
+<a id="ad267ef086e49bede4c0828cb31357985" name="ad267ef086e49bede4c0828cb31357985"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad267ef086e49bede4c0828cb31357985">&#9670;&#160;</a></span>clockwise_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::clockwise_changed </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>clockwise</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для обработки смены направления обхода круга цветов. </p>
+
+</div>
+</div>
+<a id="a2839dc5483fc291fea7e69d2751c8b74" name="a2839dc5483fc291fea7e69d2751c8b74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2839dc5483fc291fea7e69d2751c8b74">&#9670;&#160;</a></span>draw_handle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::draw_handle </td>
+          <td>(</td>
+          <td class="paramtype">QPainter &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>angle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>is_min</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Рисует маркер на заданном угле и радиусе. </p>
+
+</div>
+</div>
+<a id="a99c23ba87e36b0f57619e697a992c98c" name="a99c23ba87e36b0f57619e697a992c98c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99c23ba87e36b0f57619e697a992c98c">&#9670;&#160;</a></span>get_clockwise()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool HueCircleWidget::get_clockwise </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить направление обхода. </p>
+
+</div>
+</div>
+<a id="a41726831016793ef701fd644cf7845ac" name="a41726831016793ef701fd644cf7845ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41726831016793ef701fd644cf7845ac">&#9670;&#160;</a></span>max_hue_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::max_hue_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max_hue</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для выставления максимального hue. </p>
+
+</div>
+</div>
+<a id="a533a4822317f69b75f23f2a16dd3a9da" name="a533a4822317f69b75f23f2a16dd3a9da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a533a4822317f69b75f23f2a16dd3a9da">&#9670;&#160;</a></span>min_hue_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::min_hue_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min_hue</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для выставления минимального hue. </p>
+
+</div>
+</div>
+<a id="a2e04d671bd3f9bee51f4057416364b20" name="a2e04d671bd3f9bee51f4057416364b20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e04d671bd3f9bee51f4057416364b20">&#9670;&#160;</a></span>mouseMoveEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::mouseMoveEvent </td>
+          <td>(</td>
+          <td class="paramtype">QMouseEvent *</td>          <td class="paramname"><span class="paramname"><em>e</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обрабатывает движение мыши для перетаскивания маркера. </p>
+
+</div>
+</div>
+<a id="aff728524526ec8e7f89d8ad6d9bf111d" name="aff728524526ec8e7f89d8ad6d9bf111d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff728524526ec8e7f89d8ad6d9bf111d">&#9670;&#160;</a></span>mousePressEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::mousePressEvent </td>
+          <td>(</td>
+          <td class="paramtype">QMouseEvent *</td>          <td class="paramname"><span class="paramname"><em>e</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обрабатывает нажатие мыши для выбора маркера. </p>
+
+</div>
+</div>
+<a id="a943815191629b97f81493a9e950e211e" name="a943815191629b97f81493a9e950e211e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a943815191629b97f81493a9e950e211e">&#9670;&#160;</a></span>mouseReleaseEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::mouseReleaseEvent </td>
+          <td>(</td>
+          <td class="paramtype">QMouseEvent *</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Обрабатывает отпускание мыши для сброса выбора маркера. </p>
+
+</div>
+</div>
+<a id="ab5188be2da3d14a46a66c18455c8096c" name="ab5188be2da3d14a46a66c18455c8096c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5188be2da3d14a46a66c18455c8096c">&#9670;&#160;</a></span>on_reset_clicked</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::on_reset_clicked </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Слот для обработки сброса настроек к исходным. </p>
+
+</div>
+</div>
+<a id="a8b9f4e4e381ed0d255cd473bc6909b2b" name="a8b9f4e4e381ed0d255cd473bc6909b2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b9f4e4e381ed0d255cd473bc6909b2b">&#9670;&#160;</a></span>paintEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::paintEvent </td>
+          <td>(</td>
+          <td class="paramtype">QPaintEvent *</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Рисует кольцо оттенков, затемняет неиспользуемый диапазон и рисует маркеры. </p>
+
+</div>
+</div>
+<a id="ad9e7e28bc0536d074ae676a887bbaf20" name="ad9e7e28bc0536d074ae676a887bbaf20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9e7e28bc0536d074ae676a887bbaf20">&#9670;&#160;</a></span>point_from_angle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPoint HueCircleWidget::point_from_angle </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>angle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисляет позицию точки на окружности по углу и радиусу. </p>
+
+</div>
+</div>
+<a id="a37cd4f78e9a44a2509d53f082a94a55e" name="a37cd4f78e9a44a2509d53f082a94a55e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37cd4f78e9a44a2509d53f082a94a55e">&#9670;&#160;</a></span>range_changed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::range_changed </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min_hue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max_hue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>clockwise</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сигнал изменения диапазона оттенков и направления обхода. </p>
+
+</div>
+</div>
+<a id="a70ee79628d9272cb018424ac3a2bf548" name="a70ee79628d9272cb018424ac3a2bf548"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70ee79628d9272cb018424ac3a2bf548">&#9670;&#160;</a></span>resizeEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::resizeEvent </td>
+          <td>(</td>
+          <td class="paramtype">QResizeEvent *</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Размещает кнопку Reset в центре виджета при изменении размера. </p>
+
+</div>
+</div>
+<a id="af75aa9fd7951b6fb5aebadfe8fc84bc8" name="af75aa9fd7951b6fb5aebadfe8fc84bc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af75aa9fd7951b6fb5aebadfe8fc84bc8">&#9670;&#160;</a></span>set_range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void HueCircleWidget::set_range </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min_hue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max_hue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>clockwise</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Установить диапазон оттенков и направление обхода. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a51f36c77f7da34f6ad153c90c0f1fc87" name="a51f36c77f7da34f6ad153c90c0f1fc87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51f36c77f7da34f6ad153c90c0f1fc87">&#9670;&#160;</a></span>m_active_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953">Handle</a> HueCircleWidget::m_active_handle = <a class="el" href="#a833ce75d8eaf879b1b216b0fd4912953a6adf97f83acf6453d4a6a4b1070f3754">Handle::None</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Какой маркер сейчас перетаскивается. </p>
+
+</div>
+</div>
+<a id="aa2defd3f16f455249fa9f92e54a994c4" name="aa2defd3f16f455249fa9f92e54a994c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2defd3f16f455249fa9f92e54a994c4">&#9670;&#160;</a></span>m_clockwise</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool HueCircleWidget::m_clockwise = true</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Направление обхода от min к max. </p>
+
+</div>
+</div>
+<a id="a4f580cd60dbcda6ddb06064002e1b02c" name="a4f580cd60dbcda6ddb06064002e1b02c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f580cd60dbcda6ddb06064002e1b02c">&#9670;&#160;</a></span>m_handle_length</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int HueCircleWidget::m_handle_length = 22</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Длина маркера вдоль радиуса. </p>
+
+</div>
+</div>
+<a id="a03b7176cfba1c94e95086abd0128286a" name="a03b7176cfba1c94e95086abd0128286a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03b7176cfba1c94e95086abd0128286a">&#9670;&#160;</a></span>m_handle_offset</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int HueCircleWidget::m_handle_offset = 15</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Насколько маркер уходит внутрь от внешнего радиуса. </p>
+
+</div>
+</div>
+<a id="a3af5facfe44c43590eadb2dd289c5b29" name="a3af5facfe44c43590eadb2dd289c5b29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3af5facfe44c43590eadb2dd289c5b29">&#9670;&#160;</a></span>m_handle_radius</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int HueCircleWidget::m_handle_radius = 15</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Радиус кликабельной зоны маркера. </p>
+
+</div>
+</div>
+<a id="ad75f44bf6844bf5a65c7eb7d48f2e3f6" name="ad75f44bf6844bf5a65c7eb7d48f2e3f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad75f44bf6844bf5a65c7eb7d48f2e3f6">&#9670;&#160;</a></span>m_handle_width</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int HueCircleWidget::m_handle_width = 7</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Толщина маркера. </p>
+
+</div>
+</div>
+<a id="a317193d426980ca20d62974d1c2282a9" name="a317193d426980ca20d62974d1c2282a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a317193d426980ca20d62974d1c2282a9">&#9670;&#160;</a></span>m_last_handle_angle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double HueCircleWidget::m_last_handle_angle = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Последний угол активного маркера. </p>
+
+</div>
+</div>
+<a id="a284fdbfa3cfb0f133ecd6386a60cebbf" name="a284fdbfa3cfb0f133ecd6386a60cebbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a284fdbfa3cfb0f133ecd6386a60cebbf">&#9670;&#160;</a></span>m_max_hue</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double HueCircleWidget::m_max_hue = 240.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конечный hue диапазона. </p>
+
+</div>
+</div>
+<a id="a4b8a734b7ebc11f6d01b389d3188caf4" name="a4b8a734b7ebc11f6d01b389d3188caf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b8a734b7ebc11f6d01b389d3188caf4">&#9670;&#160;</a></span>m_min_hue</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double HueCircleWidget::m_min_hue = 0.0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Начальный hue диапазона. </p>
+
+</div>
+</div>
+<a id="adf6457a18414f265a5713ef1b5b79daa" name="adf6457a18414f265a5713ef1b5b79daa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf6457a18414f265a5713ef1b5b79daa">&#9670;&#160;</a></span>m_reset_button_size</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int HueCircleWidget::m_reset_button_size = 60</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Размер кнопки Reset. </p>
+
+</div>
+</div>
+<a id="aea4222a22c6a3d16da7cd857ae1eb70c" name="aea4222a22c6a3d16da7cd857ae1eb70c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea4222a22c6a3d16da7cd857ae1eb70c">&#9670;&#160;</a></span>m_resetButton</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPushButton* HueCircleWidget::m_resetButton = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Кнопка сброса. </p>
+
+</div>
+</div>
+<a id="a1703c361f632ae079fa2efb25bff2742" name="a1703c361f632ae079fa2efb25bff2742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1703c361f632ae079fa2efb25bff2742">&#9670;&#160;</a></span>m_ring_margin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int HueCircleWidget::m_ring_margin = 22</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Отступ кольца от границы виджета. </p>
+
+</div>
+</div>
+<a id="ac7cb26bef6e14cab02c32ac49edd83ce" name="ac7cb26bef6e14cab02c32ac49edd83ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7cb26bef6e14cab02c32ac49edd83ce">&#9670;&#160;</a></span>m_ring_thickness</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int HueCircleWidget::m_ring_thickness = 30</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Толщина цветового кольца. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>render-data/source/ColorBar/<a class="el" href="_hue_circle_widget_8h_source.html">HueCircleWidget.h</a></li>
+<li>render-data/source/ColorBar/<a class="el" href="_hue_circle_widget_8cpp.html">HueCircleWidget.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

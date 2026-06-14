@@ -1,0 +1,149 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/fem/source/Parser/Parser.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_3db14f782fd4d2323819e57e7a71bcde.html">fem</a></li><li class="navelem"><a href="dir_41b28c322941da65512d1181992c432b.html">source</a></li><li class="navelem"><a href="dir_6f6f29974bb91b9f19e322bb06afd73b.html">Parser</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">Parser.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_parser_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. </span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * Copyright (c) FemHseTeam</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Source code available at: https://git.miem.hse.ru/1566/fem */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="_sample_8h.html">Sample.h</a>&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;<a class="code" href="_instrument_8h.html">Instrument.h</a>&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="struct_parser.html">   14</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_parser.html">Parser</a>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    std::unique_ptr&lt;IMaterial&gt; <a class="code hl_function" href="struct_parser.html#a5ca5b42cf54b8e6e0dd07ebaeeef1377">string_to_material</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* str_json) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <a class="code hl_struct" href="struct_sample.html">Sample</a> <a class="code hl_function" href="struct_parser.html#a51caaf203c15cc37223adf8e0bd72dce">string_to_sample</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* str_json) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_struct" href="struct_instrument.html">Instrument</a> <a class="code hl_function" href="struct_parser.html#aa7c8678a9cf49ac44ae820984994b1c4">string_to_instrument</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* str_json) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    std::string <a class="code hl_function" href="struct_parser.html#a305a153d04c54c0c205e710842107414">material_to_string</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_material.html">IMaterial</a>* ptr_material) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    std::string <a class="code hl_function" href="struct_parser.html#adc15eff24fcb0540c12449e1592b7b61">sample_to_string</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_sample.html">Sample</a>&amp; sample) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    std::string <a class="code hl_function" href="struct_parser.html#a8b23ed171a9ed7c36d727b7902b33394">instrument_to_string</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_instrument.html">Instrument</a>&amp; instrument) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>};</div>
+</div>
+<div class="ttc" id="a_instrument_8h_html"><div class="ttname"><a href="_instrument_8h.html">Instrument.h</a></div></div>
+<div class="ttc" id="a_sample_8h_html"><div class="ttname"><a href="_sample_8h.html">Sample.h</a></div></div>
+<div class="ttc" id="astruct_i_material_html"><div class="ttname"><a href="struct_i_material.html">IMaterial</a></div><div class="ttdoc">Абстракция свойств материала, которой пользуются при моделировании.</div><div class="ttdef"><b>Определения</b> IMaterial.h:19</div></div>
+<div class="ttc" id="astruct_instrument_html"><div class="ttname"><a href="struct_instrument.html">Instrument</a></div><div class="ttdoc">Структура, представляющая инструмент.</div><div class="ttdef"><b>Определения</b> Instrument.h:27</div></div>
+<div class="ttc" id="astruct_parser_html"><div class="ttname"><a href="struct_parser.html">Parser</a></div><div class="ttdoc">Структура, позволяющая парсить json-файлы, для создания материалов, образцов и инструментов</div><div class="ttdef"><b>Определения</b> Parser.h:14</div></div>
+<div class="ttc" id="astruct_parser_html_a305a153d04c54c0c205e710842107414"><div class="ttname"><a href="struct_parser.html#a305a153d04c54c0c205e710842107414">Parser::material_to_string</a></div><div class="ttdeci">std::string material_to_string(const IMaterial *ptr_material) const</div><div class="ttdef"><b>Определения</b> Parser.cpp:125</div></div>
+<div class="ttc" id="astruct_parser_html_a51caaf203c15cc37223adf8e0bd72dce"><div class="ttname"><a href="struct_parser.html#a51caaf203c15cc37223adf8e0bd72dce">Parser::string_to_sample</a></div><div class="ttdeci">Sample string_to_sample(const char *str_json) const</div><div class="ttdef"><b>Определения</b> Parser.cpp:27</div></div>
+<div class="ttc" id="astruct_parser_html_a5ca5b42cf54b8e6e0dd07ebaeeef1377"><div class="ttname"><a href="struct_parser.html#a5ca5b42cf54b8e6e0dd07ebaeeef1377">Parser::string_to_material</a></div><div class="ttdeci">std::unique_ptr&lt; IMaterial &gt; string_to_material(const char *str_json) const</div><div class="ttdef"><b>Определения</b> Parser.cpp:16</div></div>
+<div class="ttc" id="astruct_parser_html_a8b23ed171a9ed7c36d727b7902b33394"><div class="ttname"><a href="struct_parser.html#a8b23ed171a9ed7c36d727b7902b33394">Parser::instrument_to_string</a></div><div class="ttdeci">std::string instrument_to_string(const Instrument &amp;instrument) const</div><div class="ttdef"><b>Определения</b> Parser.cpp:151</div></div>
+<div class="ttc" id="astruct_parser_html_aa7c8678a9cf49ac44ae820984994b1c4"><div class="ttname"><a href="struct_parser.html#aa7c8678a9cf49ac44ae820984994b1c4">Parser::string_to_instrument</a></div><div class="ttdeci">Instrument string_to_instrument(const char *str_json) const</div><div class="ttdef"><b>Определения</b> Parser.cpp:75</div></div>
+<div class="ttc" id="astruct_parser_html_adc15eff24fcb0540c12449e1592b7b61"><div class="ttname"><a href="struct_parser.html#adc15eff24fcb0540c12449e1592b7b61">Parser::sample_to_string</a></div><div class="ttdeci">std::string sample_to_string(const Sample &amp;sample) const</div><div class="ttdef"><b>Определения</b> Parser.cpp:130</div></div>
+<div class="ttc" id="astruct_sample_html"><div class="ttname"><a href="struct_sample.html">Sample</a></div><div class="ttdoc">Структура, объединяющая внутренние данные образца.</div><div class="ttdef"><b>Определения</b> Sample.h:38</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

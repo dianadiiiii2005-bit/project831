@@ -1,0 +1,266 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс TriangularMesher</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pro-methods">Защищенные члены</a> &#124;
+<a href="#pri-methods">Закрытые члены</a> &#124;
+<a href="#pri-static-methods">Закрытые статические члены</a> &#124;
+<a href="a01015.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс TriangularMesher</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Базовый класс для мешера, основанного на треугольных элементах (в элементе три узла с полями XY).  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00350_source.html">TriangularMesher.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:TriangularMesher:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="a01018.png" usemap="#TriangularMesher_map" alt=""/>
+  <map id="TriangularMesher_map" name="TriangularMesher_map">
+<area href="a01014.html" title="Базовый класс для мешера, основанного на треугольных элементах (в элементе три узла с полями XY)." alt="AxisymmetricMesher" shape="rect" coords="0,56,129,80"/>
+<area href="a01022.html" title="Мешер для ViscoplasticityQuasi3DSolver." alt="Quasi3DMesher" shape="rect" coords="139,56,268,80"/>
+<area href="a01026.html" title="Мешер для ViscoplasticityShellProductSolver." alt="ShellProductMesher" shape="rect" coords="278,56,407,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a479966816ea9c4c447957130054ee5c2" id="r_a479966816ea9c4c447957130054ee5c2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a479966816ea9c4c447957130054ee5c2">compute_normals</a> (<a class="el" href="a01050.html">Sample</a> &amp;sample) override</td></tr>
+<tr class="memitem:aac997440d2fe7ba43ae3a52fef0e64fc" id="r_aac997440d2fe7ba43ae3a52fef0e64fc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aac997440d2fe7ba43ae3a52fef0e64fc">remesh</a> (<a class="el" href="a01050.html">Sample</a> &amp;sample, double mesh_edge_length_param) override</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Защищенные члены</h2></td></tr>
+<tr class="memitem:a61431c757bd8dc3add7779cfb5e71461" id="r_a61431c757bd8dc3add7779cfb5e71461"><td class="memItemLeft"><a id="a61431c757bd8dc3add7779cfb5e71461" name="a61431c757bd8dc3add7779cfb5e71461"></a>
+virtual void&#160;</td><td class="memItemRight"><b>recompute_nodes_fields</b> (const <a class="el" href="a01050.html">Sample</a> &amp;sample_old, <a class="el" href="a01050.html">Sample</a> &amp;sample_new)</td></tr>
+<tr class="memdesc:a61431c757bd8dc3add7779cfb5e71461"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пересчитывает поля на основе X и Y. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a0fcab99cb1e81b0665d6405330dc2a0e" id="r_a0fcab99cb1e81b0665d6405330dc2a0e"><td class="memItemLeft"><a class="el" href="a00974.html">Instrument</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0fcab99cb1e81b0665d6405330dc2a0e">create_instrument_2D_framed</a> (const std::vector&lt; double &gt; &amp;base_nodes_x, const std::vector&lt; double &gt; &amp;base_nodes_y, double mesh_edge_length)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Закрытые статические члены</h2></td></tr>
+<tr class="memitem:a2d080ffa8327a49d7f8c6fd968ee571d" id="r_a2d080ffa8327a49d7f8c6fd968ee571d"><td class="memItemLeft"><a id="a2d080ffa8327a49d7f8c6fd968ee571d" name="a2d080ffa8327a49d7f8c6fd968ee571d"></a>
+static uint32_t&#160;</td><td class="memItemRight"><b>FindNearestElementID</b> (double x, double y, const <a class="el" href="a01050.html">Sample</a> &amp;sample)</td></tr>
+<tr class="memdesc:a2d080ffa8327a49d7f8c6fd968ee571d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поиск элемента, внутри которого лежит рассматриваемая точка (x, y). Если такого нет, то выбираем ближайший. <br /></td></tr>
+<tr class="memitem:a05bc29e56939562084757e6642c2c7ef" id="r_a05bc29e56939562084757e6642c2c7ef"><td class="memItemLeft"><a id="a05bc29e56939562084757e6642c2c7ef" name="a05bc29e56939562084757e6642c2c7ef"></a>
+static double&#160;</td><td class="memItemRight"><b>ComputePolygonArea</b> (const std::vector&lt; std::pair&lt; double, double &gt; &gt; &amp;intersection)</td></tr>
+<tr class="memdesc:a05bc29e56939562084757e6642c2c7ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Формула площади Гаусса (для плозади невыпуклой фигуры). <br /></td></tr>
+<tr class="memitem:a0d06c7a0a2bfe346dde0f6fec6cfad32" id="r_a0d06c7a0a2bfe346dde0f6fec6cfad32"><td class="memItemLeft"><a id="a0d06c7a0a2bfe346dde0f6fec6cfad32" name="a0d06c7a0a2bfe346dde0f6fec6cfad32"></a>
+static std::vector&lt; std::pair&lt; double, double &gt; &gt;&#160;</td><td class="memItemRight"><b>ComputeIntersectionPolygon</b> (const std::vector&lt; std::pair&lt; double, double &gt; &gt; &amp;old_nodes, const std::vector&lt; std::pair&lt; double, double &gt; &gt; &amp;nodes)</td></tr>
+<tr class="memdesc:a0d06c7a0a2bfe346dde0f6fec6cfad32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Алгоритм Сазерленда–Ходжмана (Sutherland–Hodgman): обрезка полигона. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Базовый класс для мешера, основанного на треугольных элементах (в элементе три узла с полями XY). </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a479966816ea9c4c447957130054ee5c2" name="a479966816ea9c4c447957130054ee5c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a479966816ea9c4c447957130054ee5c2">&#9670;&#160;</a></span>compute_normals()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TriangularMesher::compute_normals </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01050.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000017">Необходимо сделать</a></b></dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="a0fcab99cb1e81b0665d6405330dc2a0e" name="a0fcab99cb1e81b0665d6405330dc2a0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fcab99cb1e81b0665d6405330dc2a0e">&#9670;&#160;</a></span>create_instrument_2D_framed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00974.html">Instrument</a> TriangularMesher::create_instrument_2D_framed </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>base_nodes_x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>base_nodes_y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>mesh_edge_length</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000019">Необходимо сделать</a></b></dt><dd>fix frame computing for Forming_R51_H1_bowl.json </dd></dl>
+
+</div>
+</div>
+<a id="aac997440d2fe7ba43ae3a52fef0e64fc" name="aac997440d2fe7ba43ae3a52fef0e64fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac997440d2fe7ba43ae3a52fef0e64fc">&#9670;&#160;</a></span>remesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TriangularMesher::remesh </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01050.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>mesh_edge_length_param</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000018">Необходимо сделать</a></b></dt><dd>Нужно ли взвешивать по объёму в Quasi3D? </dd></dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/source/Mesher/2D/<a class="el" href="a00350_source.html">TriangularMesher.h</a></li>
+<li>core-wrapper/fem/source/Mesher/2D/<b>TriangularMesher.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

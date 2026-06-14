@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Исходный файл core-wrapper/source/Files/Loader.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a href="dir_6f67875b95a1571ef2373763d1b5752b.html">core-wrapper</a></li><li class="navelem"><a href="dir_fbaa70bf894fe7862532d7670bd28e5d.html">source</a></li><li class="navelem"><a href="dir_ab5004e83f7485c7939c542a7c595177.html">Files</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">Loader.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_loader_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;<a class="code" href="_process_manager_8h.html">core_wrapper/Project/ProcessManager.h</a>&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;<a class="code" href="_i_o_helpers_8h.html">core_wrapper/IOHelpers.h</a>&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;<a class="code" href="_factory_chain_8h.html">base_factory/FactoryChain.h</a>&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;filesystem&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;fstream&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefem.html">fem</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespacefem.html#ae4186f6a93d87d1315873bbce8c88919">json_to_file</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&amp; json, <span class="keyword">const</span> std::filesystem::path&amp; path_file);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespacefem.html#a742627ea3aa2f42445637540dba61cd5">string_to_file</a>(<span class="keyword">const</span> std::string&amp; json, <span class="keyword">const</span> std::filesystem::path&amp; path_file);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> <a class="code hl_function" href="namespacefem.html#a0c74f48e35539074e413ec17ad34e2ff">file_to_json</a>(<span class="keyword">const</span> std::filesystem::path&amp; path_file);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    std::string <a class="code hl_function" href="namespacefem.html#ab8c51480c148c190232fb48f455ead19">file_to_string</a>(<span class="keyword">const</span> std::filesystem::path&amp; path_file);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> Factory&gt;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keyword">static</span> std::unique_ptr&lt;typename Factory::item_type&gt; json_to_item(<span class="keyword">const</span> <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&amp; json) {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        std::string <span class="keywordtype">id</span> = json.at(<span class="stringliteral">&quot;id&quot;</span>).get&lt;std::string&gt;();</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keyword">auto</span> ptr_item = <a class="code hl_function" href="class_base_factory.html#a1452b21ec1c7e00877b443e31e96ca1c">Factory::Create</a>(<span class="keywordtype">id</span>.c_str()); <span class="comment">// Вернётся конкретный объект нужной конкретной фабрики.</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordflow">if</span> (!ptr_item)</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;Wrong item id: &quot;</span> + <a class="code hl_function" href="namespaceio.html#a3ae3efaf30ff0b3b6c6363d1a929aec9">io::id_name</a>(<span class="keywordtype">id</span>));</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> data = json.at(<span class="stringliteral">&quot;data&quot;</span>).get&lt;<a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&gt;();</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        ptr_item-&gt;load(std::move(data)); <span class="comment">// Если при загрузке что-то не так, выбросит исключение.</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keywordflow">return</span> ptr_item;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    }</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> Stream&gt;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keyword">static</span> Stream get_stream_for_json_file(<span class="keyword">const</span> std::filesystem::path&amp; path_file) {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordflow">if</span> (path_file.extension().string() != <span class="stringliteral">&quot;.json&quot;</span>)</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;Invalid json file extension: &quot;</span> + <a class="code hl_function" href="namespaceio.html#a230a4649a63637798e7a709822f5a7b6">io::keyword</a>(path_file.string()) + <span class="stringliteral">&quot; (should be *.json)&quot;</span>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        Stream stream(path_file);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordflow">if</span> (!stream)</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>            <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;Can&#39;t open file: &quot;</span> + <a class="code hl_function" href="namespaceio.html#a230a4649a63637798e7a709822f5a7b6">io::keyword</a>(path_file.string()));</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordflow">return</span> stream;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    }</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> IItem&gt;</div>
+<div class="foldopen" id="foldopen00053" data-start="{" data-end="}">
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="namespacefem.html#a79cd02ca07ebacc6383f14a71fe38ba5">   53</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="namespacefem.html#a79cd02ca07ebacc6383f14a71fe38ba5">item_to_file</a>(<span class="keyword">const</span> IItem&amp; item, <span class="keyword">const</span> std::filesystem::path&amp; path_file) {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keyword">auto</span> fout = get_stream_for_json_file&lt;std::ofstream&gt;(path_file);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        fout &lt;&lt; item.get_json().dump(1, <span class="charliteral">&#39;\t&#39;</span>);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordflow">return</span> fout.good();</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    }</div>
+</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> Factory&gt;</div>
+<div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="namespacefem.html#a869fc40693e4f68df80d8b27d852daa6">   64</a></span>    std::unique_ptr&lt;typename Factory::item_type&gt; <a class="code hl_function" href="namespacefem.html#a869fc40693e4f68df80d8b27d852daa6">file_to_item</a>(<span class="keyword">const</span> std::filesystem::path&amp; path_file) {</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> json = <a class="code hl_function" href="namespacefem.html#a0c74f48e35539074e413ec17ad34e2ff">file_to_json</a>(path_file);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordflow">return</span> json_to_item&lt;Factory&gt;(json);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    }</div>
+</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="namespacefem.html#a4ba7ca7213f2871ab17a3e1ee496551e">   69</a></span>    <span class="keyword">inline</span> <span class="keyword">auto</span> <a class="code hl_variable" href="namespacefem.html#a4ba7ca7213f2871ab17a3e1ee496551e">empty_handler</a> = [](<span class="keyword">const</span> std::string&amp; item_name){}; </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keyword">template</span> &lt;<span class="keyword">class</span> IdsGetter, <span class="keyword">class</span> ItemGetter, <span class="keyword">class</span> SuccessHandler = decltype(empty_handler), <span class="keyword">class</span> FailHandler = decltype(empty_handler)&gt;</div>
+<div class="foldopen" id="foldopen00073" data-start="{" data-end="}">
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="namespacefem.html#a364b4aa30f28360865ca7755021d5bec">   73</a></span>    <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> <a class="code hl_function" href="namespacefem.html#a364b4aa30f28360865ca7755021d5bec">fem_items_to_json</a>(IdsGetter ids_getter, ItemGetter item_getter, SuccessHandler success_handler = <a class="code hl_variable" href="namespacefem.html#a4ba7ca7213f2871ab17a3e1ee496551e">empty_handler</a>, FailHandler fail_handler = <a class="code hl_variable" href="namespacefem.html#a4ba7ca7213f2871ab17a3e1ee496551e">empty_handler</a>) {</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        std::string sample_names(ids_getter(<span class="keyword">nullptr</span>), <span class="charliteral">&#39; &#39;</span>);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        <span class="keywordflow">if</span> (sample_names.empty())</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        ids_getter(sample_names.data());</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a> samples_json;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_typedef" href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a>&amp; name : json_t::parse(sample_names)) {</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>            <span class="keyword">const</span> std::string str_name = name.get&lt;std::string&gt;();</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            std::string item_data(item_getter(str_name.c_str(), <span class="keyword">nullptr</span>), <span class="charliteral">&#39; &#39;</span>);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            <span class="keywordflow">if</span> (item_data.empty()) {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>                fail_handler(str_name);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>            }</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>            success_handler(str_name);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>            item_getter(str_name.c_str(), item_data.data());</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            samples_json[str_name] = json_t::parse(item_data);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        }</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        <span class="keywordflow">return</span> samples_json;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    }</div>
+</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    std::string <a class="code hl_function" href="namespacefem.html#a199940a8f96295ac9c4e6d46c4387f53">solver_id_to_string</a>() noexcept;</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    std::<span class="keywordtype">string</span> <a class="code hl_function" href="namespacefem.html#a6f2d4e8dbd6d89aadd5b35f76e59244e">mesher_id_to_string</a>() noexcept;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>}</div>
+<div class="ttc" id="a_factory_chain_8h_html"><div class="ttname"><a href="_factory_chain_8h.html">FactoryChain.h</a></div></div>
+<div class="ttc" id="a_i_o_helpers_8h_html"><div class="ttname"><a href="_i_o_helpers_8h.html">IOHelpers.h</a></div></div>
+<div class="ttc" id="a_identification_state_8h_html_a8c10f98f38a89244f09101c73f133b8c"><div class="ttname"><a href="_identification_state_8h.html#a8c10f98f38a89244f09101c73f133b8c">json_t</a></div><div class="ttdeci">nlohmann::json json_t</div><div class="ttdef"><b>Определения</b> IdentificationState.h:28</div></div>
+<div class="ttc" id="a_process_manager_8h_html"><div class="ttname"><a href="_process_manager_8h.html">ProcessManager.h</a></div></div>
+<div class="ttc" id="aclass_base_factory_html_a1452b21ec1c7e00877b443e31e96ca1c"><div class="ttname"><a href="class_base_factory.html#a1452b21ec1c7e00877b443e31e96ca1c">BaseFactory::Create</a></div><div class="ttdeci">static std::unique_ptr&lt; IItem &gt; Create(const char *id) noexcept</div><div class="ttdoc">Публичный фабричный метод.</div><div class="ttdef"><b>Определения</b> FactoryChain.h:41</div></div>
+<div class="ttc" id="anamespacefem_html"><div class="ttname"><a href="namespacefem.html">fem</a></div><div class="ttdoc">TODO docs.</div><div class="ttdef"><b>Определения</b> IController.h:10</div></div>
+<div class="ttc" id="anamespacefem_html_a0c74f48e35539074e413ec17ad34e2ff"><div class="ttname"><a href="namespacefem.html#a0c74f48e35539074e413ec17ad34e2ff">fem::file_to_json</a></div><div class="ttdeci">json_t file_to_json(const std::filesystem::path &amp;path_file)</div><div class="ttdoc">Чтение json из файла.</div><div class="ttdef"><b>Определения</b> Loader.cpp:8</div></div>
+<div class="ttc" id="anamespacefem_html_a199940a8f96295ac9c4e6d46c4387f53"><div class="ttname"><a href="namespacefem.html#a199940a8f96295ac9c4e6d46c4387f53">fem::solver_id_to_string</a></div><div class="ttdeci">std::string solver_id_to_string() noexcept</div><div class="ttdoc">Возвращает строку с solver id.</div><div class="ttdef"><b>Определения</b> Loader.cpp:28</div></div>
+<div class="ttc" id="anamespacefem_html_a364b4aa30f28360865ca7755021d5bec"><div class="ttname"><a href="namespacefem.html#a364b4aa30f28360865ca7755021d5bec">fem::fem_items_to_json</a></div><div class="ttdeci">json_t fem_items_to_json(IdsGetter ids_getter, ItemGetter item_getter, SuccessHandler success_handler=empty_handler, FailHandler fail_handler=empty_handler)</div><div class="ttdoc">Формирует json с информацией о samples, materials или instruments в зависимости от принятых в аргумен...</div><div class="ttdef"><b>Определения</b> Loader.h:73</div></div>
+<div class="ttc" id="anamespacefem_html_a4ba7ca7213f2871ab17a3e1ee496551e"><div class="ttname"><a href="namespacefem.html#a4ba7ca7213f2871ab17a3e1ee496551e">fem::empty_handler</a></div><div class="ttdeci">auto empty_handler</div><div class="ttdoc">Пустой обработчик, ничего не делает</div><div class="ttdef"><b>Определения</b> Loader.h:69</div></div>
+<div class="ttc" id="anamespacefem_html_a6f2d4e8dbd6d89aadd5b35f76e59244e"><div class="ttname"><a href="namespacefem.html#a6f2d4e8dbd6d89aadd5b35f76e59244e">fem::mesher_id_to_string</a></div><div class="ttdeci">std::string mesher_id_to_string() noexcept</div><div class="ttdoc">Возвращает строку с mesher id.</div><div class="ttdef"><b>Определения</b> Loader.cpp:37</div></div>
+<div class="ttc" id="anamespacefem_html_a742627ea3aa2f42445637540dba61cd5"><div class="ttname"><a href="namespacefem.html#a742627ea3aa2f42445637540dba61cd5">fem::string_to_file</a></div><div class="ttdeci">void string_to_file(const std::string &amp;json, const std::filesystem::path &amp;path_file)</div><div class="ttdoc">Переводит json в файл.</div><div class="ttdef"><b>Определения</b> Loader.cpp:23</div></div>
+<div class="ttc" id="anamespacefem_html_a79cd02ca07ebacc6383f14a71fe38ba5"><div class="ttname"><a href="namespacefem.html#a79cd02ca07ebacc6383f14a71fe38ba5">fem::item_to_file</a></div><div class="ttdeci">bool item_to_file(const IItem &amp;item, const std::filesystem::path &amp;path_file)</div><div class="ttdoc">Сохранение json-представления объекта в файл.</div><div class="ttdef"><b>Определения</b> Loader.h:53</div></div>
+<div class="ttc" id="anamespacefem_html_a869fc40693e4f68df80d8b27d852daa6"><div class="ttname"><a href="namespacefem.html#a869fc40693e4f68df80d8b27d852daa6">fem::file_to_item</a></div><div class="ttdeci">std::unique_ptr&lt; typename Factory::item_type &gt; file_to_item(const std::filesystem::path &amp;path_file)</div><div class="ttdoc">Загрузка продукта из файла.</div><div class="ttdef"><b>Определения</b> Loader.h:64</div></div>
+<div class="ttc" id="anamespacefem_html_ab8c51480c148c190232fb48f455ead19"><div class="ttname"><a href="namespacefem.html#ab8c51480c148c190232fb48f455ead19">fem::file_to_string</a></div><div class="ttdeci">std::string file_to_string(const std::filesystem::path &amp;path_file)</div><div class="ttdoc">Чтение string из файла.</div><div class="ttdef"><b>Определения</b> Loader.cpp:13</div></div>
+<div class="ttc" id="anamespacefem_html_ae4186f6a93d87d1315873bbce8c88919"><div class="ttname"><a href="namespacefem.html#ae4186f6a93d87d1315873bbce8c88919">fem::json_to_file</a></div><div class="ttdeci">void json_to_file(const json_t &amp;json, const std::filesystem::path &amp;path_file)</div><div class="ttdoc">Переводит json в файл.</div><div class="ttdef"><b>Определения</b> Loader.cpp:18</div></div>
+<div class="ttc" id="anamespaceio_html_a230a4649a63637798e7a709822f5a7b6"><div class="ttname"><a href="namespaceio.html#a230a4649a63637798e7a709822f5a7b6">io::keyword</a></div><div class="ttdeci">std::string keyword(std::string input)</div><div class="ttdef"><b>Определения</b> IOHelpers.h:14</div></div>
+<div class="ttc" id="anamespaceio_html_a3ae3efaf30ff0b3b6c6363d1a929aec9"><div class="ttname"><a href="namespaceio.html#a3ae3efaf30ff0b3b6c6363d1a929aec9">io::id_name</a></div><div class="ttdeci">std::string id_name(std::string input)</div><div class="ttdef"><b>Определения</b> IOHelpers.h:13</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

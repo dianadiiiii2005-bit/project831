@@ -1,0 +1,200 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Структура Instrument</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-attribs">Открытые атрибуты</a> &#124;
+<a href="a00971.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Структура Instrument</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Структура, представляющая инструмент.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00227_source.html">Instrument.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:Face" id="r_Face"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="a00982.html">Face</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Структура, моделлирующая треугольную грань, на которые разбит инструмент.  <a href="a00982.html#details">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a09875c0ee58206f690027eeb03daf005" id="r_a09875c0ee58206f690027eeb03daf005"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a09875c0ee58206f690027eeb03daf005">compute_twins</a> () noexcept</td></tr>
+<tr class="memdesc:a09875c0ee58206f690027eeb03daf005"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет близнецов полурёбер, при заполненных всех остальных данных.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a96ae07741ea63ef13b4de687457cab76" id="r_a96ae07741ea63ef13b4de687457cab76"><td class="memItemLeft"><a id="a96ae07741ea63ef13b4de687457cab76" name="a96ae07741ea63ef13b4de687457cab76"></a>
+std::map&lt; std::string, double &gt;&#160;</td><td class="memItemRight"><b>task_data</b></td></tr>
+<tr class="memdesc:a96ae07741ea63ef13b4de687457cab76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Данные o кинематике инструмента. <br /></td></tr>
+<tr class="memitem:a4ad442d1461562bf353630f3b674e17e" id="r_a4ad442d1461562bf353630f3b674e17e"><td class="memItemLeft"><a id="a4ad442d1461562bf353630f3b674e17e" name="a4ad442d1461562bf353630f3b674e17e"></a>
+std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><b>nodes_data</b></td></tr>
+<tr class="memdesc:a4ad442d1461562bf353630f3b674e17e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Данные в вершинах инструмента. <br /></td></tr>
+<tr class="memitem:a4954422fc80bafd226b41c762bcf0d1f" id="r_a4954422fc80bafd226b41c762bcf0d1f"><td class="memItemLeft"><a id="a4954422fc80bafd226b41c762bcf0d1f" name="a4954422fc80bafd226b41c762bcf0d1f"></a>
+std::vector&lt; <a class="el" href="a00898.html">Face</a> &gt;&#160;</td><td class="memItemRight"><b>faces</b></td></tr>
+<tr class="memdesc:a4954422fc80bafd226b41c762bcf0d1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Индексируемая последовательность граней. <br /></td></tr>
+<tr class="memitem:aef6da32335f6cd6b94a59399cf5ade2c" id="r_aef6da32335f6cd6b94a59399cf5ade2c"><td class="memItemLeft"><a id="aef6da32335f6cd6b94a59399cf5ade2c" name="aef6da32335f6cd6b94a59399cf5ade2c"></a>
+std::vector&lt; <a class="el" href="a00894.html">HalfEdge</a> &gt;&#160;</td><td class="memItemRight"><b>edges</b></td></tr>
+<tr class="memdesc:aef6da32335f6cd6b94a59399cf5ade2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Индексируемая последовательность полурёбер. <br /></td></tr>
+<tr class="memitem:ae4e26098a7238a7a5b5be80142b3c359" id="r_ae4e26098a7238a7a5b5be80142b3c359"><td class="memItemLeft"><a id="ae4e26098a7238a7a5b5be80142b3c359" name="ae4e26098a7238a7a5b5be80142b3c359"></a>
+std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><b>bounds_ids</b></td></tr>
+<tr class="memdesc:ae4e26098a7238a7a5b5be80142b3c359"><td class="mdescLeft">&#160;</td><td class="mdescRight">Номера граничных сущностей: В 2D это id полурёбер, в 3D это id face. <br /></td></tr>
+<tr class="memitem:aa2af6669f1e353dc613e443b6d3771db" id="r_aa2af6669f1e353dc613e443b6d3771db"><td class="memItemLeft"><a id="aa2af6669f1e353dc613e443b6d3771db" name="aa2af6669f1e353dc613e443b6d3771db"></a>
+std::map&lt; std::string, std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight"><b>bounds_data</b></td></tr>
+<tr class="memdesc:aa2af6669f1e353dc613e443b6d3771db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Данные граничных сущностей: например, вектора нормалей N_X, N_Y, N_Z. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Структура, представляющая инструмент. </p>
+<p>Инструмент - твёрдое недеформируемео тело, состоящее из:<br  />
+1) узлов - вершины треугольников, в которых хранится информация о геометрическом положении в пространстве (x,y,z,...);<br  />
+2) граней - треугольники, состоящие из направленных полурёбер;<br  />
+3) полурёбра - направленные между узлами отрезки.<br  />
+Данная сущность является move-only в связи с топологическими ассоциациями, организованным с помощью указателей. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a09875c0ee58206f690027eeb03daf005" name="a09875c0ee58206f690027eeb03daf005"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09875c0ee58206f690027eeb03daf005">&#9670;&#160;</a></span>compute_twins()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Instrument::compute_twins </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисляет близнецов полурёбер, при заполненных всех остальных данных. </p>
+<p>Перед вызовом этого метода важно заполнить грани (edges[3]) и полурёбра (node_id и parent). В результате будут вычислены twin у всех полурёбер. Используется в парсере и триангуляторе. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структур находятся в файлах:<ul>
+<li>core-wrapper/fem/source/<a class="el" href="a00227_source.html">Instrument.h</a></li>
+<li>core-wrapper/fem/source/<b>Instrument.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

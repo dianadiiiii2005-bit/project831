@@ -1,0 +1,276 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: Класс TetrahedralMesher</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="a01027.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс TetrahedralMesher</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Базовый класс для мешера, основанного на тетраэдральных элементах (в элементе четыре узла с полями XYZ).  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="a00338_source.html">TetrahedralMesher.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a90c7baa8d42f28a2920537d93cce0c74" id="r_a90c7baa8d42f28a2920537d93cce0c74"><td class="memItemLeft"><a class="el" href="a01050.html">Sample</a>&#160;</td><td class="memItemRight"><a class="el" href="#a90c7baa8d42f28a2920537d93cce0c74">create_sample_by_bound</a> (json_t &amp;&amp;json) override</td></tr>
+<tr class="memitem:a11d856967606f17cac2eb9fd4be9caea" id="r_a11d856967606f17cac2eb9fd4be9caea"><td class="memItemLeft"><a class="el" href="a00974.html">Instrument</a>&#160;</td><td class="memItemRight"><a class="el" href="#a11d856967606f17cac2eb9fd4be9caea">create_instrument_by_bound</a> (json_t &amp;&amp;json) override</td></tr>
+<tr class="memitem:ab02a4877b03d1e94fce47db222ba2fae" id="r_ab02a4877b03d1e94fce47db222ba2fae"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab02a4877b03d1e94fce47db222ba2fae">compute_bounds</a> (<a class="el" href="a01050.html">Sample</a> &amp;sample) override</td></tr>
+<tr class="memitem:af0b470b39b2769418a3ddc79a0d7d39d" id="r_af0b470b39b2769418a3ddc79a0d7d39d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af0b470b39b2769418a3ddc79a0d7d39d">compute_normals</a> (<a class="el" href="a01050.html">Sample</a> &amp;sample) override</td></tr>
+<tr class="memitem:afb29460e3adc50ae660e264b458e3c3c" id="r_afb29460e3adc50ae660e264b458e3c3c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afb29460e3adc50ae660e264b458e3c3c">remesh</a> (<a class="el" href="a01050.html">Sample</a> &amp;sample, double mesh_edge_length_param) override</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Базовый класс для мешера, основанного на тетраэдральных элементах (в элементе четыре узла с полями XYZ). </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="ab02a4877b03d1e94fce47db222ba2fae" name="ab02a4877b03d1e94fce47db222ba2fae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab02a4877b03d1e94fce47db222ba2fae">&#9670;&#160;</a></span>compute_bounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TetrahedralMesher::compute_bounds </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01050.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000023">Необходимо сделать</a></b></dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="af0b470b39b2769418a3ddc79a0d7d39d" name="af0b470b39b2769418a3ddc79a0d7d39d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0b470b39b2769418a3ddc79a0d7d39d">&#9670;&#160;</a></span>compute_normals()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TetrahedralMesher::compute_normals </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01050.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000024">Необходимо сделать</a></b></dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="a11d856967606f17cac2eb9fd4be9caea" name="a11d856967606f17cac2eb9fd4be9caea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11d856967606f17cac2eb9fd4be9caea">&#9670;&#160;</a></span>create_instrument_by_bound()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a00974.html">Instrument</a> TetrahedralMesher::create_instrument_by_bound </td>
+          <td>(</td>
+          <td class="paramtype">json_t &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000022">Необходимо сделать</a></b></dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="a90c7baa8d42f28a2920537d93cce0c74" name="a90c7baa8d42f28a2920537d93cce0c74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90c7baa8d42f28a2920537d93cce0c74">&#9670;&#160;</a></span>create_sample_by_bound()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="a01050.html">Sample</a> TetrahedralMesher::create_sample_by_bound </td>
+          <td>(</td>
+          <td class="paramtype">json_t &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>json</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000021">Необходимо сделать</a></b></dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="afb29460e3adc50ae660e264b458e3c3c" name="afb29460e3adc50ae660e264b458e3c3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb29460e3adc50ae660e264b458e3c3c">&#9670;&#160;</a></span>remesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TetrahedralMesher::remesh </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="a01050.html">Sample</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>sample</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>mesh_edge_length_param</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="todo"><dt><b><a class="el" href="a00692.html#_todo000025">Необходимо сделать</a></b></dt><dd></dd></dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>core-wrapper/fem/source/Mesher/3D/<a class="el" href="a00338_source.html">TetrahedralMesher.h</a></li>
+<li>core-wrapper/fem/source/Mesher/3D/<b>TetrahedralMesher.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>
