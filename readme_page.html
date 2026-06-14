@@ -1,0 +1,260 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: README</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div><div class="header">
+  <div class="headertitle"><div class="title">README </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+Разработка библиотеки конечно-элементного моделирования процессов пластического формоизменения и теплопроводности материалов</h1>
+<p><a href="https://cabinet.miem.hse.ru/#/project/1566/info"><img src="https://img.shields.io/badge/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-orange" alt="Страница проекта" class="inline"/></a> <a href="https://wekan.miem.hse.ru/b/ov5iuuHybnfkTXFY4/board"><img src="https://img.shields.io/badge/wekan-blue" alt="wekan" class="inline"/></a> <a href="https://allostrain.site"><img src="https://img.shields.io/badge/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-doxygen-green" alt="documentation" class="inline"/></a></p>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+Описание</h1>
+<p>Моделирование технологических процессов обработки материалов давлением требует решения краевых задач механики, описывающих формоизменение заготовок в состоянии сверхпластичности. Особенностью таких задач являются сложности, связанные с большими деформациями, нелинейностью и нестационарностью граничных условий, нелинейностью уравнений состояния, описывающих свойства материала. В рамках данного проекта предлагается разработать систему конечно-элементного моделирования, реализующую расчёт деформационного поведения материала и распространения тепла в нём. Такая система будет представлена в виде статической и динамической библиотеки, которая может быть использована в других проектах для решения специализированных задач.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+Содержание</h2>
+<ol type="1">
+<li><a class="el" href="index.html#tech" title="tech">Технологии</a>Технологии</li>
+</ol>
+<ol type="1">
+<li><a class="el" href="index.html#inst" title="inst">Установка</a>Установка</li>
+</ol>
+<ol type="1">
+<li><a class="el" href="#build" title="build">Тестирование и компиляция</a>Тестирование и компиляция</li>
+</ol>
+<ol type="1">
+<li><a class="el" href="#docs" title="docs">Документация</a>Документация</li>
+</ol>
+<ol type="1">
+<li><a class="el" href="index.html#team" title="team">Команда</a>Команда</li>
+</ol>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+Используемые технологии</h2>
+<p><a class="anchor" id="tech"></a></p>
+<ul>
+<li>Разработка ПО ведется на языке <span class="tt">C++</span>, API на языке <span class="tt">C</span></li>
+<li>Зависимости:<ul>
+<li>vcpkg (пакетный менеджер)</li>
+<li>nlohmann-json (работа с json-файлами)</li>
+</ul>
+</li>
+</ul>
+<p><a href="https://git.miem.hse.ru/1566/mesh2d">mesh2d</a> (собственная вспомогательная библиотека для работы с сеткой элементов)</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+Установка проекта</h2>
+<p><a class="anchor" id="inst"></a></p>
+<ol type="1">
+<li>Скачать и установить <a href="https://git-scm.com/download/win">Git</a></li>
+<li>Склонировать проект: <span class="tt">git clone --recurse-submodules <a href="https://git.miem.hse.ru/1566/fem.git">https://git.miem.hse.ru/1566/fem.git</a></span></li>
+</ol>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+Запуск тестов/компиляция библиотеки</h2>
+<p><a class="anchor" id="build"></a></p>
+<ol type="1">
+<li>Скачать и установить cmake и Ninja (ninja-build). Пути до этих программ добавить в Path</li>
+<li>Скачать и установить желаемый компилятор C и C++</li>
+<li>Скачать и устанавить пакетный менеджр vcpkg в любое место на компьютере (<b>НЕ</b> в папку с библиотекой).<ul>
+<li><a href="https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-bash#1---set-up-vcpkg">Инструкция по установке vcpkg</a> (нужно выполнить только step 1 и step 2.1)</li>
+</ul>
+</li>
+</ol>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
+Любая OS + консоль (рекомендуется в первый раз)</h3>
+<ol type="1">
+<li>Перейти в папку <span class="tt"><a class="el" href="namespacefem.html" title="TODO docs.">fem</a></span>, создать там папку <span class="tt">build</span> и перейти в нее (<span class="tt">mkdir build &amp;&amp; cd build</span>)</li>
+<li><span class="tt">cmake ../ --list-presets</span> чтобы увидеть список конфигураций<ul>
+<li>Для Windows необходимо сначала добавить <a href="https://drive.google.com/uc?export=download&amp;id=1DqagWKtIAFBy5oEOrxYtVwTMpCZV-Ulj"><span class="tt">CMakeUserPresets.json</span></a> в корень проекта</li>
+</ul>
+</li>
+<li>Выбрав нужный пресет, выполните <span class="tt">cmake ../ --preset &lt;имя-пресета&gt;</span></li>
+<li><span class="tt">cmake --build &lt;имя-пресета&gt;</span></li>
+<li>В папке <span class="tt">build/&lt;имя-пресета&gt;</span> появится выбранный тип библиотеки <span class="tt">libfem</span> с нужным расширением, а в папке <span class="tt">build/&lt;имя-пресета&gt;/tests</span> исполняемые файлы с тестами</li>
+<li><span class="tt">./&lt;имя-пресета&gt;/tests/fem_ALL_tests</span> запустит все тесты</li>
+</ol>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+Windows/MacOS + CLion</h3>
+<p>Для Windows необходимо добавить <a href="https://drive.google.com/uc?export=download&amp;id=1DqagWKtIAFBy5oEOrxYtVwTMpCZV-Ulj"><span class="tt">CMakeUserPresets.json</span></a> в корень проекта</p>
+<ol type="1">
+<li>Открыть корневую папку в CLion</li>
+<li>Верхняя плашка (левее зеленого треугольника "Run") -&gt; Edit Configuration</li>
+<li>Выбрать желаемый пресет</li>
+<li>Нажать "Run"</li>
+<li>Результаты тестов появятся во вкладке "Run" внизу, библиотека появится в <span class="tt">build/&lt;имя-пресета&gt;/</span> под названием <span class="tt">libfem</span></li>
+</ol>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+Windows/MacOS + Visual Studio Code</h3>
+<p>Для Windows необходимо добавить <a href="https://drive.google.com/uc?export=download&amp;id=1DqagWKtIAFBy5oEOrxYtVwTMpCZV-Ulj"><span class="tt">CMakeUserPresets.json</span></a> в корень проекта</p>
+<ol type="1">
+<li>Установить расширения <span class="tt">C/C++</span> и <span class="tt">CMake Tools</span> от Microsoft</li>
+<li>Открыть корневую папку проекта в Visual Studio Code</li>
+<li>При запросе выбрать интересующий пресет (его можно поменять в разделе CMake на боковой панели)</li>
+<li>На самой нижней панели нажать треугольник</li>
+<li>При запросе выбрать интересующую цель (fem - библиотека, fem_ALL_tests - все тесты)</li>
+<li>Результаты тестов появятся в терминале внизу, библиотека появится в <span class="tt">build/&lt;имя-пресета&gt;/</span> под названием <span class="tt">libfem</span></li>
+</ol>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
+Windows + Visual Studio</h3>
+<ol type="1">
+<li>Открыть корневую папку проекта в Visual Studio</li>
+<li>Выбрать желаемый пресет в списке конфигураций сверху</li>
+<li>Выбрать желаемую цель (fem - библиотека, fem_ALL_tests - все тесты) и запустить</li>
+<li>Результаты тестов появятся во вкладке "Output" внизу, библиотека появится в <span class="tt">build/&lt;имя-пресета&gt;/</span> под названием <span class="tt">libfem</span></li>
+</ol>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+В теории любая другая IDE</h3>
+<p>Ищите что-то вроде "Как работать с CMakePresets в &lt;имя-IDE&gt;". Если у вас получится, можете расширить этот README новой инструкцией</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
+Документация</h2>
+<p><a class="anchor" id="docs"></a></p>
+<p>Как локально сгенерировать документацию по коду проекта:</p>
+<ol type="1">
+<li>Скачать <a href="https://www.docker.com/products/docker-desktop/">Docker</a></li>
+<li>Установить его (можно нигде не регистрироваться, нам важна лишь работа программы в фоне) и запустить</li>
+<li>Открыть Git Bash в папке проекта, ввести <span class="tt">cd configs</span></li>
+<li>Запустить скрипт <span class="tt">doxygen.sh</span> (ввести <span class="tt">./doxygen.sh</span> в консоли, "." и "/" важны)</li>
+<li>Сгенерированная документация появится в папке configs/tmp/html, для просмотра открыть в браузере файл <span class="tt">index.html</span></li>
+</ol>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
+Команда проекта</h2>
+<p><a class="anchor" id="team"></a></p>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
+Руководители</h3>
+<ul>
+<li><a href="https://www.hse.ru/staff/vadim?ysclid=lduu21spa3721285805">Миколаенко Вадим Витальевич</a> - руководитель проекта</li>
+<li><a href="https://www.hse.ru/staff/aksenov">Аксенов Сергей Алексеевич</a> - руководитель направления</li>
+</ul>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
+Участники</h3>
+<ul>
+<li>Селянинов Степан Олегович - teamlead проекта и температурные 2D решатели</li>
+<li>Абилов Дамир Тимурович - квази-трёхмерный деформационные решаетль и CI/CD</li>
+<li>Анохин Вячеслав Владимирович - 3D триангулятор</li>
+<li>Конюшенко Максим Николаевич - деформационные 2D решатели и моделирование в Abaqus</li>
+<li>Михайлов Константин Алексеевич - температурный 3D решатель</li>
+<li>Орешин Виталий Денисович - построение и перестроение сетки, общая архитектура</li>
+<li>Сулимов Игрь Андреевич - тестирование</li>
+<li>Янгирова Варвара Руслановна - документация</li>
+</ul>
+<p><em>НаверхНаверх</em></p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
+License</h2>
+<p>This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at <a href="https://mozilla.org/MPL/2.0/">https://mozilla.org/MPL/2.0/</a>.</p>
+<p>Unless otherwise noted, <b>all files in this repository</b> are licensed under the MPL 2.0, including:</p><ul>
+<li>All source code files (<span class="tt">.cpp</span>, <span class="tt">.h</span>, <span class="tt">.py</span>, etc.)</li>
+<li>Configuration and build files (<span class="tt">.json</span>, <span class="tt">.yml</span>, <span class="tt">CMakePresets.json</span>)</li>
+<li>Documentation</li>
+</ul>
+<p>Copyright (c) FemHseTeam Source code available at: <a href="https://git.miem.hse.ru/1566/fem">https://git.miem.hse.ru/1566/fem</a> </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

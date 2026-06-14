@@ -1,0 +1,318 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pressure Identification: №831: Разработка системы конечноэлементного моделирования процессов пластического формоизменения мате...</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Pressure Identification
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',false);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">№831: Разработка системы конечноэлементного моделирования процессов пластического формоизменения материалов </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<p><a href="https://cabinet.miem.hse.ru/#/project/831/info"><img src="https://img.shields.io/badge/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-orange" alt="Страница проекта" class="inline"/></a> <a href="https://wekan.miem.hse.ru/b/M67C5s34pqNZTkaPF/board"><img src="https://img.shields.io/badge/wekan-blue" alt="wekan" class="inline"/></a></p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Описание</h2>
+<p>В данном проекте разрабатывается автоматизированная система, позволяющая исследовать модель деформационного поведения материала исходя из экспериментальных данных. Для исследования такой модели выполняется итерационная процедура обратного анализа, на каждом шаге которой проводится конечно-элементное моделирование, позволяющее учесть неоднородность распределения скоростей деформации в образце.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Содержание</h2>
+<ol type="1">
+<li><a class="el" href="#tech" title="tech">Технологии</a>Технологии</li>
+</ol>
+<ol type="1">
+<li><a class="el" href="#inst" title="inst">Установка</a>Установка</li>
+</ol>
+<ol type="1">
+<li><a class="el" href="#team" title="team">Команда</a>Команда</li>
+</ol>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Используемые технологии</h2>
+<p><a class="anchor" id="tech"></a></p>
+<ul>
+<li>Разработка ПО ведется на языке <span class="tt">C++</span></li>
+<li>Зависимости:<ul>
+<li>FEM (библиотека конечно-элементного моделирования, <a href="https://cabinet.miem.hse.ru/#/project/1566/">проект 1566</a>)</li>
+<li>glm (библиотека для работы с матрицами и векторами)</li>
+<li>iosync (библиотека для синхронизации ввода и вывода)</li>
+<li>CLInterpreter (интерпретатор командной строки)</li>
+<li>nlohmann-json (библиотека для работы с файлами json)</li>
+<li>icu (библиотека для интернационализации и работы с unicode)</li>
+<li>vcpkg (пакетный менеджер)</li>
+</ul>
+</li>
+</ul>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Установка проекта</h2>
+<p><a class="anchor" id="inst"></a></p>
+<ol type="1">
+<li>Скачать и установить <a href="https://git-scm.com/download/win">Git</a></li>
+<li><p class="startli">Склонировать проект: </p><div class="fragment"><div class="line">git clone --recurse-submodules https://git.miem.hse.ru/831/main/pressure-identification/pressure-identification.git</div>
+</div><!-- fragment --><p> <b>Важно:</b> полный путь к папке проекта не должен содержать пробелов.</p>
+<p class="startli"><b>Обратите внимание</b>, что в windows пути к файлам ограничены 256 символами, и могут возникнуть проблемы при установке библиотек, чтобы обойти ограничение выполните: </p><div class="fragment"><div class="line">subst Z: путь/до/проекта</div>
+</div><!-- fragment --><p> и далее работайте уже по пути, начинающемуся от Z:</p>
+</li>
+<li>Установить Nodejs версии &ge;21 и пакетный менеджер npm.</li>
+<li>Для MacOS и Linux установить пакеты automake, autoconf, autoconf-archive</li>
+</ol>
+<details >
+<summary >
+Без IDE </summary>
+<p></p>
+<ol type="1">
+<li>Скачать и установить cmake</li>
+<li>Скачать и установить Ninja (apt install ninja-build)</li>
+<li>Пути до программ из пунктов 1 и 2 добавить в Path</li>
+<li>Скачать и установить желаемый компилятор с и с++ (см. другие пункты)</li>
+<li>Скачать и устанавить пакетный менеджер vcpkg.<ul>
+<li>Важно, чтобы полный путь до корневой директории vcpkg не содержал пробелов. Предупреждение: не устанавливайте vcpkg в директориях и поддиректориях проекта.</li>
+<li>Инструкция по установке vcpkg: <a href="https://vcpkg.io/en/getting-started.html">https://vcpkg.io/en/getting-started.html</a> (нужно выполнить только step 1 и step 2)</li>
+</ul>
+</li>
+<li>cd gui</li>
+<li>mkdir build &amp;&amp; cd build</li>
+<li>cmake -G Ninja -D CMAKE_TOOLCHAIN_FILE=&lt;путь_до_файла_vcpkg.cmake&gt; -D CMAKE_C_COMPILER=&lt;путь до компилятора&gt; -D CMAKE_CXX_COMPILER=&lt;путь до компилятор&gt; -D VCPKG_TARGET_TRIPLET=&lt;"x86-linux"/"x86-windows"/"x64-mingw-dynamic"&gt; -D VCPKG_HOST_TRIPLET=&lt;"x86-linux"/"x86-windows"/"x64-mingw-dynamic"&gt; ..</li>
+<li>cmake &ndash;build . &ndash;config Release</li>
+<li>cd ../workdir</li>
+<li>./../build/Application ("start ../build/Application" для windows)</li>
+</ol>
+<p></p>
+</details>
+<details >
+<summary >
+Windows + CLion: </summary>
+<p></p>
+<p>Рекомендуется:</p>
+<ol type="1">
+<li>Установить CLion (версии &gt;= 2023.1) ( <a href="https://www.jetbrains.com/clion/download/#section=windows">https://www.jetbrains.com/clion/download/#section=windows</a> )</li>
+<li>Установить Microsoft Visual Studio (&gt;= 2022), вместе с MSVC и пакетом SDK (выбирается при установке) ( <a href="https://visualstudio.microsoft.com/downloads">https://visualstudio.microsoft.com/downloads</a> )</li>
+<li>Открыть папку проекта как CLion Project</li>
+<li>В верхней плашке Clion: View -&gt; Tool Windows -&gt; Vcpkg</li>
+<li>Нажать в появившейся панели на плюсик -&gt; Ok</li>
+<li>File -&gt; Settings -&gt; Build, Execution, Deployment;</li>
+<li>Toolchains: Проверить наличие выбранной конфигурации "Visual Studio", если такой нет, нажать на плюс -&gt; Visual Studio, после создания выбрать конфигурацию "Visual Studio" и убедиться, что она первая в списке, используя стрелочки вверх и вниз рядом с плюсиком.</li>
+<li>CMake: Если в поле CMake options не появился автоматически путь до CMAKE_TOOLCHAIN_FILE, то добавить его вручную, вставив строчку: "-D CMAKE_TOOLCHAIN_FILE=(путь_до_vcpkg, обычно под C:\User\&lt;user&gt;\.vcpkg-clion\vcpkg)\scripts\buildsystems\vcpkg.cmake"</li>
+<li>Apply -&gt; Ok</li>
+<li>На верхней панели нажать на "Application | Debug" -&gt; Edit Configuration</li>
+<li>working directory: добавить путь к папке workdir проекта</li>
+<li>Apply -&gt; Ok</li>
+<li>Build -&gt; Build Project, дождаться билда проекта</li>
+<li>Run <a class="el" href="a00702.html" title="Основной класс приложения">Application</a></li>
+</ol>
+<details >
+<summary >
+Используя компилятор Clang: </summary>
+<pre class="fragment">1. Установить CLion (версии &gt;= 2023.1) ( https://www.jetbrains.com/clion/download/#section=windows )
+2. Установить последнюю версию Microsoft Build Tools, с пакетом SDK и MSVC ( https://visualstudio.microsoft.com/downloads/?q=build+tools#build-tools-for-visual-studio-2022 )
+3. Установить Clang LLVM, Версия "LLVM-**.*.*-win32.exe" ( https://github.com/llvm/llvm-project/releases/tag/llvmorg-17.0.1 )
+4. Открыть папку проекта как Clion Project
+5. В верхней плашке Clion: View -&gt; Tool Windows -&gt; Vcpkg
+6. Нажать в появившейся панели на плюсик -&gt; Ok
+7. File -&gt; Settings -&gt; Build, Execution, Deployment -&gt; Toolchains
+8. Нажать на плюсик -&gt; System, назвать новый toolchain "Clang"
+9. В окне настройки нового toolchain'a система должна автоматически найти путь к clang x32 (Если не нашла, то вручную выбрать пути до C и C++ компиляторов, обычно это "C:\Program Files (x86)\LLVM\bin\clang.exe" и "C:\Program Files (x86)\LLVM\bin\clang++.exe")
+10. Перейти на вкладку CMake, выбрать в Toolchains созданный Clang, Generator - Ninja
+11. В CMake options вставить: "-D VCPKG_TARGET_TRIPLET=x86-windows"
+12. Apply -&gt; Ok
+13. На верхней панели нажать на "Application | Debug" -&gt; Edit Configuration
+14. working directory: добавить путь к папке workdir проекта
+15. Apply -&gt; Ok
+16. Build -&gt; Build Project, дождаться билда проекта
+17. Run - Run Application
+</pre> </details>
+</details>
+<details >
+<summary >
+Windows + Visual Studio: </summary>
+<p></p>
+<ol type="1">
+<li>Скачать и устанавить пакетный менеджер vcpkg. Важно, чтобы полный путь до корневой директории vcpkg не содержал пробелов. Предупреждение: не устанавливайте vcpkg в директориях и поддиректориях проекта. Инструкция по установке vcpkg: <a href="https://vcpkg.io/en/getting-started.html">https://vcpkg.io/en/getting-started.html</a> (нужно выполнить только step 1 и step 2)</li>
+<li>Создать переменную окружения VCPKG_ROOT и указать в ней путь к корневой директории vcpkg (там должен находиться vcpkg.exe): Панель управления -&gt; Система -&gt; Дополнительно -&gt; Переменные среды -&gt; В верхнем окне "Создать" и вставить путь до vcpkg. Этот же путь добавить и в PATH (в окне ниже -&gt; выбрать переменную "Path" -&gt; "Изменить" и добавить путь). После чего перезагрузить компьютер.</li>
+<li>Скачать два файла -</li>
+</ol>
+<p><a href="https://drive.google.com/uc?export=download&amp;id=1-SZnvvYUMaEN1pZEttQZvFzHmHtkPyle">launch.vs.json</a> и <a href="https://drive.google.com/uc?export=download&amp;id=1-SZuo9Ak1ovkad5-E5xwylnrN-Ihbt8Q">CMakeSettings.json</a>. </p><pre class="fragment">Файл launch.vs.json скопировать в папку .vs в директории проетка, файл CMakeSettings.json - в корень проекта.
+4. Выбрать в качестве запускаемого файла Application.exe (в верхнем toolbar около зеленого треугольника) и запустить проект.
+</pre> </details>
+<details >
+<summary >
+Arch Linux без IDE: </summary>
+<p></p>
+<ol type="1">
+<li><p class="startli">Обновить систему и установить зависимости</p>
+<p class="startli">pacman -Sys &ndash;noconfirm pacman -S cmake pacman -S ninja</p>
+</li>
+<li><p class="startli">Установить желаемый компилятор к примеру</p>
+<p class="startli">pacman -S &lt;gcc/clang/msvc/mingw&gt; pacman -S &lt;g++/clang++/msvc/mingw-w32&gt;</p>
+</li>
+<li>Скачать и устанавить пакетный менеджер vcpkg. Важно, чтобы полный путь до корневой директории vcpkg не содержал пробелов. Предупреждение: не устанавливайте vcpkg в директориях и поддиректориях проекта. Инструкция по установке vcpkg: <a href="https://vcpkg.io/en/getting-started.html">https://vcpkg.io/en/getting-started.html</a> (нужно выполнить только step 1 и step 2)</li>
+<li><p class="startli">Сборать проект</p>
+<p class="startli">mkdir build &amp;&amp; cd build cmake -G Ninja -D CMAKE_TOOLCHAIN_FILE=&lt;путь_до_файла_vcpkg.cmake&gt; -D CMAKE_C_COMPILER=&lt;gcc/clang/msvc/mingw&gt; -D CMAKE_CXX_COMPILER=&lt;g++/clang++/msvc/mingw-w32&gt; -D VCPKG_TARGET_TRIPLET=&lt;"x86-linux"/"x86-windows"&gt; .. cmake &ndash;build . &ndash;config Release</p>
+</li>
+<li><p class="startli">Запуск программы</p>
+<p class="startli">./Application </p>
+</li>
+</ol>
+</details>
+<details >
+<summary >
+Ubuntu Linux: </summary>
+<p></p>
+<ol type="1">
+<li>Установить CLion (версии &gt;= 2023.1) ( <a href="https://www.jetbrains.com/clion/download/#section=windows">https://www.jetbrains.com/clion/download/#section=windows</a> )</li>
+<li>Открыть папку проекта как Clion Project</li>
+<li>В верхней плашке Clion: View -&gt; Tool Windows -&gt; Vcpkg</li>
+<li>Нажать в появившейся панели на плюсик -&gt; Ok</li>
+<li>Поставить необходимые пакеты: sudo apt-get install libxi-dev libgl1-mesa-dev libglu1-mesa-dev mesa-common-dev libxrandr-dev libxxf86vm-dev sudo apt-get install pkg-config</li>
+<li>На верхней панели нажать на "Application | Debug" -&gt; Edit Configuration</li>
+<li>working directory: добавить путь к папке workdir проекта</li>
+<li>Build -&gt; Build Project</li>
+<li>Run -&gt; Run <a class="el" href="a00702.html" title="Основной класс приложения">Application</a> </li>
+</ol>
+</details>
+<details >
+<summary >
+Mac: </summary>
+<p></p>
+<ol type="1">
+<li>Установить CLion (версии &gt;= 2023.1) ( <a href="https://www.jetbrains.com/clion/download/#section=windows">https://www.jetbrains.com/clion/download/#section=windows</a> )</li>
+<li>Открыть папку проекта как Clion Project</li>
+<li>В верхней плашке Clion: View -&gt; Tool Windows -&gt; Vcpkg</li>
+<li>Нажать в появившейся панели на плюсик -&gt; Ok</li>
+<li>На верхней панели нажать на "Application | Debug" -&gt; Edit Configuration</li>
+<li>working directory: добавить путь к папке workdir проекта</li>
+<li>Build -&gt; Build Project</li>
+<li>Run -&gt; Run <a class="el" href="a00702.html" title="Основной класс приложения">Application</a> </li>
+</ol>
+</details>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Командный интерфейс</h2>
+<p>Для просмотра документации командного интерфейса в консоли нажмите кнопку <span class="tt">F1</span>.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Команда проекта</h2>
+<p><a class="anchor" id="team"></a></p>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Руководители</h3>
+<ul>
+<li><a href="https://www.hse.ru/staff/vadim?ysclid=lduu21spa3721285805">Миколаенко Вадим Витальевич</a> - руководитель проекта</li>
+<li><a href="https://www.hse.ru/staff/aksenov">Аксенов Сергей Алексеевич</a> - руководитель направления</li>
+</ul>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Участники</h3>
+<ul>
+<li><a href="https://cabinet.miem.hse.ru/profile/5628/resume">Антонова Анна Андреевна</a> - Front-End</li>
+<li><a href="https://cabinet.miem.hse.ru/profile/5775/resume">Глеб Чекмарев</a> - C++ Solvers Developer</li>
+<li><a href="https://cabinet.miem.hse.ru/profile/4616/resume">Клименко Иван Максимович</a> - C++ Adhesion <a class="el" href="a01038.html" title="Структура, в которой хранится информация о добавленных образцах и инструментах">Model</a> Developer</li>
+<li><a href="https://cabinet.miem.hse.ru/profile/5532/resume">Руссов Михаил Георгиевич</a> - Validation Engineer</li>
+<li><a href="https://cabinet.miem.hse.ru/profile/5523/resume">Селезнева Екатерина Александровна</a> - Software Integration Engineer</li>
+<li><a href="https://cabinet.miem.hse.ru/profile/4618/resume">Печенин Данила Михайлович</a> - C++ Full-Stack Developer</li>
+<li><a href="https://cabinet.miem.hse.ru/profile/4885/resume">Ушкова Диана Петровна</a> - Team Lead</li>
+</ul>
+<p><em>НаверхНаверх</em> </p>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>
